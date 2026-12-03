@@ -60,3 +60,8 @@
   html body .topbar .brand-text{flex:1 1 0 !important;}
   html body .topbar .brand-text b{letter-spacing:.04em !important;}
 }
+
+/* 🇺🇸 the page background: a light, washed-out American flag (img/us-flag-light.webp, drawn by tools/make_flag_bg.py)
+   in place of the standard blurred office photo. The cards and bars keep the Elite navy over it. */
+html body{background: #F6F7FB !important;}
+html body::before{background: url("/img/us-flag-light.webp") center / cover no-repeat !important; opacity: 1 !important; filter: none !important;}
