@@ -1,0 +1,1540 @@
+{
+ "day": 4,
+ "title": "Business Litigation, Compliance & Mergers",
+ "subtitle": "Litigation, compliance and deal support for legal support staff: demand letters, complaints, discovery and litigation calendaring; employment law basics, data privacy and industry-specific rules; M&A due diligence, letters of intent and confidentiality; updating corporate records and drafting post-merger resolutions; UCC lien searches, UCC-1s and terminations; and investor cap table spreadsheets.",
+ "objective": "To be familiar with litigation support tasks such as drafting demand letters and complaints, managing discovery and calendaring; understand compliance in employment law and data privacy; learn the M&A process including due diligence, LOIs and closings; update corporate records, draft post-merger resolutions, handle UCC filings, and manage investor data using cap table spreadsheets.",
+ "learningOutcomes": [
+  "Prepare a demand letter from a firm template, route it for attorney review, send it and docket the response deadline",
+  "Support a civil complaint from draft to filing and service, and support each stage of discovery",
+  "Calculate, calendar and report litigation deadlines, accounting for weekends, holidays and service method",
+  "Organize employment, data privacy and industry compliance records and flag issues for the attorney",
+  "Support M&A due diligence, data rooms and letters of intent while protecting confidentiality",
+  "Update corporate records and draft post-closing resolutions for attorney review",
+  "Run UCC lien searches, prepare UCC-1 and UCC-3 filings, and maintain an accurate cap table"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Day 4 title, the objective and a table of contents for 'Business Litigation, Compliance & Mergers'.",
+   "keyPoints": [
+    "Day 4 covers litigation support, regulatory compliance and mergers and acquisitions.",
+    "Litigation support: demand letters, complaints, discovery and calendaring.",
+    "Regulatory compliance: employment law basics, data privacy and industry-specific rules.",
+    "Deals and records: due diligence, LOIs and closing checklists; updating records and drafting board resolutions after M&A; UCC lien searches, UCC-1 forms and terminations; investor and cap table spreadsheets."
+   ]
+  },
+  {
+   "title": "Litigation Support: Demand Letters",
+   "start": 4,
+   "end": 12,
+   "summary": "A demand letter formally notifies a party of a legal grievance and asks for resolution before a lawsuit is filed. The deck covers its purpose, its standard parts and the legal assistant's five tasks: collect documents, draft from a template, review and route, send and log, and follow up.",
+   "keyPoints": [
+    "Purpose: give formal notice of the issue or breach, make a clear demand, set a timeline before legal action, and create evidence for later proceedings if there is no response.",
+    "Standard parts: header (letterhead, date, recipient), opening paragraph (representation and reason for writing), factual summary in date order, legal basis, a clear demand (for example $5,000 within 10 business days), and a closing with the attorney's signature and response instructions.",
+    "Collect invoices, contracts, emails, records and photos; interview the client only if authorized, or review the intake memo.",
+    "Draft in a firm-approved shell, match the tone to the situation and include a response deadline (typically 7-14 days).",
+    "Check every fact and dollar amount, send the draft to the supervising attorney, then finalize for signature.",
+    "Send by certified mail or email as instructed, keep proof of delivery, log it and docket the deadline; tell the attorney when the deadline nears or a response arrives."
+   ]
+  },
+  {
+   "title": "Litigation Support: Complaints",
+   "start": 13,
+   "end": 20,
+   "summary": "A complaint is the formal document that starts a civil lawsuit. The deck explains its purpose and structure, then the legal assistant's tasks: drafting from templates, attaching forms, checking local rules, e-filing and arranging service.",
+   "keyPoints": [
+    "The complaint starts the case, sets out jurisdiction, facts, claims and the prayer for relief, and triggers service of process and the defendant's response time.",
+    "Structure: caption, jurisdiction and venue, parties, statement of facts, causes of action, prayer for relief, and signature block with verification when required.",
+    "Draft captions from the intake memo and check the Secretary of State's records so the party names are exactly right.",
+    "State court filings usually need a civil case cover sheet and a summons, plus a fee waiver if one applies.",
+    "Follow local formatting rules and confirm the right court and jurisdictional thresholds; in California an unlimited civil case is one where more than $35,000 is in controversy.",
+    "E-file through CM/ECF in federal court or the state court's e-filing system, pay or waive the fee, and keep the file-stamped copy.",
+    "Arrange personal service, mail service or a process server, file the proof of service and calendar the response date: 21 days in federal court, 30 days after service in California superior court."
+   ]
+  },
+  {
+   "title": "Litigation Support: Discovery",
+   "start": 21,
+   "end": 28,
+   "summary": "Discovery is the formal exchange of information between the parties. The deck explains its purpose and main tools, then the legal assistant's work before, during and after discovery, with compliance tips.",
+   "keyPoints": [
+    "Discovery gathers facts, documents and witness information, preserves evidence, tests the case and satisfies court disclosure rules.",
+    "Tools: interrogatories (written questions answered under oath), requests for production, requests for admission, depositions (oral testimony under oath before a court reporter) and subpoenas (to non-parties).",
+    "Before discovery: draft requests from firm templates, tailor them to the complaint, identify the client's document categories and organize them for the attorney.",
+    "During discovery: track due dates (typically 30 days from service), log incoming requests, prepare response shells for attorney input, and schedule depositions with counsel and the court reporter.",
+    "After responses: file or log proofs of service, follow up on overdue responses and index everything.",
+    "Never send unreviewed responses or client documents to opposing counsel; encrypt sensitive files and keep detailed logs."
+   ]
+  },
+  {
+   "title": "Litigation Support: Calendaring",
+   "start": 29,
+   "end": 35,
+   "summary": "Litigation calendaring is calculating and scheduling every critical deadline and event in a case. The deck covers where deadlines come from, how to calculate, enter and report them, a table of common deadlines and best practices.",
+   "keyPoints": [
+    "Deadlines come from pleadings, discovery schedules, hearing notices and court orders, under the FRCP or state and local rules.",
+    "Calculate with rule-based calculators or by hand, accounting for weekends, holidays and the method of service.",
+    "Enter deadlines in Outlook or Google Calendar with reminders at 30, 15 and 7 days, and update them for continuances and extensions.",
+    "Send weekly deadline reports and flag urgent items.",
+    "Common deadlines: the answer (21 days in federal court; 30 days in California), discovery responses (30 days), motions (in California, generally 16 court days before the hearing under CCP 1005), depositions within the discovery cutoff, trial dates from the scheduling order, and statutes of limitations.",
+    "Verify the rules, keep a backup calendar, write specific entries with the matter number, and confirm every date with the supervising attorney."
+   ]
+  },
+  {
+   "title": "Regulatory Compliance: Employment Law Basics",
+   "start": 36,
+   "end": 44,
+   "summary": "Regulatory compliance keeps a business lawful; assistants track deadlines and organize documents while attorneys interpret the law. Section 1 covers at-will employment, wage and hour rules, anti-discrimination law, leave, Form I-9 and E-Verify, the FLSA and the EEOC.",
+   "keyPoints": [
+    "At-will employment lets either side end the job at any time for any lawful reason; document discipline, terminations, exit interviews and property returns.",
+    "The FLSA sets the federal minimum wage, overtime at 1.5 times pay over 40 hours a week for non-exempt workers, exempt/non-exempt classification and recordkeeping. Meal and rest breaks come from state law, such as California's.",
+    "Anti-discrimination laws cover hiring, promotion and termination; calendar EEOC charge deadlines and help prepare position statements.",
+    "The FMLA gives eligible employees unpaid medical and family leave, and states may offer more; track notices, certifications and leave dates.",
+    "Form I-9: Section 2 within 3 business days of hire; acceptable documents; keep it for 3 years after hire or 1 year after termination, whichever is later.",
+    "The EEOC handles discrimination charges; employers usually answer with a position statement within about 30 days."
+   ]
+  },
+  {
+   "title": "Regulatory Compliance: Data Privacy",
+   "start": 45,
+   "end": 54,
+   "summary": "Section 2 explains why data privacy matters, the key laws (CCPA, GDPR, HIPAA, the FTC Act and state laws), why GDPR reaches U.S. companies, and the legal assistant's tasks for records, consumer requests, breach response and data security.",
+   "keyPoints": [
+    "The CCPA gives California consumers rights to know, delete, correct and opt out of the sale or sharing of their personal information.",
+    "GDPR (2018) applies to U.S. businesses that offer goods or services to people in the EU or monitor their behavior; fines reach EUR 20 million or 4% of global annual revenue, whichever is higher.",
+    "Keep privacy policies and their version history, post current disclosures and track privacy training.",
+    "Log consumer requests, confirm identity verification and help the attorney respond on time (CCPA: 45 calendar days).",
+    "For a breach: prepare notices from templates, keep the incident log and calendar reporting deadlines (72 hours under GDPR).",
+    "Use encrypted platforms, not email, for sensitive files; follow destruction schedules; make sure NDAs and data protection agreements are signed; flag suspected breaches to the attorney."
+   ]
+  },
+  {
+   "title": "Regulatory Compliance: Industry-Specific Rules",
+   "start": 55,
+   "end": 62,
+   "summary": "Section 3 covers industries regulated beyond general business rules: healthcare, finance, technology, construction and education, with the key laws and the legal assistant's tasks for each and best practices.",
+   "keyPoints": [
+    "Healthcare: HIPAA and HITECH; keep training certificates, business associate agreements and disclosure logs.",
+    "Finance: SEC, FINRA, GLBA and CFPB; archive Forms ADV, 10-K and 8-K, track AML training and GLBA privacy notices.",
+    "Technology: FTC Act, COPPA, GDPR and CCPA; track consent logs, terms and privacy policy versions and incident reports.",
+    "Construction: OSHA and licensing boards; track contractor licenses, OSHA 300 logs, inspections and bonds.",
+    "Education: FERPA and COPPA; keep data access records and parental consent forms.",
+    "Calendar license renewals at least 60 days ahead, organize by industry and jurisdiction, follow regulatory alerts and never give legal advice."
+   ]
+  },
+  {
+   "title": "Mergers & Acquisitions: Due Diligence",
+   "start": 63,
+   "end": 67,
+   "summary": "Due diligence is the buyer's deep review of the target's operations, legal risks, contracts and finances before closing. The legal assistant builds the checklist, sets up and controls the virtual data room and protects confidentiality.",
+   "keyPoints": [
+    "Due diligence uncovers liabilities, confirms value and prevents surprises after closing.",
+    "Checklist categories: corporate records, contracts, human resources, litigation, intellectual property, tax and real estate.",
+    "Set up a secure virtual data room (SharePoint, Dropbox Business, iManage or a firm portal), control permissions, log uploads and label folders clearly.",
+    "Confirm a signed NDA is in place before any confidential material is shared or received; use secure uploads, not email, and password-protect sensitive files."
+   ]
+  },
+  {
+   "title": "Mergers & Acquisitions: Letters of Intent",
+   "start": 68,
+   "end": 77,
+   "summary": "An LOI frames the deal: price, structure, timeline, confidentiality and exclusivity. Most of an LOI is not binding, but some clauses are. The legal assistant drafts from templates, tracks versions, signatures and expiration, organizes communications and helps track binding clauses.",
+   "keyPoints": [
+    "An LOI usually covers price, structure (asset vs. stock purchase), timeline and closing conditions, confidentiality and exclusivity (no-shop).",
+    "LOIs are usually not enforceable as contracts, but some provisions can be binding.",
+    "Draft from attorney-approved templates, mark drafts 'DRAFT - Subject to Attorney Review' and attach the NDA or term sheet.",
+    "Keep a version log (draft dates, reviewers, final signature date), confirm proper execution and track the LOI's expiration date.",
+    "Save emails, redlines and negotiation notes in labeled subfolders.",
+    "Binding clauses to track: confidentiality, exclusivity (no-shop) and governing law or dispute resolution.",
+    "Slide 77 repeats the confidentiality rules: NDA first, no unsecured email."
+   ]
+  },
+  {
+   "title": "Updating Corporate Records and Drafting Resolutions After M&A",
+   "start": 78,
+   "end": 84,
+   "summary": "After closing, corporate records must reflect the new owners, management and any entity changes. The deck lists the records to update, gives sample resolutions, a drafting checklist and a table of common post-M&A resolutions.",
+   "keyPoints": [
+    "Update banking and tax records (for example IRS Form 8822-B), the minute book, the entity name, officers and directors, bylaws or the operating agreement, the registered agent, annual filings and the stock ledger or cap table.",
+    "Sample resolutions: name change, appointing officers, adopting amended and restated bylaws, bank account authority and dissolving a subsidiary. On slides 80-81 the officer and bylaw headings are swapped.",
+    "Drafting checklist: exact entity name and jurisdiction, date and place of the meeting or consent, the right format (board, member or manager), authorized signatories, exhibits, and editable and PDF versions saved to the DMS.",
+    "Common post-M&A resolutions: approving or ratifying the deal, appointing officers or directors, adopting bylaws or an OA, opening bank accounts, filing documents, approving a name change and dissolving subsidiaries.",
+    "Legal assistants prepare drafts for attorney review."
+   ]
+  },
+  {
+   "title": "UCC Filings: Lien Searches, UCC-1s and Terminations",
+   "start": 85,
+   "end": 93,
+   "summary": "Under UCC Article 9, secured parties file UCC-1 financing statements to perfect security interests in personal property. The deck covers where filings are made, lien searches, preparing UCC-1s, UCC-3 amendments, continuations and terminations, and best practices.",
+   "keyPoints": [
+    "A UCC-1 gives public notice and sets lien priority; registered entities are filed against with the Secretary of State of the state where they were formed, and fixture filings are made in county records.",
+    "Run lien searches before acquisitions, asset-based loans and reorganizations, under the exact legal name, trade names and spelling variations.",
+    "Summarize results in a chart (creditor, filing date, collateral, status, lapse date) and flag active, conflicting or blanket liens.",
+    "A UCC-1 needs the debtor's exact legal name, jurisdiction and address, the secured party and a collateral description; keep the filing acknowledgment and docket the 5-year lapse date.",
+    "UCC-3s amend, continue (filed within the 6 months before lapse, adding 5 years) or terminate a filing.",
+    "Terminate only when the secured party authorizes it, file in the same jurisdiction as the UCC-1 and update records; flag expiring UCCs at least 6 months ahead."
+   ]
+  },
+  {
+   "title": "Managing Investor and Cap Tables",
+   "start": 94,
+   "end": 103,
+   "summary": "Cap tables track ownership, equity classes and dilution. The deck lists the legal assistant's responsibilities, the basic spreadsheet structure, pro tips and a five-step manual build guide: cap table, option tracker, summary table, stock certificate and board resolution approving grants.",
+   "keyPoints": [
+    "Maintain the cap table, track issuances and the option pool, confirm every issuance or grant has board approval, produce reports and keep it in line with legal and accounting records.",
+    "Columns: holder, class, shares, fully diluted percentage (shares divided by total fully diluted shares), issue date, price, vesting, board approval date and notes.",
+    "Check that shares are authorized before issuance, show vested and unvested equity, track dilution by round and reconcile with the accountant or the cap table platform.",
+    "The option tracker records grant date, number of options, vesting, vested to date, expiration (typically 10 years) and board approval.",
+    "Use dropdowns, back up the file and calendar vesting cliffs and option expirations."
+   ]
+  },
+  {
+   "title": "Notarization, Due Diligence Takeaway and Wrap-up",
+   "start": 104,
+   "end": 106,
+   "summary": "The deck ends with a slide on notarization (a notary verifies identity and willingness and applies a certificate, stamp and signature), a due diligence takeaway on risk-based, technology-assisted review, and a thank-you slide.",
+   "keyPoints": [
+    "A notary verifies the signer's identity, confirms they sign willingly and knowingly, and completes the notarial certificate, stamp and signature.",
+    "Effective due diligence is multi-disciplinary, risk-based and continuous: legal and financial review plus operational, management and cybersecurity checks and third-party monitoring.",
+    "AI-driven diligence platforms and monitoring tools help manage scale and changing risk."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Demand letter",
+   "definition": "A formal letter, usually signed by the attorney, that notifies a party of a legal claim, states what is demanded and sets a deadline before a lawsuit is filed. It can later be used as evidence that notice was given."
+  },
+  {
+   "term": "Complaint",
+   "definition": "The pleading that starts a civil lawsuit. It sets out jurisdiction and venue, the parties, the facts, the causes of action and the prayer for relief."
+  },
+  {
+   "term": "Prayer for relief",
+   "definition": "The part of a complaint that states what the plaintiff asks the court to award, such as damages or an injunction."
+  },
+  {
+   "term": "Service of process",
+   "definition": "Formally delivering the summons and complaint to the defendant (personally, by mail where allowed, or through a process server). Service starts the defendant's time to respond and is proved by filing a proof of service."
+  },
+  {
+   "term": "Discovery",
+   "definition": "The formal exchange of information between parties to a lawsuit through interrogatories, requests for production, requests for admission, depositions and subpoenas."
+  },
+  {
+   "term": "Interrogatories",
+   "definition": "Written questions one party serves on another, which must be answered in writing under oath."
+  },
+  {
+   "term": "Request for admission (RFA)",
+   "definition": "A discovery request asking the other party to admit or deny specific statements, which narrows the facts in dispute."
+  },
+  {
+   "term": "Deposition",
+   "definition": "Oral testimony given under oath before trial and recorded by a court reporter."
+  },
+  {
+   "term": "Subpoena",
+   "definition": "A court-issued order that compels a non-party to produce documents or appear to testify."
+  },
+  {
+   "term": "At-will employment",
+   "definition": "Employment that the employer or the employee may end at any time, for any lawful reason. California presumes employment is at will (Labor Code 2922), subject to contracts and anti-discrimination and anti-retaliation laws."
+  },
+  {
+   "term": "Form I-9",
+   "definition": "The federal Employment Eligibility Verification form. The employee completes Section 1 by the first day of work, and the employer completes Section 2 within 3 business days of hire. It is kept for 3 years after hire or 1 year after termination, whichever is later."
+  },
+  {
+   "term": "CCPA",
+   "definition": "The California Consumer Privacy Act, as amended by the CPRA. It gives California consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing. It applies to businesses that meet set thresholds."
+  },
+  {
+   "term": "GDPR",
+   "definition": "The EU General Data Protection Regulation (2018). It applies to businesses anywhere, including in the U.S., that offer goods or services to people in the EU or monitor their behavior. Fines reach EUR 20 million or 4% of global annual revenue, whichever is higher."
+  },
+  {
+   "term": "Due diligence",
+   "definition": "The buyer's investigation of a target company's corporate records, contracts, employees, litigation, intellectual property, taxes, real estate and finances before an acquisition closes."
+  },
+  {
+   "term": "Virtual data room (VDR)",
+   "definition": "A secure online repository (for example SharePoint, Dropbox Business or iManage) where deal documents are shared, with controlled permissions and an upload log."
+  },
+  {
+   "term": "Letter of intent (LOI)",
+   "definition": "A preliminary document setting out the main terms of a proposed deal (price, structure, timeline and conditions). It is mostly non-binding, except for clauses such as confidentiality, exclusivity and governing law."
+  },
+  {
+   "term": "No-shop (exclusivity) clause",
+   "definition": "A usually binding LOI provision that bars the seller from negotiating with other buyers for a set period."
+  },
+  {
+   "term": "UCC-1 financing statement",
+   "definition": "The form a secured party files, usually with the Secretary of State of the state where the debtor entity was formed, to perfect a security interest in the debtor's personal property. It lapses after 5 years unless continued."
+  },
+  {
+   "term": "UCC-3",
+   "definition": "The form used to amend, continue or terminate a UCC-1. A continuation must be filed within the 6 months before lapse and extends the filing for 5 years."
+  },
+  {
+   "term": "Cap table (fully diluted)",
+   "definition": "A spreadsheet of who owns a company's equity by class. Fully diluted ownership divides a holder's shares by all outstanding shares plus all options, warrants and convertible securities, including the option pool."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Business Law Training - Day 4",
+   "text": "Title slide: 'Business Law Training, Day 4' with the Legal Support Help logo beside a photo of two businesspeople shaking hands over a desk with brass scales of justice and a stack of law books."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: To be familiar with litigation support tasks such as drafting demand letters and complaints, managing discovery and calendaring; understand compliance in employment law and data privacy; learn the M&A process including due diligence, LOIs, and closings; update corporate records, draft post-merger resolutions, handle UCC filings, and manage investor data using cap table spreadsheets."
+  },
+  {
+   "n": 3,
+   "title": "Table of Contents",
+   "text": "Table of Contents: Business Litigation, Compliance & Mergers. Litigation Support Essentials | Demand Letters, Complaints, Discovery, Calendaring. Regulatory Compliance: Employment Law Basics, Data Privacy, Industry-specific Rules. Mergers & Acquisitions: Due Diligence, LOIs, Closing Checklists. Updating Records post-M&A and Drafting Board Resolutions. UCC Filings: Lien Search, UCC-1 Forms, and Terminations. Managing Investor and Cap table spreadsheets."
+  },
+  {
+   "n": 4,
+   "title": "Litigation Support Essentials: Demand Letters",
+   "text": "Litigation Support Essentials - Demand Letters. Demand letters are a foundational legal tool used to formally notify a party of a legal grievance and request resolution prior to filing a lawsuit. Legal assistants play a key role in preparing these documents to help initiate settlement or negotiation processes and to preserve records for litigation. (Image: a gavel resting on a chalkboard with the words 'Business Law'.)"
+  },
+  {
+   "n": 5,
+   "title": "Purpose of a Demand Letter",
+   "text": "Purpose of a demand letter: Formally notify a party of a legal issue or breach. Establish a clear demand for relief (e.g., payment, action). Provide a timeline for resolution before legal action is pursued. Serve as evidence in later court proceedings if no response is received."
+  },
+  {
+   "n": 6,
+   "title": "Demand Letter: Standard Components (1)",
+   "text": "Standard components: Header - firm letterhead, date, and recipient contact. Opening paragraph - introduce representation and basis for writing. Factual summary - chronological narrative of events with supporting facts."
+  },
+  {
+   "n": 7,
+   "title": "Demand Letter: Standard Components (2)",
+   "text": "Standard components (continued): Legal basis - state the legal grounds (e.g., breach of contract, negligence). Demand - clear statement of what is sought (e.g., $5,000 within 10 business days). Closing & signature - professional closing, attorney signature, and instructions for response."
+  },
+  {
+   "n": 8,
+   "title": "Demand Letters - Collect Supporting Documentation",
+   "text": "Demand Letters - Legal Assistant Tasks: Collect Supporting Documentation. Invoices, contracts, emails, medical records, photos - anything proving the claim. Interview the client (if authorized) or review intake memos to gather details."
+  },
+  {
+   "n": 9,
+   "title": "Demand Letters - Draft Initial Letter Using Template",
+   "text": "Demand Letters - Legal Assistant Tasks: Draft Initial Letter Using Template. Populate placeholders in a firm-approved demand letter shell. Match tone to the situation (e.g., firm, persuasive, or conciliatory). Include deadline for response (typically 7-14 days)."
+  },
+  {
+   "n": 10,
+   "title": "Demand Letters - Review and Route",
+   "text": "Demand Letters - Legal Assistant Tasks: Review and Route. Check all factual references and dollar amounts for accuracy. Submit the draft to the supervising attorney for review and edits. Finalize and prepare for signature."
+  },
+  {
+   "n": 11,
+   "title": "Demand Letters - Send and Log",
+   "text": "Demand Letters - Legal Assistant Tasks: Send and Log. Send via certified mail or email (as instructed). Attach proof of delivery or read receipts. Log in the case file and docket the response deadline."
+  },
+  {
+   "n": 12,
+   "title": "Demand Letters - Follow-Up",
+   "text": "Demand Letters - Legal Assistant Tasks: Follow-Up. Monitor calendar for deadline. Inform attorney when deadline approaches or response is received."
+  },
+  {
+   "n": 13,
+   "title": "Complaints: Overview",
+   "text": "Litigation Support Essentials - Complaints. A complaint is the formal legal document that initiates a civil lawsuit. It sets out the plaintiff's allegations, legal claims, and requested relief. Legal assistants support attorneys by helping draft, review, file, and serve the complaint - ensuring compliance with court rules and procedures."
+  },
+  {
+   "n": 14,
+   "title": "Purpose of the Complaint",
+   "text": "Purpose of the complaint: Initiates the litigation process. Lays out jurisdiction, facts, legal claims, and prayer for relief. Triggers service of process and the defendant's response timeline. (The slide's side label reads 'Demand Letters'.)"
+  },
+  {
+   "n": 15,
+   "title": "Structure of a Civil Complaint",
+   "text": "Structure of a civil complaint: Caption - names of parties, court name, case number (assigned at filing). Jurisdiction and venue - basis for the court's authority to hear the case. Parties - description of plaintiff(s) and defendant(s). Statement of facts - chronological narrative of the events giving rise to the claim. Causes of action - legal grounds (e.g., breach of contract, fraud). Prayer for relief - what the plaintiff is asking for (e.g., damages, injunction). Signature block & verification - attorney's signature; sometimes client verification is required."
+  },
+  {
+   "n": 16,
+   "title": "Complaints - Prepare Draft Documents",
+   "text": "Complaints - Legal Assistant Tasks: Prepare Draft Documents. Use prior case examples and firm-approved complaint templates. Draft captions and headings based on the client intake memo. Research registered business names (e.g., via Secretary of State websites) to ensure correct party names."
+  },
+  {
+   "n": 17,
+   "title": "Complaints - Attach Supporting Forms",
+   "text": "Complaints - Legal Assistant Tasks: Attach Supporting Forms. Civil Case Cover Sheet (state courts). Summons form. Fee waiver (if applicable)."
+  },
+  {
+   "n": 18,
+   "title": "Complaints - Check Local Rules",
+   "text": "Complaints - Legal Assistant Tasks: Check Local Rules. Ensure formatting, page limits, font size, and margin rules are followed. Confirm filing venue (state vs. federal) and jurisdictional thresholds (e.g., amount in controversy)."
+  },
+  {
+   "n": 19,
+   "title": "Complaints - File the Complaint",
+   "text": "Complaints - Legal Assistant Tasks: File the Complaint. Use the correct e-filing system: federal court - CM/ECF; state court - local portal (e.g., Odyssey, eCourts). Pay or waive filing fees. Confirm receipt and obtain a timestamped copy."
+  },
+  {
+   "n": 20,
+   "title": "Complaints - Service of Process",
+   "text": "Complaints - Legal Assistant Tasks: Service of Process. Arrange for personal service, mail service, or service via process server. File Proof of Service or Declaration of Service. Track service timelines and defendant response deadlines (e.g., 21 days in federal court)."
+  },
+  {
+   "n": 21,
+   "title": "Discovery: Overview",
+   "text": "Litigation Support Essentials - Discovery. Discovery is the formal process of exchanging information between parties in litigation. Legal assistants are essential in managing the lifecycle of discovery - drafting request documents, organizing evidence, scheduling depositions, and tracking compliance deadlines. Efficient discovery support ensures attorneys are trial-ready and prevents procedural missteps."
+  },
+  {
+   "n": 22,
+   "title": "Purpose of Discovery",
+   "text": "Purpose of discovery: To gather relevant facts, documents, and witness information. To preserve evidence and assess case strengths/weaknesses. To comply with court-ordered disclosure and procedural rules."
+  },
+  {
+   "n": 23,
+   "title": "Main Types of Discovery Tools",
+   "text": "Main types of discovery tools: Interrogatories - written questions that must be answered under oath. Requests for Production (RFPs) - request for documents, emails, contracts, etc. Requests for Admission (RFAs) - ask opposing party to admit or deny statements. Depositions - oral testimony under oath, recorded by a court reporter. Subpoenas - compel non-parties to produce documents or appear."
+  },
+  {
+   "n": 24,
+   "title": "Discovery - Before Discovery Begins",
+   "text": "Discovery - Legal Assistant Tasks: Before Discovery Begins. Draft preliminary discovery requests (interrogatories, RFPs, RFAs) using firm templates. Customize request language based on complaint allegations or case type. Assist in identifying categories of documents needed from the client. Organize client documents for attorney review."
+  },
+  {
+   "n": 25,
+   "title": "Discovery - During the Discovery Period (1)",
+   "text": "Discovery - Legal Assistant Tasks: During the Discovery Period. Track service and due dates (typically 30 days from service). Log incoming discovery requests from opposing counsel. Draft shells for responses with space for attorney input and objections. Prepare and send out discovery responses after the attorney finalizes content."
+  },
+  {
+   "n": 26,
+   "title": "Discovery - During the Discovery Period (2): Coordinate Depositions",
+   "text": "Discovery - Legal Assistant Tasks: During the Discovery Period. Coordinate depositions: Schedule with opposing counsel and court reporter. Prepare deposition notices and exhibits. Confirm attendance and locations."
+  },
+  {
+   "n": 27,
+   "title": "Discovery - After Discovery Responses",
+   "text": "Discovery - Legal Assistant Tasks: After Discovery Responses. Ensure proof of service is filed or logged. Follow up on overdue responses from opposing counsel. Organize all discovery documents in indexed folders or databases."
+  },
+  {
+   "n": 28,
+   "title": "Discovery - Compliance Tips",
+   "text": "Discovery - Legal Assistant Tasks: Compliance Tips. Confirm response dates with court rules (e.g., FRCP or local rules). Never send unreviewed responses or client documents to opposing counsel. Secure sensitive documents before transmitting (encrypt, use secure portals). Keep detailed logs of all requests, responses, and deadlines."
+  },
+  {
+   "n": 29,
+   "title": "Litigation Calendaring: Overview",
+   "text": "Litigation Support Essentials - Litigation Calendaring. Litigation calendaring is the process of calculating and scheduling all critical deadlines and events in a legal case. Legal assistants help ensure no deadline is missed, protecting the client's interests and supporting attorney compliance."
+  },
+  {
+   "n": 30,
+   "title": "Litigation Calendaring - Legal Assistant Tasks",
+   "text": "Litigation Calendaring - Legal Assistant Tasks: Litigation Calendaring. From pleadings, discovery schedules, hearing notices, and court orders. Based on rules like the Federal Rules of Civil Procedure (FRCP) or state/local rules."
+  },
+  {
+   "n": 31,
+   "title": "Litigation Calendaring - Calculate Deadlines",
+   "text": "Litigation Calendaring - Legal Assistant Tasks: Calculate Deadlines. Use rule-based calculators or count calendar days manually. Account for weekends, holidays, and service methods (mail vs. electronic)."
+  },
+  {
+   "n": 32,
+   "title": "Litigation Calendaring - Enter and Monitor Calendar Events",
+   "text": "Litigation Calendaring - Legal Assistant Tasks: Enter and Monitor Calendar Events. Log in digital calendars (Outlook, Google Calendar). Add reminders (30, 15, and 7 days before deadlines). Update for continuances, extensions, and reschedules."
+  },
+  {
+   "n": 33,
+   "title": "Litigation Calendaring - Communicate Deadlines",
+   "text": "Litigation Calendaring - Legal Assistant Tasks: Communicate Deadlines. Provide weekly deadline reports or reminders to attorneys. Flag urgent tasks or bottlenecks."
+  },
+  {
+   "n": 34,
+   "title": "Common Litigation Deadlines to Track",
+   "text": "Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 15 days before hearing. Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction."
+  },
+  {
+   "n": 35,
+   "title": "Litigation Calendaring - Best Practices",
+   "text": "Litigation Calendaring - Legal Assistant Tasks: Best Practices. Always verify rules with current court procedure guides. Double-enter deadlines in both digital and manual backups. Avoid vague calendar entries - include matter number and task. Confirm all dates with the supervising attorney."
+  },
+  {
+   "n": 36,
+   "title": "Regulatory Compliance: Definition",
+   "text": "Regulatory Compliance - Definition. Regulatory compliance is vital for businesses to operate lawfully and avoid costly penalties. Legal assistants support compliance by tracking regulatory deadlines, organizing compliance documents, and assisting attorneys in audits or investigations. While attorneys provide legal interpretation, assistants ensure documentation and processes stay organized and up to date. (Image: a person writing at a desk beside a gavel.)"
+  },
+  {
+   "n": 37,
+   "title": "Employment Law Basics: At-Will Employment & Termination",
+   "text": "Section 1: Employment Law Basics - At-Will Employment & Termination. What it means: In most states, employment is 'at-will,' meaning an employer or employee can terminate the relationship at any time, for any lawful reason. Legal assistant tasks: File termination letters or separation agreements. Ensure proper documentation of disciplinary actions and terminations. Maintain records of exit interviews and return of company property checklists."
+  },
+  {
+   "n": 38,
+   "title": "Employment Law Basics: Wage & Hour Compliance",
+   "text": "Section 1: Employment Law Basics - Wage & Hour Compliance. What it covers: The Fair Labor Standards Act (FLSA) sets minimum wage, overtime, and classification standards (exempt vs. non-exempt). Legal assistant tasks: Organize timesheet and payroll audit files. Maintain wage posters and state/federal labor notices. Track meal/rest break compliance documentation (especially in CA and NY). Flag missing wage statements or late payments for attorney review."
+  },
+  {
+   "n": 39,
+   "title": "Employment Law Basics: Anti-Discrimination Laws",
+   "text": "Section 1: Employment Law Basics - Anti-Discrimination Laws. What it covers: Prohibits discrimination based on race, gender, religion, disability, and more in hiring, promotion, and termination. Legal assistant tasks: Assist in compiling documentation in internal investigations (emails, policies, incident logs). Calendar EEOC charge response deadlines. Maintain training logs (anti-harassment, diversity training). Help attorneys prepare position statements and supporting exhibits."
+  },
+  {
+   "n": 40,
+   "title": "Employment Law Basics: Leave Requirements",
+   "text": "Section 1: Employment Law Basics - Leave Requirements. What it covers: FMLA entitles eligible employees to unpaid leave for medical/family reasons. States may offer broader protections. Legal assistant tasks: Track FMLA eligibility notices and approvals. Organize physician certifications or return-to-work documentation. Calendar leave start and end dates. Maintain leave request logs and updates to personnel files."
+  },
+  {
+   "n": 41,
+   "title": "Employment Law Basics: I-9 and E-Verify Compliance",
+   "text": "Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (within 3 business days of hire). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies."
+  },
+  {
+   "n": 42,
+   "title": "What Is Form I-9?",
+   "text": "What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Must be completed within 3 business days of hire. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.)"
+  },
+  {
+   "n": 43,
+   "title": "What Is FLSA?",
+   "text": "What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Covers meal/rest break laws in conjunction with state laws (e.g., CA, NY)."
+  },
+  {
+   "n": 44,
+   "title": "What Is the EEOC?",
+   "text": "What is the EEOC? The slide's opening line repeats the FLSA definition ('FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL)'); the EEOC is in fact the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies."
+  },
+  {
+   "n": 45,
+   "title": "Data Privacy Compliance: Overview",
+   "text": "Section 2: Data Privacy Compliance. As businesses collect more digital information, data privacy laws have become critical to protect consumers and organizations. Legal assistants help enforce policies, monitor deadlines, prepare documentation, and track client obligations under evolving privacy regulations."
+  },
+  {
+   "n": 46,
+   "title": "Key Data Privacy Laws to Know",
+   "text": "Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): grants CA residents the right to know, delete, and opt out of data collection; businesses serving CA residents and meeting revenue thresholds. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state."
+  },
+  {
+   "n": 47,
+   "title": "GDPR: Reach Beyond the EU",
+   "text": "Section 2: Data Privacy Compliance. The GDPR is a comprehensive data privacy law that took effect in the European Union (EU) in 2018, but it applies to businesses worldwide - including those in the United States - if they: offer goods or services to EU residents, or monitor the behavior (like web tracking) of individuals in the EU."
+  },
+  {
+   "n": 48,
+   "title": "GDPR: Why It Affects U.S. Companies",
+   "text": "Section 2: Data Privacy Compliance - Why It Affects U.S. Companies. Even if your business is based in the U.S., you must comply with GDPR if you: sell products to EU customers (e.g., an online store ships to France); track behavior of EU users (e.g., use cookies or analytics); collect emails from EU users (e.g., newsletter signups). Non-compliance penalties: fines up to EUR 20 million or 4% of global annual revenue - whichever is higher."
+  },
+  {
+   "n": 49,
+   "title": "Data Privacy - Legal Assistant Support Tasks",
+   "text": "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks. Maintain GDPR-compliant privacy policy versions. Track and log subject access or deletion requests. Use secure storage and encryption for personal data. Flag international client activities that may trigger GDPR applicability."
+  },
+  {
+   "n": 50,
+   "title": "Data Privacy - Maintain Internal Compliance Records",
+   "text": "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Maintain Internal Compliance Records. Organize client privacy policies, terms of service, and version history. Ensure latest disclosures are posted on company websites. Track employee training on privacy/security awareness."
+  },
+  {
+   "n": 51,
+   "title": "Data Privacy - Track and Log Consumer Requests",
+   "text": "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (usually within 30-45 days)."
+  },
+  {
+   "n": 52,
+   "title": "Data Privacy - Assist with Breach Response Procedures",
+   "text": "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Assist with Breach Response Procedures. Prepare initial breach notification letters from firm templates. Maintain incident log and compile forensic investigation records. Calendar deadlines for breach reporting (e.g., within 72 hours under GDPR)."
+  },
+  {
+   "n": 53,
+   "title": "Data Privacy - Support Data Security Measures",
+   "text": "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Support Data Security Measures. Label and organize confidential documents properly. Upload sensitive files to encrypted platforms (not email). Monitor document destruction schedules for outdated data. Ensure NDAs and data protection agreements are executed."
+  },
+  {
+   "n": 54,
+   "title": "Data Privacy - Best Practices",
+   "text": "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Best Practices. Never send confidential files over unsecured email. Always double-check deadlines for consumer rights requests. Keep records of all privacy notices, opt-outs, and retention schedules. Know when to flag an issue for attorney review (e.g., suspected breach)."
+  },
+  {
+   "n": 55,
+   "title": "Industry-Specific Rules: Overview",
+   "text": "Section 3: Industry-Specific Rules. Many industries are subject to specific federal and state laws that go beyond general business rules. Legal assistants play a vital role in supporting attorneys by organizing licenses, tracking renewals, maintaining documentation, and staying current with regulatory alerts."
+  },
+  {
+   "n": 56,
+   "title": "Key Regulated Industries and Laws",
+   "text": "Key Regulated Industries and Laws (table: Industry; Key Laws & Agencies; Compliance Focus). Healthcare: HIPAA, HITECH, CMS, state health codes; medical record privacy, billing standards, disclosures. Finance & Banking: SEC, FINRA, Gramm-Leach-Bliley Act (GLBA), CFPB; client disclosures, investor protections, fraud prevention. Technology & eCommerce: FTC Act, COPPA, GDPR, CCPA; data privacy, consumer consent, children's online safety. Construction & Contracting: OSHA, local building codes, state contractor licensing boards; safety training, permits, bonding, license tracking. Education (EdTech, K-12): FERPA, COPPA, state school regulations; student privacy, parent consent, data sharing rules. (The slide header still reads 'Section 2: Data Privacy Compliance'.)"
+  },
+  {
+   "n": 57,
+   "title": "Legal Assistant Tasks by Industry: Healthcare",
+   "text": "Legal Assistant Tasks by Industry - Healthcare: Maintain HIPAA training certificates and business associate agreements. Track patient disclosure logs and retention policies. File licensing documents for clinics and medical professionals."
+  },
+  {
+   "n": 58,
+   "title": "Legal Assistant Tasks by Industry: Finance",
+   "text": "Legal Assistant Tasks by Industry - Finance: Organize SEC/FINRA filing archives (Forms ADV, 10-K, 8-K). Track anti-money laundering (AML) training compliance. Maintain logs of privacy notices sent to customers (GLBA requirement)."
+  },
+  {
+   "n": 59,
+   "title": "Legal Assistant Tasks by Industry: Technology",
+   "text": "Legal Assistant Tasks by Industry - Technology: Assist with COPPA and GDPR consent log tracking for apps or websites. Maintain terms of service and privacy policy update logs. File bug bounty or cybersecurity incident reports for audit defense."
+  },
+  {
+   "n": 60,
+   "title": "Legal Assistant Tasks by Industry: Construction",
+   "text": "Legal Assistant Tasks by Industry - Construction: Track general contractor/subcontractor license expiration dates. Organize OSHA 300 logs and safety audit documentation. Calendar inspection deadlines and bonding renewals."
+  },
+  {
+   "n": 61,
+   "title": "Legal Assistant Tasks by Industry: Education",
+   "text": "Legal Assistant Tasks by Industry - Education: Maintain FERPA policy logs and data access records. Help log and track parental consent forms. Support attorneys in responding to student privacy inquiries or audits."
+  },
+  {
+   "n": 62,
+   "title": "Industry Compliance - Best Practices",
+   "text": "Legal Assistant Tasks by Industry - Best Practices: Calendar all license renewals at least 60 days before expiration. Organize documents by industry and jurisdiction (especially for multi-state clients). Never give legal advice - always defer legal interpretation to supervising attorneys. Keep updated with regulatory newsletters or alerts for industries your clients operate in."
+  },
+  {
+   "n": 63,
+   "title": "Mergers & Acquisitions: Due Diligence - Preparing for the Deal",
+   "text": "Mergers & Acquisitions - Due Diligence: Preparing for the Deal. Due diligence is the process by which the acquiring party carefully examines the target company's operations, legal risks, contracts, and financials prior to completing a merger or acquisition. It serves as a deep dive or legal audit to uncover any liabilities, validate the business's value, and ensure there are no surprises after the deal closes."
+  },
+  {
+   "n": 64,
+   "title": "Due Diligence - Build and Maintain the Checklist",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Build and Maintain the Due Diligence Checklist. Use a structured checklist categorized by: Corporate records (e.g., articles, bylaws, stock ledger); Contracts (customer, vendor, licensing); Human resources (employment agreements, policies); Litigation (pending or prior lawsuits, claims); Intellectual property (patents, trademarks, copyrights); Tax documents (returns, audits, correspondence); Real estate (leases, titles, zoning)."
+  },
+  {
+   "n": 65,
+   "title": "Due Diligence - Data Room Setup (1)",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Data Room Setup. Set up a secure Virtual Data Room (VDR) using tools like SharePoint, Dropbox Business, or iManage or a firm portal."
+  },
+  {
+   "n": 66,
+   "title": "Due Diligence - Data Room Setup (2)",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Data Room Setup. Control folder permissions, monitor upload activity, and maintain a record of document uploads. Clearly label folders for each category to streamline attorney and client review."
+  },
+  {
+   "n": 67,
+   "title": "Due Diligence - Maintain Confidentiality",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Maintain Confidentiality. Confirm that an executed NDA (Non-Disclosure Agreement) is in place before sharing or receiving any confidential materials. Avoid sending documents through unsecured email. Use secure uploads or encrypted file-sharing platforms. Password-protect sensitive files where needed."
+  },
+  {
+   "n": 68,
+   "title": "Letters of Intent (LOIs): Framing the Deal",
+   "text": "Mergers & Acquisitions - Letters of Intent (LOIs): Framing the Deal. An LOI typically sets out: the purchase price; the transaction structure (e.g., asset vs. stock purchase); timeline and closing conditions; confidentiality provisions; exclusivity/no-shop clauses."
+  },
+  {
+   "n": 69,
+   "title": "LOIs: Binding and Non-Binding Provisions",
+   "text": "Mergers & Acquisitions - Letters of Intent (LOIs): Framing the Deal. Although LOIs are not usually enforceable as contracts, some provisions may be legally binding, so legal assistants must handle them with care."
+  },
+  {
+   "n": 70,
+   "title": "LOIs - Draft Using Templates in Confidentiality (1)",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. Use attorney-approved LOI templates to fill in core details: legal names of buyer/seller; anticipated purchase price or valuation range; target closing date or transaction timeline."
+  },
+  {
+   "n": 71,
+   "title": "LOIs - Draft Using Templates in Confidentiality (2)",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. Clearly mark drafts as 'DRAFT - Subject to Attorney Review.' Insert relevant attachments (e.g., NDA, proposed term sheet)."
+  },
+  {
+   "n": 72,
+   "title": "LOIs - Draft Using Templates in Confidentiality (3)",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. (Repeats the previous slide.) Clearly mark drafts as 'DRAFT - Subject to Attorney Review.' Insert relevant attachments (e.g., NDA, proposed term sheet)."
+  },
+  {
+   "n": 73,
+   "title": "LOIs - Track Versions and Signatures (1)",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Track Versions and Signatures. Maintain a version control log: date of each draft and revisions; who reviewed or approved; final signature date."
+  },
+  {
+   "n": 74,
+   "title": "LOIs - Track Versions and Signatures (2)",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Track Versions and Signatures. Confirm the LOI has been properly executed (signatures and date lines filled). Track LOI expiration dates and alert attorneys before deadlines lapse."
+  },
+  {
+   "n": 75,
+   "title": "LOIs - Organize LOI-Related Communications",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Organize LOI-Related Communications. Save all email threads, redline versions, and negotiation notes in the matter folder. Maintain clear subfolders (e.g., LOI Communications, LOI Drafts, Executed LOI). Tag and highlight any important negotiation points that attorneys may revisit later."
+  },
+  {
+   "n": 76,
+   "title": "LOIs - Monitor Binding Clauses",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Monitor Binding Clauses. Help attorneys identify and track binding provisions in the LOI, such as: confidentiality clauses - prohibit parties from disclosing deal terms; exclusivity ('no-shop') clauses - restrict seller from negotiating with others; governing law or dispute resolution clauses."
+  },
+  {
+   "n": 77,
+   "title": "M&A - Maintain Confidentiality",
+   "text": "Mergers & Acquisitions - Legal Assistant Responsibilities: Maintain Confidentiality. Confirm that an executed NDA (Non-Disclosure Agreement) is in place before sharing or receiving any confidential materials. Avoid sending documents through unsecured email. Use secure uploads or encrypted file-sharing platforms. Password-protect sensitive files where needed."
+  },
+  {
+   "n": 78,
+   "title": "Updating Corporate Records Post-M&A",
+   "text": "Updating Corporate Records Post-M&A. After a merger or acquisition closes, several corporate records must be updated to reflect the new ownership structure, management, and entity changes. Legal assistants play a crucial role in ensuring compliance and accurate documentation."
+  },
+  {
+   "n": 79,
+   "title": "Updating Corporate Records: Post-M&A Actions",
+   "text": "Updating Corporate Records (table: Record Type; Post-M&A Action Required). Banking and tax records: assist in preparing IRS Form 8822-B or other IRS notifications. Corporate minute book: insert executed M&A documents, new resolutions, and consents. Entity name (if changed): update Articles of Incorporation/Organization with the Secretary of State. Officers & directors: update organizational charts and public filings (e.g., IRS, Secretary of State). Operating agreement / bylaws: amend or restate to reflect new control, members, or officers. Registered agent: confirm updated if changed as part of acquisition. State annual filings: update management info or responsible party in upcoming annual filings. Stock ledger / cap table: update to reflect new ownership (buyer, merged shareholders, investors)."
+  },
+  {
+   "n": 80,
+   "title": "Sample Resolutions: Name Change, New Officers, Dissolving a Subsidiary",
+   "text": "Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Appoint New Officers (the text under this heading is actually the bylaws resolution): RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law."
+  },
+  {
+   "n": 81,
+   "title": "Sample Resolutions: Amended Bylaws / Officers and Bank Accounts",
+   "text": "Resolution to Approve Amended and Restated Bylaws / Operating Agreement (the text under this heading is actually the officer appointment resolution): RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]."
+  },
+  {
+   "n": 82,
+   "title": "Legal Assistant Checklist: Drafting Resolutions",
+   "text": "Legal Assistant Checklist: Drafting Resolutions. Confirm proper entity name and jurisdiction. Include exact date and place of meeting or consent. Use correct format (Board vs. Member vs. Manager). Confirm authorized signatories. Attach relevant exhibits or referenced documents. Save editable and final PDF versions to firm DMS."
+  },
+  {
+   "n": 83,
+   "title": "Drafting Board Resolutions Post-M&A",
+   "text": "Updating Corporate Records Post-M&A - Drafting Board Resolutions Post-M&A. Board and/or member resolutions are needed to approve and memorialize actions taken after closing. Legal assistants can help by preparing drafts for attorney review."
+  },
+  {
+   "n": 84,
+   "title": "Common Post-M&A Resolutions",
+   "text": "Common Post-M&A Resolutions (table: Type of Resolution; Purpose). Approval of merger/acquisition: authorizes the transaction, often done pre-closing but ratified again. Appointment of officers/directors: names new executives, board members, or managers. Adoption of new bylaws or OA: ratifies new or amended governance documents. Authorization to open bank accounts: grants authority to officers to open and manage new financial accounts. Filing of documents: authorizes officers to file merger certificates or other documents. Business name change approval: formal approval of entity rebranding or name change. Dissolution of subsidiary or entity: approves formal winding up of absorbed/target entities."
+  },
+  {
+   "n": 85,
+   "title": "What Is a UCC Filing?",
+   "text": "What Is a UCC Filing? (The slide header still reads 'Common Post-M&A Resolutions'.) Under the Uniform Commercial Code (UCC) Article 9, secured parties (typically lenders) file UCC-1 financing statements to perfect a security interest in a debtor's personal property. This filing serves as public notice to establish lien priority."
+  },
+  {
+   "n": 86,
+   "title": "UCC Filings: Where Filings Are Made",
+   "text": "UCC Filings: Lien Searches, UCC-1s, and Terminations - What Is a UCC Filing? Filings are typically made: with the Secretary of State in the debtor's state of incorporation or organization; occasionally at the county level for fixtures or other local interests."
+  },
+  {
+   "n": 87,
+   "title": "UCC Lien Searches: Purpose",
+   "text": "UCC Filings: Lien Searches, UCC-1s, and Terminations - UCC Lien Searches. Purpose: to identify existing liens or security interests on a business's assets before acquisitions, asset-based loans, and mergers or reorganizations."
+  },
+  {
+   "n": 88,
+   "title": "UCC Lien Searches - Legal Assistant Tasks",
+   "text": "UCC Filings - Legal Assistant Tasks (table: Task; Description). Request searches: order UCC lien searches via online SOS portal or through a vendor (e.g., CSC, CT Corp, Capitol Services). Search jurisdictions: primary - state of formation; also check other states, d/b/a names, past addresses. Search variations: search under exact legal name, trade names, and spelling variations. Review results: flag active filings, especially conflicting liens, blanket security interests, or older UCCs that may need terminating. Summarize in chart: create a UCC search summary table (Creditor, Filing Date, Collateral Description, Status, Lapse Date)."
+  },
+  {
+   "n": 89,
+   "title": "Preparing and Filing UCC-1 Financing Statements",
+   "text": "UCC Filings - Preparing and Filing UCC-1 Financing Statements. Purpose: to perfect a lender's or secured party's interest in the debtor's personal property. Key info needed: debtor's exact legal name; debtor's jurisdiction and mailing address; secured party name and address; collateral description (e.g., 'All assets,' 'Equipment described in Exhibit A')."
+  },
+  {
+   "n": 90,
+   "title": "UCC-1 Filing - Legal Assistant Tasks",
+   "text": "UCC Filings - Legal Assistant Tasks (table: Task; Description). Gather debtor details: confirm legal entity name and formation state (check Secretary of State). Draft UCC-1: fill the UCC-1 form with accurate party and collateral info. Attach exhibits: include an exhibit for specific collateral (if applicable). File electronically: submit via SOS website or service provider. Save acknowledgments: retain SOS filing confirmations and file-stamped copies. Docket lapse date: note the 5-year expiration in calendar for continuation (if needed)."
+  },
+  {
+   "n": 91,
+   "title": "UCC-3 Filings: Amendments, Continuations, Terminations",
+   "text": "UCC Filings - UCC-3 Filings (Amendments, Continuations, Terminations) (table: Type; Use Case; Notes - the Notes column is blank). Amendment: update debtor name, secured party, or collateral description. Continuation: extend filing 5 more years (must be filed within 6 months before lapse). Termination: remove lien after payoff or expiration."
+  },
+  {
+   "n": 92,
+   "title": "UCC Terminations - Legal Assistant Tasks",
+   "text": "UCC Filings - Legal Assistant Tasks. Confirm release is authorized by the secured party (often post-closing or payoff). Prepare UCC-3 termination statement. File in the same jurisdiction as the original UCC-1. Deliver a copy to the debtor, if required. Update internal records and minute books."
+  },
+  {
+   "n": 93,
+   "title": "UCC Filings - Best Practices",
+   "text": "UCC Filings - Best Practices. Double-check entity names with SOS records. Keep a UCC filing tracker spreadsheet (Debtor, State, File Date, Lapse Date, Termination Status). Use vendor services for multi-state or bulk filings. Maintain both PDF and paper copies of filed statements. Flag expiring UCCs for attorney review at least 6 months in advance."
+  },
+  {
+   "n": 94,
+   "title": "Managing Investor and Cap Tables: Overview",
+   "text": "Managing Investor and Capitalization (Cap) Tables - Legal Assistant Responsibilities + Spreadsheet Structure. Cap tables track ownership, equity classes, and dilution over time. Accurate management is critical during financings, mergers, or restructuring. (Image: two professionals seen from above reviewing papers and an open book at a table.)"
+  },
+  {
+   "n": 95,
+   "title": "Cap Tables - Legal Assistant Responsibilities",
+   "text": "Managing Investor and Cap Tables - Legal Assistant Responsibilities (table: Task; Description). Maintain cap table spreadsheet: track equity ownership by shareholder, share class, % ownership, and vesting schedules. Track share issuances: update as new stock is issued (e.g., SAFEs, preferred rounds, options exercised). Monitor option pool: track grants, remaining pool, and vesting schedules. Assist with board approvals: confirm that share issuances, grants, and transfers are backed by board resolutions. Generate reports: export summaries for use in financing rounds, diligence, or audit. Coordinate with outside counsel/finance: ensure alignment with legal docs and accounting records. Prepare ownership certificates: draft templates and fill out stock/unit certificates and ledgers."
+  },
+  {
+   "n": 96,
+   "title": "Basic Cap Table Spreadsheet Structure",
+   "text": "Managing Investor and Cap Tables - Basic Cap Table Spreadsheet Structure (table: Column; Example/Description). Shareholder/Entity: Jane Smith, VC Fund I LP, company founders, employees. Share Class/Type: Common, Series A Preferred, Options, SAFEs. Shares Owned/Units: 100,000; 1,200,000; etc. % Ownership (Fully Diluted): auto-calculate - shares / total fully diluted shares. Issue Date: MM/DD/YYYY. Price per Share: $0.01 (common), $1.00 (preferred). Vesting Details: 4-year, 1-year cliff; fully vested; subject to repurchase. Board Approval Date: include reference to resolution or consent. Notes: transfer restrictions, option grant number, SAFE discount."
+  },
+  {
+   "n": 97,
+   "title": "Cap Tables - Legal Assistant Pro Tips",
+   "text": "Managing Investor and Cap Tables - Legal Assistant Pro Tips. Always check if shares are authorized before issuance (verify charter or operating agreement). Use color-coded highlights to show fully vested vs. unvested equity. Link spreadsheets with Form D filings, stock certificates, and board approvals. Track dilution by round to ensure transparency with investors and founders. Periodically reconcile with the company's accountant or Carta/CooleyGo records."
+  },
+  {
+   "n": 98,
+   "title": "Cap Table Toolkit - Step 1: Build Your Cap Table",
+   "text": "Investor & Cap Table Toolkit - Manual Build Guide. Step 1: Build your cap table in Excel or Google Sheets. Worksheet name: Cap Table (table: Column; Description/Example). Shareholder: Jane Smith, VC Fund I LP, Employee Pool. Share Class/Type: Common, Series A Preferred, Options, SAFEs. Shares/Units: 100,000; 1,200,000; 200,000. % Ownership: formula = Shares / Total Shares (use Excel formula =C2/SUM(C2:C5)). Issue Date: date shares were issued. Price per Share: $0.01 (Common), $1.00 (Preferred), $0.00 (Options). Vesting Details: 'Fully Vested' or '4 years with 1-year cliff'. Board Approval Date: date when issuance was authorized. Notes: example - 'Founder's shares,' 'Issued via SAFE,' 'Employee Option Grant.' (Image: a smiling group of businesspeople.)"
+  },
+  {
+   "n": 99,
+   "title": "Cap Table Toolkit - Step 2: Option Grant Tracker",
+   "text": "Investor & Cap Table Toolkit - Manual Build Guide. Step 2: Create an option grant tracker. Worksheet name: Option Tracker (table: Column; Description/Example). Employee Name: Alex Employee. Grant Date: MM/DD/YYYY. Total Options Granted: 10,000. Vesting Schedule: 4 years, 1-year cliff. Vested to Date: 2,500 (can be calculated based on date). Expiration Date: typically 10 years from grant date. Board Approval Date: date approved by board. Notes: 'Signed Grant Letter on File,' 'Pending Acceptance.'"
+  },
+  {
+   "n": 100,
+   "title": "Cap Table Toolkit - Step 3: Summary Table",
+   "text": "Investor & Cap Table Toolkit - Manual Build Guide. Step 3: Build a summary table (optional). Worksheet name: Summary (table: Equity Class; Total Shares). Common: 1,000,000. Series A Preferred: 1,200,000. Options: 300,000. Fully Diluted Total: 2,500,000."
+  },
+  {
+   "n": 101,
+   "title": "Cap Table Toolkit - Step 4: Draft a Stock Certificate",
+   "text": "Investor & Cap Table Toolkit - Manual Build Guide. Step 4: Draft a stock certificate (MS Word template). Sample stock certificate language: 'STOCK CERTIFICATE. Number: 001. Shares: 100,000. This certifies that JANE SMITH is the holder of 100,000 fully paid and non-assessable shares of Common Stock of ABC, INC., a Delaware corporation. This certificate is subject to the provisions of the Corporation's Certificate of Incorporation and Bylaws, and to restrictions on transfer contained in any agreement between the stockholder and the Corporation. IN WITNESS WHEREOF, the Corporation has caused this Certificate to be signed this 1st day of January, 2025.' Signature lines: President; Secretary."
+  },
+  {
+   "n": 102,
+   "title": "Cap Table Toolkit - Step 5: Board Resolution Approving Grants",
+   "text": "Investor & Cap Table Toolkit - Manual Build Guide. Step 5: Draft a board resolution approving grants (Word or PDF). The sample (labeled 'Sample Stock Certificate Language' on the slide) reads: 'BOARD RESOLUTION OF ABC, INC. WHEREAS, the Board has reviewed and approved the grant of stock options to the following employees: Alex Employee - 10,000 options; Sam Developer - 15,000 options. RESOLVED, that the Board hereby authorizes the issuance of the above-referenced options pursuant to the Company's Stock Option Plan, subject to the terms of individual grant agreements. FURTHER RESOLVED, that the officers of the Corporation are authorized to prepare and execute the necessary agreements and updates to the Cap Table. Dated: July 7, 2025. [Chairperson] [Secretary].'"
+  },
+  {
+   "n": 103,
+   "title": "Cap Tables - Pro Tips",
+   "text": "Pro Tips: Use data validation dropdowns in Excel for 'Class,' 'Vesting,' and 'Approval Status.' Always back up cap tables - store in a DMS or secure cloud drive. Make calendar reminders for vesting cliffs, expiration dates, and 5-year option limits."
+  },
+  {
+   "n": 104,
+   "title": "Notarization: Purpose and Process",
+   "text": "Notarization and Apostille Procedures for Business Clients - Notarization: Purpose and Process. Notarization is the official act of a commissioned notary public who: verifies the identity of a signer; confirms the signer's willingness and awareness; applies a notarial certificate, stamp, and signature."
+  },
+  {
+   "n": 105,
+   "title": "Due Diligence: Primary Techniques - Takeaway",
+   "text": "Due Diligence - Primary Techniques. Takeaway: Effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk."
+  },
+  {
+   "n": 106,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You!' with the Legal Support Help logo and a scales-of-justice icon over a photo of a team stacking their hands together."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Halvorsen File",
+  "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+  "caseFile": {
+   "client": "Ingrid Halvorsen, founder and CEO of Halvorsen Provisions, Inc., a California corporation that makes small-batch sauces and pantry foods",
+   "matter": "Business litigation, compliance and sale support for Halvorsen Provisions, Inc.: a demand to Larkspur Hospitality Group, a breach-of-contract suit against Crestline, a pre-sale compliance review, and the proposed sale of 100% of the company's stock to Summit Ridge Brands, Inc.",
+   "summary": "Halvorsen Provisions, Inc. was incorporated in California in 2017 by Ingrid Halvorsen and Desmond Pike (now CFO). It makes sauces and pantry foods at a leased facility at 1840 Mesquit Street, Los Angeles, CA 90021, employs 42 people, and sells wholesale to restaurants and grocers and online to consumers, including in Germany and France. Two wholesale customers have not paid: Larkspur Hospitality Group, LLC owes $18,450 and Crestline owes $63,200 and ignored the firm's October 13 demand. On December 1, 2026 Summit Ridge Brands, Inc., a Delaware corporation, sent a draft letter of intent to buy all of Halvorsen's stock for $14,500,000, with a target closing of February 26, 2027. Halvorsen's line of credit with Harborview Commercial Bank is secured by an all-assets UCC-1 and is to be paid off at closing. Atty. Victoria Ashford (she/her) supervises the file. Today is December 3, 2026. Your job is to draft and track the litigation documents, organize compliance and diligence records, keep the calendar and prepare closing drafts. You do not give Ingrid or anyone at Halvorsen legal advice; every legal judgment goes to Atty. Ashford."
+  },
+  "activities": [
+   {
+    "id": "d4a1",
+    "title": "The Larkspur Demand Letter",
+    "minutes": 10,
+    "slideRefs": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "brief": "Larkspur Hospitality Group owes Halvorsen Provisions $18,450 on six unpaid invoices. Atty. Ashford wants a demand letter out tomorrow. Read Ingrid's email and the attorney's instructions, then work through the demand letter tasks. You prepare and track the letter; you do not answer Ingrid's legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from the client",
+      "content": "From: Ingrid Halvorsen <ingrid.halvorsen@example.com>\nTo: Ashford Business Law Group\nDate: 12/02/2026\nRe: Larkspur - still not paid\n\nLarkspur Hospitality Group, LLC (they run the three 'Larkspur Kitchen' restaurants) buys our sauces under our Wholesale Supply Agreement dated 02/03/2025. Terms are net 30. These invoices are unpaid:\n  HP-2607-114  07/08/2026  $2,980.00\n  HP-2607-131  07/22/2026  $3,215.00\n  HP-2608-102  08/05/2026  $2,640.00\n  HP-2608-127  08/19/2026  $3,410.00\n  HP-2609-109  09/02/2026  $3,105.00\n  HP-2609-122  09/16/2026  $3,100.00\nEvery delivery was signed for. On 09/30 their managing member, Graham Whitcomb, emailed me: 'Cash flow is tight, we'll catch up soon.' Nothing since.\nContact: Graham Whitcomb, Managing Member, 915 Calloway Street, Pasadena, CA 91101, (626) 555-0148, gwhitcomb@example.com\n\nTwo questions: Can we add $5,000 for our time and say we'll report them to the health department if they don't pay? And if we sue, will we win?"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Halvorsen / Larkspur demand\n\nPlease draft the Larkspur demand letter on our standard collections template. The tone should be firm but professional. Date it Friday 12/04. Demand $18,450.00 within 10 business days of the letter date. Pull the supply agreement, all six invoices, the signed delivery receipts and Graham's 09/30 email for the file. Send me the draft before anything goes out.\n\nOnce I sign, send it by certified mail, return receipt requested, and by email to Graham. Docket the response deadline.\n\nDo NOT add the $5,000 or anything about the health department. Do not answer Ingrid's questions. Tell her I will call her this afternoon, and log both questions in the file."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the legal assistant's demand letter tasks for the Larkspur matter in the order the training presents them.",
+      "items": [
+       "Collect the supply agreement, the six invoices, the signed delivery receipts and Graham's 09/30 email",
+       "Populate the firm's collections template with Larkspur's details, a firm but professional tone and a 10-business-day deadline",
+       "Check every fact and dollar amount and send the draft to Atty. Ashford for review and edits",
+       "After she signs, send by certified mail and email, keep the delivery proof, log it and docket the deadline",
+       "Watch the deadline and tell Atty. Ashford when it is near or when Larkspur responds"
+      ],
+      "explanation": "The training lists five tasks in this order: collect supporting documentation, draft the letter from a template, review and route it to the attorney, send and log it, then follow up.",
+      "slideRef": 8
+     },
+     {
+      "type": "multi",
+      "prompt": "Which of these belong in the Larkspur demand letter, based on the standard components? Select ALL that apply.",
+      "options": [
+       "Firm letterhead, the date and Graham Whitcomb's contact details",
+       "An opening paragraph saying the firm represents Halvorsen Provisions and why it is writing",
+       "A summary, in date order, of the orders, invoices, deliveries and Graham's 09/30 email",
+       "The legal basis: breach of the 02/03/2025 Wholesale Supply Agreement",
+       "A clear demand for $18,450.00 within 10 business days, with instructions for responding",
+       "A warning that Halvorsen will report Larkspur to the health department",
+       "An added $5,000 charge 'for our time'"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The standard components are the header, an opening paragraph on representation, a chronological factual summary, the legal basis, a clear demand and a professional closing with the attorney's signature. Atty. Ashford excluded the $5,000 and the health department threat. Whether such statements are proper is a legal and ethical judgment for the attorney, not something the assistant adds.",
+      "slideRef": 7
+     },
+     {
+      "type": "mc",
+      "prompt": "The letter is dated and sent on Friday, December 4, 2026, and gives Larkspur 10 business days to pay. Which response deadline do you docket? (No court holidays fall in this period.)",
+      "options": [
+       "Monday, December 14, 2026",
+       "Friday, December 18, 2026",
+       "Monday, December 21, 2026",
+       "Monday, January 4, 2027"
+      ],
+      "answer": 1,
+      "explanation": "Counting business days from the day after the letter: December 7-11 is five days and December 14-18 is five more, so the deadline is Friday, December 18. December 14 counts calendar days. Docket the date with the matter number, add reminders and alert Atty. Ashford as it approaches or if Larkspur responds.",
+      "slideRef": 11
+     },
+     {
+      "type": "mc",
+      "prompt": "While checking the draft you see that the demand paragraph says '$18,540.00', but the six invoices total $18,450.00. Ingrid calls at the same time and asks, 'So will we win if we sue?' What do you do?",
+      "options": [
+       "Leave the amount, since the attorney will catch it, and tell Ingrid the case looks strong",
+       "Change the amount to the higher figure to cover interest, and tell Ingrid you can't say",
+       "Send the letter now to save time and fix the amount in a follow-up email",
+       "Correct the figure to $18,450.00, confirm it against the invoices, route the draft to Atty. Ashford, and tell Ingrid that Atty. Ashford will call her this afternoon to discuss her questions, then log them"
+      ],
+      "answer": 3,
+      "explanation": "In the review and route step, the assistant checks every factual reference and dollar amount and sends the draft to the supervising attorney before it goes out. Predicting the outcome of a lawsuit is legal advice, so the question goes to Atty. Ashford, as she instructed.",
+      "slideRef": 10
+     }
+    ]
+   },
+   {
+    "id": "d4a2",
+    "title": "Suing Crestline: Complaint, Service and Discovery",
+    "minutes": 10,
+    "slideRefs": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     23,
+     24,
+     31
+    ],
+    "brief": "Crestline never answered the firm's October demand for $63,200. Ingrid has authorized a lawsuit, and Atty. Ashford plans to file on December 8. Read her instructions and the Secretary of State search, then help prepare the filing packet, the service plan and the first discovery.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Halvorsen v. Crestline - filing packet\n\nCrestline ignored our 10/13 demand ($63,200.00 for pallets of product delivered in August; deadline was 10/27). Ingrid has authorized suit. Please prepare the packet for Los Angeles Superior Court (Stanley Mosk). It is an unlimited civil case for breach of contract and common counts. Use our complaint template and the intake memo for the caption, and confirm the defendant's exact legal name on bizfile Online. Our e-filing service provider will submit it on Tuesday 12/08.\n\nAfter filing, arrange personal service on Crestline's registered agent through Metro Legal Process (213) 555-0172. Calendar the response date under California rules, not the federal 21 days.\n\nAlso start discovery shells from our templates: special interrogatories, requests for production of their receiving and payment records, and requests for admission that they received each delivery. FleetLine Freight, Inc. trucked the pallets, and I want its delivery logs.\n\nDesmond Pike (Halvorsen's CFO) asked whether we can also sue Crestline's owner, Rick Abernathy, personally. That is my call. Tell him I will discuss it with him and Ingrid, and log the question."
+     },
+     {
+      "label": "Exhibit 4 - bizfile Online search result (printout)",
+      "content": "CALIFORNIA SECRETARY OF STATE - bizfile Online - Business Search\nSearch term: Crestline\n\nEntity name: CRESTLINE DISTRIBUTION PARTNERS, LLC\nEntity type: Limited Liability Company - Out of State\nFormed in: NEVADA\nStatus: Active\nCA registration date: 06/14/2021\nPrincipal address: 3300 Harbor Gateway Drive, Carson, CA 90746\nAgent for service of process: Pacific Agent Services, Inc. (1505 corporation agent)\n\nNote in file: Every invoice and purchase order is addressed to 'Crestline Distributing'. No entity by that name appears in the search."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "How should the defendant be named in the caption of the draft complaint?",
+      "options": [
+       "'Crestline Distributing', because that is the name on every invoice",
+       "'Crestline Distribution Partners, LLC, a Nevada limited liability company', with a note asking Atty. Ashford whether to also add the 'Crestline Distributing' trade name",
+       "'Rick Abernathy, doing business as Crestline Distributing'",
+       "'Pacific Agent Services, Inc.', because it is the agent for service"
+      ],
+      "answer": 1,
+      "explanation": "The training says to research registered business names, for example on Secretary of State websites, so the party names are correct. The exact registered name comes from bizfile Online. The trade name and any claim against the owner personally are decisions for the attorney. The registered agent only accepts service and is not the defendant.",
+      "slideRef": 16
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items belong in the Crestline filing packet that the e-filing service provider will submit on 12/08? Select ALL that apply.",
+      "options": [
+       "The complaint, with caption, parties, facts, causes of action, prayer for relief and attorney signature",
+       "The Civil Case Cover Sheet",
+       "The summons, for the clerk to issue",
+       "Payment of the filing fee",
+       "A fee waiver request for Halvorsen Provisions",
+       "The proof of service on Crestline's registered agent"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "State court complaints go in with a civil case cover sheet and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF.",
+      "slideRef": 17
+     },
+     {
+      "type": "mc",
+      "prompt": "Metro Legal Process personally serves Crestline's registered agent on Thursday, December 10, 2026. Atty. Ashford wants the response date under California's 30-day rule. Which date do you calendar?",
+      "options": [
+       "Thursday, December 31, 2026",
+       "Saturday, January 9, 2027",
+       "Monday, January 11, 2027",
+       "Thursday, January 14, 2027"
+      ],
+      "answer": 2,
+      "explanation": "In California superior court a defendant has 30 days after personal service to respond (CCP 412.20). Thirty days from December 10 is Saturday, January 9, 2027. When the last day falls on a weekend or court holiday, it moves to the next court day, Monday, January 11 (CCP 12a). The training's 21-day example is the federal rule. Always account for weekends and holidays, and confirm the date with the attorney.",
+      "slideRef": 31
+     },
+     {
+      "type": "mc",
+      "prompt": "Which discovery tool should you prepare to get FleetLine Freight's delivery logs?",
+      "options": [
+       "Special interrogatories to FleetLine Freight",
+       "Requests for admission to FleetLine Freight",
+       "A request for production served on Crestline asking for FleetLine's logs",
+       "A subpoena for FleetLine Freight's records"
+      ],
+      "answer": 3,
+      "explanation": "Interrogatories, requests for production and requests for admission are served on parties. FleetLine is not a party, so its records are obtained by subpoena, which compels a non-party to produce documents or appear. Prepare the draft from the firm template for Atty. Ashford's review.",
+      "slideRef": 23
+     }
+    ]
+   },
+   {
+    "id": "d4a3",
+    "title": "Compliance Review Before the Sale",
+    "minutes": 10,
+    "slideRefs": [
+     38,
+     41,
+     42,
+     44,
+     48,
+     51,
+     52,
+     62
+    ],
+    "brief": "Summit Ridge Brands' diligence list asks for employment and privacy compliance records. Halvorsen's HR and operations manager sent a snapshot. Read it and Ingrid's message, then sort out the deadlines and the items Atty. Ashford must see. You organize and flag; she interprets the law.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Compliance snapshot from Halvorsen Provisions",
+      "content": "From: Noor Haddad, HR & Operations Manager, Halvorsen Provisions, Inc.\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Compliance items for the Summit Ridge diligence list\n\nHeadcount: 42 (38 hourly production and packing staff, 4 salaried)\n\nForm I-9:\n- 3 current employees' I-9s are missing the employer signature in Section 2.\n- Leon Marsh started Monday 11/30/2026; his Section 2 is not done yet.\n- Priya Natarajan's employment authorization document expires 01/31/2027.\n- Former employees: Carl Dunning (hired 03/01/2019, terminated 01/15/2024); Bea Ortiz (hired 06/06/2023, terminated 08/14/2026). Can we shred these?\n\nWage and hour: the timeclock shows no meal-period punches for 11 packing-line shifts in October 2026. The supervisor says 'breaks were taken.'\n\nEEOC: a former packer, Dale Kemper, filed a disability discrimination charge. Notice received Monday 11/23/2026; the EEOC asks for our position statement within 30 days.\n\nPrivacy:\n- The webstore ships to Germany and France (about 6% of online orders).\n- The newsletter pop-up collects emails from all visitors, including in the EU.\n- The site uses analytics cookies on every visitor.\n- CCPA request log: #CR-014 (deletion), received 10/20/2026. We emailed an identity verification link and the requester has not completed it. #CR-015 (access), received 11/18/2026.\n\nFDA food facility registration: biennial renewal due by 12/31/2026, not yet done."
+     },
+     {
+      "label": "Exhibit 6 - Text message from Ingrid",
+      "content": "Ingrid Halvorsen (mobile, (213) 555-0186), 12/03/2026, 9:12 a.m.:\n'Summit Ridge's list asks for \"all pending charges and claims.\" Dale's EEOC thing is baseless. Can we leave it out of the data room until after they sign the LOI? Just tell me yes or no.'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Noor asks whether Bea Ortiz's Form I-9 can be destroyed. Under the retention rule, when does the required retention period for Bea's I-9 end?",
+      "options": [
+       "August 14, 2027, one year after her termination",
+       "June 6, 2026, three years after her hire date",
+       "August 14, 2026, her termination date",
+       "June 6, 2029, three years after the sale closes"
+      ],
+      "answer": 0,
+      "explanation": "An I-9 must be kept for 3 years after the hire date or 1 year after termination, whichever is later. For Bea that is June 6, 2026 or August 14, 2027, so August 14, 2027. Carl Dunning's period ended January 15, 2025, but with a sale and an EEOC charge pending, ask Atty. Ashford before anything is destroyed.",
+      "slideRef": 42
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you handle the EEOC charge and Ingrid's text?",
+      "options": [
+       "Reply 'no' to Ingrid, because the diligence list asks for all pending charges",
+       "Reply 'yes' to Ingrid, because the charge is baseless and the LOI is not signed",
+       "Calendar the position statement deadline of Wednesday, December 23, 2026, gather the charge file, and tell Ingrid that Atty. Ashford will advise her on what to disclose, then log her question",
+       "Call Dale Kemper and ask him to withdraw the charge before the data room opens"
+      ],
+      "answer": 2,
+      "explanation": "Legal assistants calendar EEOC charge response deadlines and help prepare position statements and exhibits. Thirty days from November 23 is December 23, 2026. What must be disclosed to a buyer is a legal judgment, so 'yes' and 'no' are both legal advice. Route the question to Atty. Ashford. Never contact the charging party.",
+      "slideRef": 44
+     },
+     {
+      "type": "multi",
+      "prompt": "Which facts from Noor's snapshot might bring Halvorsen's webstore within the GDPR and should be flagged for Atty. Ashford? Select ALL that apply.",
+      "options": [
+       "The webstore ships orders to customers in Germany and France",
+       "The newsletter pop-up collects email addresses from visitors in the EU",
+       "Analytics cookies track the behavior of every visitor, including visitors in the EU",
+       "Halvorsen Provisions is a California corporation",
+       "Most of Halvorsen's employees are hourly packing staff in Los Angeles"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "GDPR can apply to a U.S. business that sells to EU customers, tracks EU users' behavior with cookies or analytics, or collects EU users' emails. Being a California company does not take a business outside GDPR, and the location of its own staff does not trigger it. Flag the facts; the attorney decides whether GDPR applies.",
+      "slideRef": 48
+     },
+     {
+      "type": "mc",
+      "prompt": "CCPA deletion request #CR-014 came in on October 20, 2026, and the requester has not completed identity verification. What is the right step today?",
+      "options": [
+       "Delete the requester's data today so the 45-day deadline is met",
+       "Do nothing, because the deadline does not run until identity is verified",
+       "Email the requester a copy of the data on file so they can confirm it is theirs",
+       "Flag it to Atty. Ashford today: the 45-day response deadline is tomorrow, December 4, and verification is incomplete, so she can decide how to respond or whether to extend"
+      ],
+      "answer": 3,
+      "explanation": "Assistants log consumer requests, confirm that identity verification is complete before a request is processed, and coordinate timely responses under attorney supervision. Under the CCPA regulations a business has 45 calendar days to respond, with one 45-day extension if the consumer is notified. Forty-five days from October 20 is December 4. Deleting or disclosing data before verification is the wrong move, and the response is the attorney's decision.",
+      "slideRef": 51
+     }
+    ]
+   },
+   {
+    "id": "d4a4",
+    "title": "The Summit Ridge LOI and the UCC Search",
+    "minutes": 10,
+    "slideRefs": [
+     64,
+     65,
+     66,
+     67,
+     69,
+     71,
+     74,
+     76,
+     87,
+     88,
+     91
+    ],
+    "brief": "Summit Ridge Brands, Inc. sent a draft letter of intent to buy all of Halvorsen's stock. Atty. Ashford is reviewing it. Meanwhile the vendor's UCC lien search came back. Read the LOI terms, her email and the search summary, then help track the LOI and organize the lien results.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Draft LOI key terms and Atty. Ashford's notes",
+      "content": "DRAFT LETTER OF INTENT - Summit Ridge Brands, Inc. (a Delaware corporation) / shareholders of Halvorsen Provisions, Inc. (received 12/01/2026)\n1. Structure: purchase of 100% of the outstanding stock\n2. Price: $14,500,000 cash, less payoff of the Harborview Commercial Bank line of credit, subject to adjustments\n3. Due diligence period: 45 days after signing\n4. Target closing: 02/26/2027\n7. Confidentiality (binding)\n8. Exclusivity / no-shop: 60 days after signing (binding)\n9. Governing law: Delaware (binding)\n10. Except for Sections 7-9, this LOI is not binding.\n12. This offer expires if not countersigned by 5:00 p.m. PT on 12/11/2026.\nAttachments: mutual NDA (draft, unsigned); term sheet\n\nFrom Atty. Ashford, 12/03: Start a version log. Mark our redline 'DRAFT - Subject to Attorney Review'. Calendar the 12/11 expiration with reminders. Summit Ridge's paralegal asked us to email Halvorsen's payroll register and customer list today; the NDA is still unsigned. Ingrid asked whether she can tell Bramble & Oak Foods, the other interested buyer, what Summit Ridge offered so they can top it. I will answer that. Do not."
+     },
+     {
+      "label": "Exhibit 8 - UCC search summary (California SOS, through 11/27/2026)",
+      "content": "Searches run: exact name 'Halvorsen Provisions, Inc.'; trade name 'Halvorsen Pantry Co.'; spelling variations.\n\n1. File No. 22-8841207731 | filed 03/14/2022 | Secured party: Harborview Commercial Bank | Debtor: Halvorsen Provisions, Inc. | Collateral: all assets | Status: ACTIVE | Lapse: 03/14/2027\n2. File No. 19-7210048856 | filed 05/02/2019 | Secured party: Dynamo Equipment Finance LLC | Debtor: Halvorsen Provisions, Inc. | Collateral: one 400-liter steam kettle, serial K400-2219 | Status: LAPSED 05/02/2024\n3. File No. 25-0937716604 | filed 07/21/2025 | Secured party: Westline Packaging Supply, Inc. | Debtor: 'Halverson Provisions Inc' (found only on the spelling-variation search) | Collateral: inventory supplied by secured party and proceeds | Status: ACTIVE | Lapse: 07/21/2030\n4. Trade name 'Halvorsen Pantry Co.': no filings found."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which sections of the draft LOI should you track as binding provisions for Atty. Ashford? Select ALL that apply.",
+      "options": [
+       "Section 2: the $14,500,000 price",
+       "Section 7: confidentiality",
+       "Section 8: the 60-day exclusivity / no-shop clause",
+       "Section 9: Delaware governing law",
+       "Section 4: the 02/26/2027 target closing date",
+       "Section 1: the stock purchase structure"
+      ],
+      "answer": [
+       1,
+       2,
+       3
+      ],
+      "explanation": "LOIs are usually not enforceable as contracts, but some provisions are binding. The training's examples are confidentiality, exclusivity (no-shop) and governing law or dispute resolution, and Section 10 of this LOI makes only Sections 7-9 binding. Price, structure and timeline frame the deal but are not binding here.",
+      "slideRef": 76
+     },
+     {
+      "type": "mc",
+      "prompt": "Summit Ridge's paralegal asks you to email the payroll register and customer list today. The mutual NDA is unsigned. What do you do?",
+      "options": [
+       "Hold the files, tell Atty. Ashford about the request, and share nothing until an executed NDA is in place; then use the secure data room, not email",
+       "Email the files with a password, because the LOI has a confidentiality section",
+       "Upload the files to the data room now and restrict the folder later",
+       "Send a redacted customer list today as a sign of good faith"
+      ],
+      "answer": 0,
+      "explanation": "Before sharing or receiving any confidential material, confirm an executed NDA is in place. Even then, use secure uploads or an encrypted platform rather than unsecured email, and control data room permissions. The LOI itself is not countersigned yet, so its confidentiality clause is not yet in effect either.",
+      "slideRef": 67
+     },
+     {
+      "type": "multi",
+      "prompt": "In the UCC search summary chart for Atty. Ashford, which filings should you flag as ACTIVE liens that need her attention before closing? Select ALL that apply.",
+      "options": [
+       "Harborview Commercial Bank: all-assets (blanket) lien, lapsing 03/14/2027",
+       "Westline Packaging Supply: inventory lien filed against the misspelled name 'Halverson Provisions Inc'",
+       "Dynamo Equipment Finance: steam kettle filing that lapsed 05/02/2024",
+       "Trade name 'Halvorsen Pantry Co.': no filings found"
+      ],
+      "answer": [
+       0,
+       1
+      ],
+      "explanation": "Flag active filings, especially blanket security interests and conflicting liens. The Westline filing appeared only because the search covered spelling variations, which is why the training says to search the exact name, trade names and variations. The Dynamo filing has lapsed, so list it with its status for the attorney but not as an active lien.",
+      "slideRef": 88
+     },
+     {
+      "type": "mc",
+      "prompt": "Harborview's UCC-1 was filed March 14, 2022. Which statement about it is correct?",
+      "options": [
+       "It never lapses, because it covers all assets",
+       "It lapses March 14, 2027; a continuation can be filed only in the 6 months before lapse, a window that is open now, so flag it to Atty. Ashford along with the planned payoff at the 02/26/2027 closing",
+       "It lapsed on March 14, 2025, three years after filing",
+       "It can be continued at any time before March 14, 2032"
+      ],
+      "answer": 1,
+      "explanation": "A UCC-1 lasts 5 years. A UCC-3 continuation must be filed within the 6 months before lapse and adds 5 more years. Here that window runs from September 14, 2026 to March 14, 2027. Because the loan is to be paid off at closing, the attorney may plan a termination instead, but the lapse date and the closing date both belong on the calendar.",
+      "slideRef": 91
+     }
+    ]
+   },
+   {
+    "id": "d4a5",
+    "title": "Cap Table and Post-Closing Records",
+    "minutes": 10,
+    "slideRefs": [
+     79,
+     82,
+     84,
+     92,
+     95,
+     96,
+     97,
+     98
+    ],
+    "brief": "Atty. Ashford wants the closing work ready for her review before the February 26, 2027 target closing. Read Halvorsen's cap table excerpt and her email, then check the cap table, plan the Harborview UCC-3 termination and build the post-closing records list.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Halvorsen Provisions cap table excerpt (as of 11/30/2026)",
+      "content": "Holder | Class | Shares | Issue date | Board approval\nIngrid Halvorsen | Common | 4,200,000 | 03/06/2017 | 03/06/2017\nDesmond Pike | Common | 1,800,000 | 03/06/2017 | 03/06/2017\nLantern Peak Ventures Fund II, L.P. | Series Seed Preferred | 2,500,000 | 04/18/2024 | 04/12/2024\nOptions granted and outstanding (12 employees) | Options | 900,000 | various | see option tracker\nUnallocated option pool | Options | 600,000 | - | -\nFULLY DILUTED TOTAL | | 10,000,000\n\nOption tracker note: Noor Haddad, 150,000 options, grant date 08/17/2026, Board approval date: [blank]\nArticles authorize 12,000,000 Common and 2,500,000 Preferred."
+     },
+     {
+      "label": "Exhibit 10 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Halvorsen - closing prep\n\nAt closing Summit Ridge will own 100% of Halvorsen's stock. Halvorsen keeps its name and stays a California corporation, as a wholly owned subsidiary. Please prepare drafts for my review:\n- A unanimous written consent of the new board appointing the officers Summit Ridge designates, adopting amended and restated bylaws, and authorizing bank account changes\n- A post-closing records checklist\n- A plan for terminating Harborview's UCC-1 after the payoff\n\nIngrid asked whether she will owe tax on the sale and whether she should take part of her proceeds as a 'consulting fee' instead. I am referring her to her CPA and will discuss it with her myself. Do not answer."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Using the cap table, what is Ingrid Halvorsen's fully diluted ownership percentage?",
+      "options": [
+       "70%: her shares divided by all common shares",
+       "35%: her shares divided by the 12,000,000 authorized common shares",
+       "49.4%: her shares divided by all shares except the unallocated pool",
+       "42%: her shares divided by the 10,000,000 fully diluted total"
+      ],
+      "answer": 3,
+      "explanation": "Fully diluted percentage is a holder's shares divided by total fully diluted shares, which counts outstanding stock, granted options and the option pool: 4,200,000 / 10,000,000 = 42%. Authorized shares that have not been issued are not part of the calculation.",
+      "slideRef": 96
+     },
+     {
+      "type": "mc",
+      "prompt": "Noor Haddad's 150,000-option grant has no board approval date. What should you do?",
+      "options": [
+       "Enter today's date as the approval date so the tracker is complete",
+       "Search the minute book for a board resolution or consent approving the grant; if there is none, flag it to Atty. Ashford before the cap table goes to Summit Ridge",
+       "Delete the grant from the tracker until someone finds the paperwork",
+       "Ask Noor whether she remembers the board approving it and record her answer as the approval"
+      ],
+      "answer": 1,
+      "explanation": "Legal assistants confirm that share issuances, grants and transfers are backed by board resolutions, and the board approval date column should point to the resolution or consent. A missing approval is a diligence issue the attorney may need to fix, for example by ratification. Never invent or delete entries.",
+      "slideRef": 95
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for terminating Harborview's UCC-1 after the closing payoff in order.",
+      "items": [
+       "Confirm that Harborview Commercial Bank has authorized the release after receiving the payoff",
+       "Prepare the UCC-3 termination statement for File No. 22-8841207731",
+       "File it with the California Secretary of State, the same jurisdiction as the original UCC-1",
+       "Deliver a copy to the debtor if required",
+       "Update the UCC tracker, internal records and the minute book"
+      ],
+      "explanation": "The training's termination tasks run in this order: confirm the secured party has authorized the release (often after payoff or closing), prepare the UCC-3 termination, file it where the UCC-1 was filed, deliver a copy to the debtor if required, and update internal records and minute books.",
+      "slideRef": 92
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items belong on the post-closing records checklist for Halvorsen Provisions? Select ALL that apply.",
+      "options": [
+       "Insert the executed stock purchase agreement, consents and new resolutions in the minute book",
+       "Update the stock ledger and cap table to show Summit Ridge Brands, Inc. owning 100% of the shares",
+       "Prepare an updated Statement of Information for bizfile Online showing the new officers and directors",
+       "Prepare IRS Form 8822-B if the responsible party changes",
+       "File an amendment to the Articles to change Halvorsen's name",
+       "File new Articles of Incorporation for Halvorsen in Delaware"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "After closing, update the minute book, the stock ledger and cap table, officer and director information in public filings, and IRS records (Form 8822-B for a change of responsible party). Halvorsen keeps its name and stays a California corporation, so no name amendment or new incorporation is needed. Ingrid's tax question goes to Atty. Ashford and her CPA.",
+      "slideRef": 79
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "Which statement best describes the purposes of a demand letter, as the training presents them?",
+   "options": [
+    "It starts the lawsuit and triggers the defendant's time to answer",
+    "It is a court form that must be filed before any civil case",
+    "It gives formal notice of the issue, makes a clear demand, sets a timeline before legal action and can serve as evidence if there is no response",
+    "It is an informal reminder the client sends without involving the firm"
+   ],
+   "answer": 2,
+   "explanation": "A demand letter formally notifies a party of a legal issue or breach, demands specific relief, gives a deadline before legal action, and can be used later as evidence that notice was given. The complaint, not the demand letter, starts a lawsuit.",
+   "slideRef": 5
+  },
+  {
+   "q": "A demand letter template asks for a response deadline. What does the training call typical?",
+   "options": [
+    "7-14 days",
+    "24-48 hours",
+    "30-45 days",
+    "90 days"
+   ],
+   "answer": 0,
+   "explanation": "The training says to include a response deadline, typically 7-14 days. The attorney sets the actual deadline. For example, 'within 10 business days' is the training's own sample demand.",
+   "slideRef": 9
+  },
+  {
+   "q": "The attorney has signed a demand letter and asked you to send it. Which steps follow, according to the training?",
+   "options": [
+    "Send it by regular mail only and wait for the client to report any reply",
+    "Email it from your personal account so you can track replies",
+    "File it with the court and serve it with a summons",
+    "Send it by certified mail or email as instructed, attach proof of delivery or read receipts, log it in the case file and docket the response deadline"
+   ],
+   "answer": 3,
+   "explanation": "Send and log: send by certified mail or email as instructed, keep proof of delivery or read receipts, log the letter in the case file and docket the response deadline. Then monitor the deadline and alert the attorney.",
+   "slideRef": 11
+  },
+  {
+   "q": "Which part of a civil complaint states what the plaintiff is asking the court to award, such as damages or an injunction?",
+   "options": [
+    "The caption",
+    "The prayer for relief",
+    "The statement of facts",
+    "The verification"
+   ],
+   "answer": 1,
+   "explanation": "The prayer for relief states what the plaintiff asks for. The caption names the court, parties and case number, the statement of facts tells the story in date order, and the causes of action give the legal grounds.",
+   "slideRef": 15
+  },
+  {
+   "q": "The client's invoices are addressed to 'Bayline Foods', but the attorney wants the defendant named correctly in the complaint. What does the training tell you to do?",
+   "options": [
+    "Use the name on the invoices, since the defendant accepted them",
+    "Research the registered business name, for example on the Secretary of State's website (bizfile Online in California), and confirm the exact legal name with the attorney",
+    "Name the owner personally, since that is always safest",
+    "Leave the defendant's name blank for the clerk to fill in"
+   ],
+   "answer": 1,
+   "explanation": "When preparing draft complaints, research registered business names (for example on Secretary of State websites) to make sure the party names are correct. Whether to add trade names or other defendants is the attorney's decision.",
+   "slideRef": 16
+  },
+  {
+   "q": "You are e-filing a complaint in Los Angeles Superior Court. Which system do you use?",
+   "options": [
+    "CM/ECF, because it is used for every court",
+    "PACER, the federal records system",
+    "Email to the clerk's office",
+    "The state court's e-filing system, through the court's approved e-filing service provider"
+   ],
+   "answer": 3,
+   "explanation": "Use the correct e-filing system: CM/ECF for federal court, and the state court's local e-filing portal for state court. In Los Angeles Superior Court that means an approved electronic filing service provider. Pay or waive the fee and keep the file-stamped copy.",
+   "slideRef": 19
+  },
+  {
+   "q": "A defendant is personally served with a summons and complaint in a California superior court case. How long does it generally have to respond?",
+   "options": [
+    "30 days after service",
+    "21 days after service",
+    "10 court days after service",
+    "60 days after service"
+   ],
+   "answer": 0,
+   "explanation": "In California superior court a defendant has 30 days after service to respond (CCP 412.20). The training's '21 days' example is the federal rule (FRCP 12). If the last day falls on a weekend or court holiday, the deadline moves to the next court day.",
+   "slideRef": 20
+  },
+  {
+   "q": "Which discovery tool asks the opposing party to admit or deny specific statements?",
+   "options": [
+    "Interrogatories",
+    "Requests for production",
+    "Requests for admission",
+    "Subpoenas"
+   ],
+   "answer": 2,
+   "explanation": "Requests for admission (RFAs) ask the opposing party to admit or deny statements. Interrogatories are written questions answered under oath, requests for production ask for documents, and subpoenas compel non-parties.",
+   "slideRef": 23
+  },
+  {
+   "q": "Opposing counsel calls and asks you to email the client's draft discovery responses 'today, as is'. The attorney has not reviewed them. What do you do?",
+   "options": [
+    "Send them, since a draft can be corrected later",
+    "Send only the documents and hold back the written answers",
+    "Read the draft answers to opposing counsel over the phone",
+    "Do not send anything; tell the supervising attorney about the request, since unreviewed responses and client documents never go to opposing counsel"
+   ],
+   "answer": 3,
+   "explanation": "The compliance tips say never to send unreviewed responses or client documents to opposing counsel, to secure sensitive documents before sending them, and to keep detailed logs. Responses go out only after the attorney finalizes them.",
+   "slideRef": 28
+  },
+  {
+   "q": "In California, how far before the hearing must ordinary motion papers be filed and served (personal service) under CCP 1005(b)?",
+   "options": [
+    "15 calendar days",
+    "At least 16 court days",
+    "21 calendar days",
+    "5 court days"
+   ],
+   "answer": 1,
+   "explanation": "Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. The slide's '15 days before hearing' is not correct for California (or for federal court, where FRCP 6(c) uses 14 days unless a rule or order says otherwise). Always confirm the rule and the date with the attorney.",
+   "slideRef": 34
+  },
+  {
+   "q": "When you enter a litigation deadline in the firm's calendar, which reminders does the training recommend?",
+   "options": [
+    "30, 15 and 7 days before the deadline",
+    "Only on the day of the deadline",
+    "One reminder a year before the deadline",
+    "Reminders only if the attorney asks"
+   ],
+   "answer": 0,
+   "explanation": "Enter deadlines in a digital calendar with reminders at 30, 15 and 7 days, update them for continuances and extensions, keep a backup, and confirm all dates with the supervising attorney.",
+   "slideRef": 32
+  },
+  {
+   "q": "What does 'at-will' employment mean?",
+   "options": [
+    "The employer must give 30 days' notice before ending employment",
+    "Only the employee may end the relationship at any time",
+    "Either the employer or the employee can end the relationship at any time, for any lawful reason",
+    "An employee can be fired for any reason, including a discriminatory one"
+   ],
+   "answer": 2,
+   "explanation": "At-will employment lets either side end the relationship at any time for any lawful reason. A discriminatory or retaliatory reason is never lawful. Legal assistants document disciplinary actions, terminations, exit interviews and property returns.",
+   "slideRef": 37
+  },
+  {
+   "q": "A client asks whether the FLSA requires its California employees to get meal and rest breaks. Which statement is correct?",
+   "options": [
+    "The FLSA requires a 30-minute meal break for every shift over 5 hours",
+    "Neither federal nor California law regulates breaks",
+    "The FLSA does not require meal or rest breaks; California's meal and rest break rules come from state law, and the client's question should go to the attorney",
+    "The FLSA requires breaks only for exempt employees"
+   ],
+   "answer": 2,
+   "explanation": "The FLSA sets the minimum wage, overtime, exempt and non-exempt classification and recordkeeping, but it does not require meal or rest breaks. California requires them under the Labor Code and IWC wage orders. Legal assistants track break documentation and flag gaps; the attorney answers the client's legal question.",
+   "slideRef": 43
+  },
+  {
+   "q": "An employee was hired on May 1, 2020 and terminated on March 31, 2025. Until when must the employer keep the employee's Form I-9?",
+   "options": [
+    "May 1, 2023",
+    "March 31, 2025",
+    "May 1, 2025",
+    "March 31, 2026"
+   ],
+   "answer": 3,
+   "explanation": "Keep the I-9 for 3 years after the hire date (May 1, 2023) or 1 year after termination (March 31, 2026), whichever is later, so March 31, 2026.",
+   "slideRef": 42
+  },
+  {
+   "q": "What is the EEOC, and what does an employer usually do after it receives notice of a charge?",
+   "options": [
+    "A state agency that sets minimum wages; the employer files a wage report",
+    "The U.S. Equal Employment Opportunity Commission, which enforces federal anti-discrimination laws; the employer usually submits a position statement with evidence, often within about 30 days",
+    "A federal court that hears employment lawsuits; the employer files an answer within 21 days",
+    "A private mediation service; the employer may ignore the charge"
+   ],
+   "answer": 1,
+   "explanation": "The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. (The slide's first line repeats the FLSA definition by mistake.) California's counterpart is the Civil Rights Department.",
+   "slideRef": 44
+  },
+  {
+   "q": "A client discovers a personal data breach affecting EU customers. Under the GDPR, what is the deadline to report it to the supervisory authority that the training tells you to calendar?",
+   "options": [
+    "Within 72 hours of becoming aware of it",
+    "Within 30 days",
+    "Within 45 calendar days",
+    "Within one year"
+   ],
+   "answer": 0,
+   "explanation": "The training says to calendar breach reporting deadlines, for example within 72 hours under the GDPR. Assistants prepare draft notices from firm templates and keep the incident log; the attorney decides what must be reported.",
+   "slideRef": 52
+  },
+  {
+   "q": "Under the CCPA, as amended by the CPRA, what may a California consumer opt out of?",
+   "options": [
+    "Any collection of personal information by any business",
+    "Receiving a privacy policy",
+    "Identity verification for requests",
+    "The sale or sharing of their personal information"
+   ],
+   "answer": 3,
+   "explanation": "The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection, as the slide's table suggests.",
+   "slideRef": 46
+  },
+  {
+   "q": "Which LOI provisions does the training say are often binding even though the LOI as a whole is not?",
+   "options": [
+    "Confidentiality, exclusivity (no-shop) and governing law or dispute resolution clauses",
+    "The purchase price and valuation range",
+    "The target closing date",
+    "The transaction structure (asset vs. stock purchase)"
+   ],
+   "answer": 0,
+   "explanation": "LOIs are usually not enforceable as contracts, but confidentiality, exclusivity (no-shop) and governing law or dispute resolution clauses are commonly binding. The assistant helps the attorney identify and track them.",
+   "slideRef": 76
+  },
+  {
+   "q": "A UCC-1 financing statement was filed on June 10, 2022. When can a UCC-3 continuation be filed?",
+   "options": [
+    "Any time before June 10, 2027",
+    "Only within the 6 months before it lapses on June 10, 2027",
+    "Only after it lapses",
+    "It never needs a continuation"
+   ],
+   "answer": 1,
+   "explanation": "A UCC-1 lasts 5 years. A continuation must be filed within the 6 months before lapse (here December 10, 2026 to June 10, 2027) and extends it 5 more years. A continuation filed earlier is ineffective, and once the filing lapses it cannot be continued.",
+   "slideRef": 91
+  },
+  {
+   "q": "Using the training's sample summary table (Common 1,000,000; Series A Preferred 1,200,000; Options 300,000; fully diluted total 2,500,000), what percentage does the Series A Preferred hold on a fully diluted basis?",
+   "options": [
+    "40%",
+    "54.5%",
+    "48%",
+    "12%"
+   ],
+   "answer": 2,
+   "explanation": "Fully diluted percentage = shares / total fully diluted shares: 1,200,000 / 2,500,000 = 48%. In the spreadsheet this is a formula such as =C2/SUM(C2:C5), so the percentages update as shares are issued.",
+   "slideRef": 100
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "On January 5, 2027, Ingrid Halvorsen calls you: 'Crestline's owner just phoned me and offered $40,000 to settle if we drop the lawsuit. Should I take it? And Summit Ridge's lawyers want a list of all our lawsuits. Do I have to tell them about this offer?' Explain how you respond to Ingrid and what you send to Atty. Ashford, using the rules from the training.",
+   "modelAnswer": "I would tell Ingrid kindly that I cannot give legal advice on whether to accept the offer or what to disclose to Summit Ridge, that Atty. Ashford will call her, and that she should not agree to anything before then. I would log both questions in the file. I would then send Atty. Ashford a prompt note with the facts: on January 5 Crestline's owner, Rick Abernathy, called Ingrid directly and offered $40,000 to settle our $63,200 claim if Halvorsen dismisses the case; Ingrid wants advice on the offer and on disclosing it. I would include the case posture: the complaint against Crestline Distribution Partners, LLC was filed December 8, 2026, the registered agent was served December 10, and Crestline's response is calendared for Monday, January 11, 2027 (30 days, moved off the weekend), with reminders set. I would also note that Summit Ridge's diligence list asks for pending litigation and claims, and that nothing about the case or the offer will go into the data room until she approves it, and then only through the secure data room under the signed NDA. Finally, I would ask whether she wants me to prepare a litigation summary for the diligence checklist for her review.",
+   "rubric": [
+    "Declines to give legal advice on the settlement offer or on disclosure, routes both questions to Atty. Ashford and logs them",
+    "Reports the facts of the offer accurately (who, when, amount, conditions)",
+    "States the case status and the correctly calculated response deadline (January 11, 2027 under California's 30-day rule)",
+    "Recognizes litigation as a due diligence category and keeps disclosure under the attorney's control, through the secure data room under an executed NDA"
+   ],
+   "slideRef": 62
+  },
+  {
+   "prompt": "Write a short weekly deadline report to Atty. Ashford for the Halvorsen file as of December 3, 2026. List the open deadlines and the items she needs to decide, without giving legal conclusions.",
+   "modelAnswer": "Halvorsen Provisions, Inc. - weekly deadline report, December 3, 2026. Due now: (1) Leon Marsh's Form I-9 Section 2 is due today, 3 business days after his November 30 start. (2) CCPA deletion request #CR-014, received October 20, reaches its 45-day deadline tomorrow, December 4, and identity verification is incomplete. Please decide how to respond or whether to extend. Litigation: (3) the Larkspur demand letter ($18,450) will be dated and sent December 4 by certified mail and email, with the response due Friday, December 18. (4) The Crestline complaint ($63,200) is set for e-filing December 8 against Crestline Distribution Partners, LLC (the registered name; the invoices say 'Crestline Distributing'). If its agent is served December 10, the response is due Monday, January 11, 2027. A subpoena to FleetLine Freight and discovery shells are in draft. Desmond asked about suing Rick Abernathy personally; that question is logged for you. Compliance: (5) the EEOC position statement on Dale Kemper's charge is due December 23. Ingrid asked whether it must be disclosed to Summit Ridge; that is logged for you. (6) The FDA food facility registration renewal is due by December 31. (7) Three I-9s are missing employer signatures, Priya Natarajan's work authorization expires January 31, 2027, and meal-period punches are missing for 11 October shifts. Bea Ortiz's I-9 must be kept until August 14, 2027. (8) Possible GDPR exposure: EU shipping, EU newsletter sign-ups and analytics cookies. Deal: (9) the Summit Ridge LOI expires if not countersigned by 5:00 p.m. PT on December 11. Binding sections are 7-9 (confidentiality, a 60-day no-shop, Delaware law). The NDA is unsigned, so I am holding the payroll register and customer list. (10) UCC: Harborview's all-assets lien lapses March 14, 2027 (continuation window open now; payoff planned at the February 26 closing), and Westline holds an active inventory lien filed under 'Halverson'. (11) Cap table: Noor Haddad's 150,000-option grant has no board approval on file. Each item is calendared with reminders, and Ingrid's tax question is logged for you.",
+   "rubric": [
+    "Lists the deadlines with correctly calculated dates (December 3 I-9, December 4 CCPA, December 18 Larkspur, January 11 Crestline if served December 10, December 23 EEOC, December 11 LOI, March 14, 2027 UCC lapse)",
+    "Flags the items needing an attorney decision (CCPA response, client questions on disclosure, the personal claim and tax, GDPR, missing board approval, UCC liens) without stating legal conclusions",
+    "Uses the correct party names and figures from the file",
+    "Shows good practice: calendared reminders, NDA before sharing, and client questions logged and routed"
+   ],
+   "slideRef": 33
+  }
+ ]
+}
