@@ -152,14 +152,12 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   await a.click('#gate-box .go');
   await a.waitForSelector('.day-card');
   await a.click('.nav button:has-text("Admin")');
-  // 🏅 the batch scorecard: every trainee once, and one panel per trainee
-  await a.waitForSelector('.ad-table td:has-text("Ada Lovelace1366")');
-  assert.equal(await a.locator('.ad-table tbody tr').count(), 2);
+  // 🏅 the batch scorecard (the EA PA Scorecard): every trainee once, and a trainee's row opens their card
+  await a.waitForSelector('.lsc-sheet tr:has-text("Ada Lovelace1366")');
+  assert.equal(await a.locator('.lsc-sheet tbody tr').count(), 2);
   await noSideScroll(a, 'admin');
-  await a.locator('.ad-table tbody tr', { hasText: 'Ada Lovelace1366' }).locator('button:has-text("Open")').click();
-  await a.waitForSelector('#overlay .sc-card');
-  assert.equal(await a.locator('#overlay .ad-tabs button:has-text("Lien Desk")').count(), 0, 'no Lien Desk in this course');
-  await a.click('#overlay .overlay-foot .btn');
+  await a.locator('.lsc-sheet tbody tr', { hasText: 'Ada Lovelace1366' }).click();
+  await a.waitForSelector('#lsc-card-ada-lovelace1366--b100926');
   // (no recorded videos in this course yet: the 🎬 unlock list and video links come back when a day gets a video module)
   await a.click('.nav button:has-text("Dashboard")'); await a.waitForSelector('.day-card'); await a.click('#day-1 .module-start-btn'); await a.waitForSelector('.obj-list');
   await a.click('.stage-bar .btn-primary'); await a.waitForSelector('.stage-agenda');

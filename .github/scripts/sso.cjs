@@ -32,9 +32,9 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   assert.equal(r.status, 200, JSON.stringify(r.j));
   assert.equal(r.j.id, 'jane-doe--b100926');
   const tTok = r.j.token;
-  const rec = JSON.parse(store.get('re:trainee:jane-doe--b100926'));
+  const rec = JSON.parse(store.get('bl:trainee:jane-doe--b100926'));
   assert.equal(rec.approved, true, 'a trainee the Portal signs in is approved here');
-  assert.ok([...store.keys()].every((k) => k.startsWith('bl:')), 'every key is under re:');
+  assert.ok([...store.keys()].every((k) => k.startsWith('bl:')), 'every key is under bl:');
 
   r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Jane', last: 'Doe', b: 'B100926', exp: exp() }, 'other') });
   assert.equal(r.status, 401); assert.equal(r.j.code, 'signature');
@@ -56,12 +56,12 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   assert.equal(r.status, 401); assert.equal(r.j.code, 'audience', 'a ticket for another program is refused');
   r = await call(Object.assign({}, base, { SSO_REQUIRE_AUDIENCE: '1' }), '/api/auth/portal', { ticket: ticket({ first: 'Sam', last: 'Lee', b: 'B100926', exp: exp() }) });
   assert.equal(r.j.code, 'audience', 'SSO_REQUIRE_AUDIENCE=1 refuses a ticket with no audience');
-  store.set('re:access:blocked', JSON.stringify({ ids: { 'sam-lee--b100926': { why: 'offboarded' } } }));
+  store.set('bl:access:blocked', JSON.stringify({ ids: { 'sam-lee--b100926': { why: 'offboarded' } } }));
   r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'BUSINESS LAW', exp: exp() }) });
   assert.equal(r.status, 403); assert.equal(r.j.code, 'access-offboarded', 'a blocked trainee is refused');
   r = await call(base, '/api/storage/list', { prefix: 'trainee:' }, aTok);
   assert.ok(!JSON.stringify(r.j).includes('sam-lee--b100926'), 'a blocked trainee leaves the lists');
-  store.delete('re:access:blocked');
+  store.delete('bl:access:blocked');
 
   r = await call(base, '/api/auth/trainee', { name: 'Jane Doe', batch: 'B100926' });
   assert.equal(r.status, 403); assert.equal(r.j.error, 'portal-required');
@@ -76,7 +76,7 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   const mine = Object.assign({}, rec, { approved: false, archived: false, dayProgress: { 1: { deck: true, video: true, done: true } } });
   r = await call(base, '/api/storage/set', { key: 'trainee:jane-doe--b100926', value: JSON.stringify(mine) }, tTok);
   assert.equal(r.status, 200);
-  const after = JSON.parse(store.get('re:trainee:jane-doe--b100926'));
+  const after = JSON.parse(store.get('bl:trainee:jane-doe--b100926'));
   assert.equal(after.approved, true); assert.equal(after.dayProgress[1].done, true);
   r = await call(base, '/api/storage/get', { key: 'trainee:someone-else--b100926' }, tTok); assert.equal(r.status, 403);
   r = await call(base, '/api/storage/set', { key: 'settings:course', value: '{}' }, tTok); assert.equal(r.status, 403);

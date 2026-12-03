@@ -1,0 +1,613 @@
+{
+ "title": "Business Law Training · Day 4",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   12,
+   "Litigation Support: Demand Letters"
+  ],
+  [
+   13,
+   20,
+   "Litigation Support: Complaints"
+  ],
+  [
+   21,
+   28,
+   "Litigation Support: Discovery"
+  ],
+  [
+   29,
+   35,
+   "Litigation Support: Calendaring"
+  ],
+  [
+   36,
+   44,
+   "Regulatory Compliance: Employment Law Basics"
+  ],
+  [
+   45,
+   54,
+   "Regulatory Compliance: Data Privacy"
+  ],
+  [
+   55,
+   62,
+   "Regulatory Compliance: Industry-Specific Rules"
+  ],
+  [
+   63,
+   67,
+   "Mergers & Acquisitions: Due Diligence"
+  ],
+  [
+   68,
+   77,
+   "Mergers & Acquisitions: Letters of Intent"
+  ],
+  [
+   78,
+   84,
+   "Updating Corporate Records and Drafting Resolutions After M&A"
+  ],
+  [
+   85,
+   93,
+   "UCC Filings: Lien Searches, UCC-1s and Terminations"
+  ],
+  [
+   94,
+   103,
+   "Managing Investor and Cap Tables"
+  ],
+  [
+   104,
+   106,
+   "Notarization, Due Diligence Takeaway and Wrap-up"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "bl-day4",
+   "n": 1
+  },
+  {
+   "src": "bl-day4",
+   "n": 2
+  },
+  {
+   "src": "bl-day4",
+   "n": 3
+  },
+  {
+   "src": "bl-day4",
+   "n": 4
+  },
+  {
+   "src": "bl-day4",
+   "n": 5
+  },
+  {
+   "src": "bl-day4",
+   "n": 6
+  },
+  {
+   "src": "bl-day4",
+   "n": 7
+  },
+  {
+   "src": "bl-day4",
+   "n": 8
+  },
+  {
+   "src": "bl-day4",
+   "n": 9
+  },
+  {
+   "src": "bl-day4",
+   "n": 10
+  },
+  {
+   "src": "bl-day4",
+   "n": 11
+  },
+  {
+   "src": "bl-day4",
+   "n": 12
+  },
+  {
+   "src": "bl-day4",
+   "n": 13
+  },
+  {
+   "src": "bl-day4",
+   "n": 14
+  },
+  {
+   "src": "bl-day4",
+   "n": 15
+  },
+  {
+   "src": "bl-day4",
+   "n": 16
+  },
+  {
+   "src": "bl-day4",
+   "n": 17
+  },
+  {
+   "src": "bl-day4",
+   "n": 18
+  },
+  {
+   "src": "bl-day4",
+   "n": 19
+  },
+  {
+   "src": "bl-day4",
+   "n": 20
+  },
+  {
+   "src": "bl-day4",
+   "n": 21
+  },
+  {
+   "src": "bl-day4",
+   "n": 22
+  },
+  {
+   "src": "bl-day4",
+   "n": 23
+  },
+  {
+   "src": "bl-day4",
+   "n": 24
+  },
+  {
+   "src": "bl-day4",
+   "n": 25
+  },
+  {
+   "src": "bl-day4",
+   "n": 26
+  },
+  {
+   "src": "bl-day4",
+   "n": 27
+  },
+  {
+   "src": "bl-day4",
+   "n": 28
+  },
+  {
+   "src": "bl-day4",
+   "n": 29
+  },
+  {
+   "src": "bl-day4",
+   "n": 30
+  },
+  {
+   "src": "bl-day4",
+   "n": 31
+  },
+  {
+   "src": "bl-day4",
+   "n": 32
+  },
+  {
+   "src": "bl-day4",
+   "n": 33
+  },
+  {
+   "src": "bl-day4",
+   "n": 34
+  },
+  {
+   "src": "bl-day4",
+   "n": 35
+  },
+  {
+   "src": "bl-day4",
+   "n": 36
+  },
+  {
+   "src": "bl-day4",
+   "n": 37
+  },
+  {
+   "src": "bl-day4",
+   "n": 38
+  },
+  {
+   "src": "bl-day4",
+   "n": 39
+  },
+  {
+   "src": "bl-day4",
+   "n": 40
+  },
+  {
+   "src": "bl-day4",
+   "n": 41
+  },
+  {
+   "src": "bl-day4",
+   "n": 42
+  },
+  {
+   "src": "bl-day4",
+   "n": 43
+  },
+  {
+   "src": "bl-day4",
+   "n": 44
+  },
+  {
+   "src": "bl-day4",
+   "n": 45
+  },
+  {
+   "src": "bl-day4",
+   "n": 46
+  },
+  {
+   "src": "bl-day4",
+   "n": 47
+  },
+  {
+   "src": "bl-day4",
+   "n": 48
+  },
+  {
+   "src": "bl-day4",
+   "n": 49
+  },
+  {
+   "src": "bl-day4",
+   "n": 50
+  },
+  {
+   "src": "bl-day4",
+   "n": 51
+  },
+  {
+   "src": "bl-day4",
+   "n": 52
+  },
+  {
+   "src": "bl-day4",
+   "n": 53
+  },
+  {
+   "src": "bl-day4",
+   "n": 54
+  },
+  {
+   "src": "bl-day4",
+   "n": 55
+  },
+  {
+   "src": "bl-day4",
+   "n": 56
+  },
+  {
+   "src": "bl-day4",
+   "n": 57
+  },
+  {
+   "src": "bl-day4",
+   "n": 58
+  },
+  {
+   "src": "bl-day4",
+   "n": 59
+  },
+  {
+   "src": "bl-day4",
+   "n": 60
+  },
+  {
+   "src": "bl-day4",
+   "n": 61
+  },
+  {
+   "src": "bl-day4",
+   "n": 62
+  },
+  {
+   "src": "bl-day4",
+   "n": 63
+  },
+  {
+   "src": "bl-day4",
+   "n": 64
+  },
+  {
+   "src": "bl-day4",
+   "n": 65
+  },
+  {
+   "src": "bl-day4",
+   "n": 66
+  },
+  {
+   "src": "bl-day4",
+   "n": 67
+  },
+  {
+   "src": "bl-day4",
+   "n": 68
+  },
+  {
+   "src": "bl-day4",
+   "n": 69
+  },
+  {
+   "src": "bl-day4",
+   "n": 70
+  },
+  {
+   "src": "bl-day4",
+   "n": 71
+  },
+  {
+   "src": "bl-day4",
+   "n": 72
+  },
+  {
+   "src": "bl-day4",
+   "n": 73
+  },
+  {
+   "src": "bl-day4",
+   "n": 74
+  },
+  {
+   "src": "bl-day4",
+   "n": 75
+  },
+  {
+   "src": "bl-day4",
+   "n": 76
+  },
+  {
+   "src": "bl-day4",
+   "n": 77
+  },
+  {
+   "src": "bl-day4",
+   "n": 78
+  },
+  {
+   "src": "bl-day4",
+   "n": 79
+  },
+  {
+   "src": "bl-day4",
+   "n": 80
+  },
+  {
+   "src": "bl-day4",
+   "n": 81
+  },
+  {
+   "src": "bl-day4",
+   "n": 82
+  },
+  {
+   "src": "bl-day4",
+   "n": 83
+  },
+  {
+   "src": "bl-day4",
+   "n": 84
+  },
+  {
+   "src": "bl-day4",
+   "n": 85
+  },
+  {
+   "src": "bl-day4",
+   "n": 86
+  },
+  {
+   "src": "bl-day4",
+   "n": 87
+  },
+  {
+   "src": "bl-day4",
+   "n": 88
+  },
+  {
+   "src": "bl-day4",
+   "n": 89
+  },
+  {
+   "src": "bl-day4",
+   "n": 90
+  },
+  {
+   "src": "bl-day4",
+   "n": 91
+  },
+  {
+   "src": "bl-day4",
+   "n": 92
+  },
+  {
+   "src": "bl-day4",
+   "n": 93
+  },
+  {
+   "src": "bl-day4",
+   "n": 94
+  },
+  {
+   "src": "bl-day4",
+   "n": 95
+  },
+  {
+   "src": "bl-day4",
+   "n": 96
+  },
+  {
+   "src": "bl-day4",
+   "n": 97
+  },
+  {
+   "src": "bl-day4",
+   "n": 98
+  },
+  {
+   "src": "bl-day4",
+   "n": 99
+  },
+  {
+   "src": "bl-day4",
+   "n": 100
+  },
+  {
+   "src": "bl-day4",
+   "n": 101
+  },
+  {
+   "src": "bl-day4",
+   "n": 102
+  },
+  {
+   "src": "bl-day4",
+   "n": 103
+  },
+  {
+   "src": "bl-day4",
+   "n": 104
+  },
+  {
+   "src": "bl-day4",
+   "n": 105
+  },
+  {
+   "src": "bl-day4",
+   "n": 106
+  }
+ ],
+ "titles": [
+  "Business Law Training - Day 4",
+  "Objective",
+  "Table of Contents",
+  "Litigation Support Essentials: Demand Letters",
+  "Purpose of a Demand Letter",
+  "Demand Letter: Standard Components (1)",
+  "Demand Letter: Standard Components (2)",
+  "Demand Letters - Collect Supporting Documentation",
+  "Demand Letters - Draft Initial Letter Using Template",
+  "Demand Letters - Review and Route",
+  "Demand Letters - Send and Log",
+  "Demand Letters - Follow-Up",
+  "Complaints: Overview",
+  "Purpose of the Complaint",
+  "Structure of a Civil Complaint",
+  "Complaints - Prepare Draft Documents",
+  "Complaints - Attach Supporting Forms",
+  "Complaints - Check Local Rules",
+  "Complaints - File the Complaint",
+  "Complaints - Service of Process",
+  "Discovery: Overview",
+  "Purpose of Discovery",
+  "Main Types of Discovery Tools",
+  "Discovery - Before Discovery Begins",
+  "Discovery - During the Discovery Period (1)",
+  "Discovery - During the Discovery Period (2): Coordinate Depositions",
+  "Discovery - After Discovery Responses",
+  "Discovery - Compliance Tips",
+  "Litigation Calendaring: Overview",
+  "Litigation Calendaring - Legal Assistant Tasks",
+  "Litigation Calendaring - Calculate Deadlines",
+  "Litigation Calendaring - Enter and Monitor Calendar Events",
+  "Litigation Calendaring - Communicate Deadlines",
+  "Common Litigation Deadlines to Track",
+  "Litigation Calendaring - Best Practices",
+  "Regulatory Compliance: Definition",
+  "Employment Law Basics: At-Will Employment & Termination",
+  "Employment Law Basics: Wage & Hour Compliance",
+  "Employment Law Basics: Anti-Discrimination Laws",
+  "Employment Law Basics: Leave Requirements",
+  "Employment Law Basics: I-9 and E-Verify Compliance",
+  "What Is Form I-9?",
+  "What Is FLSA?",
+  "What Is the EEOC?",
+  "Data Privacy Compliance: Overview",
+  "Key Data Privacy Laws to Know",
+  "GDPR: Reach Beyond the EU",
+  "GDPR: Why It Affects U.S. Companies",
+  "Data Privacy - Legal Assistant Support Tasks",
+  "Data Privacy - Maintain Internal Compliance Records",
+  "Data Privacy - Track and Log Consumer Requests",
+  "Data Privacy - Assist with Breach Response Procedures",
+  "Data Privacy - Support Data Security Measures",
+  "Data Privacy - Best Practices",
+  "Industry-Specific Rules: Overview",
+  "Key Regulated Industries and Laws",
+  "Legal Assistant Tasks by Industry: Healthcare",
+  "Legal Assistant Tasks by Industry: Finance",
+  "Legal Assistant Tasks by Industry: Technology",
+  "Legal Assistant Tasks by Industry: Construction",
+  "Legal Assistant Tasks by Industry: Education",
+  "Industry Compliance - Best Practices",
+  "Mergers & Acquisitions: Due Diligence - Preparing for the Deal",
+  "Due Diligence - Build and Maintain the Checklist",
+  "Due Diligence - Data Room Setup (1)",
+  "Due Diligence - Data Room Setup (2)",
+  "Due Diligence - Maintain Confidentiality",
+  "Letters of Intent (LOIs): Framing the Deal",
+  "LOIs: Binding and Non-Binding Provisions",
+  "LOIs - Draft Using Templates in Confidentiality (1)",
+  "LOIs - Draft Using Templates in Confidentiality (2)",
+  "LOIs - Draft Using Templates in Confidentiality (3)",
+  "LOIs - Track Versions and Signatures (1)",
+  "LOIs - Track Versions and Signatures (2)",
+  "LOIs - Organize LOI-Related Communications",
+  "LOIs - Monitor Binding Clauses",
+  "M&A - Maintain Confidentiality",
+  "Updating Corporate Records Post-M&A",
+  "Updating Corporate Records: Post-M&A Actions",
+  "Sample Resolutions: Name Change, New Officers, Dissolving a Subsidiary",
+  "Sample Resolutions: Amended Bylaws / Officers and Bank Accounts",
+  "Legal Assistant Checklist: Drafting Resolutions",
+  "Drafting Board Resolutions Post-M&A",
+  "Common Post-M&A Resolutions",
+  "What Is a UCC Filing?",
+  "UCC Filings: Where Filings Are Made",
+  "UCC Lien Searches: Purpose",
+  "UCC Lien Searches - Legal Assistant Tasks",
+  "Preparing and Filing UCC-1 Financing Statements",
+  "UCC-1 Filing - Legal Assistant Tasks",
+  "UCC-3 Filings: Amendments, Continuations, Terminations",
+  "UCC Terminations - Legal Assistant Tasks",
+  "UCC Filings - Best Practices",
+  "Managing Investor and Cap Tables: Overview",
+  "Cap Tables - Legal Assistant Responsibilities",
+  "Basic Cap Table Spreadsheet Structure",
+  "Cap Tables - Legal Assistant Pro Tips",
+  "Cap Table Toolkit - Step 1: Build Your Cap Table",
+  "Cap Table Toolkit - Step 2: Option Grant Tracker",
+  "Cap Table Toolkit - Step 3: Summary Table",
+  "Cap Table Toolkit - Step 4: Draft a Stock Certificate",
+  "Cap Table Toolkit - Step 5: Board Resolution Approving Grants",
+  "Cap Tables - Pro Tips",
+  "Notarization: Purpose and Process",
+  "Due Diligence: Primary Techniques - Takeaway",
+  "Thank You"
+ ],
+ "handouts": {
+  "bl-day4": "/handouts/bl-day4.pdf"
+ },
+ "updates": {}
+}

@@ -1,0 +1,598 @@
+{
+ "title": "Business Law Training · Day 5",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   9,
+   "Understanding Legal Advisory Services"
+  ],
+  [
+   10,
+   17,
+   "Legal Advisory Services Workflow"
+  ],
+  [
+   18,
+   23,
+   "Utilization of Judge's Website: What You Will Find"
+  ],
+  [
+   24,
+   30,
+   "Navigating Court Websites and Common Pitfalls"
+  ],
+  [
+   31,
+   35,
+   "Step-by-Step Access Methods"
+  ],
+  [
+   36,
+   37,
+   "Contract Automation: Why It Matters and Common Tools"
+  ],
+  [
+   38,
+   46,
+   "Contract Automation: Legal Assistant Responsibilities"
+  ],
+  [
+   47,
+   53,
+   "File Naming Protocols, Version Control and Template Systems"
+  ],
+  [
+   54,
+   59,
+   "Client File Management, Intake Forms and Workflow Tools"
+  ],
+  [
+   60,
+   66,
+   "Calendaring Essentials"
+  ],
+  [
+   67,
+   71,
+   "Creating a Case Management Plan"
+  ],
+  [
+   72,
+   81,
+   "Sample Phases of a Litigation Matter: Intake and Pleadings"
+  ],
+  [
+   82,
+   96,
+   "Sample Phases: Motions, Pre-Trial and Resolution"
+  ],
+  [
+   97,
+   102,
+   "Coordination Strategies to Keep Systems in Sync"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "bl-day5",
+   "n": 1
+  },
+  {
+   "src": "bl-day5",
+   "n": 2
+  },
+  {
+   "src": "bl-day5",
+   "n": 3
+  },
+  {
+   "src": "bl-day5",
+   "n": 4
+  },
+  {
+   "src": "bl-day5",
+   "n": 5
+  },
+  {
+   "src": "bl-day5",
+   "n": 6
+  },
+  {
+   "src": "bl-day5",
+   "n": 7
+  },
+  {
+   "src": "bl-day5",
+   "n": 8
+  },
+  {
+   "src": "bl-day5",
+   "n": 9
+  },
+  {
+   "src": "bl-day5",
+   "n": 10
+  },
+  {
+   "src": "bl-day5",
+   "n": 11
+  },
+  {
+   "src": "bl-day5",
+   "n": 12
+  },
+  {
+   "src": "bl-day5",
+   "n": 13
+  },
+  {
+   "src": "bl-day5",
+   "n": 14
+  },
+  {
+   "src": "bl-day5",
+   "n": 15
+  },
+  {
+   "src": "bl-day5",
+   "n": 16
+  },
+  {
+   "src": "bl-day5",
+   "n": 17
+  },
+  {
+   "src": "bl-day5",
+   "n": 18
+  },
+  {
+   "src": "bl-day5",
+   "n": 19
+  },
+  {
+   "src": "bl-day5",
+   "n": 20
+  },
+  {
+   "src": "bl-day5",
+   "n": 21
+  },
+  {
+   "src": "bl-day5",
+   "n": 22
+  },
+  {
+   "src": "bl-day5",
+   "n": 23
+  },
+  {
+   "src": "bl-day5",
+   "n": 24
+  },
+  {
+   "src": "bl-day5",
+   "n": 25
+  },
+  {
+   "src": "bl-day5",
+   "n": 26
+  },
+  {
+   "src": "bl-day5",
+   "n": 27
+  },
+  {
+   "src": "bl-day5",
+   "n": 28
+  },
+  {
+   "src": "bl-day5",
+   "n": 29
+  },
+  {
+   "src": "bl-day5",
+   "n": 30
+  },
+  {
+   "src": "bl-day5",
+   "n": 31
+  },
+  {
+   "src": "bl-day5",
+   "n": 32
+  },
+  {
+   "src": "bl-day5",
+   "n": 33
+  },
+  {
+   "src": "bl-day5",
+   "n": 34
+  },
+  {
+   "src": "bl-day5",
+   "n": 35
+  },
+  {
+   "src": "bl-day5",
+   "n": 36
+  },
+  {
+   "src": "bl-day5",
+   "n": 37
+  },
+  {
+   "src": "bl-day5",
+   "n": 38
+  },
+  {
+   "src": "bl-day5",
+   "n": 39
+  },
+  {
+   "src": "bl-day5",
+   "n": 40
+  },
+  {
+   "src": "bl-day5",
+   "n": 41
+  },
+  {
+   "src": "bl-day5",
+   "n": 42
+  },
+  {
+   "src": "bl-day5",
+   "n": 43
+  },
+  {
+   "src": "bl-day5",
+   "n": 44
+  },
+  {
+   "src": "bl-day5",
+   "n": 45
+  },
+  {
+   "src": "bl-day5",
+   "n": 46
+  },
+  {
+   "src": "bl-day5",
+   "n": 47
+  },
+  {
+   "src": "bl-day5",
+   "n": 48
+  },
+  {
+   "src": "bl-day5",
+   "n": 49
+  },
+  {
+   "src": "bl-day5",
+   "n": 50
+  },
+  {
+   "src": "bl-day5",
+   "n": 51
+  },
+  {
+   "src": "bl-day5",
+   "n": 52
+  },
+  {
+   "src": "bl-day5",
+   "n": 53
+  },
+  {
+   "src": "bl-day5",
+   "n": 54
+  },
+  {
+   "src": "bl-day5",
+   "n": 55
+  },
+  {
+   "src": "bl-day5",
+   "n": 56
+  },
+  {
+   "src": "bl-day5",
+   "n": 57
+  },
+  {
+   "src": "bl-day5",
+   "n": 58
+  },
+  {
+   "src": "bl-day5",
+   "n": 59
+  },
+  {
+   "src": "bl-day5",
+   "n": 60
+  },
+  {
+   "src": "bl-day5",
+   "n": 61
+  },
+  {
+   "src": "bl-day5",
+   "n": 62
+  },
+  {
+   "src": "bl-day5",
+   "n": 63
+  },
+  {
+   "src": "bl-day5",
+   "n": 64
+  },
+  {
+   "src": "bl-day5",
+   "n": 65
+  },
+  {
+   "src": "bl-day5",
+   "n": 66
+  },
+  {
+   "src": "bl-day5",
+   "n": 67
+  },
+  {
+   "src": "bl-day5",
+   "n": 68
+  },
+  {
+   "src": "bl-day5",
+   "n": 69
+  },
+  {
+   "src": "bl-day5",
+   "n": 70
+  },
+  {
+   "src": "bl-day5",
+   "n": 71
+  },
+  {
+   "src": "bl-day5",
+   "n": 72
+  },
+  {
+   "src": "bl-day5",
+   "n": 73
+  },
+  {
+   "src": "bl-day5",
+   "n": 74
+  },
+  {
+   "src": "bl-day5",
+   "n": 75
+  },
+  {
+   "src": "bl-day5",
+   "n": 76
+  },
+  {
+   "src": "bl-day5",
+   "n": 77
+  },
+  {
+   "src": "bl-day5",
+   "n": 78
+  },
+  {
+   "src": "bl-day5",
+   "n": 79
+  },
+  {
+   "src": "bl-day5",
+   "n": 80
+  },
+  {
+   "src": "bl-day5",
+   "n": 81
+  },
+  {
+   "src": "bl-day5",
+   "n": 82
+  },
+  {
+   "src": "bl-day5",
+   "n": 83
+  },
+  {
+   "src": "bl-day5",
+   "n": 84
+  },
+  {
+   "src": "bl-day5",
+   "n": 85
+  },
+  {
+   "src": "bl-day5",
+   "n": 86
+  },
+  {
+   "src": "bl-day5",
+   "n": 87
+  },
+  {
+   "src": "bl-day5",
+   "n": 88
+  },
+  {
+   "src": "bl-day5",
+   "n": 89
+  },
+  {
+   "src": "bl-day5",
+   "n": 90
+  },
+  {
+   "src": "bl-day5",
+   "n": 91
+  },
+  {
+   "src": "bl-day5",
+   "n": 92
+  },
+  {
+   "src": "bl-day5",
+   "n": 93
+  },
+  {
+   "src": "bl-day5",
+   "n": 94
+  },
+  {
+   "src": "bl-day5",
+   "n": 95
+  },
+  {
+   "src": "bl-day5",
+   "n": 96
+  },
+  {
+   "src": "bl-day5",
+   "n": 97
+  },
+  {
+   "src": "bl-day5",
+   "n": 98
+  },
+  {
+   "src": "bl-day5",
+   "n": 99
+  },
+  {
+   "src": "bl-day5",
+   "n": 100
+  },
+  {
+   "src": "bl-day5",
+   "n": 101
+  },
+  {
+   "src": "bl-day5",
+   "n": 102
+  }
+ ],
+ "titles": [
+  "Business Law Training - Day 5",
+  "Objective",
+  "Table of Contents",
+  "What Are Legal Advisory Services?",
+  "Common Types of Legal Advisory Services: Risk Assessments",
+  "Common Types of Legal Advisory Services: Compliance Reviews",
+  "Common Types of Legal Advisory Services: Internal Audits",
+  "Common Types of Legal Advisory Services: Policy Reviews and Development",
+  "Advisory vs. Litigation vs. Transactional Work",
+  "Legal Advisory Services Workflow: Purpose",
+  "Workflow: Client Intake & Matter Setup",
+  "Workflow: Client Intake & Matter Setup (repeat)",
+  "Workflow: Background Research & Document Gathering",
+  "Workflow: Drafting Support",
+  "Workflow: Project Management & Workflow Tracking",
+  "Workflow: Delivery of Final Work Product",
+  "Workflow: Closing & Recordkeeping",
+  "Judge's Website: Standing Orders and Procedures",
+  "Judge's Website: Hearing Schedules and Calendars",
+  "Judge's Website: Courtroom Technology Instructions",
+  "Judge's Website: Filing Preferences",
+  "Judge's Website: Rules for Ex Parte Applications or Emergency Motions",
+  "Judge's Website: Contact Information for Judicial Assistants or Court Clerks",
+  "Navigating Court Websites: Before Filing",
+  "Navigating Court Websites: Before a Hearing",
+  "Navigating Court Websites: During Case Planning",
+  "Common Pitfalls: Failing to Check Updated Rules",
+  "Common Pitfalls: Assuming One Judge's Rule Applies to All",
+  "Common Pitfalls: Contacting Chambers Without Permission",
+  "Common Pitfalls: Missing Deadlines Due to Misreading Calendars",
+  "Access Methods: Start at the Official Court Website",
+  "Access Methods: Locate the Judge's Profile Page",
+  "Access Methods: Use Your State Bar's Judicial Portal",
+  "Access Methods: For Federal Judges, Check PACER and Local Rules",
+  "Access Methods: Bookmark Frequently Used Judges",
+  "Introduction to Contract Automation: Why It Matters",
+  "Overview of Common Tools & Platforms",
+  "Legal Assistant Responsibilities: Pre-Drafting Setup",
+  "Legal Assistant Responsibilities: Document Generation",
+  "Legal Assistant Responsibilities: Customization",
+  "Legal Assistant Responsibilities: Version Control and Saving",
+  "Legal Assistant Responsibilities: Customization (repeat)",
+  "Legal Assistant Responsibilities: Document Generation (repeat)",
+  "Workflow Integration",
+  "Dos and Don'ts: Dos",
+  "Dos and Don'ts: Don'ts",
+  "File Naming Protocols: Why It Matters",
+  "File Naming Protocols: Best Practices",
+  "Version Control: Why It Matters",
+  "Version Control: How to Manage Versions",
+  "Template Systems: Purpose of Templates",
+  "Template Systems: Legal Assistant Tasks",
+  "Workflow Integration: From Template to Archive",
+  "Client File Management: Why It Matters",
+  "Client File Management: Key Responsibilities",
+  "Intake Forms and Initial Data Collection: Purpose",
+  "Intake Forms and Initial Data Collection: Legal Assistant Tasks",
+  "Workflow and Task Management Tools",
+  "Workflow Integration: Five Steps (numbered)",
+  "Calendaring & Case Management Plan: Why It Matters",
+  "Legal Calendaring Essentials",
+  "Key Duties: Input and Monitor Key Dates",
+  "Key Duties: Reminders and Shared Calendars",
+  "Key Duties: Review Notices and Check Jurisdiction Rules",
+  "Types of Calendar Events: Meetings and Administrative & Regulatory Dates",
+  "Types of Calendar Events: Drafting Benchmarks and Limitations Deadlines",
+  "Creating a Case Management Plan",
+  "Steps to Build a Case Plan: Break the Matter into Phases",
+  "Steps to Build a Case Plan: Assign Tasks and Track Documents",
+  "Steps to Build a Case Plan: Track Documents and Flag Pending Items",
+  "Steps to Build a Case Plan: Update the Plan Regularly",
+  "Sample Phases - Litigation Matter: Intake & Opening",
+  "Intake & Opening: Perform Conflict Check",
+  "Intake & Opening: Open Case in Firm System",
+  "Intake & Opening: Draft and Send Engagement Letter",
+  "Intake & Opening: Initial Calendar Entry",
+  "Pleading Stage: Draft Complaint or Answer",
+  "Pleading Stage: Review with Attorney",
+  "Pleading Stage: File with Court",
+  "Pleading Stage: Service of Process",
+  "Pleading Stage: Calendar Responsive Deadlines",
+  "Motions & Hearings: Prepare Motion Drafts",
+  "Motions & Hearings: File and Serve Motions",
+  "Motions & Hearings: Schedule Hearing Dates",
+  "Motions & Hearings: Prepare Hearing Materials",
+  "Motions & Hearings: Confirm Courtroom Logistics",
+  "Pre-Trial Preparation: Prepare Exhibit Lists",
+  "Pre-Trial Preparation: Assemble Trial Binders",
+  "Pre-Trial Preparation: Draft Witness Notices and Subpoenas",
+  "Pre-Trial Preparation: Submit Pre-Trial Documents",
+  "Pre-Trial Preparation: Coordinate Logistics",
+  "Post-Trial or Resolution: Draft Final Judgment or Settlement Agreement",
+  "Post-Trial or Resolution: File Final Documents with the Court",
+  "Post-Trial or Resolution: Disburse Settlement Funds",
+  "Post-Trial or Resolution: Close the File",
+  "Post-Trial or Resolution: Update Case Management System",
+  "Calendar All Major Milestones, Not Just Court Dates",
+  "Use Task Management Tools to Track Progress",
+  "Send Weekly Deadline Summaries",
+  "Adjust in Real Time",
+  "Use Consistent Naming Conventions",
+  "Thank You!"
+ ],
+ "handouts": {
+  "bl-day5": "/handouts/bl-day5.pdf"
+ },
+ "updates": {}
+}
