@@ -1,0 +1,1532 @@
+{
+ "day": 2,
+ "title": "Entity Formation, Governance & Intellectual Property",
+ "subtitle": "Business law foundations for legal support staff: LLC operating agreements and corporate bylaws, how to draft, store and update them, corporate record-keeping (minutes, resolutions and stock ledgers), the four types of intellectual property, trademark filing and name protection, notarization and apostilles, and a due diligence overview.",
+ "objective": "To develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with intellectual property filings and notarization/apostille procedures for business clients.",
+ "learningOutcomes": [
+  "Explain the purpose of LLC operating agreements and corporate bylaws and list their key provisions",
+  "Spot common drafting errors and organize governance documents in a minute book",
+  "Prepare minutes and resolutions and route them for review and signature",
+  "Maintain and reconcile a stock ledger for issuances and transfers",
+  "Distinguish trademarks, copyrights, patents and trade secrets and support IP filings",
+  "Support federal trademark clearance, filing and maintenance deadlines",
+  "Coordinate notarization, apostilles and legalization for business documents"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Day 2 title, the objective and the table of contents for 'Entity Formation, Governance & Intellectual Property'.",
+   "keyPoints": [
+    "Objective: develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with IP filings and notarization/apostille procedures.",
+    "Topics: operating agreements and bylaws; minutes, resolutions and stock ledgers; annual reports, registered agent tracking and compliance calendars; trademarks, copyrights, patents and trade secrets; trademark filing and name protection; notarization and apostilles."
+   ]
+  },
+  {
+   "title": "Operating Agreements and Bylaws: Purpose and Legal Function",
+   "start": 4,
+   "end": 10,
+   "summary": "An operating agreement (OA) is an LLC's internal rulebook, a contract among the members. Bylaws are the corporation's equivalent. Both govern internal operations and help show that the entity is separate from its owners. Neither is filed with the state.",
+   "keyPoints": [
+    "An OA covers management structure (member-managed or manager-managed), voting rights, profit and loss allocations, and procedures for major actions.",
+    "Most states do not require an OA, but one clarifies members' rights, supports limited liability and replaces the state's default rules. A tailored OA can override those default rules.",
+    "Even a single-member LLC should have a written OA. (In California an OA can be oral or implied, but a written one is far better evidence.)",
+    "Corporations are generally required to adopt bylaws, which cover meetings, director elections and officer duties and give stability when people change.",
+    "Articles of Incorporation are filed with the state and are public. Bylaws are kept in the corporate records and given to shareholders, banks or investors on request."
+   ]
+  },
+  {
+   "title": "Required Components and Clauses of an LLC Operating Agreement",
+   "start": 11,
+   "end": 20,
+   "summary": "The deck walks through the key provisions of an LLC operating agreement, one per slide.",
+   "keyPoints": [
+    "Entity information: legal name, formation date, principal place of business, registered agent and address, and a statement that the LLC is organized under state law.",
+    "Statement of intent and purpose; members and ownership (initial members, capital contributions, percentages or units, additional contributions).",
+    "Profit/loss distribution (commonly in proportion to ownership or capital), and capital accounts and distributions.",
+    "Meetings and records; membership changes (new members, departures, buyout and valuation); transfer restrictions (right of first refusal, consent).",
+    "Dissolution and winding up; miscellaneous (governing law, amendment procedures, indemnification of managers, confidentiality)."
+   ]
+  },
+  {
+   "title": "Bylaws (Corporations)",
+   "start": 21,
+   "end": 24,
+   "summary": "Corporate bylaws typically cover directors, officers, board meetings, shareholders, shares and stock, dividends, records, indemnification, amendments and miscellaneous items.",
+   "keyPoints": [
+    "Directors: number, terms, election and removal, vacancies, powers and limits. Officers: titles, duties, appointment and removal, delegation.",
+    "Board meetings: regular and special meetings, notice, quorum, and unanimous written consent in lieu of a meeting.",
+    "Shareholders: annual and special meetings, notice, quorum and voting, proxies, and the record date.",
+    "Shares and stock: authorized shares and classes, issuance, certificates, lost certificates, transfer restrictions and rights of first refusal. Dividends: how they are declared and paid (for example, the S-corp single-class-of-stock caution).",
+    "Corporate records and inspection rights, indemnification and insurance, the amendment process, fiscal year, seal, governing law and signing authority."
+   ]
+  },
+  {
+   "title": "Drafting Considerations and Common Errors",
+   "start": 25,
+   "end": 30,
+   "summary": "Good governance documents are clear, customized, compliant with the formation state's law, kept up to date, complete and internally consistent.",
+   "keyPoints": [
+    "Avoid ambiguity: say 'majority vote of membership interests', not just 'majority vote'.",
+    "Customize templates: a free template with a 50/50 profit split for owners who contributed 70/30 led to disputes.",
+    "Check the formation state's LLC statute for mandatory items such as approval thresholds and officer titles.",
+    "Update documents when membership or ownership changes, and track changes for an annual review.",
+    "Use a checklist so nothing is missing, define vague terms such as 'reasonable time', cross-check documents for contradictions, and remember that clauses violating public policy can be struck."
+   ]
+  },
+  {
+   "title": "Best Practices for Organization and Storage",
+   "start": 31,
+   "end": 37,
+   "summary": "Operating agreements and bylaws belong in the company's official records: the corporate minute book or the LLC binder, with secure digital copies, controlled access and indefinite retention.",
+   "keyPoints": [
+    "Keep bylaws and amendments in the minute book with the articles and resolutions, organized in sections with an index, in paper and scanned form.",
+    "LLCs should keep the signed OA and articles of organization together, with amendments and important decision minutes.",
+    "Use a secure, encrypted, access-controlled cloud repository with backups and date-stamped file names (for example, '2024-Amended-Bylaws.pdf').",
+    "Shareholders can request bylaws and members can access the OA; the legal assistant manages requests and protects signed originals.",
+    "Keep bylaws and OAs indefinitely (bylaws do not expire), together with prior versions, to show a clear history. (Slide 33 wrongly says corporations must file bylaws; they are kept, not filed.)"
+   ]
+  },
+  {
+   "title": "Key Tips, Summary and Practical Example",
+   "start": 38,
+   "end": 43,
+   "summary": "The governance unit closes with tips for legal assistants, a three-part summary, a practical onboarding example and a final reminder.",
+   "keyPoints": [
+    "Keep an annual checklist of corporate documents, and file amendments in the minute book when the attorney says to.",
+    "Check that the filed versions match the official signed copies.",
+    "When onboarding a client, verify that a current OA or bylaws exist; if they are missing or outdated, tell the supervising attorney as a priority.",
+    "Review the documents regularly, for example before annual report filings."
+   ]
+  },
+  {
+   "title": "Corporate Record-Keeping: Minutes and Resolutions",
+   "start": 44,
+   "end": 50,
+   "summary": "Minutes record what was discussed and decided at board and shareholder meetings. Resolutions are the formal written decisions. The legal assistant drafts, formats, routes for signature, logs and files them.",
+   "keyPoints": [
+    "Meetings are annual (required for most corporations) or special.",
+    "Minutes include date, time and place; attendees and quorum; a summary of discussion; votes; resolutions adopted; and adjournment.",
+    "Minutes workflow: draft from notes or recordings, format to house style or state rules, submit for attorney or officer review and signature, and file the signed copy in the minute book.",
+    "Common resolutions: electing officers or directors, issuing stock, opening or changing bank accounts, and approving contracts or mergers.",
+    "Resolution format: a title, optional 'Whereas' clauses, a 'Resolved' clause and a signature block for the secretary or an authorized officer."
+   ]
+  },
+  {
+   "title": "Corporate Record-Keeping: Stock Ledgers and Best Practices",
+   "start": 51,
+   "end": 57,
+   "summary": "The stock ledger is the official record of issued shares and shareholders. The section closes with minute book tabs, best practices, red flags and a quick checklist.",
+   "keyPoints": [
+    "Ledger contents: shareholder names and contact details, number and class of shares, certificate numbers, issue or transfer dates, and cancelled certificates or transfers.",
+    "The ledger is used to confirm shareholder rights and is required in audits, transactions and litigation.",
+    "Minute book tabs: Articles of Incorporation, Bylaws, Meeting Minutes, Resolutions, Stock Ledger & Certificates.",
+    "Red flags: missing or unsigned minutes, duplicate or conflicting resolutions, stock issued without board approval or not recorded, and outdated templates.",
+    "Checklist: finalize minutes within 3-5 days, log every resolution in a register, update the ledger immediately, keep paper and digital copies, and review annually."
+   ]
+  },
+  {
+   "title": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+   "start": 58,
+   "end": 66,
+   "summary": "Under the 'Annual Reports, Registered Agent Tracking, and Compliance Calendars' header, the deck goes deeper into the stock ledger (shareholder register): what it is, the legal assistant's duties, best practices, common mistakes and a sample entry.",
+   "keyPoints": [
+    "The ledger is a chronological internal record of who owns what stock and when it was issued or transferred. It is not filed with the state.",
+    "It is reviewed in audits, mergers and acquisitions, investor due diligence and ownership lawsuits.",
+    "Record new issuances only after board approval, assign certificate numbers and match shareholder details to the legal documents.",
+    "For transfers, record the details and supporting documents, cancel the old certificate and issue new ones.",
+    "Reconcile the ledger with resolutions and cap tables, and make sure issued shares never exceed the authorized shares in the articles.",
+    "Keep an audit trail with dates and initials, require attorney sign-off before final entries, and review quarterly or annually."
+   ]
+  },
+  {
+   "title": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+   "start": 67,
+   "end": 82,
+   "summary": "The four main types of U.S. intellectual property, what each protects, how long it lasts, its legal basis and the legal assistant's role, followed by a comparison table, best practices and a checklist.",
+   "keyPoints": [
+    "Trademarks protect brand identifiers (names, logos, slogans, colors, symbols). They last indefinitely with use and renewal under the Lanham Act, and state registration is also available.",
+    "Copyrights protect original creative works. They arise automatically on creation and last for the author's life plus 70 years under Title 17; registration with the U.S. Copyright Office strengthens protection.",
+    "Patents protect novel, useful and non-obvious inventions: utility (20 years), design (15 years) and plant patents under Title 35, administered by the USPTO. Registration is mandatory.",
+    "Only registered patent attorneys or agents may prepare and prosecute patent applications; legal assistants give administrative support.",
+    "Trade secrets protect confidential information that gives a competitive edge. They are protected under the UTSA and the DTSA without registration for as long as they are kept secret; the legal assistant manages NDAs, confidential labels and exit checklists.",
+    "Use IP intake forms, a compliance calendar, a secure IP folder and a centralized IP log, and alert the attorney to infringement risks or missed filings."
+   ]
+  },
+  {
+   "title": "Trademark Filing Procedures and Name Protection Methods",
+   "start": 83,
+   "end": 94,
+   "summary": "Name protection starts at entity formation with a Secretary of State name check. It continues with a trademark clearance search, optional state registration, the federal USPTO application and its maintenance, monitoring, and correct use of the TM, SM and ® symbols.",
+   "keyPoints": [
+    "A trademark identifies and distinguishes the source of goods; a service mark does the same for services.",
+    "Check name availability with the Secretary of State, reserve the name if allowed, and check for conflicts with other entity names and DBAs.",
+    "Search before filing. The deck says to use TESS, but TESS was retired in 2023 and replaced by the USPTO's Trademark Search system. Also check common-law use online and state databases.",
+    "Federal steps: clearance search, filing basis (1(a) use or 1(b) intent to use), mark format, Nice class, preparing the application, filing, fee, monitoring, and a Statement of Use for 1(b). Since January 2025 the base fee is $350 per class.",
+    "Maintenance: Section 8 declaration between years 5 and 6, Section 9 renewal every 10 years, and the optional Section 15 declaration of incontestability.",
+    "Use ™ or ℠ for unregistered marks; ® only after the USPTO grants federal registration."
+   ]
+  },
+  {
+   "title": "Notarization and Apostille Procedures for Business Clients",
+   "start": 95,
+   "end": 105,
+   "summary": "Notarization verifies a signer's identity, willingness and awareness. An apostille authenticates the notary's or official's signature so the document is recognized in another Hague Convention country; non-member countries require legalization.",
+   "keyPoints": [
+    "Documents commonly notarized: articles (for banks or foreign filings), operating agreements, board resolutions, powers of attorney, affidavits, corporate authorization forms, lease or real estate documents, and bank authorization letters.",
+    "Before notarization, make sure the document is complete with no blanks and the signer has valid ID; afterwards, log it in the document register and scan it to the client file.",
+    "An apostille is issued by the Secretary of State (the state authority) under the 1961 Hague Apostille Convention. It is typically needed for foreign bank accounts, subsidiaries, international representatives, cross-border agreements and international IP assignments.",
+    "Legalization for non-Hague countries takes several steps (Secretary of State, then the U.S. Department of State, then the foreign embassy) and can take weeks. China (2023) and Saudi Arabia (2022) have since joined the Apostille Convention, though the slide lists them as legalization countries.",
+    "Apostille checklist: confirm notarization and ID, schedule the notary, complete the correct state's request form, confirm eligibility, submit and track, and file the final document."
+   ]
+  },
+  {
+   "title": "Due Diligence and Close",
+   "start": 106,
+   "end": 108,
+   "summary": "A due diligence summary table lists the areas to review in a business deal, followed by a takeaway on a risk-based, continuous approach and the closing slide.",
+   "keyPoints": [
+    "Areas: corporate documents, contracts, financials, operations, market and commercial, HR and management, IP and data, legal compliance, third parties (KYB/KYC), cybersecurity, technology tools and ongoing monitoring.",
+    "Effective due diligence is multi-disciplinary, risk-based and continuous, and increasingly relies on AI-driven platforms and ongoing monitoring tools."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Operating agreement (OA)",
+   "definition": "The LLC's internal rulebook: a contract among the members covering ownership, management, voting, profit allocation, transfers and dissolution. It is not filed with the state. In California an OA can be written, oral or implied, but a written, signed OA is best practice."
+  },
+  {
+   "term": "Bylaws",
+   "definition": "A corporation's internal governance rules for directors, officers, shareholder and board meetings, stock and amendments. They are kept in the corporate records, not filed with the Secretary of State (in California, at the principal executive office under Corp. Code 213)."
+  },
+  {
+   "term": "Articles of Incorporation / Articles of Organization",
+   "definition": "The formation document filed with the Secretary of State to create a corporation (articles of incorporation) or an LLC (articles of organization). Public record; for corporations, sets the number of authorized shares."
+  },
+  {
+   "term": "Member-managed vs. manager-managed",
+   "definition": "In a member-managed LLC the members run the business directly; in a manager-managed LLC the members appoint one or more managers to run it."
+  },
+  {
+   "term": "Capital account",
+   "definition": "The running record of each LLC member's contributions, allocated profits and losses, and distributions."
+  },
+  {
+   "term": "Right of first refusal",
+   "definition": "A transfer restriction requiring an owner who wants to sell shares or a membership interest to offer it first to the company or the other owners on the same terms."
+  },
+  {
+   "term": "Corporate veil",
+   "definition": "The legal separation between a corporation or LLC and its owners. Following bylaws or the OA and keeping good records helps prevent a court from 'piercing' it and holding owners personally liable."
+  },
+  {
+   "term": "Minute book",
+   "definition": "The official binder (paper and digital) holding a corporation's articles, bylaws, minutes, resolutions and stock ledger and certificates, organized by tabs with an index."
+  },
+  {
+   "term": "Minutes",
+   "definition": "The written record of what was discussed and decided at a board or shareholder meeting, including date, time and place, attendees and quorum, discussion, votes, resolutions and adjournment."
+  },
+  {
+   "term": "Quorum",
+   "definition": "The minimum number of directors, shareholders or voting interests that must be present for a meeting to act, as set by the bylaws, the OA or state law."
+  },
+  {
+   "term": "Resolution",
+   "definition": "A formal written action approved by the board or shareholders, such as electing officers, issuing stock or opening a bank account. Format: title, optional 'Whereas' clauses, 'Resolved' clause and signature block."
+  },
+  {
+   "term": "Unanimous written consent",
+   "definition": "Action taken by the directors (or shareholders) in writing, signed by all of them, in place of holding a meeting, where the bylaws and state law allow it."
+  },
+  {
+   "term": "Stock ledger (shareholder register)",
+   "definition": "The corporation's internal, chronological record of who owns what shares, of what class, under which certificate, and when they were issued, transferred or cancelled. It is not filed with the state."
+  },
+  {
+   "term": "Authorized vs. issued shares",
+   "definition": "Authorized shares are the maximum number the articles allow the corporation to issue; issued shares are those actually issued to shareholders. Issued shares can never exceed authorized shares without amending the articles."
+  },
+  {
+   "term": "Trademark / service mark",
+   "definition": "A word, phrase, symbol or design that identifies the source of goods (trademark) or services (service mark). Federally registered with the USPTO under the Lanham Act."
+  },
+  {
+   "term": "Intent-to-use (1(b)) application",
+   "definition": "A federal trademark application filed before the mark is in use. Registration issues only after the owner files a Statement of Use showing actual use in commerce."
+  },
+  {
+   "term": "Section 8 / Section 9 / Section 15",
+   "definition": "Post-registration trademark filings: the Section 8 declaration of continued use (between years 5 and 6), the Section 9 renewal (every 10 years), and the optional Section 15 declaration of incontestability."
+  },
+  {
+   "term": "Trade secret",
+   "definition": "Confidential business information that gives a competitive advantage, such as formulas, client lists or pricing models. It is protected by the UTSA and the federal DTSA without registration for as long as reasonable secrecy measures are kept."
+  },
+  {
+   "term": "Notarization",
+   "definition": "The official act of a commissioned notary public who verifies a signer's identity, confirms the signer's willingness and awareness, and completes a notarial certificate with stamp and signature."
+  },
+  {
+   "term": "Apostille",
+   "definition": "A certificate, issued by the Secretary of State for state documents, that authenticates a notary's or public official's signature so the document is accepted in another country that belongs to the 1961 Hague Apostille Convention. Non-member countries require multi-step legalization instead."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Business Law Training - Day 2",
+   "text": "Title slide: 'Business Law Training, Day 2' with the Legal Support Help logo beside a photo of two people shaking hands over a desk with scales of justice, a gavel and law books."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: To develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with intellectual property filings and notarization/apostille procedures for business clients. (Shown beside a statue of Lady Justice and a gavel.)"
+  },
+  {
+   "n": 3,
+   "title": "Table of Contents",
+   "text": "Table of Contents: Business Law Foundations and Legal Assistant Responsibilities. Entity Formation, Governance & Intellectual Property: Drafting and Organizing Operating Agreements and Bylaws; Corporate Record-Keeping: Minutes, Resolutions, Stock Ledgers; Annual Reports, Registered Agent Tracking, and Compliance Calendars; Introduction to Trademarks, Copyrights, Patents, and Trade Secrets; Trademark Filing Procedures and Name Protection Methods; Notarization and Apostille Procedures for Business Clients."
+  },
+  {
+   "n": 4,
+   "title": "Introduction: Operating Agreement (OA)",
+   "text": "Introduction - Operating Agreement (OA). An Operating Agreement (OA) is the LLC's internal 'rulebook': a contract among its members outlining financial, managerial, and ownership arrangements. Although most U.S. states do not mandate an OA, having one clarifies each member's rights, helps preserve the LLC's limited-liability status, and avoids default state rules. Bylaws are the equivalent governance document for a corporation. Corporations are generally required by state law to adopt bylaws, which set forth how the company is managed, how directors/officers operate, and how shareholders vote."
+  },
+  {
+   "n": 5,
+   "title": "Purpose and Legal Function: The Operating Agreement",
+   "text": "Operating Agreement (OA) & Bylaws - Purpose and Legal Function. An Operating Agreement governs the internal operations of an LLC. It defines how ownership interests are apportioned and how members will manage the business. It typically covers management structure (member-managed vs. manager-managed), voting rights, profit/loss allocations, and procedures for major actions."
+  },
+  {
+   "n": 6,
+   "title": "Purpose and Legal Function: The OA as a Contract",
+   "text": "Legally, an OA is a contract among the members that supplements the state's default LLC laws, so a tailored agreement can override default rules. Importantly, a written OA reinforces the LLC's separate legal status: without it (or other formalities), courts may treat the LLC like a sole proprietorship or general partnership, exposing members to personal liability."
+  },
+  {
+   "n": 7,
+   "title": "Purpose and Legal Function: Why Single-Member LLCs Need an OA",
+   "text": "For example, one case involved a Florida single-member LLC owner who never signed an operating agreement. When sued, the court 'ruled that the LLC structure didn't apply' and let creditors pursue his personal assets. Thus, even single-member LLCs should always draft an OA to preserve liability protection."
+  },
+  {
+   "n": 8,
+   "title": "Purpose and Legal Function: Corporate Bylaws",
+   "text": "Corporate Bylaws set the internal rules for a corporation's governance. Most states require or strongly recommend Bylaws to ensure transparent procedures for directors and shareholders."
+  },
+  {
+   "n": 9,
+   "title": "Purpose and Legal Function: What Bylaws Do",
+   "text": "Bylaws spell out how and when shareholder and board meetings occur, how directors are elected, what officers do, etc., which provides stability if officers or directors change. They also help maintain the corporate veil: by showing the corporation's operations are governed internally (not by owners' whims), bylaws make it clear the corporation is a separate legal entity."
+  },
+  {
+   "n": 10,
+   "title": "Purpose and Legal Function: Bylaws Are Not Filed",
+   "text": "Unlike the Articles of Incorporation (which are filed with the state and make public basic info), Bylaws are not filed with the state. Instead, they are kept in the Corporation's records and provided to shareholders or third parties (banks, investors) upon request. (LLCs typically do not have bylaws; their OA serves a similar role.)"
+  },
+  {
+   "n": 11,
+   "title": "Required Components: Entity Information",
+   "text": "Required Components and Clauses. Key provisions in an LLC operating agreement generally include: Entity Information - the LLC's legal name, formation date, principal place of business, registered agent/address, and a statement that the LLC is organized under state law. (Shown beside a gavel and a hand signing a document.)"
+  },
+  {
+   "n": 12,
+   "title": "Required Components: Statement of Intent and Purpose",
+   "text": "Key provisions in an LLC operating agreement generally include: Statement of Intent and Purpose - a clause confirming the operating agreement is made under applicable law and that the LLC exists once formation filings are effective, often including a brief statement of business purpose."
+  },
+  {
+   "n": 13,
+   "title": "Required Components: Members and Ownership",
+   "text": "Key provisions in an LLC operating agreement generally include: Members and Ownership - a schedule of the initial members or managers and their capital contributions. Specify each member's ownership percentage or membership units and how additional contributions will be handled."
+  },
+  {
+   "n": 14,
+   "title": "Required Components: Profit/Loss Distribution",
+   "text": "Key provisions in an LLC operating agreement generally include: Profit/Loss Distribution - how profits and losses are allocated among members (commonly in proportion to ownership or capital contributions). Spelling this out avoids confusion or conflict."
+  },
+  {
+   "n": 15,
+   "title": "Required Components: Capital Accounts and Distributions",
+   "text": "Key provisions in an LLC operating agreement generally include: Capital Accounts and Distributions - procedures for distributions of cash or assets to members and how to track each member's capital account."
+  },
+  {
+   "n": 16,
+   "title": "Required Components: Meetings and Records",
+   "text": "Key provisions in an LLC operating agreement generally include: Meetings and Records - frequency and notice requirements for member meetings (annual or special), and recordkeeping obligations."
+  },
+  {
+   "n": 17,
+   "title": "Required Components: Membership Changes",
+   "text": "Key provisions in an LLC operating agreement generally include: Membership Changes - procedures for adding new members or handling a member's departure (retirement, death, disability, or voluntary withdrawal). Often includes buyout or 'exit' provisions and valuation methods."
+  },
+  {
+   "n": 18,
+   "title": "Required Components: Transfer Restrictions",
+   "text": "Key provisions in an LLC operating agreement generally include: Transfer Restrictions - any restrictions on transferring membership interests (right of first refusal, consent requirements, etc.)."
+  },
+  {
+   "n": 19,
+   "title": "Required Components: Dissolution and Winding Up",
+   "text": "Key provisions in an LLC operating agreement generally include: Dissolution and Winding Up - events triggering dissolution (e.g. unanimous vote or specific date) and how winding up is to occur (liquidation procedure)."
+  },
+  {
+   "n": 20,
+   "title": "Required Components: Miscellaneous",
+   "text": "Key provisions in an LLC operating agreement generally include: Miscellaneous - governing law, amendment procedures (how the OA itself can be changed), indemnification of managers, and confidentiality clauses."
+  },
+  {
+   "n": 21,
+   "title": "Bylaws (Corporations): Directors, Officers and Board Meetings",
+   "text": "Bylaws (Corporations). Corporate bylaws typically address these core areas: Directors - number of directors and terms of office; election and removal procedures; board vacancy rules; list directors' powers and any limits (e.g. disallowed loans). Officers - titles and duties of each officer (president, vice-president, secretary, treasurer, etc.); how officers are appointed and removed; any qualification requirements; delegation of duties. Board Meetings - frequency and notice of regular/director meetings; procedures for calling special meetings; quorum requirements for board actions; permission for unanimous written consents in lieu of meetings."
+  },
+  {
+   "n": 22,
+   "title": "Bylaws (Corporations): Directors, Officers and Board Meetings (continued)",
+   "text": "Corporate bylaws typically address these core areas (repeated): Directors - number of directors and terms of office; election and removal procedures; board vacancy rules; directors' powers and any limits (e.g. disallowed loans). Officers - titles and duties of each officer (president, vice-president, secretary, treasurer, etc.); how officers are appointed and removed; any qualification requirements; delegation of duties. Board Meetings - frequency and notice of regular/director meetings; procedures for calling special meetings; quorum requirements for board actions; permission for unanimous written consents in lieu of meetings."
+  },
+  {
+   "n": 23,
+   "title": "Bylaws (Corporations): Shareholders, Shares and Dividends",
+   "text": "Corporate bylaws typically address these core areas: Shareholders - annual meeting scheduling and notice provisions; rules for special shareholder meetings; quorum and voting requirements for shareholder actions; how votes are cast (in person or proxy); and how to fix the record date for determining voting shareholders. Shares and Stock - number of authorized shares (often in articles, but bylaws may reiterate) and classes; procedures for issuing stock, stock certificate form/content, and handling lost certificates; transfer restrictions (if any) and rights of first refusal. Dividends and Distributions - how dividends are declared and paid; special rules (e.g. S-corp single-class stock caution)."
+  },
+  {
+   "n": 24,
+   "title": "Bylaws (Corporations): Records, Indemnification and Amendment",
+   "text": "Corporate bylaws typically address these core areas: Meetings of Shareholders - as above: meeting scheduling, notice, waiver of notice, quorum, voting margin needed. Corporate Records - where corporate records and the minute book are kept, and inspection rights of shareholders. Indemnification and Liability - authority to indemnify directors/officers for actions taken in their roles, and any required insurance policies. Amendment Process - how bylaws can be amended (by board or shareholders, and what vote is needed). Miscellaneous - the fiscal year, corporate seal (if any), and applicable governing law; also executive authority clauses (who can sign checks/contracts)."
+  },
+  {
+   "n": 25,
+   "title": "Drafting Considerations: Avoiding Ambiguity",
+   "text": "Drafting Considerations and Common Errors - Avoiding Ambiguity. A key drafting principle is to use clear, specific language in OAs and bylaws to avoid disputes and costly litigation. Vague terms can lead to confusion over quorum, voting rules, and duties within an LLC. To enhance clarity, define terms and processes precisely, such as specifying 'majority vote of membership interests' instead of just 'majority vote.' (Shown beside a photo of a team reviewing documents at a desk.)"
+  },
+  {
+   "n": 26,
+   "title": "Drafting Considerations: Customize, Don't Just Copy a Template",
+   "text": "Customize, Don't Just Copy a Template. Using a generic template without customization is a common mistake. FormPros highlights that default clauses may misalign with owners' intentions. For instance, two LLC co-owners with 70% and 30% contributions mistakenly used a free template that stated a 50/50 profit split, leading to disputes. It's crucial to review and modify each section to accurately reflect ownership percentages, voting thresholds, and specific procedures, addressing the unique features of the business."
+  },
+  {
+   "n": 27,
+   "title": "Drafting Considerations: State-Specific Requirements",
+   "text": "State-Specific Requirements. LLC laws differ by state, with some mandating specific clauses in operating agreements. LegalGPS warns that overlooking state-specific requirements can invalidate assumed protections. It's essential to verify compliance with the LLC statute in the formation state, ensuring that operating agreements and bylaws meet required items, such as member approval thresholds and officer title specifications."
+  },
+  {
+   "n": 28,
+   "title": "Drafting Considerations: Regular Updates and Reviews",
+   "text": "Regular Updates and Reviews. Both bylaws and operating agreements should be regularly updated to avoid compliance issues. Hopkins Centrich emphasizes the importance of not letting these documents become outdated. For LLCs, revisions are necessary when there are changes in membership or ownership. It is advisable to include a provision for annual reviews, with legal assistants tracking significant changes to prompt updates."
+  },
+  {
+   "n": 29,
+   "title": "Drafting Considerations: Complete Key Provisions",
+   "text": "Complete Key Provisions. Incompleteness poses risks for OAs, as neglecting crucial topics like profit distribution or transfer rights can lead to issues. Similarly, bylaws missing key elements such as an amendment process or officer duties can create problems. Tip: use a checklist to ensure all required sections are included and define ambiguous terms like 'reasonable time' or 'good faith' for clarity."
+  },
+  {
+   "n": 30,
+   "title": "Drafting Considerations: Consistent and Enforceable",
+   "text": "Consistent and Enforceable. Cross-check consistency. Avoid contradictions between the OA and other documents (e.g., an OA that says majority vote but an amendment says unanimous). Ensure conflict-of-interest and related-party rules are clear. Remember that courts can overturn clauses that violate public policy (e.g. ultra vires acts outside the company's purpose). Tip: have someone proofread or perform a clause-by-clause review against a standard outline to catch inadvertent omissions or clashes."
+  },
+  {
+   "n": 31,
+   "title": "Best Practices for Organization and Storage",
+   "text": "Best Practices for Organization and Storage. Properly organizing and storing these documents is vital. Both operating agreements and bylaws should be part of the company's official records."
+  },
+  {
+   "n": 32,
+   "title": "Organization and Storage: Corporate Minute Book",
+   "text": "Corporate Minute Book. For corporations, it's essential to keep bylaws and amendments in the official minute book with articles of incorporation and resolutions. CooleyGO advises organizing the book into sections for easy access, managed by a legal assistant. Signed copies of bylaws or amendments should be filed correctly, and an index should be included. Companies typically maintain both paper and scanned digital copies of these records."
+  },
+  {
+   "n": 33,
+   "title": "Organization and Storage: LLC Records",
+   "text": "LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations must file bylaws, and many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended."
+  },
+  {
+   "n": 34,
+   "title": "Organization and Storage: Digital Storage and Backup",
+   "text": "Digital Storage and Backup. Using a secure cloud-based repository for corporate records is standard practice. CooleyGO recommends an organized electronic minute book accessible to counsel or key officers. Ensure encryption and access control for cloud storage, maintain reliable backups, and clearly label files with date-stamped amendments (e.g., '2024-Amended-Bylaws.pdf')."
+  },
+  {
+   "n": 35,
+   "title": "Organization and Storage: Access and Confidentiality",
+   "text": "Access and Confidentiality. Bylaws and operating agreements are usually confidential, but shareholders can request bylaws, and LLC members can access the operating agreement. Legal assistants should oversee these requests, ensuring access is restricted to managers and relevant parties, while securely storing signed originals."
+  },
+  {
+   "n": 36,
+   "title": "Organization and Storage: Record Retention Policy",
+   "text": "Record Retention Policy. Incorporate specific documents into the company's record retention policy. Wolters Kluwer advises that states typically require bylaws and operating agreements to be kept at the principal business location. Even if not legally required, it's advisable to retain them indefinitely, as bylaws do not expire. When changes occur, keep previous versions or document amendments to maintain a clear history."
+  },
+  {
+   "n": 37,
+   "title": "Organization and Storage: Record Retention Policy (continued)",
+   "text": "Record Retention Policy. Incorporate specific documents into the company's record retention policy. States often require bylaws and operating agreements to be kept at the main business location. Even if not legally mandated, retain these documents indefinitely, as bylaws do not expire. Keep previous versions or amendments to document changes and maintain a clear history."
+  },
+  {
+   "n": 38,
+   "title": "Key Tips for Legal Assistants",
+   "text": "Key Tips for Legal Assistants. Keep an annual checklist of corporate documents and file amendments in the minute book upon attorney notification. Regularly verify that filed versions match official signed copies. Generally, the legal assistant oversees corporate housekeeping, schedules annual meeting updates, and maintains the minute book."
+  },
+  {
+   "n": 39,
+   "title": "Summary: Operating Agreements (LLCs)",
+   "text": "Summary - Operating Agreements (LLCs). Operating Agreements (OAs) are vital for LLCs, outlining membership and management terms without being filed with the state. Key elements include member ownership, voting, management structure, profit allocation, and buy-sell terms. Common issues involve lacking an OA, omitting state-required provisions, and using unmodified templates."
+  },
+  {
+   "n": 40,
+   "title": "Summary: Bylaws (Corporations)",
+   "text": "Summary - Bylaws (Corporations). Bylaws set the rules for a corporation's directors, officers, and shareholders, addressing board size, elections, meetings, officer duties, stock issuance, and amendments. Though not filed, they are kept in corporate records for compliance checks. Common errors include vague language, neglecting updates, and using generic templates."
+  },
+  {
+   "n": 41,
+   "title": "Summary: Organization & Storage",
+   "text": "Summary - Organization & Storage. Keep both documents with the company's official records. For corporations, include bylaws in the minute book with articles and minutes. For LLCs, file the operating agreement with formation documents. Maintain originals and safe digital copies, and index them for easy retrieval."
+  },
+  {
+   "n": 42,
+   "title": "Practical Example",
+   "text": "Practical Example. When onboarding a new client, a legal assistant should verify the existence of a current operating agreement or bylaws. If these documents are missing or outdated, they should inform the supervising Attorney as a priority. Regular reviews, such as before annual report filings, help identify necessary updates early."
+  },
+  {
+   "n": 43,
+   "title": "Final Reminder",
+   "text": "Final Reminder. The Operating Agreement and Bylaws are essential for entity governance. A knowledgeable legal assistant ensures these documents are accurately drafted, updated, and organized for easy access. Regularly reviewing key points helps reinforce retention and prevent costly oversights."
+  },
+  {
+   "n": 44,
+   "title": "Corporate Record-Keeping: Minutes, Resolutions, and Stock Ledgers",
+   "text": "Corporate Record-Keeping - Minutes, Resolutions, and Stock Ledgers. Proper corporate record-keeping is vital for a company's legal standing, protecting limited liability, and ensuring transparency for shareholders and regulators. Legal assistants are essential in preparing, organizing, and maintaining these important documents. (Shown beside a photo of people applauding in a meeting.)"
+  },
+  {
+   "n": 45,
+   "title": "Meeting Minutes and Types of Meetings",
+   "text": "Meeting Minutes: a written record of what was discussed and decided at corporate meetings (board of directors and shareholder meetings). Types of meetings: Annual Meetings (required for most corporations); Special Meetings."
+  },
+  {
+   "n": 46,
+   "title": "What Minutes Should Include",
+   "text": "What minutes should include: date, time, and location of meeting; attendees and quorum confirmation; summary of discussions; decisions made (votes taken); resolutions adopted; adjournment details."
+  },
+  {
+   "n": 47,
+   "title": "Minutes: Legal Assistant Tasks",
+   "text": "Legal assistant tasks: drafting accurate minutes using meeting notes or recordings; formatting according to internal style or state requirements; submitting for attorney or officer review and signature; filing signed copies in the corporate minute book."
+  },
+  {
+   "n": 48,
+   "title": "Resolutions",
+   "text": "Resolutions. Definition: formal written actions or decisions approved by the board or shareholders. Common corporate resolutions: electing officers or directors; issuing stock; opening or changing a bank account; approving contracts or mergers."
+  },
+  {
+   "n": 49,
+   "title": "Resolutions: Format",
+   "text": "Resolutions - Format: title (e.g., 'Resolution to Appoint Treasurer'); 'Whereas' clauses (optional background); 'Resolved' clause stating the decision; signature block for secretary or authorized officer."
+  },
+  {
+   "n": 50,
+   "title": "Resolutions: Legal Assistant Tasks",
+   "text": "Resolutions - Legal assistant tasks: preparing templates for standard resolutions; filling in client-specific details; logging resolutions chronologically; ensuring resolutions are approved and stored properly."
+  },
+  {
+   "n": 51,
+   "title": "Stock Ledgers",
+   "text": "Stock Ledgers. Definition: the official record of issued shares and shareholders for a corporation. Contents of a stock ledger: shareholder names and contact info; number and class of shares issued; certificate numbers (if used); date of issuance or transfer; cancelled certificates or transfers."
+  },
+  {
+   "n": 52,
+   "title": "Stock Ledgers: Importance",
+   "text": "Stock ledgers - Importance: used to confirm shareholder rights; required during audits, transactions, or litigation."
+  },
+  {
+   "n": 53,
+   "title": "Stock Ledgers: Legal Assistant Tasks",
+   "text": "Stock ledgers - Legal assistant tasks: updating the ledger when stock is issued or transferred; keeping a digital and/or physical version of the ledger; coordinating with attorneys to ensure stock certificates are accurate; cross-referencing with bylaws or cap tables."
+  },
+  {
+   "n": 54,
+   "title": "Record-Keeping Best Practices: Minute Book Tabs",
+   "text": "Best Practices. Maintain a corporate minute book with clear tabs: Articles of Incorporation; Bylaws; Meeting Minutes (Board and Shareholders); Resolutions; Stock Ledger & Certificates."
+  },
+  {
+   "n": 55,
+   "title": "Record-Keeping Best Practices: Naming, Signatures and Backups",
+   "text": "Importance: use consistent naming conventions and date-stamps; ensure signatures and approvals are collected promptly; back up digital copies in a secure, access-controlled system."
+  },
+  {
+   "n": 56,
+   "title": "Record-Keeping: Red Flags to Avoid",
+   "text": "Red flags to avoid: missing or unsigned meeting minutes; duplicate or conflicting resolutions; stock issued without board approval or without being recorded; using outdated templates not compliant with current state law."
+  },
+  {
+   "n": 57,
+   "title": "Quick Checklist for Legal Assistants",
+   "text": "Quick checklist for legal assistants: draft and finalize minutes within 3-5 days of the meeting; log each new resolution in a resolutions register; update the stock ledger immediately after issuance/transfer; file documents in both physical and digital formats; review records annually for completeness."
+  },
+  {
+   "n": 58,
+   "title": "Stock Ledgers: The Official Record",
+   "text": "Annual Reports, Registered Agent Tracking, and Compliance Calendars - Stock Ledgers. A Stock Ledger is the official record of a corporation's issued shares, shareholders, and ownership changes. Maintaining an accurate ledger is crucial for legal compliance, supporting corporate actions like dividends and elections, and protecting the corporate veil. (Shown beside a photo of a team reviewing documents.)"
+  },
+  {
+   "n": 59,
+   "title": "A Stock Ledger (Shareholder Register)",
+   "text": "A stock ledger (also called a shareholder register) is: a chronological record of who owns what stock, how much, and when it was issued or transferred; maintained internally and not filed with the State. Often reviewed during: 1. audits; 2. mergers/acquisitions; 3. investor due diligence; 4. lawsuits involving ownership disputes."
+  },
+  {
+   "n": 60,
+   "title": "Legal Assistant Responsibilities: Recording New Issuances",
+   "text": "Legal Assistant Responsibilities - Recording New Issuances: after board approval, log the issuance in the ledger; generate and assign stock certificate numbers (if used); ensure shareholder info matches legal documentation."
+  },
+  {
+   "n": 61,
+   "title": "Legal Assistant Responsibilities: Tracking Transfers",
+   "text": "Legal Assistant Responsibilities - Tracking Transfers: record transfer details and supporting documents (e.g., stock purchase agreements); cancel previous certificates (if applicable) and issue new ones."
+  },
+  {
+   "n": 62,
+   "title": "Legal Assistant Responsibilities: Reconciling Records",
+   "text": "Legal Assistant Responsibilities - Reconciling Records: compare the ledger with other records: resolutions, cap tables, or investor documents; ensure that total issued shares do not exceed authorized shares."
+  },
+  {
+   "n": 63,
+   "title": "Legal Assistant Responsibilities: Storing and Organizing",
+   "text": "Legal Assistant Responsibilities - Storing and Organizing: maintain both paper and digital versions; file within the minute book or a dedicated 'Shareholder' section."
+  },
+  {
+   "n": 64,
+   "title": "Stock Ledgers: Best Practices",
+   "text": "Best Practices: use spreadsheet or secure ledger software for ease of updates; keep an audit trail of changes with dates and initials; require attorney sign-off before making final entries; review quarterly or annually for completeness and accuracy."
+  },
+  {
+   "n": 65,
+   "title": "Stock Ledgers: Common Mistakes to Avoid",
+   "text": "Common Mistakes to Avoid: issuing stock without a corresponding board resolution; recording inconsistent or missing certificate numbers; failing to update the ledger after share transfers; exceeding authorized shares listed in the Articles of Incorporation."
+  },
+  {
+   "n": 66,
+   "title": "Sample Stock Ledger Entry",
+   "text": "Sample Stock Ledger Entry (table with columns Cert. No., Shareholder Name, Shares, Class, Issue Date, Transfer Date, Status, Notes). Cert. 1 - Jane Smith - 1,000 - Common - issued Jan 15 - Active - Founding shareholder. Cert. 2 - ABC Investments LLC - 500 - Preferred - issued Mar 1 - Active - Seed round investor. Cert. 1 - Jane Smith - (200) - Common - transfer date Jun 10 - Transferred - Transferred to John Doe. Cert. 3 - John Doe - 200 - Common - issued Jun 10 - Active - Transfer from Smith."
+  },
+  {
+   "n": 67,
+   "title": "Introduction to IP: Overview",
+   "text": "Introduction to Trademarks, Copyrights, Patents, and Trade Secrets - Overview. Intellectual Property (IP) is a critical asset in business. Legal assistants supporting business clients should understand the four main types of IP protections in the U.S. - trademarks, copyrights, patents, and trade secrets - including their purpose, scope, and how to assist with basic filings and documentation. (Shown beside an overhead photo of two professionals reviewing books and papers.)"
+  },
+  {
+   "n": 68,
+   "title": "Trademarks: What They Protect",
+   "text": "Trademarks - What it protects: names, logos, slogans, colors, and symbols that identify and distinguish the source of goods or services."
+  },
+  {
+   "n": 69,
+   "title": "Trademarks: Example, Lifespan and Legal Basis",
+   "text": "Trademarks - Example: the Nike 'swoosh' and 'Just Do It' slogan. Lifespan: indefinite, as long as the mark is used in commerce and renewed. Legal basis: federal protection under the Lanham Act; may also be registered at the state level."
+  },
+  {
+   "n": 70,
+   "title": "Trademarks: Legal Assistant's Role",
+   "text": "Trademarks - Legal assistant's role: conduct basic trademark searches (e.g., USPTO database); assist in completing and submitting a USPTO trademark application; track renewal deadlines and file declarations of use."
+  },
+  {
+   "n": 71,
+   "title": "Copyrights: What They Protect",
+   "text": "Copyrights - What it protects: original creative works, including books, music, software code, videos, graphics, blog content, etc."
+  },
+  {
+   "n": 72,
+   "title": "Copyrights: Example, Lifespan and Legal Basis",
+   "text": "Copyrights - Example: a training manual written by a consultant, or a firm's website content. Lifespan: life of the author + 70 years (for individual works). Legal basis: Title 17 of the U.S. Code; automatic upon creation, but federal registration enhances protection."
+  },
+  {
+   "n": 73,
+   "title": "Copyrights: Legal Assistant's Role",
+   "text": "Copyrights - Legal assistant's role: assist with applications via the U.S. Copyright Office (copyright.gov); help document date of creation and authorship; maintain internal copyright registration records."
+  },
+  {
+   "n": 74,
+   "title": "Patents: What They Protect",
+   "text": "Patents - What it protects: inventions and processes that are novel, useful, and non-obvious."
+  },
+  {
+   "n": 75,
+   "title": "Patents: Example and Types",
+   "text": "Patents - Example: a new type of phone screen or a pharmaceutical formula. Types: Utility patents - for inventions or processes (20-year term); Design patents - for ornamental designs (15-year term); Plant patents - for new plant varieties. Legal basis: Title 35 of the U.S. Code, administered by the USPTO."
+  },
+  {
+   "n": 76,
+   "title": "Patents: Legal Assistant's Role",
+   "text": "Patents - Legal assistant's role (under attorney supervision): track filing deadlines and maintenance fees; coordinate inventor declarations and technical documents; assist in compiling application support documents. Note: only registered patent attorneys/agents can prepare and prosecute patent applications; legal assistants provide administrative support only."
+  },
+  {
+   "n": 77,
+   "title": "Trade Secrets: What They Protect",
+   "text": "Trade Secrets - What it protects: confidential business information that gives a competitive advantage."
+  },
+  {
+   "n": 78,
+   "title": "Trade Secrets: Example and Legal Basis",
+   "text": "Trade Secrets - Example: Coca-Cola's formula, client lists, pricing models, source code, etc. Legal basis: state laws (e.g., Uniform Trade Secrets Act - UTSA) and the federal Defend Trade Secrets Act (DTSA). No registration required: protection depends on how well the secret is kept."
+  },
+  {
+   "n": 79,
+   "title": "Trade Secrets: Legal Assistant's Role",
+   "text": "Trade Secrets - Legal assistant's role: ensure confidentiality agreements (NDAs) are properly executed and stored; label and track restricted documents (e.g., 'CONFIDENTIAL'); support document security policies and employee exit checklists."
+  },
+  {
+   "n": 80,
+   "title": "IP Comparison Table",
+   "text": "Comparison table (IP Type; Protects; Requires Registration?; Lifespan; Federal Agency). Trademark: brand identifiers (logos, names, etc.); no, but recommended; indefinite (with renewal); USPTO. Copyright: creative works; no, but recommended; life of author + 70 years; U.S. Copyright Office. Patent: inventions, processes; yes (mandatory); 15-20 years; USPTO. Trade Secret: confidential business information; no; as long as kept secret; none (protected by law)."
+  },
+  {
+   "n": 81,
+   "title": "IP: Best Practices for Legal Assistants",
+   "text": "Best Practices for Legal Assistants: use standardized IP intake forms to document client assets; track filing and renewal deadlines on a compliance calendar; file all registration documents (and correspondence) in a secure IP folder; label and monitor confidential files and NDAs; alert supervising attorneys to possible infringement risks or missed filings."
+  },
+  {
+   "n": 82,
+   "title": "IP: Quick Checklist",
+   "text": "Quick Checklist: can identify the 4 main types of IP and their key features; knows where and how to initiate trademark/copyright applications; understands what cannot be patented or protected (e.g., generic terms); tracks trade secret safeguards in place at the client's business; uses a centralized IP log or portfolio tracking system."
+  },
+  {
+   "n": 83,
+   "title": "Trademark Filing Procedures and Name Protection Methods",
+   "text": "Trademark Filing Procedures and Name Protection Methods. A trademark protects a business's brand identity, including names, logos, slogans, and other marks that distinguish goods or services in the marketplace. Legal assistants are often involved in the initial stages of trademark clearance and filing, as well as monitoring protection strategies for business names at the state and federal levels. (Shown beside an image of a red 'TM' symbol bound in chains.)"
+  },
+  {
+   "n": 84,
+   "title": "What Is a Trademark?",
+   "text": "A Trademark is a word, phrase, symbol, or design that identifies and distinguishes the source of goods or services. Service marks are the same as trademarks but apply to services rather than products. Legal protection helps prevent confusion in the marketplace and unauthorized use by others."
+  },
+  {
+   "n": 85,
+   "title": "Name Protection: State-Level Name Reservation & Registration",
+   "text": "Name Protection Methods (Before Trademark Filing) - State-Level Name Reservation & Registration. During entity formation, a business name is typically checked against the state's corporate records. Legal assistants should: search the Secretary of State database for name availability; file Name Reservation Requests if allowed (some states offer 60-120 days of hold); ensure no conflicts with other business names or assumed/fictitious names (DBAs)."
+  },
+  {
+   "n": 86,
+   "title": "Name Protection: Preliminary Trademark Search",
+   "text": "Preliminary Trademark Search. Before filing a federal application: use the USPTO's TESS (Trademark Electronic Search System) to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable)."
+  },
+  {
+   "n": 87,
+   "title": "Name Protection: Filing State Trademarks (Optional)",
+   "text": "Filing State Trademarks (Optional). Some businesses file trademarks at the state level for protection within their state of operation. Usually filed with the Secretary of State or State Department of Commerce. Legal assistants may: prepare and file application forms; submit specimens showing actual use; track expiration (state trademarks typically last 5-10 years)."
+  },
+  {
+   "n": 88,
+   "title": "Federal Trademark Filing Procedures (USPTO)",
+   "text": "Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO TESS search to ensure the mark isn't already registered. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through TEAS Standard or TEAS Plus on www.uspto.gov. 7. Pay Filing Fee: $250-$350 per class, depending on form used. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce."
+  },
+  {
+   "n": 89,
+   "title": "Maintaining and Enforcing Trademark Rights",
+   "text": "Maintaining and Enforcing Trademark Rights - Ongoing maintenance requirements: Section 8 Declaration (between years 5-6); Section 9 Renewal (every 10 years); Section 15 Declaration (optional, to claim incontestability)."
+  },
+  {
+   "n": 90,
+   "title": "Trademark Maintenance: Legal Assistants Should",
+   "text": "Legal assistants should: track filing and renewal deadlines in a compliance calendar; ensure that continued use of the mark is documented; maintain the client's trademark portfolio in an organized digital folder."
+  },
+  {
+   "n": 91,
+   "title": "Monitoring for Infringement",
+   "text": "Monitoring for Infringement. Legal assistants may assist by: setting Google Alerts for competing brand names; monitoring new USPTO filings for similar marks; flagging client misuse (e.g., inconsistent use or missing TM/(R) symbols)."
+  },
+  {
+   "n": 92,
+   "title": "Trademark Symbols",
+   "text": "Trademark Symbols: TM - for unregistered trademarks; SM - for unregistered service marks; (R) - only after federal registration is granted by the USPTO."
+  },
+  {
+   "n": 93,
+   "title": "Legal Assistant Checklist: Trademark Filing Support",
+   "text": "Legal Assistant Checklist - Trademark Filing Support: conduct TESS search; confirm proper class of goods/services; gather required specimens (if filing under use); draft TEAS application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse."
+  },
+  {
+   "n": 94,
+   "title": "Example Scenario: GlowPure",
+   "text": "Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: search TESS for 'GlowPure' conflicts; prepare intent-to-use TEAS application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration."
+  },
+  {
+   "n": 95,
+   "title": "Notarization and Apostille Procedures: Overview",
+   "text": "Notarization and Apostille Procedures for Business Clients - Overview. Notarization and apostilles are crucial for validating documents used in both domestic and international business transactions. Legal assistants often coordinate these processes, ensuring that documents like powers of attorney, board resolutions, and certifications meet legal requirements for acceptance by third parties or foreign governments. (Shown beside a photo of a smiling business team.)"
+  },
+  {
+   "n": 96,
+   "title": "Notarization: Purpose and Role",
+   "text": "Notarization - Purpose and Role. What is notarization? Notarization is the official fraud-deterrent process performed by a state-commissioned Notary Public to certify the identity of the signer, willingness, and awareness of document contents."
+  },
+  {
+   "n": 97,
+   "title": "Common Business Documents Requiring Notarization",
+   "text": "Common business documents requiring notarization: Articles of Incorporation/Organization (if required by banks or foreign jurisdictions); Operating Agreements; Board Resolutions; Powers of Attorney; Affidavits or sworn statements; Corporate authorization forms; Commercial lease or real estate documents."
+  },
+  {
+   "n": 98,
+   "title": "Notarization: Legal Assistant Tasks",
+   "text": "Legal assistant tasks: schedule and prepare documents for in-office or remote notarization; verify that documents are complete before notary review (no blanks!); ensure the signer presents valid ID; log notarized documents in the firm's document register; scan and save notarized copies in the client's file."
+  },
+  {
+   "n": 99,
+   "title": "Apostille: What, When, and Why",
+   "text": "Apostille - What, When, and Why (slide header reads 'Public Records Search - Workflow & Guidelines'). An Apostille is a form of authentication issued by the Secretary of State for documents to be recognized in countries that are part of the Hague Apostille Convention (1961). It certifies that the notary's commission or public official's signature is valid."
+  },
+  {
+   "n": 100,
+   "title": "When Business Clients Need Apostilles",
+   "text": "When business clients need apostilles: opening bank accounts abroad; setting up foreign branches/subsidiaries; appointing representatives internationally; executing cross-border agreements; assigning IP rights internationally."
+  },
+  {
+   "n": 101,
+   "title": "Apostille vs. Legalization",
+   "text": "Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE, China). Issued by: apostille - U.S. Secretary of State or local state authority; legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in Saudi Arabia."
+  },
+  {
+   "n": 102,
+   "title": "Legal Assistant Quick Checklist: Apostille",
+   "text": "Legal Assistant Quick Checklist (task / check box): confirm notarization requirements and ID validity for signer; schedule appointment with in-house or external notary; complete Apostille Request Form for the correct state; verify document is eligible for apostille/legalization; submit documents and track return status; file final authenticated document in client's folder."
+  },
+  {
+   "n": 103,
+   "title": "Notarized or Apostilled Documents for Business Entities",
+   "text": "Notarization and Apostille Procedures for Business Clients. Business entities require notarized or apostilled documents for transactions, agent authorization, and international compliance. Legal assistants coordinate these processes, ensuring documents are valid, properly executed, and accepted both domestically and internationally."
+  },
+  {
+   "n": 104,
+   "title": "Notarization: Purpose and Process",
+   "text": "Notarization: Purpose and Process. Notarization is the official act of a commissioned Notary Public who: verifies the identity of a signer; confirms the signer's willingness and awareness; applies a notarial certificate, stamp, and signature."
+  },
+  {
+   "n": 105,
+   "title": "Notarization: Common Business Documents",
+   "text": "Notarization: Purpose and Process - common business documents requiring notarization: Operating Agreements; Articles of Incorporation (for foreign filings); Corporate Resolutions or Consents; Powers of Attorney (especially for real estate or international deals); Affidavits and certifications; Bank authorization letters."
+  },
+  {
+   "n": 106,
+   "title": "Due Diligence Checklist (Summary Table)",
+   "text": "Due Diligence - Primary Techniques. Due diligence checklist (summary table: Area / Key Focus). Corporate Documents: incorporation papers, governance, structure. Contracts: material terms, liabilities, enforceability. Financials: statements, debt, taxes, contingent liabilities. Operations: supply chain, IT, production, business continuity. Market & Commercial: competitors, customer terms, revenue streams. HR & Management: contracts, benefits, cultural alignment. IP & Data: asset ownership, software, privacy, breaches. Legal Compliance: permits, licenses, regulations, litigation. Third Parties: KYB/KYC, vendor/customer stability and compliance. Cybersecurity: systems, policies, breach history, covenants. Technology Tools: AI scanning, workflow automation. Ongoing Monitoring: risk-based updates, alerts, EDD (enhanced due diligence) for high-risk entities."
+  },
+  {
+   "n": 107,
+   "title": "Due Diligence: Takeaway",
+   "text": "Due Diligence - Primary Techniques. Takeaway: effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk."
+  },
+  {
+   "n": 108,
+   "title": "Thank You!",
+   "text": "Closing slide: 'Thank You!' with a scales-of-justice icon over a photo of a team stacking their hands together."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Lindqvist File",
+  "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+  "caseFile": {
+   "client": "Annika Lindqvist, founder, CEO and majority shareholder of Fjord & Fern Coffee, Inc., a California corporation, together with the company and its new joint venture, Fjord & Fern Cold Brew LLC",
+   "matter": "Year-end corporate housekeeping for Fjord & Fern Coffee, Inc. (minute book, minutes, resolutions and stock ledger), review of the Cold Brew LLC operating agreement, a federal trademark application for NORTHFERN, and apostille support for a new Mexican subsidiary",
+   "summary": "Fjord & Fern Coffee, Inc. is a specialty coffee roaster at 2216 Riverside Drive, Los Angeles, CA 90039. It was incorporated in California on March 8, 2021, and its articles authorize 1,000,000 shares of common stock. Annika Lindqvist holds 600,000 shares, her brother Erik Lindqvist holds 300,000, and the seed investor Harbor Lane Ventures LLC holds 50,000. The board is Annika, Erik and outside director Dana Whitcombe. On October 2, 2026 the corporation (70%, $140,000) and the beverage entrepreneur Marco Reyes (30%, $60,000) formed Fjord & Fern Cold Brew LLC. Their operating agreement is still a downloaded template that nobody has signed. The company plans to launch a bottled cold brew under the name NORTHFERN and to open a sales subsidiary in Guadalajara, Mexico. The firm was engaged on November 30, 2026. Atty. Victoria Ashford (she/her) is the supervising attorney. Today is December 3, 2026. Your job is to organize the corporate records, flag gaps and inconsistencies, prepare drafts and checklists for attorney review, and track deadlines. You do not give Annika, Erik or Marco legal advice; every legal judgment goes to Atty. Ashford."
+  },
+  "activities": [
+   {
+    "id": "d2a1",
+    "title": "Opening the Lindqvist Corporate File",
+    "minutes": 10,
+    "slideRefs": [
+     4,
+     8,
+     10,
+     32,
+     42,
+     45,
+     54
+    ],
+    "brief": "Atty. Ashford has asked you to open the housekeeping file and find out what governance documents Fjord & Fern actually has. Read the intake notes and her email, then work through the tasks. You are organizing records, not answering Annika's legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake notes",
+      "content": "ASHFORD BUSINESS LAW GROUP - NEW MATTER INTAKE\nTaken by: Legal Assistant   Date: 11/30/2026\n\nClient: Fjord & Fern Coffee, Inc. (California corporation, incorporated 03/08/2021)\nContact: Annika Lindqvist, CEO, (323) 555-0148, annika@fjordfern.example.com\nPrincipal office: 2216 Riverside Drive, Los Angeles, CA 90039\nDirectors (per Annika): Annika Lindqvist, Erik Lindqvist, Dana Whitcombe\nOfficers (per Annika): Annika - President/CEO; Erik - Secretary and CFO\n\nDocuments Annika has sent so far:\n- Filed Articles of Incorporation (certified copy, 2021)\n- Board minutes for 2022 and 2023 (signed)\n- Spreadsheet 'cap table v7.xlsx'\n\nAnnika's notes:\n- 'Our first lawyer drafted bylaws in 2021 - I think Erik has them somewhere. I couldn't find them on the Secretary of State website.'\n- 'No minutes for 2024 or 2025. We talked about stuff on Zoom.'\n- 'We have never held a shareholder meeting. Is that a problem? Do we have to hold one before the end of the year?'"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/01/2026\nRe: Fjord & Fern - housekeeping\n\nPlease set up a minute book for Fjord & Fern (paper binder plus the secure digital folder) using our standard tabs, and send me a gap list: what we have, what is missing, and what is unsigned. Getting a copy of the signed bylaws is the priority - I can't advise on meetings or the stock issues until I've read them.\n\nAnnika asked about shareholder meetings. Please don't answer that one. Tell her I will cover it on our call Monday, and log the question."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Arrange the tabs for the new Fjord & Fern minute book in the order the training lists them.",
+      "items": [
+       "Articles of Incorporation",
+       "Bylaws",
+       "Meeting Minutes (Board and Shareholders)",
+       "Resolutions",
+       "Stock Ledger & Certificates"
+      ],
+      "explanation": "The training recommends a corporate minute book with clear tabs in this order: Articles of Incorporation, Bylaws, Meeting Minutes (Board and Shareholders), Resolutions, and Stock Ledger & Certificates. Keep a paper binder and a scanned digital copy, with an index.",
+      "slideRef": 54
+     },
+     {
+      "type": "mc",
+      "prompt": "Annika says she 'couldn't find the bylaws on the Secretary of State website.' Where should you look for them?",
+      "options": [
+       "Order a certified copy of the bylaws from the California Secretary of State through bizfile Online",
+       "Search the Los Angeles County Recorder's index",
+       "Ask Erik and Annika for the signed bylaws from the company's own records, and ask the company's first law firm for its file copy",
+       "Download the USPTO record for the company"
+      ],
+      "answer": 2,
+      "explanation": "Unlike the Articles of Incorporation, bylaws are not filed with the state. They are kept in the corporation's records and provided to shareholders or third parties on request. Look for them in the company's files (Erik) and with the law firm that drafted them. In California the corporation must keep them at its principal executive office (Corp. Code 213).",
+      "slideRef": 10
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL items that belong on the gap list you send Atty. Ashford.",
+      "options": [
+       "Signed 2021 bylaws (not yet located)",
+       "Filed Articles of Incorporation (certified copy received)",
+       "Board minutes for 2024 and 2025 (none exist; decisions made informally on Zoom)",
+       "Any shareholder meeting minutes (Annika says none have ever been held)",
+       "A stock ledger (only a spreadsheet called 'cap table v7' has been provided)",
+       "Board minutes for 2022 and 2023 (received and signed)"
+      ],
+      "answer": [
+       0,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The gap list covers what is missing or unsigned: the bylaws, the 2024-2025 board minutes, any shareholder minutes, and a proper stock ledger, since a cap table is not the same as the official register. The certified articles and the signed 2022-2023 minutes are in hand. When governance documents are missing or outdated, tell the supervising attorney as a priority.",
+      "slideRef": 42
+     },
+     {
+      "type": "mc",
+      "prompt": "Annika calls: 'Quick question. Do we legally have to hold a shareholder meeting before December 31? Yes or no?' What do you do?",
+      "options": [
+       "Tell her no, because small corporations never need shareholder meetings",
+       "Tell her yes, and schedule a meeting for next week",
+       "Tell her it depends on the bylaws, then read her the bylaws once Erik finds them",
+       "Tell her you can't give legal advice, that Atty. Ashford will cover it on Monday's call, and log the question in the file"
+      ],
+      "answer": 3,
+      "explanation": "Whether and when meetings are required is a legal question, and the attorney has said she wants to read the bylaws first. The VA does not give legal advice. Route the question to Atty. Ashford and log it. Annual meetings are required for most corporations, which is why the attorney needs to address it.",
+      "slideRef": 45
+     }
+    ]
+   },
+   {
+    "id": "d2a2",
+    "title": "The Cold Brew LLC Operating Agreement",
+    "minutes": 10,
+    "slideRefs": [
+     6,
+     13,
+     14,
+     18,
+     19,
+     25,
+     26,
+     29,
+     30
+    ],
+    "brief": "Marco Reyes downloaded a free operating agreement template for Fjord & Fern Cold Brew LLC and filled in the blanks. Nobody has signed it. Atty. Ashford wants a clause-by-clause issues list before she redrafts. Compare the draft with the facts and flag problems; do not rewrite the business terms yourself.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Draft operating agreement (excerpts)",
+      "content": "OPERATING AGREEMENT OF FJORD & FERN COLD BREW LLC (template draft, unsigned)\n\n1.1 Name. The name of the Company is Fjord & Fern Cold Brew LLC, a [STATE] limited liability company.\n1.4 Registered Agent. [TO BE COMPLETED]\n3.1 Members and Capital. Fjord & Fern Coffee, Inc. - $140,000. Marco Reyes - $60,000.\n4.1 Profits and Losses. Profits and losses shall be allocated equally (50/50) between the Members.\n5.2 Voting. Major decisions require a majority vote.\n7.1 Transfers. A Member may transfer all or part of its interest to any person.\n9.1 Dissolution. [Section intentionally left blank]\n12.1 Amendment. This Agreement may be amended by a majority vote of the Members.\n12.4 Amendment of Article 4. Article 4 may be amended only by unanimous written consent of the Members."
+     },
+     {
+      "label": "Exhibit 4 - Email from Marco Reyes",
+      "content": "From: Marco Reyes <marco@reyesbev.example.com>\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Cold Brew LLC\n\nHi - the template is fine, let's just sign it so we can open the bank account. Also, my cousin wants to buy 10% of my share in January. Under 7.1 I can just do that, right? Please confirm by email.\n\nThanks,\nMarco"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL provisions in the draft that you should flag for Atty. Ashford.",
+      "options": [
+       "4.1 - an equal 50/50 split of profits and losses, although contributions were $140,000 and $60,000 (70/30)",
+       "5.2 - 'majority vote' does not say a majority of what (members or membership interests)",
+       "12.1 and 12.4 - one says amendments need a majority, the other says unanimous consent for Article 4",
+       "9.1 - the dissolution and winding-up section is blank",
+       "1.1 and 1.4 - the state of organization and registered agent are not filled in",
+       "3.1 - the capital contribution amounts are stated in dollars"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The draft shows every common error the training lists: an uncustomized template split that does not match 70/30 contributions, ambiguous voting language, contradictory amendment clauses, a missing dissolution section, and incomplete entity information. Stating contributions in dollars is correct and expected.",
+      "slideRef": 26
+     },
+     {
+      "type": "mc",
+      "prompt": "Which note best describes the problem with section 5.2?",
+      "options": [
+       "'Majority vote' is vague: it should say whether it means a majority of members (per capita) or a majority of membership interests. With a 70/30 split, the two can give different results",
+       "Section 5.2 is fine because 'majority' has only one meaning",
+       "Voting clauses belong only in corporate bylaws, so 5.2 should be deleted",
+       "Major decisions should always require unanimous consent"
+      ],
+      "answer": 0,
+      "explanation": "The training's drafting principle is to define processes precisely, for example 'majority vote of membership interests' instead of just 'majority vote'. With two members holding 70% and 30%, a per-capita vote and a vote by interests can lead to different outcomes. Which standard to use is the clients' decision, made on the attorney's advice.",
+      "slideRef": 25
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you answer Marco's email?",
+      "options": [
+       "Confirm that section 7.1 lets him transfer to anyone, so the sale to his cousin is fine",
+       "Tell him the transfer is prohibited",
+       "Reply that you can't give legal advice, that the draft is unsigned and under attorney review, and that Atty. Ashford will respond on transfers and signing. Then forward his email to her and log it",
+       "Ignore the email because Marco is not the firm's client"
+      ],
+      "answer": 2,
+      "explanation": "Whether Marco can transfer an interest, and whether the template should be signed, are legal questions, and the draft has no transfer restrictions such as a right of first refusal or consent requirement. The VA does not confirm or deny. Forward the question to the attorney and log it. Because the firm represents the Fjord & Fern side, Atty. Ashford also decides how to communicate with Marco.",
+      "slideRef": 18
+     },
+     {
+      "type": "mc",
+      "prompt": "Marco says the template is fine to sign as is. According to the training, why should even a two-member LLC have a complete, customized written OA?",
+      "options": [
+       "Because California requires the OA to be filed with the Secretary of State",
+       "Because a written OA spells out each member's rights, replaces default state rules, and supports the LLC's separate status and limited liability",
+       "Because without a signed OA the LLC does not legally exist",
+       "Because the IRS requires a signed OA before the LLC can get an EIN"
+      ],
+      "answer": 1,
+      "explanation": "A written OA is a contract among the members that supplements and can override the default LLC rules, clarifies rights and supports limited liability. It is not filed with the state, and the LLC exists once its articles of organization are filed. Incomplete or template terms invite disputes.",
+      "slideRef": 6
+     }
+    ]
+   },
+   {
+    "id": "d2a3",
+    "title": "Board Minutes and Resolutions",
+    "minutes": 10,
+    "slideRefs": [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     56,
+     57
+    ],
+    "brief": "The Fjord & Fern board met by video on November 20, 2026. Erik, as Secretary, sent his rough notes on December 2. Atty. Ashford wants draft minutes and two draft resolutions for her review. Use the notes and the training's checklists.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Erik's notes of the November 20 board meeting",
+      "content": "Board call 11/20 (Zoom)\nOn: Annika, Erik. Dana joined late (~20 min in).\n- Talked about Cold Brew LLC launch, Q1 budget OK'd by everyone.\n- Voted: give Priya Raman (head roaster) 75,000 shares - all yes once Dana joined.\n- Voted: open Banorte account for the Mexico subsidiary, Annika signs.\n- Talked about NORTHFERN name - Annika to ask lawyers.\nEnded around 6:40.\n(no time noted for start; no record of who called the meeting)"
+     },
+     {
+      "label": "Exhibit 6 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: F&F 11/20 minutes\n\nPlease draft minutes from Erik's notes and separate resolutions for (1) the Priya Raman stock grant and (2) the Banorte account. Mark anything you cannot confirm from the notes in brackets - don't fill in gaps by guessing. Send everything to me before anything goes to Erik for signature."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the steps for producing the November 20 minutes in the order the training gives the legal assistant's tasks.",
+      "items": [
+       "Draft accurate minutes from Erik's meeting notes",
+       "Format the draft to the firm's style and any state requirements",
+       "Submit the draft to Atty. Ashford, then to Erik as Secretary, for review and signature",
+       "File the signed minutes in the corporate minute book (paper and digital)"
+      ],
+      "explanation": "The training's legal assistant tasks for minutes run in order: draft from notes or recordings, format to internal style or state rules, submit for attorney or officer review and signature, and file the signed copy in the minute book.",
+      "slideRef": 47
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL required elements of the minutes that Erik's notes do not clearly supply, so that you mark them in brackets.",
+      "options": [
+       "The meeting's start time",
+       "Confirmation that a quorum was present when each vote was taken",
+       "The exact text of the resolutions adopted",
+       "That the meeting adjourned (it ended around 6:40)",
+       "The date of the meeting",
+       "Who attended"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Minutes should include the date, time and place; attendees and quorum confirmation; a summary of discussion; votes taken; resolutions adopted; and adjournment details. The notes give the date, the attendees and an approximate end time, but no start time and no clear quorum confirmation (Dana arrived late). They record votes, not resolution text. Mark the gaps rather than guess.",
+      "slideRef": 46
+     },
+     {
+      "type": "mc",
+      "prompt": "You are drafting the resolution for the Banorte account. Which structure matches the training's resolution format?",
+      "options": [
+       "A title ('Resolution to Open a Bank Account for the Mexico Subsidiary'), optional 'Whereas' background clauses, a 'Resolved' clause stating the decision, and a signature block for the Secretary or an authorized officer",
+       "A letter from Annika to Banorte asking it to open the account",
+       "A single paragraph in the minutes with no signature",
+       "A notarized affidavit from Priya Raman"
+      ],
+      "answer": 0,
+      "explanation": "A resolution has a title, optional 'Whereas' clauses for background, a 'Resolved' clause stating the decision, and a signature block for the secretary or an authorized officer. Opening or changing a bank account is one of the common corporate resolutions.",
+      "slideRef": 49
+     },
+     {
+      "type": "mc",
+      "prompt": "The meeting was on November 20, and the notes arrived on December 2. What should your cover note to Atty. Ashford say about timing?",
+      "options": [
+       "Nothing; timing doesn't matter for minutes",
+       "That minutes are normally finalized within 3-5 days of the meeting, so these are already late; that you will log the delay; and that you suggest a reminder system for future meetings",
+       "That the minutes are now invalid and the meeting must be held again",
+       "That you have already sent the draft to Erik for signature to save time"
+      ],
+      "answer": 1,
+      "explanation": "The training's checklist says to draft and finalize minutes within 3-5 days of the meeting. Flag the delay factually and suggest a fix. Whether late minutes create any legal problem is for the attorney. Do not skip her review; she asked to see the drafts first.",
+      "slideRef": 57
+     }
+    ]
+   },
+   {
+    "id": "d2a4",
+    "title": "Updating the Stock Ledger",
+    "minutes": 10,
+    "slideRefs": [
+     23,
+     51,
+     59,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66
+    ],
+    "brief": "Annika's 'cap table v7' needs to become a proper stock ledger, and two new events have to be recorded. Compare the ledger with the articles and the board's actions before you make any entry. Final entries need Atty. Ashford's sign-off.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Stock ledger (prepared from cap table v7)",
+      "content": "FJORD & FERN COFFEE, INC. - STOCK LEDGER (DRAFT)\nAuthorized (Articles, 2021): 1,000,000 shares Common Stock\n\nCert | Shareholder | Shares | Class | Issue date | Transfer date | Status\nC-1 | Annika Lindqvist | 600,000 | Common | 03/15/2021 | - | Active\nC-2 | Erik Lindqvist | 300,000 | Common | 03/15/2021 | - | Active\nC-3 | Harbor Lane Ventures LLC | 50,000 | Common | 06/01/2022 | - | Active\nTotal issued: 950,000"
+     },
+     {
+      "label": "Exhibit 8 - Pending events (from Annika's email, 12/02/2026)",
+      "content": "1) Priya Raman - 75,000 shares approved at the 11/20 board call (see Erik's notes). 'Can you just add her to the ledger today so she has her shares before the holidays?'\n2) Erik sold 50,000 of his shares to me under a stock purchase agreement dated 11/24/2026. 'Erik also wants to know if he can give another 25,000 to his girlfriend without asking the board.'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Before you record Priya's 75,000 shares, what does reconciling the ledger with the articles show?",
+      "options": [
+       "Nothing; the board approved it, so you record it",
+       "Issuing 75,000 more shares would bring the total to 1,025,000, which exceeds the 1,000,000 authorized shares, so flag it to Atty. Ashford and do not record it",
+       "The grant should be recorded as 75,000 preferred shares",
+       "Priya's shares can be recorded under Harbor Lane's certificate C-3"
+      ],
+      "answer": 1,
+      "explanation": "950,000 issued plus 75,000 makes 1,025,000, above the 1,000,000 authorized in the articles. Exceeding authorized shares is a listed common mistake. The legal assistant makes sure total issued shares do not exceed authorized shares and flags it; how to fix it (for example, an amendment to the articles) is the attorney's call.",
+      "slideRef": 62
+     },
+     {
+      "type": "order",
+      "prompt": "Once Atty. Ashford approves, put the steps for recording Erik's 50,000-share transfer to Annika in order.",
+      "items": [
+       "Collect the stock purchase agreement dated 11/24/2026 and any required board or bylaw approvals",
+       "Record the transfer details and supporting documents in the ledger",
+       "Cancel Erik's certificate C-2",
+       "Issue new certificates to Annika (50,000) and Erik (250,000) and log their numbers",
+       "Initial and date the audit trail and get the attorney's sign-off on the final entries"
+      ],
+      "explanation": "To track a transfer, record the details and supporting documents (such as the stock purchase agreement), cancel the previous certificate and issue new ones. Keep an audit trail with dates and initials, and require attorney sign-off before final entries.",
+      "slideRef": 61
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL entries or practices in this matter that the training treats as red flags or common mistakes.",
+      "options": [
+       "Recording Priya's shares 'today' before the authorized-share problem is resolved",
+       "Treating a spreadsheet 'cap table' as the ledger with no audit trail of changes",
+       "A share issuance supported only by a vote in rough notes, with no signed resolution",
+       "Keeping both paper and digital versions of the ledger",
+       "Cancelling Erik's old certificate when new certificates are issued"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Issuing stock without a corresponding board resolution, exceeding authorized shares and failing to keep an accurate, audited ledger are all mistakes the training lists. Keeping paper and digital versions and cancelling old certificates on a transfer are best practices.",
+      "slideRef": 65
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you handle Erik's question about giving 25,000 shares to his girlfriend 'without asking the board'?",
+      "options": [
+       "Tell Annika that gifts of stock are always allowed",
+       "Record the gift in the ledger now and explain later",
+       "Tell Annika that a board vote is always needed",
+       "Tell Annika you can't advise on that, log the question, and send it to Atty. Ashford with a note that the bylaws (not yet located) may contain transfer restrictions or rights of first refusal"
+      ],
+      "answer": 3,
+      "explanation": "Whether a transfer needs consent is a legal question that depends on the bylaws, any shareholder agreement and the law. Bylaws often contain transfer restrictions and rights of first refusal. The VA routes the question and records nothing without documents and attorney sign-off.",
+      "slideRef": 23
+     }
+    ]
+   },
+   {
+    "id": "d2a5",
+    "title": "NORTHFERN and the Mexico Subsidiary",
+    "minutes": 10,
+    "slideRefs": [
+     70,
+     85,
+     86,
+     88,
+     89,
+     92,
+     99,
+     100,
+     101,
+     102
+    ],
+    "brief": "Atty. Ashford is handling two international and IP tasks: a federal trademark application for NORTHFERN, and authenticated documents for the new Mexican subsidiary. Use her instructions to prepare checklists and calendar entries.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: NORTHFERN / Mexico\n\n1) NORTHFERN: the company has not sold anything under this name yet (launch planned for April 2027). We'll file at the USPTO in two classes: Class 30 (bottled coffee beverages) and Class 43 (cafe services). Please run a preliminary clearance search and prepare the application draft for my review.\n\n2) Mexico: Banorte and Mexican counsel need (a) a power of attorney signed by Annika for Lic. Sofia Herrera, and (b) a Secretary's certificate attaching the Banorte resolution, signed by Erik. Both signed before a California notary, then apostilled. Please put together a checklist.\n\nAnnika also asked whether she can print the (R) symbol on the NORTHFERN bottle labels now. I'll answer her - just log it."
+     },
+     {
+      "label": "Exhibit 10 - USPTO filing notes (from the firm's trademark checklist)",
+      "content": "Filing basis: 1(a) use in commerce / 1(b) intent to use\nBase application fee (filed on or after 01/18/2025): $350 per class\nSurcharges per class: insufficient information $100; free-form text ID $200; each extra 1,000 characters $200\nPost-registration: Section 8 between years 5 and 6; Section 9 renewal every 10 years; Section 15 optional"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Which filing basis will the NORTHFERN draft use, and what base fee should you put on the cost estimate if no surcharges apply?",
+      "options": [
+       "Use in commerce (1(a)); $250",
+       "Intent to use (1(b)); $350 for one application covering both classes",
+       "Use in commerce (1(a)); $500 for two classes",
+       "Intent to use (1(b)); $700 ($350 for each of the two classes)"
+      ],
+      "answer": 3,
+      "explanation": "NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The slide's '$250-$350 depending on form' is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges.",
+      "slideRef": 88
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL steps that belong in your preliminary clearance search for NORTHFERN.",
+      "options": [
+       "Search the USPTO's Trademark Search system (which replaced TESS in 2023) for identical and similar registered or pending marks",
+       "Check common-law use through domain name, social media and online searches",
+       "Search state trademark databases, including California's",
+       "Decide for Annika whether NORTHFERN is safe to use",
+       "Check the California Secretary of State business entity records for similar names"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       4
+      ],
+      "explanation": "A preliminary search checks the USPTO database (now Trademark Search; TESS was retired on November 30, 2023), common-law use online, state trademark databases and Secretary of State entity names. Deciding whether the mark is clear to use is a legal judgment for Atty. Ashford.",
+      "slideRef": 86
+     },
+     {
+      "type": "mc",
+      "prompt": "Which authority issues the apostilles on the California-notarized power of attorney and Secretary's certificate for use in Mexico?",
+      "options": [
+       "The California Secretary of State, because Mexico is a Hague Apostille Convention country and the documents carry a California notary's acknowledgment",
+       "The Mexican consulate in Los Angeles, through legalization",
+       "The USPTO",
+       "The Los Angeles County Recorder"
+      ],
+      "answer": 0,
+      "explanation": "An apostille is issued by the Secretary of State (the state authority) and certifies that the notary's commission or official's signature is valid, so the document is recognized in another Hague Convention country such as Mexico. Embassy legalization is only for non-member countries.",
+      "slideRef": 101
+     },
+     {
+      "type": "order",
+      "prompt": "Put your checklist for the Mexico documents in order.",
+      "items": [
+       "Confirm the notarization requirements and that Annika and Erik have valid ID",
+       "Schedule the appointment with the notary",
+       "Complete the California Secretary of State apostille request form",
+       "Confirm each document is eligible for an apostille, then submit and track its return",
+       "File the final apostilled documents in the client's folder and log them in the document register"
+      ],
+      "explanation": "This follows the training's quick checklist: confirm notarization requirements and the signer's ID, schedule the notary, complete the correct state's apostille request form, verify eligibility, submit and track the return, and file the final authenticated document.",
+      "slideRef": 102
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "What is an LLC operating agreement?",
+   "options": [
+    "A public document filed with the Secretary of State to form the LLC",
+    "The LLC's internal rulebook: a contract among the members covering financial, managerial and ownership arrangements",
+    "The LLC's annual tax return",
+    "A trademark license"
+   ],
+   "answer": 1,
+   "explanation": "An OA is the LLC's internal rulebook, a contract among its members. The articles of organization are the filed formation document.",
+   "slideRef": 4
+  },
+  {
+   "q": "A client asks for a 'certified copy of our bylaws from the state.' What is the correct explanation?",
+   "options": [
+    "Bylaws are filed with the IRS",
+    "Bylaws are filed with the county recorder",
+    "Bylaws are filed with the Secretary of State along with the articles",
+    "Bylaws are not filed with the state; they are kept in the corporation's records and provided to shareholders, banks or investors on request"
+   ],
+   "answer": 3,
+   "explanation": "Unlike the Articles of Incorporation, bylaws are not filed with the state. In California, a corporation keeps them at its principal executive office (Corp. Code 213).",
+   "slideRef": 10
+  },
+  {
+   "q": "Which of these is a recognized management structure set out in an LLC operating agreement?",
+   "options": [
+    "Member-managed or manager-managed",
+    "Board-managed or shareholder-managed",
+    "Sole proprietor-managed",
+    "State-managed"
+   ],
+   "answer": 0,
+   "explanation": "An OA typically covers whether the LLC is member-managed or manager-managed, plus voting rights, profit and loss allocations, and procedures for major actions.",
+   "slideRef": 5
+  },
+  {
+   "q": "Which OA provision would include a right of first refusal?",
+   "options": [
+    "Entity information",
+    "Statement of intent and purpose",
+    "Transfer restrictions",
+    "Governing law"
+   ],
+   "answer": 2,
+   "explanation": "Transfer restrictions limit how members may transfer their interests, for example through a right of first refusal or consent requirements.",
+   "slideRef": 18
+  },
+  {
+   "q": "Two LLC owners contributed 70% and 30% but signed a free template that split profits 50/50. Which drafting error does the training say this shows?",
+   "options": [
+    "Failing to customize a template",
+    "Overusing 'Whereas' clauses",
+    "Filing the OA with the state",
+    "Adding a confidentiality clause"
+   ],
+   "answer": 0,
+   "explanation": "Generic templates can misalign with the owners' intentions. Each section must be reviewed and changed to reflect actual ownership percentages, voting thresholds and procedures.",
+   "slideRef": 26
+  },
+  {
+   "q": "Which wording best avoids ambiguity in a voting clause?",
+   "options": [
+    "'Decisions by vote'",
+    "'Majority vote'",
+    "'Majority vote of membership interests'",
+    "'Reasonable vote in good faith'"
+   ],
+   "answer": 2,
+   "explanation": "Precise wording such as 'majority vote of membership interests' says what is being counted. Plain 'majority vote' invites disputes over quorum and voting.",
+   "slideRef": 25
+  },
+  {
+   "q": "An OA says amendments need a majority vote, but a later amendment says unanimous consent is required. What does the training call this problem?",
+   "options": [
+    "An ultra vires act",
+    "A consistency problem; documents should be cross-checked so they do not contradict each other",
+    "A transfer restriction",
+    "A missing dissolution clause"
+   ],
+   "answer": 1,
+   "explanation": "The training says to cross-check consistency between the OA and other documents and to do a clause-by-clause review against a standard outline.",
+   "slideRef": 30
+  },
+  {
+   "q": "When onboarding a new business client, what should the legal assistant verify first about governance documents?",
+   "options": [
+    "Whether the client has a logo",
+    "Whether the client has filed a trademark",
+    "Whether a current operating agreement or bylaws exist; if they are missing or outdated, tell the supervising attorney as a priority",
+    "Whether the bylaws are posted on the company website"
+   ],
+   "answer": 2,
+   "explanation": "The practical example says to verify that a current OA or bylaws exist and to tell the attorney as a priority if they are missing or outdated.",
+   "slideRef": 42
+  },
+  {
+   "q": "Which of these does the training list as something minutes should include?",
+   "options": [
+    "Attendees and quorum confirmation",
+    "Each director's home address",
+    "The company's tax ID",
+    "Draft versions of each resolution"
+   ],
+   "answer": 0,
+   "explanation": "Minutes include the date, time and location; attendees and quorum confirmation; a summary of discussions; decisions and votes; resolutions adopted; and adjournment details.",
+   "slideRef": 46
+  },
+  {
+   "q": "Within what time does the training's checklist say minutes should be drafted and finalized?",
+   "options": [
+    "24 hours",
+    "Within 3-5 days of the meeting",
+    "Before the next annual meeting",
+    "Within 90 days"
+   ],
+   "answer": 1,
+   "explanation": "The quick checklist says to draft and finalize minutes within 3-5 days of the meeting.",
+   "slideRef": 57
+  },
+  {
+   "q": "Which clause of a resolution states the decision itself?",
+   "options": [
+    "The title",
+    "The 'Whereas' clause",
+    "The signature block",
+    "The 'Resolved' clause"
+   ],
+   "answer": 3,
+   "explanation": "A resolution has a title, optional 'Whereas' background clauses, a 'Resolved' clause stating the decision, and a signature block for the secretary or an authorized officer.",
+   "slideRef": 49
+  },
+  {
+   "q": "A corporation's articles authorize 500,000 shares and 480,000 are issued. The board wants to issue 40,000 more. What should the legal assistant do?",
+   "options": [
+    "Record the issuance; the board approved it",
+    "Flag it to the attorney, because issued shares would exceed authorized shares",
+    "Record it as preferred stock instead",
+    "Split the shares across existing certificates"
+   ],
+   "answer": 1,
+   "explanation": "Reconciling records includes making sure total issued shares do not exceed authorized shares. Exceeding the authorized shares in the articles is a listed common mistake.",
+   "slideRef": 62
+  },
+  {
+   "q": "Which statement about the stock ledger is correct?",
+   "options": [
+    "It is filed with the Secretary of State each year",
+    "It replaces the need for board resolutions",
+    "It is an internal chronological record of who owns what stock and when it was issued or transferred, and it is not filed with the state",
+    "It is optional and rarely reviewed"
+   ],
+   "answer": 2,
+   "explanation": "The stock ledger (shareholder register) is maintained internally, is not filed with the state, and is reviewed in audits, M&A, investor due diligence and ownership lawsuits.",
+   "slideRef": 59
+  },
+  {
+   "q": "How long does copyright protection last for an individual author's work?",
+   "options": [
+    "The life of the author plus 70 years",
+    "20 years from filing",
+    "10 years, renewable",
+    "As long as it is kept secret"
+   ],
+   "answer": 0,
+   "explanation": "Copyright arises automatically on creation under Title 17 and lasts for the author's life plus 70 years for individual works. Registration strengthens protection.",
+   "slideRef": 72
+  },
+  {
+   "q": "Which type of IP requires registration to exist at all?",
+   "options": [
+    "Trademark",
+    "Copyright",
+    "Trade secret",
+    "Patent"
+   ],
+   "answer": 3,
+   "explanation": "Patents require registration with the USPTO. Trademarks and copyrights are protected without registration, though it is recommended, and trade secrets need no registration.",
+   "slideRef": 80
+  },
+  {
+   "q": "A client wants the legal assistant to prepare and file a patent application on her own. What does the training say?",
+   "options": [
+    "Legal assistants may file patents if supervised remotely",
+    "Only registered patent attorneys or agents can prepare and prosecute patent applications; legal assistants provide administrative support only",
+    "Patents are filed with the Copyright Office",
+    "Any notary can file a patent"
+   ],
+   "answer": 1,
+   "explanation": "Under attorney supervision, legal assistants track deadlines and maintenance fees and coordinate documents; only registered patent practitioners prepare and prosecute applications.",
+   "slideRef": 76
+  },
+  {
+   "q": "A client wants to file a federal trademark application for a brand it has not used yet. Which basis and current base fee apply?",
+   "options": [
+    "Use in commerce (1(a)); $250 per class with TEAS Plus",
+    "Intent to use (1(b)); $350 per class (the single base application fee since January 18, 2025)",
+    "Intent to use (1(b)); no fee until registration",
+    "Use in commerce (1(a)); $350 per application regardless of classes"
+   ],
+   "answer": 1,
+   "explanation": "Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The slide's TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges.",
+   "slideRef": 88
+  },
+  {
+   "q": "When may a client use the ® symbol?",
+   "options": [
+    "Once a state trademark is filed",
+    "As soon as a USPTO application is filed",
+    "Only after federal registration is granted by the USPTO",
+    "Whenever the mark has been used for one year"
+   ],
+   "answer": 2,
+   "explanation": "™ and ℠ are for unregistered marks. ® may be used only after the USPTO grants federal registration.",
+   "slideRef": 92
+  },
+  {
+   "q": "A Los Angeles client needs a notarized power of attorney recognized in China. As of 2026, what authentication is needed?",
+   "options": [
+    "Embassy legalization only, because China is a non-Hague country",
+    "An apostille from the California Secretary of State, because China joined the Hague Apostille Convention in 2023",
+    "No authentication; notarization is enough",
+    "A USPTO certificate"
+   ],
+   "answer": 1,
+   "explanation": "An apostille is issued by the Secretary of State for documents used in Hague Convention countries. The slide lists China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE.",
+   "slideRef": 101
+  },
+  {
+   "q": "When is a trademark owner's Section 8 declaration of continued use due?",
+   "options": [
+    "Between the 5th and 6th years after registration",
+    "Every year",
+    "Only if the mark is challenged",
+    "Before the application is filed"
+   ],
+   "answer": 0,
+   "explanation": "Maintenance requires a Section 8 declaration between years 5 and 6, a Section 9 renewal every 10 years, and an optional Section 15 declaration of incontestability.",
+   "slideRef": 89
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Annika Lindqvist emails: 'Please just add Priya's 75,000 shares to the ledger today and send her a certificate. The board voted, so we're good, right?' Explain how you respond and what you send to Atty. Ashford, using the rules from the training.",
+   "modelAnswer": "I would reply to Annika politely that I have received her request, that stock issuances and certificates need Atty. Ashford's review and sign-off before anything is recorded, and that Atty. Ashford will follow up with her. I would not tell her whether the issuance is valid, because that is legal advice. I would log the request in the file. To Atty. Ashford I would send a short factual note. The articles authorize 1,000,000 common shares, and 950,000 are already issued (Annika 600,000 on C-1, Erik 300,000 on C-2, Harbor Lane 50,000 on C-3), so adding Priya's 75,000 would bring the total to 1,025,000, above the authorized number. The only record of the November 20 vote is Erik's rough notes. There is no signed resolution, quorum at the time of the vote is unclear because Dana joined late, and the minutes are still in draft and already past the 3-5 day target. The signed bylaws have not been located, so I cannot check share issuance or certificate procedures. I would ask whether she wants me to prepare a draft resolution and to hold Priya's entry until she advises on the authorized-share issue. Once she approves, I would record the issuance with the next certificate number, date and initial the audit trail, and file the signed resolution in the minute book.",
+   "rubric": [
+    "Declines to give legal advice, does not record the shares, and routes the request to Atty. Ashford with a log entry",
+    "Reconciles the ledger and identifies that 1,025,000 would exceed the 1,000,000 authorized shares",
+    "Notes the missing signed resolution, unclear quorum and late minutes as red flags",
+    "Describes the correct recording steps after approval (certificate number, audit trail, attorney sign-off, filing in the minute book)"
+   ],
+   "slideRef": 62
+  },
+  {
+   "prompt": "Write a short status memo to Atty. Ashford summarizing the governance gaps in the Lindqvist file and the open items on the Cold Brew LLC operating agreement, the NORTHFERN application and the Mexico documents.",
+   "modelAnswer": "Client: Fjord & Fern Coffee, Inc. (California corporation, incorporated March 8, 2021), CEO Annika Lindqvist. 1) Minute book: set up with tabs for Articles, Bylaws, Minutes, Resolutions, and Stock Ledger & Certificates, in paper and in the secure digital folder. We have the certified articles and signed 2022-2023 board minutes. Missing: the signed 2021 bylaws (Erik is looking; bylaws are not on file with the Secretary of State), board minutes for 2024-2025, and any shareholder minutes (Annika says none were held; her question about meetings is logged for you). 2) November 20 board meeting: draft minutes and two draft resolutions (Priya Raman stock grant; Banorte account) are attached. Start time, quorum at each vote and resolution text are bracketed. The minutes are past the 3-5 day target. 3) Stock ledger: built from 'cap table v7'. 950,000 of 1,000,000 authorized shares are issued; Priya's 75,000 would exceed the authorized number, so it has not been recorded. Erik's 50,000-share sale to Annika (SPA dated 11/24/2026) is ready to record once you approve. Erik's question about giving 25,000 shares to his girlfriend is logged for you. 4) Cold Brew LLC OA (unsigned template): profits are split 50/50 although contributions were 70/30 ($140,000/$60,000); 'majority vote' is undefined; sections 12.1 and 12.4 conflict on amendments; there are no transfer restrictions; the dissolution section is blank; the state and registered agent are blank. Marco's request to sign as is and his question about selling 10% to his cousin are forwarded to you. 5) NORTHFERN: intent-to-use basis, Classes 30 and 43, base fee $700 ($350 per class, current USPTO fee). The clearance search in USPTO Trademark Search, state databases, Secretary of State records and online is under way. Annika's question about using ® is logged; she may not use it until registration. Once the mark registers, I will calendar the Section 8 (years 5-6) and Section 9 (10-year) deadlines. 6) Mexico: POA for Lic. Sofia Herrera (signed by Annika) and Secretary's certificate with the Banorte resolution (signed by Erik). Next steps: California notary, then apostille from the California Secretary of State (Mexico is a Hague country); submission will be tracked and the documents filed. Please advise on each open item.",
+   "rubric": [
+    "Lists what is in hand and what is missing or unsigned (bylaws, 2024-2025 minutes, shareholder minutes)",
+    "Flags the authorized-share problem and the pending transfer without recording either",
+    "Identifies the OA defects (50/50 vs 70/30, vague vote, conflicting amendment clauses, no transfer restrictions, blank dissolution and entity information)",
+    "States the 1(b) basis, current $350-per-class fee, correct search tool and maintenance deadlines, and the apostille route for Mexico",
+    "Routes every client question to the attorney without giving legal conclusions"
+   ],
+   "slideRef": 42
+  }
+ ]
+}
