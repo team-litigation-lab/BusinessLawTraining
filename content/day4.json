@@ -819,12 +819,12 @@
  ],
  "updates": [],
  "practiceLab": {
-  "title": "Practice Lab: The Halvorsen File",
+  "title": "Practice Lab: The Valdivia File",
   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
   "caseFile": {
-   "client": "Ingrid Halvorsen, founder and CEO of Halvorsen Provisions, Inc., a California corporation that makes small-batch sauces and pantry foods",
-   "matter": "Business litigation, compliance and sale support for Halvorsen Provisions, Inc.: a demand to Larkspur Hospitality Group, a breach-of-contract suit against Crestline, a pre-sale compliance review, and the proposed sale of 100% of the company's stock to Summit Ridge Brands, Inc.",
-   "summary": "Halvorsen Provisions, Inc. was incorporated in California in 2017 by Ingrid Halvorsen and Desmond Pike (now CFO). It makes sauces and pantry foods at a leased facility at 1840 Mesquit Street, Los Angeles, CA 90021, employs 42 people, and sells wholesale to restaurants and grocers and online to consumers, including in Germany and France. Two wholesale customers have not paid: Larkspur Hospitality Group, LLC owes $18,450 and Crestline owes $63,200 and ignored the firm's October 13 demand. On December 1, 2026 Summit Ridge Brands, Inc., a Delaware corporation, sent a draft letter of intent to buy all of Halvorsen's stock for $14,500,000, with a target closing of February 26, 2027. Halvorsen's line of credit with Harborview Commercial Bank is secured by an all-assets UCC-1 and is to be paid off at closing. Atty. Victoria Ashford (she/her) supervises the file. Today is December 3, 2026. Your job is to draft and track the litigation documents, organize compliance and diligence records, keep the calendar and prepare closing drafts. You do not give Ingrid or anyone at Halvorsen legal advice; every legal judgment goes to Atty. Ashford."
+   "client": "Lucía Valdivia, founder and CEO of Valdivia Provisions, Inc., a California corporation that makes small-batch sauces and pantry foods",
+   "matter": "Business litigation, compliance and sale support for Valdivia Provisions, Inc.: a demand to Larkspur Hospitality Group, a breach-of-contract suit against Crestline, a pre-sale compliance review, and the proposed sale of 100% of the company's stock to Summit Ridge Brands, Inc.",
+   "summary": "Valdivia Provisions, Inc. was incorporated in California in 2017 by Lucía Valdivia and Desmond Pike (now CFO). It makes sauces and pantry foods at a leased facility at 1840 Mesquit Street, Los Angeles, CA 90021, employs 42 people, and sells wholesale to restaurants and grocers and online to consumers, including in Germany and France. Two wholesale customers have not paid: Larkspur Hospitality Group, LLC owes $18,450 and Crestline owes $63,200 and ignored the firm's October 13 demand. On December 1, 2026 Summit Ridge Brands, Inc., a Delaware corporation, sent a draft letter of intent to buy all of Valdivia's stock for $14,500,000, with a target closing of February 26, 2027. Valdivia's line of credit with Harborview Commercial Bank is secured by an all-assets UCC-1 and is to be paid off at closing. Atty. Victoria Ashford (she/her) supervises the file. Today is December 3, 2026. Your job is to draft and track the litigation documents, organize compliance and diligence records, keep the calendar and prepare closing drafts. You do not give Lucía or anyone at Valdivia legal advice; every legal judgment goes to Atty. Ashford."
   },
   "activities": [
    {
@@ -841,15 +841,15 @@
      11,
      12
     ],
-    "brief": "Larkspur Hospitality Group owes Halvorsen Provisions $18,450 on six unpaid invoices. Atty. Ashford wants a demand letter out tomorrow. Read Ingrid's email and the attorney's instructions, then work through the demand letter tasks. You prepare and track the letter; you do not answer Ingrid's legal questions.",
+    "brief": "Larkspur Hospitality Group owes Valdivia Provisions $18,450 on six unpaid invoices. Atty. Ashford wants a demand letter out tomorrow. Read Lucía's email and the attorney's instructions, then work through the demand letter tasks. You prepare and track the letter; you do not answer Lucía's legal questions.",
     "exhibits": [
      {
       "label": "Exhibit 1 - Email from the client",
-      "content": "From: Ingrid Halvorsen <ingrid.halvorsen@example.com>\nTo: Ashford Business Law Group\nDate: 12/02/2026\nRe: Larkspur - still not paid\n\nLarkspur Hospitality Group, LLC (they run the three 'Larkspur Kitchen' restaurants) buys our sauces under our Wholesale Supply Agreement dated 02/03/2025. Terms are net 30. These invoices are unpaid:\n  HP-2607-114  07/08/2026  $2,980.00\n  HP-2607-131  07/22/2026  $3,215.00\n  HP-2608-102  08/05/2026  $2,640.00\n  HP-2608-127  08/19/2026  $3,410.00\n  HP-2609-109  09/02/2026  $3,105.00\n  HP-2609-122  09/16/2026  $3,100.00\nEvery delivery was signed for. On 09/30 their managing member, Graham Whitcomb, emailed me: 'Cash flow is tight, we'll catch up soon.' Nothing since.\nContact: Graham Whitcomb, Managing Member, 915 Calloway Street, Pasadena, CA 91101, (626) 555-0148, gwhitcomb@example.com\n\nTwo questions: Can we add $5,000 for our time and say we'll report them to the health department if they don't pay? And if we sue, will we win?"
+      "content": "From: Lucía Valdivia <ingrid.halvorsen@example.com>\nTo: Ashford Business Law Group\nDate: 12/02/2026\nRe: Larkspur - still not paid\n\nLarkspur Hospitality Group, LLC (they run the three 'Larkspur Kitchen' restaurants) buys our sauces under our Wholesale Supply Agreement dated 02/03/2025. Terms are net 30. These invoices are unpaid:\n  HP-2607-114  07/08/2026  $2,980.00\n  HP-2607-131  07/22/2026  $3,215.00\n  HP-2608-102  08/05/2026  $2,640.00\n  HP-2608-127  08/19/2026  $3,410.00\n  HP-2609-109  09/02/2026  $3,105.00\n  HP-2609-122  09/16/2026  $3,100.00\nEvery delivery was signed for. On 09/30 their managing member, Graham Whitcomb, emailed me: 'Cash flow is tight, we'll catch up soon.' Nothing since.\nContact: Graham Whitcomb, Managing Member, 915 Calloway Street, Pasadena, CA 91101, (626) 555-0148, gwhitcomb@example.com\n\nTwo questions: Can we add $5,000 for our time and say we'll report them to the health department if they don't pay? And if we sue, will we win?"
      },
      {
       "label": "Exhibit 2 - Email from Atty. Ashford",
-      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Halvorsen / Larkspur demand\n\nPlease draft the Larkspur demand letter on our standard collections template. The tone should be firm but professional. Date it Friday 12/04. Demand $18,450.00 within 10 business days of the letter date. Pull the supply agreement, all six invoices, the signed delivery receipts and Graham's 09/30 email for the file. Send me the draft before anything goes out.\n\nOnce I sign, send it by certified mail, return receipt requested, and by email to Graham. Docket the response deadline.\n\nDo NOT add the $5,000 or anything about the health department. Do not answer Ingrid's questions. Tell her I will call her this afternoon, and log both questions in the file."
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Valdivia / Larkspur demand\n\nPlease draft the Larkspur demand letter on our standard collections template. The tone should be firm but professional. Date it Friday 12/04. Demand $18,450.00 within 10 business days of the letter date. Pull the supply agreement, all six invoices, the signed delivery receipts and Graham's 09/30 email for the file. Send me the draft before anything goes out.\n\nOnce I sign, send it by certified mail, return receipt requested, and by email to Graham. Docket the response deadline.\n\nDo NOT add the $5,000 or anything about the health department. Do not answer Lucía's questions. Tell her I will call her this afternoon, and log both questions in the file."
      }
     ],
     "tasks": [
@@ -871,11 +871,11 @@
       "prompt": "Which of these belong in the Larkspur demand letter, based on the standard components? Select ALL that apply.",
       "options": [
        "Firm letterhead, the date and Graham Whitcomb's contact details",
-       "An opening paragraph saying the firm represents Halvorsen Provisions and why it is writing",
+       "An opening paragraph saying the firm represents Valdivia Provisions and why it is writing",
        "A summary, in date order, of the orders, invoices, deliveries and Graham's 09/30 email",
        "The legal basis: breach of the 02/03/2025 Wholesale Supply Agreement",
        "A clear demand for $18,450.00 within 10 business days, with instructions for responding",
-       "A warning that Halvorsen will report Larkspur to the health department",
+       "A warning that Valdivia will report Larkspur to the health department",
        "An added $5,000 charge 'for our time'"
       ],
       "answer": [
@@ -903,12 +903,12 @@
      },
      {
       "type": "mc",
-      "prompt": "While checking the draft you see that the demand paragraph says '$18,540.00', but the six invoices total $18,450.00. Ingrid calls at the same time and asks, 'So will we win if we sue?' What do you do?",
+      "prompt": "While checking the draft you see that the demand paragraph says '$18,540.00', but the six invoices total $18,450.00. Lucía calls at the same time and asks, 'So will we win if we sue?' What do you do?",
       "options": [
-       "Leave the amount, since the attorney will catch it, and tell Ingrid the case looks strong",
-       "Change the amount to the higher figure to cover interest, and tell Ingrid you can't say",
+       "Leave the amount, since the attorney will catch it, and tell Lucía the case looks strong",
+       "Change the amount to the higher figure to cover interest, and tell Lucía you can't say",
        "Send the letter now to save time and fix the amount in a follow-up email",
-       "Correct the figure to $18,450.00, confirm it against the invoices, route the draft to Atty. Ashford, and tell Ingrid that Atty. Ashford will call her this afternoon to discuss her questions, then log them"
+       "Correct the figure to $18,450.00, confirm it against the invoices, route the draft to Atty. Ashford, and tell Lucía that Atty. Ashford will call her this afternoon to discuss her questions, then log them"
       ],
       "answer": 3,
       "explanation": "In the review and route step, the assistant checks every factual reference and dollar amount and sends the draft to the supervising attorney before it goes out. Predicting the outcome of a lawsuit is legal advice, so the question goes to Atty. Ashford, as she instructed.",
@@ -932,11 +932,11 @@
      24,
      31
     ],
-    "brief": "Crestline never answered the firm's October demand for $63,200. Ingrid has authorized a lawsuit, and Atty. Ashford plans to file on December 8. Read her instructions and the Secretary of State search, then help prepare the filing packet, the service plan and the first discovery.",
+    "brief": "Crestline never answered the firm's October demand for $63,200. Lucía has authorized a lawsuit, and Atty. Ashford plans to file on December 8. Read her instructions and the Secretary of State search, then help prepare the filing packet, the service plan and the first discovery.",
     "exhibits": [
      {
       "label": "Exhibit 3 - Email from Atty. Ashford",
-      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Halvorsen v. Crestline - filing packet\n\nCrestline ignored our 10/13 demand ($63,200.00 for pallets of product delivered in August; deadline was 10/27). Ingrid has authorized suit. Please prepare the packet for Los Angeles Superior Court (Stanley Mosk). It is an unlimited civil case for breach of contract and common counts. Use our complaint template and the intake memo for the caption, and confirm the defendant's exact legal name on bizfile Online. Our e-filing service provider will submit it on Tuesday 12/08.\n\nAfter filing, arrange personal service on Crestline's registered agent through Metro Legal Process (213) 555-0172. Calendar the response date under California rules, not the federal 21 days.\n\nAlso start discovery shells from our templates: special interrogatories, requests for production of their receiving and payment records, and requests for admission that they received each delivery. FleetLine Freight, Inc. trucked the pallets, and I want its delivery logs.\n\nDesmond Pike (Halvorsen's CFO) asked whether we can also sue Crestline's owner, Rick Abernathy, personally. That is my call. Tell him I will discuss it with him and Ingrid, and log the question."
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Valdivia v. Crestline - filing packet\n\nCrestline ignored our 10/13 demand ($63,200.00 for pallets of product delivered in August; deadline was 10/27). Lucía has authorized suit. Please prepare the packet for Los Angeles Superior Court (Stanley Mosk). It is an unlimited civil case for breach of contract and common counts. Use our complaint template and the intake memo for the caption, and confirm the defendant's exact legal name on bizfile Online. Our e-filing service provider will submit it on Tuesday 12/08.\n\nAfter filing, arrange personal service on Crestline's registered agent through Metro Legal Process (213) 555-0172. Calendar the response date under California rules, not the federal 21 days.\n\nAlso start discovery shells from our templates: special interrogatories, requests for production of their receiving and payment records, and requests for admission that they received each delivery. FleetLine Freight, Inc. trucked the pallets, and I want its delivery logs.\n\nDesmond Pike (Valdivia's CFO) asked whether we can also sue Crestline's owner, Rick Abernathy, personally. That is my call. Tell him I will discuss it with him and Lucía, and log the question."
      },
      {
       "label": "Exhibit 4 - bizfile Online search result (printout)",
@@ -965,7 +965,7 @@
        "The Civil Case Cover Sheet",
        "The summons, for the clerk to issue",
        "Payment of the filing fee",
-       "A fee waiver request for Halvorsen Provisions",
+       "A fee waiver request for Valdivia Provisions",
        "The proof of service on Crestline's registered agent"
       ],
       "answer": [
@@ -1019,15 +1019,15 @@
      52,
      62
     ],
-    "brief": "Summit Ridge Brands' diligence list asks for employment and privacy compliance records. Halvorsen's HR and operations manager sent a snapshot. Read it and Ingrid's message, then sort out the deadlines and the items Atty. Ashford must see. You organize and flag; she interprets the law.",
+    "brief": "Summit Ridge Brands' diligence list asks for employment and privacy compliance records. Valdivia's HR and operations manager sent a snapshot. Read it and Lucía's message, then sort out the deadlines and the items Atty. Ashford must see. You organize and flag; she interprets the law.",
     "exhibits": [
      {
-      "label": "Exhibit 5 - Compliance snapshot from Halvorsen Provisions",
-      "content": "From: Noor Haddad, HR & Operations Manager, Halvorsen Provisions, Inc.\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Compliance items for the Summit Ridge diligence list\n\nHeadcount: 42 (38 hourly production and packing staff, 4 salaried)\n\nForm I-9:\n- 3 current employees' I-9s are missing the employer signature in Section 2.\n- Leon Marsh started Monday 11/30/2026; his Section 2 is not done yet.\n- Priya Natarajan's employment authorization document expires 01/31/2027.\n- Former employees: Carl Dunning (hired 03/01/2019, terminated 01/15/2024); Bea Ortiz (hired 06/06/2023, terminated 08/14/2026). Can we shred these?\n\nWage and hour: the timeclock shows no meal-period punches for 11 packing-line shifts in October 2026. The supervisor says 'breaks were taken.'\n\nEEOC: a former packer, Dale Kemper, filed a disability discrimination charge. Notice received Monday 11/23/2026; the EEOC asks for our position statement within 30 days.\n\nPrivacy:\n- The webstore ships to Germany and France (about 6% of online orders).\n- The newsletter pop-up collects emails from all visitors, including in the EU.\n- The site uses analytics cookies on every visitor.\n- CCPA request log: #CR-014 (deletion), received 10/20/2026. We emailed an identity verification link and the requester has not completed it. #CR-015 (access), received 11/18/2026.\n\nFDA food facility registration: biennial renewal due by 12/31/2026, not yet done."
+      "label": "Exhibit 5 - Compliance snapshot from Valdivia Provisions",
+      "content": "From: Noor Haddad, HR & Operations Manager, Valdivia Provisions, Inc.\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Compliance items for the Summit Ridge diligence list\n\nHeadcount: 42 (38 hourly production and packing staff, 4 salaried)\n\nForm I-9:\n- 3 current employees' I-9s are missing the employer signature in Section 2.\n- Leon Marsh started Monday 11/30/2026; his Section 2 is not done yet.\n- Priya Natarajan's employment authorization document expires 01/31/2027.\n- Former employees: Carl Dunning (hired 03/01/2019, terminated 01/15/2024); Bea Ortiz (hired 06/06/2023, terminated 08/14/2026). Can we shred these?\n\nWage and hour: the timeclock shows no meal-period punches for 11 packing-line shifts in October 2026. The supervisor says 'breaks were taken.'\n\nEEOC: a former packer, Dale Kemper, filed a disability discrimination charge. Notice received Monday 11/23/2026; the EEOC asks for our position statement within 30 days.\n\nPrivacy:\n- The webstore ships to Germany and France (about 6% of online orders).\n- The newsletter pop-up collects emails from all visitors, including in the EU.\n- The site uses analytics cookies on every visitor.\n- CCPA request log: #CR-014 (deletion), received 10/20/2026. We emailed an identity verification link and the requester has not completed it. #CR-015 (access), received 11/18/2026.\n\nFDA food facility registration: biennial renewal due by 12/31/2026, not yet done."
      },
      {
-      "label": "Exhibit 6 - Text message from Ingrid",
-      "content": "Ingrid Halvorsen (mobile, (213) 555-0186), 12/03/2026, 9:12 a.m.:\n'Summit Ridge's list asks for \"all pending charges and claims.\" Dale's EEOC thing is baseless. Can we leave it out of the data room until after they sign the LOI? Just tell me yes or no.'"
+      "label": "Exhibit 6 - Text message from Lucía",
+      "content": "Lucía Valdivia (mobile, (213) 555-0186), 12/03/2026, 9:12 a.m.:\n'Summit Ridge's list asks for \"all pending charges and claims.\" Dale's EEOC thing is baseless. Can we leave it out of the data room until after they sign the LOI? Just tell me yes or no.'"
      }
     ],
     "tasks": [
@@ -1046,11 +1046,11 @@
      },
      {
       "type": "mc",
-      "prompt": "How do you handle the EEOC charge and Ingrid's text?",
+      "prompt": "How do you handle the EEOC charge and Lucía's text?",
       "options": [
-       "Reply 'no' to Ingrid, because the diligence list asks for all pending charges",
-       "Reply 'yes' to Ingrid, because the charge is baseless and the LOI is not signed",
-       "Calendar the position statement deadline of Wednesday, December 23, 2026, gather the charge file, and tell Ingrid that Atty. Ashford will advise her on what to disclose, then log her question",
+       "Reply 'no' to Lucía, because the diligence list asks for all pending charges",
+       "Reply 'yes' to Lucía, because the charge is baseless and the LOI is not signed",
+       "Calendar the position statement deadline of Wednesday, December 23, 2026, gather the charge file, and tell Lucía that Atty. Ashford will advise her on what to disclose, then log her question",
        "Call Dale Kemper and ask him to withdraw the charge before the data room opens"
       ],
       "answer": 2,
@@ -1059,13 +1059,13 @@
      },
      {
       "type": "multi",
-      "prompt": "Which facts from Noor's snapshot might bring Halvorsen's webstore within the GDPR and should be flagged for Atty. Ashford? Select ALL that apply.",
+      "prompt": "Which facts from Noor's snapshot might bring Valdivia's webstore within the GDPR and should be flagged for Atty. Ashford? Select ALL that apply.",
       "options": [
        "The webstore ships orders to customers in Germany and France",
        "The newsletter pop-up collects email addresses from visitors in the EU",
        "Analytics cookies track the behavior of every visitor, including visitors in the EU",
-       "Halvorsen Provisions is a California corporation",
-       "Most of Halvorsen's employees are hourly packing staff in Los Angeles"
+       "Valdivia Provisions is a California corporation",
+       "Most of Valdivia's employees are hourly packing staff in Los Angeles"
       ],
       "answer": [
        0,
@@ -1107,15 +1107,15 @@
      88,
      91
     ],
-    "brief": "Summit Ridge Brands, Inc. sent a draft letter of intent to buy all of Halvorsen's stock. Atty. Ashford is reviewing it. Meanwhile the vendor's UCC lien search came back. Read the LOI terms, her email and the search summary, then help track the LOI and organize the lien results.",
+    "brief": "Summit Ridge Brands, Inc. sent a draft letter of intent to buy all of Valdivia's stock. Atty. Ashford is reviewing it. Meanwhile the vendor's UCC lien search came back. Read the LOI terms, her email and the search summary, then help track the LOI and organize the lien results.",
     "exhibits": [
      {
       "label": "Exhibit 7 - Draft LOI key terms and Atty. Ashford's notes",
-      "content": "DRAFT LETTER OF INTENT - Summit Ridge Brands, Inc. (a Delaware corporation) / shareholders of Halvorsen Provisions, Inc. (received 12/01/2026)\n1. Structure: purchase of 100% of the outstanding stock\n2. Price: $14,500,000 cash, less payoff of the Harborview Commercial Bank line of credit, subject to adjustments\n3. Due diligence period: 45 days after signing\n4. Target closing: 02/26/2027\n7. Confidentiality (binding)\n8. Exclusivity / no-shop: 60 days after signing (binding)\n9. Governing law: Delaware (binding)\n10. Except for Sections 7-9, this LOI is not binding.\n12. This offer expires if not countersigned by 5:00 p.m. PT on 12/11/2026.\nAttachments: mutual NDA (draft, unsigned); term sheet\n\nFrom Atty. Ashford, 12/03: Start a version log. Mark our redline 'DRAFT - Subject to Attorney Review'. Calendar the 12/11 expiration with reminders. Summit Ridge's paralegal asked us to email Halvorsen's payroll register and customer list today; the NDA is still unsigned. Ingrid asked whether she can tell Bramble & Oak Foods, the other interested buyer, what Summit Ridge offered so they can top it. I will answer that. Do not."
+      "content": "DRAFT LETTER OF INTENT - Summit Ridge Brands, Inc. (a Delaware corporation) / shareholders of Valdivia Provisions, Inc. (received 12/01/2026)\n1. Structure: purchase of 100% of the outstanding stock\n2. Price: $14,500,000 cash, less payoff of the Harborview Commercial Bank line of credit, subject to adjustments\n3. Due diligence period: 45 days after signing\n4. Target closing: 02/26/2027\n7. Confidentiality (binding)\n8. Exclusivity / no-shop: 60 days after signing (binding)\n9. Governing law: Delaware (binding)\n10. Except for Sections 7-9, this LOI is not binding.\n12. This offer expires if not countersigned by 5:00 p.m. PT on 12/11/2026.\nAttachments: mutual NDA (draft, unsigned); term sheet\n\nFrom Atty. Ashford, 12/03: Start a version log. Mark our redline 'DRAFT - Subject to Attorney Review'. Calendar the 12/11 expiration with reminders. Summit Ridge's paralegal asked us to email Valdivia's payroll register and customer list today; the NDA is still unsigned. Lucía asked whether she can tell Bramble & Oak Foods, the other interested buyer, what Summit Ridge offered so they can top it. I will answer that. Do not."
      },
      {
       "label": "Exhibit 8 - UCC search summary (California SOS, through 11/27/2026)",
-      "content": "Searches run: exact name 'Halvorsen Provisions, Inc.'; trade name 'Halvorsen Pantry Co.'; spelling variations.\n\n1. File No. 22-8841207731 | filed 03/14/2022 | Secured party: Harborview Commercial Bank | Debtor: Halvorsen Provisions, Inc. | Collateral: all assets | Status: ACTIVE | Lapse: 03/14/2027\n2. File No. 19-7210048856 | filed 05/02/2019 | Secured party: Dynamo Equipment Finance LLC | Debtor: Halvorsen Provisions, Inc. | Collateral: one 400-liter steam kettle, serial K400-2219 | Status: LAPSED 05/02/2024\n3. File No. 25-0937716604 | filed 07/21/2025 | Secured party: Westline Packaging Supply, Inc. | Debtor: 'Halverson Provisions Inc' (found only on the spelling-variation search) | Collateral: inventory supplied by secured party and proceeds | Status: ACTIVE | Lapse: 07/21/2030\n4. Trade name 'Halvorsen Pantry Co.': no filings found."
+      "content": "Searches run: exact name 'Valdivia Provisions, Inc.'; trade name 'Valdivia Pantry Co.'; spelling variations.\n\n1. File No. 22-8841207731 | filed 03/14/2022 | Secured party: Harborview Commercial Bank | Debtor: Valdivia Provisions, Inc. | Collateral: all assets | Status: ACTIVE | Lapse: 03/14/2027\n2. File No. 19-7210048856 | filed 05/02/2019 | Secured party: Dynamo Equipment Finance LLC | Debtor: Valdivia Provisions, Inc. | Collateral: one 400-liter steam kettle, serial K400-2219 | Status: LAPSED 05/02/2024\n3. File No. 25-0937716604 | filed 07/21/2025 | Secured party: Westline Packaging Supply, Inc. | Debtor: 'Halverson Provisions Inc' (found only on the spelling-variation search) | Collateral: inventory supplied by secured party and proceeds | Status: ACTIVE | Lapse: 07/21/2030\n4. Trade name 'Valdivia Pantry Co.': no filings found."
      }
     ],
     "tasks": [
@@ -1158,7 +1158,7 @@
        "Harborview Commercial Bank: all-assets (blanket) lien, lapsing 03/14/2027",
        "Westline Packaging Supply: inventory lien filed against the misspelled name 'Halverson Provisions Inc'",
        "Dynamo Equipment Finance: steam kettle filing that lapsed 05/02/2024",
-       "Trade name 'Halvorsen Pantry Co.': no filings found"
+       "Trade name 'Valdivia Pantry Co.': no filings found"
       ],
       "answer": [
        0,
@@ -1196,21 +1196,21 @@
      97,
      98
     ],
-    "brief": "Atty. Ashford wants the closing work ready for her review before the February 26, 2027 target closing. Read Halvorsen's cap table excerpt and her email, then check the cap table, plan the Harborview UCC-3 termination and build the post-closing records list.",
+    "brief": "Atty. Ashford wants the closing work ready for her review before the February 26, 2027 target closing. Read Valdivia's cap table excerpt and her email, then check the cap table, plan the Harborview UCC-3 termination and build the post-closing records list.",
     "exhibits": [
      {
-      "label": "Exhibit 9 - Halvorsen Provisions cap table excerpt (as of 11/30/2026)",
-      "content": "Holder | Class | Shares | Issue date | Board approval\nIngrid Halvorsen | Common | 4,200,000 | 03/06/2017 | 03/06/2017\nDesmond Pike | Common | 1,800,000 | 03/06/2017 | 03/06/2017\nLantern Peak Ventures Fund II, L.P. | Series Seed Preferred | 2,500,000 | 04/18/2024 | 04/12/2024\nOptions granted and outstanding (12 employees) | Options | 900,000 | various | see option tracker\nUnallocated option pool | Options | 600,000 | - | -\nFULLY DILUTED TOTAL | | 10,000,000\n\nOption tracker note: Noor Haddad, 150,000 options, grant date 08/17/2026, Board approval date: [blank]\nArticles authorize 12,000,000 Common and 2,500,000 Preferred."
+      "label": "Exhibit 9 - Valdivia Provisions cap table excerpt (as of 11/30/2026)",
+      "content": "Holder | Class | Shares | Issue date | Board approval\nLucía Valdivia | Common | 4,200,000 | 03/06/2017 | 03/06/2017\nDesmond Pike | Common | 1,800,000 | 03/06/2017 | 03/06/2017\nLantern Peak Ventures Fund II, L.P. | Series Seed Preferred | 2,500,000 | 04/18/2024 | 04/12/2024\nOptions granted and outstanding (12 employees) | Options | 900,000 | various | see option tracker\nUnallocated option pool | Options | 600,000 | - | -\nFULLY DILUTED TOTAL | | 10,000,000\n\nOption tracker note: Noor Haddad, 150,000 options, grant date 08/17/2026, Board approval date: [blank]\nArticles authorize 12,000,000 Common and 2,500,000 Preferred."
      },
      {
       "label": "Exhibit 10 - Email from Atty. Ashford",
-      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Halvorsen - closing prep\n\nAt closing Summit Ridge will own 100% of Halvorsen's stock. Halvorsen keeps its name and stays a California corporation, as a wholly owned subsidiary. Please prepare drafts for my review:\n- A unanimous written consent of the new board appointing the officers Summit Ridge designates, adopting amended and restated bylaws, and authorizing bank account changes\n- A post-closing records checklist\n- A plan for terminating Harborview's UCC-1 after the payoff\n\nIngrid asked whether she will owe tax on the sale and whether she should take part of her proceeds as a 'consulting fee' instead. I am referring her to her CPA and will discuss it with her myself. Do not answer."
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Valdivia - closing prep\n\nAt closing Summit Ridge will own 100% of Valdivia's stock. Valdivia keeps its name and stays a California corporation, as a wholly owned subsidiary. Please prepare drafts for my review:\n- A unanimous written consent of the new board appointing the officers Summit Ridge designates, adopting amended and restated bylaws, and authorizing bank account changes\n- A post-closing records checklist\n- A plan for terminating Harborview's UCC-1 after the payoff\n\nLucía asked whether she will owe tax on the sale and whether she should take part of her proceeds as a 'consulting fee' instead. I am referring her to her CPA and will discuss it with her myself. Do not answer."
      }
     ],
     "tasks": [
      {
       "type": "mc",
-      "prompt": "Using the cap table, what is Ingrid Halvorsen's fully diluted ownership percentage?",
+      "prompt": "Using the cap table, what is Lucía Valdivia's fully diluted ownership percentage?",
       "options": [
        "70%: her shares divided by all common shares",
        "35%: her shares divided by the 12,000,000 authorized common shares",
@@ -1249,14 +1249,14 @@
      },
      {
       "type": "multi",
-      "prompt": "Which items belong on the post-closing records checklist for Halvorsen Provisions? Select ALL that apply.",
+      "prompt": "Which items belong on the post-closing records checklist for Valdivia Provisions? Select ALL that apply.",
       "options": [
        "Insert the executed stock purchase agreement, consents and new resolutions in the minute book",
        "Update the stock ledger and cap table to show Summit Ridge Brands, Inc. owning 100% of the shares",
        "Prepare an updated Statement of Information for bizfile Online showing the new officers and directors",
        "Prepare IRS Form 8822-B if the responsible party changes",
-       "File an amendment to the Articles to change Halvorsen's name",
-       "File new Articles of Incorporation for Halvorsen in Delaware"
+       "File an amendment to the Articles to change Valdivia's name",
+       "File new Articles of Incorporation for Valdivia in Delaware"
       ],
       "answer": [
        0,
@@ -1264,7 +1264,7 @@
        2,
        3
       ],
-      "explanation": "After closing, update the minute book, the stock ledger and cap table, officer and director information in public filings, and IRS records (Form 8822-B for a change of responsible party). Halvorsen keeps its name and stays a California corporation, so no name amendment or new incorporation is needed. Ingrid's tax question goes to Atty. Ashford and her CPA.",
+      "explanation": "After closing, update the minute book, the stock ledger and cap table, officer and director information in public filings, and IRS records (Form 8822-B for a change of responsible party). Valdivia keeps its name and stays a California corporation, so no name amendment or new incorporation is needed. Lucía's tax question goes to Atty. Ashford and her CPA.",
       "slideRef": 79
      }
     ]
@@ -1515,8 +1515,8 @@
  ],
  "takeaways": [
   {
-   "prompt": "On January 5, 2027, Ingrid Halvorsen calls you: 'Crestline's owner just phoned me and offered $40,000 to settle if we drop the lawsuit. Should I take it? And Summit Ridge's lawyers want a list of all our lawsuits. Do I have to tell them about this offer?' Explain how you respond to Ingrid and what you send to Atty. Ashford, using the rules from the training.",
-   "modelAnswer": "I would tell Ingrid kindly that I cannot give legal advice on whether to accept the offer or what to disclose to Summit Ridge, that Atty. Ashford will call her, and that she should not agree to anything before then. I would log both questions in the file. I would then send Atty. Ashford a prompt note with the facts: on January 5 Crestline's owner, Rick Abernathy, called Ingrid directly and offered $40,000 to settle our $63,200 claim if Halvorsen dismisses the case; Ingrid wants advice on the offer and on disclosing it. I would include the case posture: the complaint against Crestline Distribution Partners, LLC was filed December 8, 2026, the registered agent was served December 10, and Crestline's response is calendared for Monday, January 11, 2027 (30 days, moved off the weekend), with reminders set. I would also note that Summit Ridge's diligence list asks for pending litigation and claims, and that nothing about the case or the offer will go into the data room until she approves it, and then only through the secure data room under the signed NDA. Finally, I would ask whether she wants me to prepare a litigation summary for the diligence checklist for her review.",
+   "prompt": "On January 5, 2027, Lucía Valdivia calls you: 'Crestline's owner just phoned me and offered $40,000 to settle if we drop the lawsuit. Should I take it? And Summit Ridge's lawyers want a list of all our lawsuits. Do I have to tell them about this offer?' Explain how you respond to Lucía and what you send to Atty. Ashford, using the rules from the training.",
+   "modelAnswer": "I would tell Lucía kindly that I cannot give legal advice on whether to accept the offer or what to disclose to Summit Ridge, that Atty. Ashford will call her, and that she should not agree to anything before then. I would log both questions in the file. I would then send Atty. Ashford a prompt note with the facts: on January 5 Crestline's owner, Rick Abernathy, called Lucía directly and offered $40,000 to settle our $63,200 claim if Valdivia dismisses the case; Lucía wants advice on the offer and on disclosing it. I would include the case posture: the complaint against Crestline Distribution Partners, LLC was filed December 8, 2026, the registered agent was served December 10, and Crestline's response is calendared for Monday, January 11, 2027 (30 days, moved off the weekend), with reminders set. I would also note that Summit Ridge's diligence list asks for pending litigation and claims, and that nothing about the case or the offer will go into the data room until she approves it, and then only through the secure data room under the signed NDA. Finally, I would ask whether she wants me to prepare a litigation summary for the diligence checklist for her review.",
    "rubric": [
     "Declines to give legal advice on the settlement offer or on disclosure, routes both questions to Atty. Ashford and logs them",
     "Reports the facts of the offer accurately (who, when, amount, conditions)",
@@ -1526,8 +1526,8 @@
    "slideRef": 62
   },
   {
-   "prompt": "Write a short weekly deadline report to Atty. Ashford for the Halvorsen file as of December 3, 2026. List the open deadlines and the items she needs to decide, without giving legal conclusions.",
-   "modelAnswer": "Halvorsen Provisions, Inc. - weekly deadline report, December 3, 2026. Due now: (1) Leon Marsh's Form I-9 Section 2 is due today, 3 business days after his November 30 start. (2) CCPA deletion request #CR-014, received October 20, reaches its 45-day deadline tomorrow, December 4, and identity verification is incomplete. Please decide how to respond or whether to extend. Litigation: (3) the Larkspur demand letter ($18,450) will be dated and sent December 4 by certified mail and email, with the response due Friday, December 18. (4) The Crestline complaint ($63,200) is set for e-filing December 8 against Crestline Distribution Partners, LLC (the registered name; the invoices say 'Crestline Distributing'). If its agent is served December 10, the response is due Monday, January 11, 2027. A subpoena to FleetLine Freight and discovery shells are in draft. Desmond asked about suing Rick Abernathy personally; that question is logged for you. Compliance: (5) the EEOC position statement on Dale Kemper's charge is due December 23. Ingrid asked whether it must be disclosed to Summit Ridge; that is logged for you. (6) The FDA food facility registration renewal is due by December 31. (7) Three I-9s are missing employer signatures, Priya Natarajan's work authorization expires January 31, 2027, and meal-period punches are missing for 11 October shifts. Bea Ortiz's I-9 must be kept until August 14, 2027. (8) Possible GDPR exposure: EU shipping, EU newsletter sign-ups and analytics cookies. Deal: (9) the Summit Ridge LOI expires if not countersigned by 5:00 p.m. PT on December 11. Binding sections are 7-9 (confidentiality, a 60-day no-shop, Delaware law). The NDA is unsigned, so I am holding the payroll register and customer list. (10) UCC: Harborview's all-assets lien lapses March 14, 2027 (continuation window open now; payoff planned at the February 26 closing), and Westline holds an active inventory lien filed under 'Halverson'. (11) Cap table: Noor Haddad's 150,000-option grant has no board approval on file. Each item is calendared with reminders, and Ingrid's tax question is logged for you.",
+   "prompt": "Write a short weekly deadline report to Atty. Ashford for the Valdivia file as of December 3, 2026. List the open deadlines and the items she needs to decide, without giving legal conclusions.",
+   "modelAnswer": "Valdivia Provisions, Inc. - weekly deadline report, December 3, 2026. Due now: (1) Leon Marsh's Form I-9 Section 2 is due today, 3 business days after his November 30 start. (2) CCPA deletion request #CR-014, received October 20, reaches its 45-day deadline tomorrow, December 4, and identity verification is incomplete. Please decide how to respond or whether to extend. Litigation: (3) the Larkspur demand letter ($18,450) will be dated and sent December 4 by certified mail and email, with the response due Friday, December 18. (4) The Crestline complaint ($63,200) is set for e-filing December 8 against Crestline Distribution Partners, LLC (the registered name; the invoices say 'Crestline Distributing'). If its agent is served December 10, the response is due Monday, January 11, 2027. A subpoena to FleetLine Freight and discovery shells are in draft. Desmond asked about suing Rick Abernathy personally; that question is logged for you. Compliance: (5) the EEOC position statement on Dale Kemper's charge is due December 23. Lucía asked whether it must be disclosed to Summit Ridge; that is logged for you. (6) The FDA food facility registration renewal is due by December 31. (7) Three I-9s are missing employer signatures, Priya Natarajan's work authorization expires January 31, 2027, and meal-period punches are missing for 11 October shifts. Bea Ortiz's I-9 must be kept until August 14, 2027. (8) Possible GDPR exposure: EU shipping, EU newsletter sign-ups and analytics cookies. Deal: (9) the Summit Ridge LOI expires if not countersigned by 5:00 p.m. PT on December 11. Binding sections are 7-9 (confidentiality, a 60-day no-shop, Delaware law). The NDA is unsigned, so I am holding the payroll register and customer list. (10) UCC: Harborview's all-assets lien lapses March 14, 2027 (continuation window open now; payoff planned at the February 26 closing), and Westline holds an active inventory lien filed under 'Halverson'. (11) Cap table: Noor Haddad's 150,000-option grant has no board approval on file. Each item is calendared with reminders, and Lucía's tax question is logged for you.",
    "rubric": [
     "Lists the deadlines with correctly calculated dates (December 3 I-9, December 4 CCPA, December 18 Larkspur, January 11 Crestline if served December 10, December 23 EEOC, December 11 LOI, March 14, 2027 UCC lapse)",
     "Flags the items needing an attorney decision (CCPA response, client questions on disclosure, the personal claim and tax, GDPR, missing board approval, UCC liens) without stating legal conclusions",
