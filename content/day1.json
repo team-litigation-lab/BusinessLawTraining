@@ -1,0 +1,1450 @@
+{
+ "day": 1,
+ "title": "Business Law Foundations and Legal Assistant Responsibilities",
+ "subtitle": "Foundations of business law for legal support staff: what business law covers and its key vocabulary, the main business entities (sole proprietorships, partnerships, LLCs, corporations and professional entities), the client intake and entity selection workflows, forming the entity and filing its Articles, EIN and state tax registration, public records searches, and due diligence.",
+ "objective": "The goal is to achieve a foundational comprehension of Business Law, particularly regarding different types of business entities, their legal attributes, and the legal assistant's responsibilities in the entity formation process. Participants will learn to identify suitable entity types based on client requirements, prepare standard formation documents, and understand essential compliance obligations for continued business operations.",
+ "learningOutcomes": [
+  "Explain what business law covers and how legal assistants support business attorneys",
+  "Compare sole proprietorships, partnerships, LLCs, corporations and professional entities on liability, tax and formalities",
+  "Run the client intake, conflict check, scheduling and engagement steps for a new business client",
+  "Prepare a name check and the information for Articles of Organization or Incorporation",
+  "Explain how to obtain an EIN and which state tax registrations a new business needs",
+  "Conduct and document a public records search from official sources",
+  "Describe the main due diligence techniques used before a business transaction"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Day 1 title, the objective and a table of contents headed 'Business Law Foundations and Legal Assistant Responsibilities'.",
+   "keyPoints": [
+    "The goal is a foundational understanding of business law: the types of business entities, their legal attributes, and the legal assistant's responsibilities in entity formation.",
+    "Participants learn to identify suitable entity types for a client, prepare standard formation documents and understand ongoing compliance obligations.",
+    "Topics: business law and its principles, entity types, business formation, Articles of Organization/Incorporation, EIN and tax registration, intake and entity selection workflows, public records searches, due diligence and contracts."
+   ]
+  },
+  {
+   "title": "Business Law and Its Principles",
+   "start": 4,
+   "end": 6,
+   "summary": "Business law (commercial law) governs the rights, relations and conduct of people and businesses in commerce, trade and sales. The deck lists its areas, why it matters in a legal setting and how legal assistants support attorneys.",
+   "keyPoints": [
+    "Business law mixes private and public law: entity formation, contracts, employment, compliance, taxation, intellectual property, and mergers and acquisitions.",
+    "In practice it covers advising on entity choice, drafting and filing formation documents, compliance, contracts and transactions such as forming partnerships, dissolving entities or transferring ownership.",
+    "Legal assistants support attorneys by managing deadlines and filings, communicating with state agencies, organizing business records and helping with due diligence and research."
+   ]
+  },
+  {
+   "title": "Business Law Glossary",
+   "start": 7,
+   "end": 12,
+   "summary": "Six glossary tables define the core vocabulary of the day: formation and structure, contracts and transactions, liability and compliance, employment and operations, commercial law, and intellectual property and the end of a business.",
+   "keyPoints": [
+    "Articles of Incorporation form a corporation; bylaws govern it. An operating agreement governs an LLC.",
+    "A contract needs offer, acceptance and consideration; remedies for breach include damages and rescission.",
+    "Limited liability protects owners' personal assets, but courts can pierce the veil when the corporate form is abused or the business is undercapitalized.",
+    "A registered agent receives legal notices for the business and must be listed in state filings.",
+    "Winding up (closing the business's affairs) comes before dissolution (the legal end of the entity)."
+   ]
+  },
+  {
+   "title": "Sole Proprietorships and Partnerships",
+   "start": 13,
+   "end": 17,
+   "summary": "A sole proprietorship is one owner with no legal separation from the business. A general partnership arises when two or more people share profits and responsibilities; a limited partnership adds limited partners whose liability is capped at their investment.",
+   "keyPoints": [
+    "Sole proprietorship: no state filing (only licenses or a DBA), unlimited personal liability, income on Schedule C.",
+    "General partnership: no formal filing needed; every partner is personally liable for business debts, including those another partner incurs; pass-through taxation.",
+    "The legal assistant drafts or reviews partnership agreements, checks registration and license rules and keeps meeting notes and profit allocations.",
+    "Limited partnership: requires a state filing (Certificate of Limited Partnership); general partners manage and have full liability; limited partners are passive investors."
+   ]
+  },
+  {
+   "title": "Corporations and LLCs",
+   "start": 18,
+   "end": 23,
+   "summary": "A corporation is a separate legal person owned by shareholders, with limited liability, perpetual existence and formal governance. C corporations face double taxation; S corporations elect pass-through treatment if they meet IRS limits. An LLC combines corporate-style liability protection with partnership-style tax flexibility.",
+   "keyPoints": [
+    "Corporations need a board of directors, officers, bylaws and annual meetings.",
+    "C corporation: taxed at the corporate level and again on dividends; no limit on shareholders; suits companies seeking investors or going public.",
+    "S corporation: elected on IRS Form 2553; at most 100 shareholders, who must be U.S. citizens or residents or certain trusts and estates; one class of stock.",
+    "LLC owners are members; the LLC can be member-managed or manager-managed and has fewer formalities.",
+    "A single-member LLC is a disregarded entity by default; a multi-member LLC is taxed as a partnership; either can elect C or S corporation treatment.",
+    "The legal assistant files Articles of Organization, helps draft operating agreements, checks names, coordinates the EIN and tracks annual and franchise tax filings."
+   ]
+  },
+  {
+   "title": "Professional Entities, LLPs and Entity Comparison",
+   "start": 24,
+   "end": 28,
+   "summary": "Licensed professionals often must use special entities. The deck describes the PLLC and PC and the LLP, then compares all entity types side by side. In California, an LLC cannot render licensed professional services: professionals use a professional corporation or, for some professions, a registered LLP.",
+   "keyPoints": [
+    "Professional entities require owners to be licensed and may need licensing board approval; members can still be personally liable for their own malpractice.",
+    "Legal assistant tasks: confirm members' licenses, prepare formation documents and help with the governing agreement.",
+    "An LLP is a partnership registered with the state that protects partners from business debts and other partners' misconduct.",
+    "The comparison table covers legal status, liability, management, taxation, formalities, ownership limits, ideal use, continuity, governing document and state restrictions."
+   ]
+  },
+  {
+   "title": "Common Business Contract Terms and Drafting",
+   "start": 29,
+   "end": 33,
+   "summary": "Four tables define common business contract terms and documents, from amendments and DBAs to asset purchase agreements and promissory notes, followed by a flow chart of the contract lifecycle.",
+   "keyPoints": [
+    "A DBA is a name a company uses that is not its legal name; an entity number is assigned by the state.",
+    "Written consent lets directors or shareholders act without a formal meeting.",
+    "An asset purchase agreement buys specific assets; a stock purchase agreement transfers a corporation's shares.",
+    "A secured promissory note is backed by collateral; an unsecured note is not.",
+    "The contract lifecycle runs: initiate, draft, share, review, negotiate, finalize, approve, sign, store, and amend or renew."
+   ]
+  },
+  {
+   "title": "Pre-Intake, Scheduling and Onboarding",
+   "start": 34,
+   "end": 44,
+   "summary": "Leads reach the firm by call, email, text or website chat. The firm qualifies the potential new client (PNC), runs a conflict check, follows up and schedules a consultation. The attorney meets the PNC, assesses the matter and sends an engagement letter, and onboarding follows.",
+   "keyPoints": [
+    "New client intake: qualify the lead, conduct a conflict check, follow up to schedule a consultation, or inform the lead if unqualified.",
+    "When scheduling, check the attorney's availability, the conflict check and the urgency of the meeting.",
+    "The nine-step scheduling procedure runs from calling the PNC to calendaring the meeting immediately and confirming the invitation was received.",
+    "The engagement letter sets the scope of work, fee structure (hourly, flat fee, retainer) and terms; it is the contract between firm and client.",
+    "Onboarding collects more information and documents, sets up billing and establishes communication protocols."
+   ]
+  },
+  {
+   "title": "Overview of Business Formation",
+   "start": 45,
+   "end": 49,
+   "summary": "Forming a business means choosing a structure, registering with the state and meeting tax and regulatory requirements. The deck lays out the formation steps and the legal considerations of liability, tax and compliance.",
+   "keyPoints": [
+    "Steps: determine the structure, choose a name, designate a registered agent, file formation documents, draft governing documents, obtain an EIN, register for taxes and permits, and keep up ongoing filings.",
+    "Formation documents are filed with the Secretary of State; in California, through bizfile Online.",
+    "A CPA helps the client understand the tax effects of the chosen entity.",
+    "Ongoing compliance includes annual reports, fees and corporate formalities."
+   ]
+  },
+  {
+   "title": "Filing Articles of Organization/Incorporation",
+   "start": 50,
+   "end": 56,
+   "summary": "Articles of Organization create an LLC and Articles of Incorporation create a corporation. The deck compares their contents, lists common filing requirements and methods, explains what comes after filing and gives practical filing tips.",
+   "keyPoints": [
+    "An LLC name must include 'LLC' or an equivalent; both entities need a registered agent.",
+    "Common requirements: name, principal address, registered agent, organizer or incorporator, management or initial directors, purpose, optional effective date and the filing fee.",
+    "Online filing is the most efficient; mail is slower; in-person filing serves urgent needs.",
+    "After filing: receive the certificate, adopt the operating agreement or bylaws, get an EIN, open a bank account and file the initial Statement of Information (in California, within 90 days).",
+    "Double-check name availability, use the state's own form, keep a filed-stamped copy and follow up if the certificate does not arrive."
+   ]
+  },
+  {
+   "title": "EIN and Tax Registration Basics",
+   "start": 57,
+   "end": 62,
+   "summary": "An EIN is the IRS's nine-digit federal tax ID for a business. The deck covers who needs one, how to apply and what information is required, then explains state tax registration and practical tips.",
+   "keyPoints": [
+    "EINs are used to open bank accounts, hire employees, file returns, apply for licenses and get credit.",
+    "Businesses with employees, corporations and partnerships, and those filing certain tax returns need an EIN.",
+    "Apply online (fastest, for entities located in the U.S. or its territories), by fax or mail on Form SS-4, or by phone for international applicants only.",
+    "The application needs the legal name and structure, the responsible party's SSN or ITIN, the business address and the reason for applying.",
+    "State registrations can include sales tax, withholding, franchise tax and unemployment insurance; in California, the CDTFA, EDD and FTB.",
+    "Verify the structure first, match the responsible party to IRS records and save the CP 575 confirmation letter."
+   ]
+  },
+  {
+   "title": "Client Intake and Entity Selection Workflows",
+   "start": 63,
+   "end": 73,
+   "summary": "The client intake workflow runs from initial contact through the intake form, conflict check and scheduling. The entity selection workflow covers the consultation, a comparison of key factors and the attorney's recommendation. Post-selection tasks cover the name check, filing, EIN, internal records, state tax registration and ongoing support.",
+   "keyPoints": [
+    "Intake: record contact details and referral source; collect the business idea, industry, location, partners and investors, expected employees, funding and revenue; run the conflict check; schedule the consultation and send the attorney an intake summary.",
+    "Entity selection compares liability protection, tax flexibility, formalities and ownership restrictions.",
+    "The attorney recommends the entity, the client confirms, and the selection and rationale are documented in the file.",
+    "Post-selection: check name availability on the Secretary of State site, file the formation document, obtain the EIN, create internal records and register for state taxes.",
+    "Ongoing support: reminders for annual filings, help with licenses and permits, and a corporate book or compliance binder."
+   ]
+  },
+  {
+   "title": "Public Records Search",
+   "start": 74,
+   "end": 82,
+   "summary": "Public records are non-confidential government information open to inspection. The deck lists the common record types and where to find them, a six-step search workflow and best practices.",
+   "keyPoints": [
+    "Business filings and UCC filings are at the Secretary of State; court records at court websites and PACER; property records at the county assessor or recorder.",
+    "Workflow: define the purpose, identify the jurisdiction, gather known information, search official portals, document and save findings, and cross-verify if needed.",
+    "Record the source, date accessed and case or record number for every finding.",
+    "Use official sources, do not misuse information, know the limits of public records laws and protect sensitive data such as SSNs and dates of birth."
+   ]
+  },
+  {
+   "title": "Due Diligence Techniques",
+   "start": 83,
+   "end": 94,
+   "summary": "Due diligence is a systematic investigation of legal, financial, operational and regulatory risks before a transaction. The deck covers legal, financial and operational, human capital, third-party and KYB/KYC, cybersecurity, technology-assisted and ongoing due diligence, summarizes them in a checklist and closes with a key takeaway.",
+   "keyPoints": [
+    "Legal due diligence reviews governing documents, good standing, contracts, litigation, IP ownership and regulatory compliance.",
+    "Financial, operational and commercial reviews look at financials, debt and contingent liabilities, operations and market position.",
+    "KYB and KYC verify identities and ultimate beneficial owners (UBOs) and screen for corruption, money laundering and sanctions.",
+    "Cybersecurity review and AI-assisted document review are part of modern due diligence.",
+    "High-risk relationships call for ongoing monitoring and enhanced due diligence such as source-of-funds checks."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Sole proprietorship",
+   "definition": "An unincorporated business owned by one person with no legal separation from the owner. No state filing is required, the owner has unlimited personal liability, and income is reported on Schedule C."
+  },
+  {
+   "term": "General partnership (GP)",
+   "definition": "Two or more people carrying on a business together for profit. It can form without any filing, and each partner is personally liable for the partnership's debts, including those another partner incurs."
+  },
+  {
+   "term": "Limited partnership (LP)",
+   "definition": "A partnership formed by a state filing (Certificate of Limited Partnership) with at least one general partner, who manages and has full liability, and one or more limited partners, whose liability is limited to their investment."
+  },
+  {
+   "term": "Limited liability partnership (LLP)",
+   "definition": "A partnership registered with the state that protects partners from business debts and other partners' misconduct. In California, it is available only to certain licensed professions, such as law and accountancy."
+  },
+  {
+   "term": "Limited liability company (LLC)",
+   "definition": "A separate legal entity owned by members that combines limited liability with pass-through taxation by default. It is formed by filing Articles of Organization and governed by an operating agreement."
+  },
+  {
+   "term": "Disregarded entity",
+   "definition": "The default federal tax status of a single-member LLC: the IRS ignores the LLC for income tax and the owner reports its income directly, like a sole proprietorship."
+  },
+  {
+   "term": "C corporation",
+   "definition": "The default corporate tax status: the corporation pays tax on its profits, and shareholders pay tax again on dividends (double taxation). There is no limit on the number or type of shareholders."
+  },
+  {
+   "term": "S corporation",
+   "definition": "A corporation (or an LLC taxed as one) that elects on IRS Form 2553 to pass income through to its shareholders. It can have at most 100 shareholders, who must be U.S. citizens or residents or certain trusts and estates, and only one class of stock."
+  },
+  {
+   "term": "Professional corporation (PC)",
+   "definition": "A corporation owned by licensed professionals to provide services that require a license. In California, professionals use a PC under the Moscone-Knox Act; an LLC cannot provide licensed professional services there."
+  },
+  {
+   "term": "Articles of Organization / Incorporation",
+   "definition": "The formation documents filed with the Secretary of State: Articles of Organization create an LLC (California Form LLC-1) and Articles of Incorporation create a corporation."
+  },
+  {
+   "term": "Operating agreement / bylaws",
+   "definition": "Internal governing documents. An operating agreement sets the LLC members' rights, duties and management; bylaws set a corporation's rules for its board, officers, meetings and voting."
+  },
+  {
+   "term": "Registered agent (agent for service of process)",
+   "definition": "The person or company named in state filings to receive lawsuits and official notices for the business. California calls it the agent for service of process and requires a California address."
+  },
+  {
+   "term": "Statement of Information",
+   "definition": "California's report of a company's addresses, managers or officers and agent. An LLC files its first one within 90 days of formation and then every two years; a corporation files within 90 days and then every year."
+  },
+  {
+   "term": "EIN (Employer Identification Number)",
+   "definition": "The nine-digit federal tax ID the IRS assigns to a business, used for tax returns, payroll, bank accounts, licenses and credit. The IRS confirms it in a CP 575 notice."
+  },
+  {
+   "term": "Responsible party",
+   "definition": "The individual who controls or manages the entity and whose SSN or ITIN must appear on the EIN application (Form SS-4)."
+  },
+  {
+   "term": "Piercing the corporate veil",
+   "definition": "A court holding owners personally liable for a company's debts despite its limited liability, usually because the corporate form was abused or the company was undercapitalized."
+  },
+  {
+   "term": "Conflict check",
+   "definition": "A search of the firm's records, run before a consultation is booked or representation is accepted, to make sure no conflict of interest prevents the firm from representing the potential client."
+  },
+  {
+   "term": "Engagement letter",
+   "definition": "The written agreement between the law firm and the client that sets the scope of representation, fees and billing terms. The client signs and returns it to retain the firm."
+  },
+  {
+   "term": "Due diligence",
+   "definition": "A systematic investigation of the legal, financial, operational and regulatory risks of a deal or counterparty before a transaction is completed, such as an acquisition, investment or joint venture."
+  },
+  {
+   "term": "UCC filing (UCC-1 financing statement)",
+   "definition": "A public notice, filed with the Secretary of State, that a creditor claims a security interest in a debtor's personal property, such as equipment or inventory."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Business Law Training - Day 1",
+   "text": "Title slide: 'Business Law Training, Day 1' with the Legal Support Help logo, beside a photo of two business people shaking hands over a desk with a brass scale of justice and a stack of law books."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: The goal is to achieve a foundational comprehension of Business Law, particularly regarding different types of business entities, their legal attributes, and the legal assistant's responsibilities in the entity formation process. Participants will learn to: identify suitable entity types based on client requirements; prepare standard formation documents; understand essential compliance obligations for continued business operations. (Shown beside a statue of Lady Justice and a gavel.)"
+  },
+  {
+   "n": 3,
+   "title": "Table of Contents",
+   "text": "Table of Contents: Business Law Foundations and Legal Assistant Responsibilities. Business Law and Its Principles; Types of Business Entities; Overview of Business Formation; Filing Articles of Organization/Incorporation; EIN and Tax Registration Basics; Client Intake / Entity Selection Workflows; Public Records Search; Due Diligence Techniques; Contracts."
+  },
+  {
+   "n": 4,
+   "title": "Business Law Overview",
+   "text": "Business Law overview. Business Law, also known as Commercial Law, governs the rights, relations, and conduct of persons and businesses engaged in commerce, trade, and sales. It includes both Private Law and Public Law elements, covering areas such as: Entity Formation and Structure (LLCs, Corporations, etc.); Contracts and Agreements; Employment Law; Compliance and Regulatory Requirements; Taxation and Reporting; Intellectual Property; Mergers and Acquisitions. Business Law ensures fairness, protects business interests, provides legal remedies, and fosters ethical practices. (Shown with a gavel on a chalkboard reading 'Business Law'.)"
+  },
+  {
+   "n": 5,
+   "title": "Business Law Principles: Why It Matters in a Legal Setting",
+   "text": "Business Law principles. In a legal setting, Business Law is critical for: advising clients on selecting the proper business entity based on liability, taxation, and operational needs; drafting and filing essential documents such as Articles of Organization or Incorporation; ensuring compliance with state and federal regulations; protecting business interests through contracts and legal agreements; assisting in transactions such as forming partnerships, dissolving entities, or transferring ownership."
+  },
+  {
+   "n": 6,
+   "title": "Business Law Principles: How Legal Assistants Support Attorneys",
+   "text": "Business Law principles. For legal assistants, understanding Business Law helps support attorneys by: managing deadlines and filing requirements; communicating with state agencies; organizing and maintaining business records; helping with due diligence and regulatory research."
+  },
+  {
+   "n": 7,
+   "title": "Business Law Glossary: Formation & Structure Terms",
+   "text": "Business Law Glossary - Formation & Structure Terms (Term: Definition; Example / Notes). Articles of Incorporation: legal document that forms a corporation; filed with the state. Bylaws: internal rules for managing a corporation; dictates board duties and voting. Corporation: a separate legal entity owned by shareholders; offers limited liability. LLC (Limited Liability Company): business structure combining liability protection and tax benefits; common for small to mid-sized businesses. Operating Agreement: internal document outlining LLC operations; covers members' rights and duties. Partnership: business jointly owned by two or more people; partners share profits and liabilities. Joint Venture: temporary business arrangement between entities; each retains legal independence."
+  },
+  {
+   "n": 8,
+   "title": "Business Law Glossary: Contracts & Transactions",
+   "text": "Business Law Glossary - Contracts & Transactions (Term: Definition; Example / Notes). Contract: a legally enforceable agreement; must include offer, acceptance, consideration. Breach of Contract: violation of contract terms; can result in damages or legal action. Rescission: canceling a contract and restoring original conditions; often due to misrepresentation or fraud. Damages: monetary compensation for loss or injury; can be compensatory, punitive, or nominal. Warranty: promise about product/service quality; can be implied or explicitly stated. Indemnity: compensation for loss or liability; common in service or subcontracting agreements."
+  },
+  {
+   "n": 9,
+   "title": "Business Law Glossary: Liability & Compliance",
+   "text": "Business Law Glossary - Liability & Compliance (Term: Definition; Example / Notes). Fiduciary Duty: duty to act in another's best interest; directors owe fiduciary duties to shareholders. Limited Liability: protection of personal assets from business debts; available in LLCs and corporations. Vicarious Liability: responsibility for another's actions; employers may be liable for employees' misconduct. Piercing the Veil: holding owners personally liable despite corporate structure; happens when the corporate form is abused. Undercapitalization: insufficient funds to cover liabilities; can result in veil-piercing in litigation."
+  },
+  {
+   "n": 10,
+   "title": "Business Law Glossary: Employment & Operations",
+   "text": "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; must be reasonable in scope and duration. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
+  },
+  {
+   "n": 11,
+   "title": "Business Law Glossary: Transactions & Commercial Law",
+   "text": "Business Law Glossary - Transactions & Commercial Law (Term: Definition; Example / Notes). Capital: money/assets invested in a business; can include startup funding, property. Equity: ownership interest in a company; founders often hold equity in startups. UCC (Uniform Commercial Code): governs commercial transactions in the U.S.; includes rules on sales, negotiable instruments. Negotiable Instrument: a signed document promising payment to a specified person; examples: checks, promissory notes. Trade Secret: confidential business information that provides a competitive edge; protected indefinitely as long as it stays secret."
+  },
+  {
+   "n": 12,
+   "title": "Business Law Glossary: Intellectual Property & End of Business",
+   "text": "Business Law Glossary - Intellectual Property & End of Business (Term: Definition; Example / Notes). Intellectual Property: legal protection for intangible creations; includes copyrights, patents, and trademarks. Merger: two companies combine into one; can be mutual or hostile. Dissolution: legal termination of a business entity; includes settling debts and distributing assets. Winding Up: the process of closing a business's affairs; step prior to dissolution. Statute of Limitations: timeframe for bringing legal action; varies by claim and jurisdiction. Void Contract: a contract with no legal effect; e.g., contracts for illegal activities."
+  },
+  {
+   "n": 13,
+   "title": "Types of Business Entities: Sole Proprietorship",
+   "text": "Sole Proprietorship: a business owned and operated by one individual, with no legal separation between the owner and the business. Formation: no formal filing required (except business license/DBA if applicable). Liability: owner is personally liable for all debts and legal obligations. Taxes: pass-through taxation; income reported on the owner's personal tax return (Schedule C). Pros: simple and inexpensive to form; full control by the owner; minimal regulatory burden. Cons: unlimited personal liability; harder to raise capital; business dies with the owner. Example: a freelance graphic designer or local bakery run by one person."
+  },
+  {
+   "n": 14,
+   "title": "Types of Business Entities: Partnership (GP and LP)",
+   "text": "Partnership: a partnership is a business entity formed when two or more people agree to share profits and responsibilities in a business. General Partnership (GP): an arrangement where all partners equally share in the management, profits, and liabilities of the business. Limited Partnership (LP): a partnership that includes at least one general partner (with full liability) and one or more limited partners (investors with limited liability)."
+  },
+  {
+   "n": 15,
+   "title": "Partnership: General Partnership Key Characteristics",
+   "text": "General Partnership (GP) - key characteristics. Formation: no formal filing required in most states (can be oral or written, though written is best practice). Liability: each partner is personally liable for business debts and legal claims, including those incurred by other partners. Management: all partners typically have equal control unless otherwise agreed. Taxation: pass-through taxation (profits/losses reported on each partner's tax return)."
+  },
+  {
+   "n": 16,
+   "title": "Partnership: General Partnership - Legal Assistant Role",
+   "text": "General Partnership (GP) - Legal Assistant Role: draft or review Partnership Agreements; verify state rules on registration or business licenses; maintain internal documents such as meeting notes and profit allocations."
+  },
+  {
+   "n": 17,
+   "title": "Partnership: Limited Partnership Key Characteristics",
+   "text": "Limited Partnership (LP) - key characteristics. Formation: requires formal state filing (typically Certificate of Limited Partnership). Liability: General Partner(s) have full personal liability and management control; Limited Partner(s) have liability limited to their investment and no management role. Management: only general partners manage the business. Taxation: pass-through, but can be structured differently for limited partners."
+  },
+  {
+   "n": 18,
+   "title": "Corporation (Inc.): Key Features",
+   "text": "Corporation (Inc.): a corporation is a separate legal entity formed under state law that can own property, enter into contracts, sue or be sued, and exist independently from its owners (shareholders). Key features of a corporation: Legal Personhood - the corporation is distinct from its owners. Limited Liability - shareholders are typically not personally liable for business debts. Perpetual Existence - continues regardless of ownership changes. Formal Structure - requires a board of directors, officers, bylaws, and annual meetings."
+  },
+  {
+   "n": 19,
+   "title": "Types of Corporations: C-Corporation",
+   "text": "Types of corporations: 1. C-Corporation (C-Corp): the default corporate structure under IRS rules. Characteristics: taxed as a separate entity; double taxation - profits are taxed at the corporate level, and again when distributed as dividends; no limit on number or type of shareholders; suitable for larger businesses, especially those planning to attract investors or go public."
+  },
+  {
+   "n": 20,
+   "title": "Types of Corporations: S-Corporation",
+   "text": "Types of corporations: S-Corporation (S-Corp): a corporation that elects special tax status with the IRS (via Form 2553). Characteristics: avoids double taxation - profits/losses pass through to shareholders' personal returns. Must meet IRS eligibility requirements: U.S.-based; maximum of 100 shareholders; all shareholders must be U.S. individuals or certain trusts/estates; only one class of stock. Still a corporation under state law with formalities."
+  },
+  {
+   "n": 21,
+   "title": "Limited Liability Company (LLC): Features",
+   "text": "Limited Liability Company (LLC): an LLC is a hybrid business structure that combines the liability protection of a corporation with the tax flexibility and simplicity of a partnership or sole proprietorship. Table (Feature: Description). Legal Status: separate legal entity from its owners (called members). Liability Protection: members are not personally liable for the debts or liabilities of the LLC. Taxation: pass-through taxation by default (profits/losses flow through to members). Management Structure: can be member-managed or manager-managed. Formalities: fewer corporate formalities than corporations (no annual meetings required in many states). Flexible Ownership: no limit on number of members; members can be individuals, corporations, or other LLCs."
+  },
+  {
+   "n": 22,
+   "title": "LLC: Tax Options",
+   "text": "Tax options for an LLC (LLC Type: Default Tax Status; Optional Tax Election). Single-Member LLC: disregarded entity (like sole proprietorship); can elect to be taxed as a C-Corp or S-Corp. Multi-Member LLC: partnership (default); can elect C-Corp or S-Corp tax treatment."
+  },
+  {
+   "n": 23,
+   "title": "LLC: Legal Assistant Responsibilities",
+   "text": "LLC - Legal Assistant Responsibilities. Legal assistant tasks: file Articles of Organization; assist in drafting Operating Agreements; ensure name availability and compliance with state naming rules; coordinate EIN application and manage filing deadlines; monitor annual reporting or franchise tax requirements."
+  },
+  {
+   "n": 24,
+   "title": "Professional Entities (PLLC & PC)",
+   "text": "Professional Entities (PLLC & PC): Professional Entities are required when the services offered can only be legally provided by licensed individuals under state law. Most states prohibit traditional LLCs or corporations from offering professional services."
+  },
+  {
+   "n": 25,
+   "title": "Professional Entities: Professional Limited Liability Company (PLLC)",
+   "text": "Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): a form of LLC specifically for licensed professionals. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
+  },
+  {
+   "n": 26,
+   "title": "Professional Entities: Legal Assistant Tasks",
+   "text": "Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific PLLC formation documents; file Articles of Organization for PLLC with appropriate licensing board approval if required; help prepare a PLLC Operating Agreement."
+  },
+  {
+   "n": 27,
+   "title": "Limited Liability Partnership (LLP)",
+   "text": "Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: two or more licensed professionals or business partners. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
+  },
+  {
+   "n": 28,
+   "title": "Comparison Table of Business Entities",
+   "text": "Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only, managed like LLC or corp. Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - 2+ licensed professionals (in some states); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); operating agreement (PLLC) / bylaws (PC). State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); often limited to professionals (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
+  },
+  {
+   "n": 29,
+   "title": "Common Business Contract Terms (1)",
+   "text": "Common business contract terms (Term: Definition). Amendment: a change, correction, clarification, or deletion to an agreement you have already signed. Asset: something valuable that belongs to a business entity, organization, or private individual. Contractor: a person or company that is hired to do work for another person. Doing Business As (DBA): a name under which a company does business that is not the legal name of the company as shown in its company statutes. Entity Number: the identification number assigned to a business entity by the state (usually by the Secretary of State). Legal Entity: refers to any business, organization, or individual that's required to meet legal obligations as set by local, state, and federal laws; it can own property, sign contracts, sue or be sued, and be held accountable for its actions."
+  },
+  {
+   "n": 30,
+   "title": "Common Business Contract Terms (2)",
+   "text": "Common business contract terms (Term: Definition). Lessee: a person who is granted a lease; a person who rents property from another. Lessor: the person who grants a lease; rents property to another. Limited Liability Company (LLC): a business structure that offers limited liability protection and pass-through taxation. Registered Agent: a person or entity who has been appointed to receive important tax and legal documents on behalf of a company. S Corporation (S-Corp): a business structure that is permitted under the tax code to pass its taxable income, credits, deductions, and losses directly to its shareholders. Shareholder: a person who owns stock in a corporation. Sole Proprietorship: an unincorporated business with only one owner. Stock: one of the equal parts into which a company's capital is divided; represents ownership in a corporation. Written Consent: a document signed by either the shareholders or directors of a corporation in lieu of holding a formal meeting to make a corporate decision."
+  },
+  {
+   "n": 31,
+   "title": "Common Business Contract Terms (3)",
+   "text": "Common business contract terms (Term: Definition). Asset Purchase Agreement: legal document that outlines the terms and conditions of a transaction between a buyer and a seller for the purchase and sale of specific assets. Client Services Agreement: legal document between a party and a service provider that outlines the terms of the relationship with the client. Employee Handbook: a document that outlines the core values of a company and its policies and guidelines for employee conduct and expectations. Employment Agreement: a contract between an employer and an employee that defines the terms and conditions of employment. Equipment Lease Agreement: a contractual agreement between the owner of the equipment and a lessee who wants to use the equipment for a specific period in exchange for payments."
+  },
+  {
+   "n": 32,
+   "title": "Common Business Contract Terms (4)",
+   "text": "Common business contract terms (Term: Definition). Secured Promissory Note: an agreement where the borrower puts something of value up as collateral to safeguard the value of the loan. Shareholders Agreement: an arrangement among a company's shareholders that describes how the company should be operated and outlines shareholders' rights and obligations. Stock Purchase Agreement: a contract under which a seller transfers stock of a corporation to a buyer. Unsecured Promissory Note: an obligation for payment without any property securing the payment. Website Terms Agreement: an agreement where you let the public know the terms, rules, and guidelines for using your website or mobile app."
+  },
+  {
+   "n": 33,
+   "title": "Contract Drafting Process Sample Flow Chart",
+   "text": "Contract drafting process - sample flow chart: an infinity-loop diagram showing the contract lifecycle as a continuous cycle: Initiate, Draft, Share, Review, Negotiate, Finalize, Approve, Sign, Store, and Amend/Renew, which leads back to the start."
+  },
+  {
+   "n": 34,
+   "title": "Pre-Intake Phase: The Beginning of the Intake Process",
+   "text": "The Pre-intake Phase; the beginning of the Intake Process. Process: 1. Lead will contact the law firm in the form of: a. call; b. email; c. text message; d. website chat. 2. Response method to the lead: a. receptionist method; b. attorney; c. paralegal; d. in-house/virtual assistant."
+  },
+  {
+   "n": 35,
+   "title": "Pre-Intake Phase: New Client Intake Process",
+   "text": "Pre-intake phase: it is a process whereby the firm collects information about a lead and sees if it's a potential new client (PNC). New Client Intake Process graphic: 1. Qualify lead - check the qualification of a new potential client and see if the lead is qualified. 2. Conduct conflict check - before proceeding, conduct a conflict check to ensure there are no conflicts of interest that would prevent them from representing the client. 3. Follow up - if the lead meets the qualifications, proceed to save the PNC's information and initiate a follow-up using the firm's means of communication to schedule a consultation. 4. Inform lead - inform the lead if they are unqualified."
+  },
+  {
+   "n": 36,
+   "title": "Scheduling Consultation",
+   "text": "Scheduling consultation: this is one of the most common tasks a legal assistant should know. You will be responsible for scheduling any client/PNC-Attorney meetings. Here are some things you will need to put your eye on when scheduling: 1. Attorney's availability. 2. Conflict check. 3. Urgency of the meeting."
+  },
+  {
+   "n": 37,
+   "title": "Scheduling Consultation: Notes for Legal Assistant",
+   "text": "Scheduling consultation - notes for legal assistant: it is always your responsibility to always check the Attorney's availability when scheduling a meeting. You also need to make sure that there will be no conflicts with the scheduled appointments and identify the urgency of the meeting so you'll get to decide if the meeting should be done immediately or can be done the following days."
+  },
+  {
+   "n": 38,
+   "title": "Appointment Scheduling Procedure",
+   "text": "Appointment scheduling procedure (Step: Action; Notes). 1: Call the client/PNC on their registered mobile number; use contact info from the system. 2: If unreachable, leave a voice message requesting a callback; maintain professionalism, mention reason for call. 3: Send a follow-up email after the call; especially important for email-preferring clients. 4: Clearly state the purpose of the communication (scheduling a consultation); transparency builds trust. 5: Offer the best available attorney time slots; allow client to choose what works best for them. 6: If client prefers email, send a calendar link invite; use tools like Calendly or Outlook if applicable. 7: Once a date and time is confirmed, inform client you will calendar it and they should watch for the email invite; mention it will contain the meeting link. 8: Calendar the meeting immediately to block the time; prevent double-booking. 9: Call or text the client/PNC to confirm they received the meeting invitation; final confirmation step to ensure clarity and attendance."
+  },
+  {
+   "n": 39,
+   "title": "Initial PNC Meeting and Onboarding (1)",
+   "text": "Initial PNC meeting and onboarding: 1. The process of contract drafting begins with an initial consultation or meeting between the client and the attorney(s) or legal team. During this meeting, the attorney gathers information about the client's legal needs, objectives, and any relevant details about the case."
+  },
+  {
+   "n": 40,
+   "title": "Initial PNC Meeting and Onboarding (2)",
+   "text": "Initial PNC meeting and onboarding: 2. After the initial meeting, the attorney assesses the client's situation, reviews any relevant documents, and conducts legal research if necessary to analyze the legal issues involved."
+  },
+  {
+   "n": 41,
+   "title": "Initial PNC Meeting and Onboarding (3)",
+   "text": "Initial PNC meeting and onboarding: 3. Based on the assessment, the attorney prepares a proposal or engagement letter outlining the scope of work, the legal services to be provided, the fee structure (e.g., hourly rates, flat fees, retainer), and any other terms and conditions relevant to the representation. This document serves as a contract between the law firm and the client."
+  },
+  {
+   "n": 42,
+   "title": "Initial PNC Meeting and Onboarding (4)",
+   "text": "Initial PNC meeting and onboarding: 4. After the contract is executed, the law firm initiates the onboarding process, which may include collecting additional information and documents from the client, setting up billing arrangements, and establishing communication protocols."
+  },
+  {
+   "n": 43,
+   "title": "Engagement Letter",
+   "text": "Engagement letter: an engagement letter serves as a formal written agreement outlining the business relationship between a client and a company. Once the firm confirms representation, they provide the client with an engagement letter outlining the scope of representation, fees, billing terms, and other relevant details. The client reviews, signs, and returns the engagement letter to formally retain the law firm's services."
+  },
+  {
+   "n": 44,
+   "title": "Engagement Letter: Contract Drafting Steps",
+   "text": "Engagement letter - contract drafting steps shown as five icons: client emails the necessary information for the contract; create the first initial draft of contract; client meeting to review the drafted contract; create the final draft of contract; all parties sign the contract."
+  },
+  {
+   "n": 45,
+   "title": "Overview of Business Formation",
+   "text": "Overview of business formation - step graphic: Determine the business structure (choose from sole proprietorship, partnership, LLC, corporation, etc.). Choose a business name (must be unique and compliant with state naming rules). Designate a registered agent (a person or company authorized to receive legal documents). Prepare and file formation documents (varies by entity: Articles of Organization (LLC), Articles of Incorporation (Corp), etc.). Draft governing documents (Operating Agreement (LLC), Bylaws (Corporation), Partnership Agreements). Obtain an EIN (Employer Identification Number) - required for tax filings, payroll, and bank accounts. Register for taxes and permits - includes state tax accounts, sales tax permits, and local licenses. Comply with ongoing requirements - annual reports, franchise tax filings, etc."
+  },
+  {
+   "n": 46,
+   "title": "Overview of Business Formation: Summary",
+   "text": "Overview of business formation: forming a business involves choosing a legal structure, registering it with the state, and ensuring compliance with tax and regulatory requirements. Legal assistants play a critical support role throughout this process. (Shown beside a photo of a team reviewing work at a laptop.)"
+  },
+  {
+   "n": 47,
+   "title": "Formation Process (1)",
+   "text": "Formation process: Choose a business name - must be unique and meet state naming requirements. File formation documents - usually Articles of Incorporation (Corporation) or Articles of Organization (LLC) with the Secretary of State. Designate a registered agent - a point of contact for legal documents."
+  },
+  {
+   "n": 48,
+   "title": "Formation Process (2)",
+   "text": "Formation process: Obtain an EIN - Employer Identification Number from the IRS for tax and banking purposes. Create internal agreements - such as an Operating Agreement (LLC) or Bylaws (Corporation). Register for state taxes and licenses - depending on jurisdiction and business type."
+  },
+  {
+   "n": 49,
+   "title": "Legal Considerations",
+   "text": "Legal considerations: Liability protection - some entities shield personal assets from business debts. Tax implications - entities differ in how profits are taxed; an accountant or CPA can assist in understanding, minimizing, and fulfilling tax obligations, ensuring compliance with relevant tax laws based on the chosen business entity. Compliance - ongoing obligations include annual reports, fees, and corporate formalities."
+  },
+  {
+   "n": 50,
+   "title": "Articles of Organization/Incorporation",
+   "text": "Articles of Organization/Incorporation: these are the official documents filed with the Secretary of State (or similar state agency) to legally create: LLC (Limited Liability Company) - Articles of Organization; Corporation (Inc., S-Corp, C-Corp) - Articles of Incorporation."
+  },
+  {
+   "n": 51,
+   "title": "Articles of Organization/Incorporation: Comparative Table",
+   "text": "Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states. Duration - optional. Stock Information - not required (LLC); required (number of shares, par value) (corporation)."
+  },
+  {
+   "n": 52,
+   "title": "Common Filing Requirements (Most States) (1)",
+   "text": "Common filing requirements (most states): Entity Name - must be unique and compliant with state naming rules. Principal Business Address. Registered Agent and Office - person or business authorized to accept legal documents. Organizer/Incorporator's Information - the person preparing and submitting the form."
+  },
+  {
+   "n": 53,
+   "title": "Common Filing Requirements (Most States) (2)",
+   "text": "Common filing requirements (most states), continued: Management Structure / Initial Directors. Business Purpose - some states require a general or specific statement. Effective Date - immediate or future date (optional). Filing Fee - varies by state (ranges from $50-$500+). Optional: Duration Clause - especially for LLCs."
+  },
+  {
+   "n": 54,
+   "title": "Filing Methods",
+   "text": "Filing methods: Online - most efficient and preferred by states. Mail - slower; may require notarization. In-Person - for urgent filings (some states allow expedited processing)."
+  },
+  {
+   "n": 55,
+   "title": "What's Next?",
+   "text": "What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Initial Report or Statement of Information (required in CA, FL, NY, etc.)."
+  },
+  {
+   "n": 56,
+   "title": "Legal Assistant Tips",
+   "text": "Legal assistant tips: double-check entity name availability before filing; use the correct form for the state - each state has its own version; be aware of annual reporting requirements after formation; keep a filed, stamped copy of the Articles for your records; track filing deadlines and follow up if certificate isn't received."
+  },
+  {
+   "n": 57,
+   "title": "EIN and Tax Registration Basics: What Is an EIN?",
+   "text": "EIN and tax registration basics - What is an EIN? Employer Identification Number (EIN), also known as a Federal Tax Identification Number, is a unique 9-digit number assigned by the IRS to identify a business entity for tax purposes. Used for: opening business bank accounts; hiring employees; filing federal and state tax returns; applying for business licenses; applying for credit or loans."
+  },
+  {
+   "n": 58,
+   "title": "EIN and Tax Registration Basics: Who Needs an EIN?",
+   "text": "EIN and tax registration basics - Who needs an EIN? You need an EIN if the business: has employees; operates as a corporation or partnership; files tax returns for employment, excise, or alcohol/firearms/tobacco; withholds taxes on income paid to a non-resident alien; has a Keogh plan (retirement plan for self-employed); is involved in certain trusts, estates, or non-profits."
+  },
+  {
+   "n": 59,
+   "title": "EIN and Tax Registration Basics: How to Apply - Methods",
+   "text": "EIN and tax registration basics - How to apply for an EIN. Application methods: Online - fastest method via IRS website (for entities located in the U.S. or U.S. territories). Fax - submit IRS Form SS-4. Mail - send completed Form SS-4 to the IRS. Phone - for international applicants only."
+  },
+  {
+   "n": 60,
+   "title": "EIN and Tax Registration Basics: How to Apply - Required Info",
+   "text": "EIN and tax registration basics - How to apply for an EIN. Required info: legal name and structure of the business; responsible party's SSN or ITIN; business address; reason for applying (e.g., new business, hiring employees)."
+  },
+  {
+   "n": 61,
+   "title": "EIN and Tax Registration Basics: State Tax Registration",
+   "text": "EIN and tax registration basics - State tax registration: in addition to an EIN, most businesses need to register with their state's tax authority. Common state tax types: Sales Tax - for selling goods or services; Withholding Tax - for employee wages; Franchise Tax - for doing business in certain states; Unemployment Insurance (UI) - if you hire employees. Where to register: each state has its own Department of Revenue or Taxation portal; some states offer combined registration portals for multiple tax types."
+  },
+  {
+   "n": 62,
+   "title": "EIN and Tax Registration Basics: Tips for Assistants",
+   "text": "EIN and tax registration basics - Tips for assistants: always verify the business structure (LLC, Corp, Sole Proprietor) before EIN application; ensure the responsible party's name and SSN/ITIN match IRS records to avoid rejections; save the EIN confirmation letter (CP 575) securely - it's often needed later for loans, banking, and licenses; keep track of state-specific deadlines and renewal requirements for tax registrations."
+  },
+  {
+   "n": 63,
+   "title": "Client Intake Workflow: Step 1 - Initial Contact",
+   "text": "Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 1: Initial contact. Method: email, call, intake form, or referral. Record basic details: client's full name and contact info; preferred communication channel; referral source (if any)."
+  },
+  {
+   "n": 64,
+   "title": "Client Intake Workflow: Step 2 - Intake Form Completion",
+   "text": "Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 2: Intake form completion. Collect detailed information: business idea / name; nature of business (industry, products/services); location of operations (state and county); business partners/investors involved; number of employees expected; funding sources; anticipated revenue."
+  },
+  {
+   "n": 65,
+   "title": "Client Intake Workflow: Steps 3-4 - Conflict Check and Scheduling",
+   "text": "Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 3: Conflict check - run a conflict of interest check in firm's database. Step 4: Schedule consultation with attorney - ensure all relevant documents are ready for review: any previous business filings (if applicable); licenses, leases, or contracts; share intake summary with attorney in advance."
+  },
+  {
+   "n": 66,
+   "title": "Entity Selection Workflow: Step 1 - Initial Legal Consultation",
+   "text": "Client intake & entity selection workflows - Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 1: Initial legal consultation, covering the options: sole proprietorship; partnership (GP, LP, LLP); Limited Liability Company (LLC); corporation (C-Corp or S-Corp); nonprofit organization."
+  },
+  {
+   "n": 67,
+   "title": "Entity Selection Workflow: Step 2 - Entity Comparison",
+   "text": "Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 2: Entity comparison based on key factors (Factor: LLC; S-Corp; C-Corp; Partnership). Liability protection: yes; yes; yes; limited. Tax flexibility: yes; pass-through; double; pass-through. Formalities: low; medium; high; low. Ownership restrictions: none; 100 or fewer U.S. shareholders; none; varies."
+  },
+  {
+   "n": 68,
+   "title": "Entity Selection Workflow: Step 3 - Recommendation & Selection",
+   "text": "Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 3: Recommendation & selection - attorney recommends the entity type; client confirms decision; document selection and rationale in the client file."
+  },
+  {
+   "n": 69,
+   "title": "Post-Selection Tasks: Step 1 - Name Availability Check",
+   "text": "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 1: Name availability check - use state SOS (Secretary of State) website; confirm domain name availability (optional)."
+  },
+  {
+   "n": 70,
+   "title": "Post-Selection Tasks: Step 2 - Draft and File Formation Document",
+   "text": "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; Partnership: Partnership Agreement; submit to Secretary of State."
+  },
+  {
+   "n": 71,
+   "title": "Post-Selection Tasks: Steps 3-4 - EIN and Internal Records",
+   "text": "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 3: Obtain EIN - file IRS Form SS-4 or apply online. Step 4: Create internal records - Operating Agreement / Bylaws; Partnership Agreements; meeting minutes (if applicable)."
+  },
+  {
+   "n": 72,
+   "title": "Post-Selection Tasks: Step 5 - Register for State Tax",
+   "text": "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 5: Register for state tax - sales tax permit; withholding tax registration; unemployment registration (if hiring)."
+  },
+  {
+   "n": 73,
+   "title": "Ongoing Support",
+   "text": "Ongoing support: set reminders for annual filings; assist in applying for business licenses/permits; maintain corporate book or compliance binder."
+  },
+  {
+   "n": 74,
+   "title": "Public Records Search: What Are Public Records?",
+   "text": "Public records search - workflow & guidelines. What are public records? Public records are documents or pieces of information not considered confidential, made available by government agencies for public inspection."
+  },
+  {
+   "n": 75,
+   "title": "Public Records Search: Types of Public Records Commonly Searched",
+   "text": "Types of public records commonly searched (Record Type: Used For; Where to Search). Business filings: entity status, ownership, registered agent; Secretary of State website. Court records: civil, criminal, or family case history; county or state court websites. Property records: ownership history, tax assessments; County Assessor or Recorder's Office. UCC filings: secured transactions (e.g., business loans); Secretary of State (UCC Division). Bankruptcy records: chapter filings, discharge status; PACER (Public Access to Court Electronic Records). Lien & judgment records: financial claims against individuals/businesses; county clerk or court records. Professional licenses: verifying certifications, status; state licensing boards. Criminal records: background checks; local police department or state DOJ. Voter registration: residency and eligibility (if publicly allowed); county election board. Marriage/divorce records: status, history; vital records office or county court."
+  },
+  {
+   "n": 76,
+   "title": "Public Records Search: Step 1 - Define Purpose",
+   "text": "General workflow for conducting a public records search. Step 1: Define purpose. What are you trying to confirm or uncover? Business due diligence? Legal background? Property research? Employment or license verification?"
+  },
+  {
+   "n": 77,
+   "title": "Public Records Search: Step 2 - Identify Jurisdiction",
+   "text": "General workflow for conducting a public records search. Step 2: Identify jurisdiction. Start at the local level (county/city) before checking state or federal sources. Jurisdictions may vary depending on: type of record (e.g., criminal = county, business = state); location of person/entity."
+  },
+  {
+   "n": 78,
+   "title": "Public Records Search: Step 3 - Gather Known Information",
+   "text": "General workflow for conducting a public records search. Step 3: Gather known information: full name (with any aliases); business name or DBA (doing business as); state or county of registration/residence; dates (approximate if not exact); property address (for real estate searches)."
+  },
+  {
+   "n": 79,
+   "title": "Public Records Search: Step 4 - Search Using Official Government Portals",
+   "text": "General workflow for conducting a public records search. Step 4: Search using official government portals. Examples: business entities - Secretary of State websites; court cases - state judiciary portals or PACER.gov; real estate - local Assessor or Property Appraiser sites; licensing boards - state board websites (e.g., Bar Association, Medical Board)."
+  },
+  {
+   "n": 80,
+   "title": "Public Records Search: Step 5 - Document & Save Findings",
+   "text": "General workflow for conducting a public records search. Step 5: Document & save findings - screenshot or download records. Note: source/website; date accessed; case/record number (if applicable)."
+  },
+  {
+   "n": 81,
+   "title": "Public Records Search: Step 6 - Cross-Verify If Needed",
+   "text": "General workflow for conducting a public records search. Step 6: Cross-verify if needed. If results seem unclear, search by: alternate spellings; county-to-county variations; entity name vs. owner name."
+  },
+  {
+   "n": 82,
+   "title": "Public Records Search: Best Practices & Legal Considerations",
+   "text": "Best practices & legal considerations: use official sources only - avoid unverified third-party websites; do not misuse or misrepresent information (e.g., for discrimination or without consent where required); be aware of FOIA (Freedom of Information Act) limits and exemptions; respect privacy laws, especially when handling sensitive data (e.g., SSN, DOB)."
+  },
+  {
+   "n": 83,
+   "title": "Due Diligence",
+   "text": "Due diligence: in Business Law, due diligence refers to a systematic, investigative process aimed at uncovering all legal, financial, operational, and regulatory risks before consummating a transaction (e.g., acquisitions, investments, joint ventures)."
+  },
+  {
+   "n": 84,
+   "title": "Due Diligence Primary Techniques: Legal Due Diligence (1)",
+   "text": "Due diligence primary techniques - Legal due diligence: Corporate structure & governing documents - review articles of incorporation, bylaws, shareholder agreements, board minutes, certificates of good standing. Contracts and agreements - scrutinize customer, supplier, lease, loan, employment, IP, partnership, franchise contracts, focusing on termination options, indemnities, liabilities, exclusivity, confidentiality."
+  },
+  {
+   "n": 85,
+   "title": "Due Diligence Primary Techniques: Legal Due Diligence (2)",
+   "text": "Due diligence primary techniques - Legal due diligence, continued: Litigation and disputes - identify pending, past, or threatened litigation and assess their material impact. IP portfolio - confirm ownership of patents, trademarks, copyrights, trade secrets; verify proper licensing. Regulatory compliance - check permits, licenses, environmental adherence, industry-specific regulations (e.g., FCPA, data privacy)."
+  },
+  {
+   "n": 86,
+   "title": "Due Diligence Primary Techniques: Financial & Operational",
+   "text": "Due diligence primary techniques - Financial & operational due diligence: while often separated, these threads are tightly interwoven. Financial review - analyze audited financials, tax filings, liabilities, cash flows, debt structure; spot debt obligations and contingent liabilities. Operational due diligence (ODD) - evaluate operational execution (supply chains, manufacturing, IT systems, scalability and efficiency); often done by external consultants. Commercial due diligence - investigate market position, competitive landscape, customer concentration, sales channels, recurring revenues."
+  },
+  {
+   "n": 87,
+   "title": "Due Diligence Primary Techniques: Human Capital & Management",
+   "text": "Due diligence primary techniques - Human capital & management due diligence: Employee and management assessment - review employment contracts, benefits, union issues, HR policies; examine senior management track record, incentives, and alignment with strategic goals. Cultural fit - especially crucial in M&A, as mismatches can derail integrations."
+  },
+  {
+   "n": 88,
+   "title": "Due Diligence Primary Techniques: Third-Party & KYB/KYC",
+   "text": "Due diligence primary techniques - Third-party & KYB/KYC due diligence: Vendor/customer underwriting - check financial viability, regulatory compliance, contractual performance of key vendors and clients. Know-Your-Business (KYB) and Know-Your-Customer (KYC) - verify identities, UBOs, screening for corruption, AML, sanctions risk."
+  },
+  {
+   "n": 89,
+   "title": "Due Diligence Primary Techniques: Cybersecurity & Data Privacy",
+   "text": "Due diligence primary techniques - Cybersecurity & data privacy: review cybersecurity posture and historical breaches; negotiate cybersecurity representations and warranties in the deal contract to allocate risk."
+  },
+  {
+   "n": 90,
+   "title": "Due Diligence Primary Techniques: Technological Assistance in Document Review",
+   "text": "Due diligence primary techniques - Technological assistance in document review: use AI/NLP tools to automate and prioritize risks in massive contract or document sets - e.g., predictive modeling risk-scanners and AI-driven due diligence platforms such as Marveri."
+  },
+  {
+   "n": 91,
+   "title": "Due Diligence Primary Techniques: Ongoing & Enhanced Due Diligence",
+   "text": "Due diligence primary techniques - Ongoing & enhanced due diligence: perform risk-based and continuous due diligence, especially for third parties under anti-bribery/anti-corruption frameworks (FCPA, UK Bribery Act); prioritize high-risk categories with dynamic monitoring and AI tools. For high-risk relationships, implement Enhanced Due Diligence (EDD) - such as source-of-funds checks, deeper compliance investigations."
+  },
+  {
+   "n": 92,
+   "title": "Due Diligence Checklist (Summary Table)",
+   "text": "Due diligence checklist - summary table (Area: Key Focus). Corporate documents: incorporation papers, governance, structure. Contracts: material terms, liabilities, enforceability. Financials: statements, debt, taxes, contingent liabilities. Operations: supply chain, IT, production, business continuity. Market & commercial: competitors, customer terms, revenue streams. HR & management: contracts, benefits, cultural alignment. IP & data: asset ownership, software, privacy, breaches. Legal compliance: permits, licenses, regulations, litigation. Third parties: KYB/KYC, vendor/customer stability and compliance. Cybersecurity: systems, policies, breach history, covenants. Technology tools: AI scanning, workflow automation. Ongoing monitoring: risk-based updates, alerts, EDD for high-risk entities."
+  },
+  {
+   "n": 93,
+   "title": "Due Diligence: Key Takeaway",
+   "text": "Key takeaway: effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk. Disclaimer: Due Diligence may also be subject to Financial Regulations. Click this link for additional reference."
+  },
+  {
+   "n": 94,
+   "title": "Thank You!",
+   "text": "Closing slide: 'Thank You!' with the Legal Support Help scales-of-justice icon, over a photo of a team stacking their hands together."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Thornquist File",
+  "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+  "caseFile": {
+   "client": "Maren Thornquist and Julien Beaulieu, co-founders of a new candle and home fragrance company, Ember & Tide (proposed entity)",
+   "matter": "Choice of entity and formation of a new California business, EIN and tax registration, and due diligence on a planned asset purchase",
+   "summary": "Maren Thornquist, 34, has poured soy candles in a rented corner of an Atwater Village studio since 2024, selling online and at weekend markets as a sole proprietor under the fictitious business name 'Ember & Tide'. She is going into business with Julien Beaulieu, 41, a former retail buyer and a Canadian citizen who lives in Vancouver, British Columbia, and has no U.S. Social Security number or ITIN. Julien will invest $60,000 and run wholesale sales to boutiques; Maren will contribute her equipment, inventory and the brand. They plan a 60/40 split (Maren 60%), want to protect their personal assets, and must sign a three-year lease on a studio at 2740 Fletcher Drive, Los Angeles, CA 90039 by December 18, 2026. They plan to hire two part-time employees in March 2027 and may approach angel investors in 2028. They found Ashford Business Law Group through a referral from their CPA, Priya Natarajan of Natarajan & Co. The supervising attorney is Atty. Victoria Ashford (she/her). The file opens today, December 3, 2026, and the lab follows it through formation. Your job is to run intake, prepare comparisons, drafts and filings for attorney review, track deadlines and run searches. You do not give the founders legal advice; every legal judgment goes to Atty. Ashford."
+  },
+  "activities": [
+   {
+    "id": "d1a1",
+    "title": "Opening the Thornquist File",
+    "minutes": 10,
+    "slideRefs": [
+     34,
+     35,
+     36,
+     37,
+     38,
+     63,
+     64,
+     65,
+     68
+    ],
+    "brief": "Maren reached the firm through the website chat on Monday night, and you returned her call yesterday. Read your intake notes and Atty. Ashford's email, then finish intake and book the consultation. You are gathering information and scheduling, not answering legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Lead log and intake notes",
+      "content": "ASHFORD BUSINESS LAW GROUP - LEAD / INTAKE LOG\nLead source: website chat, 11/30/2026 9:47 p.m.\nReferral: Priya Natarajan, CPA (Natarajan & Co.)\nCall returned: 12/02/2026 by Legal Assistant\n\nPNC: Maren Thornquist, (323) 555-0148, maren.thornquist@example.com\nPreferred channel: text first, then email\nCo-founder: Julien Beaulieu, (604) 555-0192, julien.beaulieu@example.com - lives in Vancouver, BC; Canadian citizen; no SSN or ITIN\n\nBusiness idea / name: hand-poured soy candles and home fragrance; Maren has sold as a sole proprietor since 2024 under FBN 'Ember & Tide' (LA County). Wants the new company called 'Ember & Tide Candle Co.'\nLocation: Los Angeles (Atwater Village), Los Angeles County, CA\nOwnership: Maren 60% / Julien 40%; Julien investing $60,000 cash; Maren contributing equipment, inventory and brand\nEmployees: 2 part-time studio staff from March 2027\nFunding: founders' cash + $25,000 equipment loan applied for at Golden Poppy Credit Union; 'maybe angel investors in 2028'\nAnticipated revenue: about $310,000 in 2027 (online store + about 40 boutique accounts)\nDocuments they have: Maren's FBN statement; draft studio lease from landlord Fletcher Drive Studios LLC (must sign by 12/18/2026)\n\nQuestions from Maren:\n- 'Our CPA friend says an S corp saves taxes. Should we be an LLC or an S corp?'\n- 'Can Julien own part of it if he lives in Canada?'\n\nConflict check: NOT YET RUN"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026 8:12 a.m.\nRe: Thornquist / Beaulieu - new formation\n\nThanks for the notes. Before you book anything, run the conflict check on both founders, Ember & Tide, the landlord (Fletcher Drive Studios LLC) and Golden Poppy Credit Union, and tell me what comes back.\n\nI can do a video consultation Friday 12/4 at 10:00 a.m. or 2:00 p.m., or Tuesday 12/8 at 11:00 a.m. Given the 12/18 lease deadline, earlier is better. Send me an intake summary and the draft lease before the meeting.\n\nDo not answer the S corp question or the question about Julien's ownership. Log both and tell them I will cover them at the consultation."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the client intake workflow steps for the Thornquist matter in the order the training presents them.",
+      "items": [
+       "Initial contact: record Maren's name, contact details, preferred channel (text) and the referral source",
+       "Intake form completion: collect the business idea, location, partners, employees, funding and anticipated revenue",
+       "Conflict check: run both founders, Ember & Tide, the landlord and the credit union in the firm's database",
+       "Schedule the consultation with Atty. Ashford and send her the intake summary and draft lease in advance"
+      ],
+      "explanation": "The client intake workflow has four steps: initial contact, intake form completion, conflict check, and scheduling the consultation with the attorney, with the relevant documents ready and the intake summary shared in advance.",
+      "slideRef": 65
+     },
+     {
+      "type": "mc",
+      "prompt": "The conflict check shows that in 2025 the firm represented Fletcher Drive Studios LLC, the landlord whose lease the founders are about to sign. What should you do?",
+      "options": [
+       "Book the Friday 10:00 a.m. slot anyway, since the lease deadline is urgent",
+       "Tell Maren the firm cannot help her because of the landlord",
+       "Report the match to Atty. Ashford and wait for her direction before confirming any consultation",
+       "Delete the old landlord matter from the database so the check comes back clear"
+      ],
+      "answer": 2,
+      "explanation": "A conflict check is run before proceeding, to make sure no conflict of interest prevents the firm from representing the client. Whether the old matter is a conflict, and what to do about it, is the attorney's decision, so the VA reports the match and holds the booking. Telling Maren the firm cannot help her would itself be a legal judgment.",
+      "slideRef": 35
+     },
+     {
+      "type": "multi",
+      "prompt": "Atty. Ashford clears the conflict. According to the training, which THREE things must you weigh when scheduling this consultation? Select ALL that apply.",
+      "options": [
+       "Atty. Ashford's availability (Friday 12/4 or Tuesday 12/8)",
+       "Whether the founders will choose an LLC or a corporation",
+       "The result of the conflict check",
+       "The founders' projected 2027 revenue",
+       "The urgency of the meeting, given the December 18 lease deadline"
+      ],
+      "answer": [
+       0,
+       2,
+       4
+      ],
+      "explanation": "When scheduling, the legal assistant checks the attorney's availability, the conflict check and the urgency of the meeting. Here the December 18 lease deadline makes the earliest slot, Friday 12/4, the better choice.",
+      "slideRef": 36
+     },
+     {
+      "type": "mc",
+      "prompt": "While you are confirming the Friday slot by text, Maren writes: 'Quick yes or no - S corp is better for us, right? Priya said so.' What is the best reply?",
+      "options": [
+       "'Yes - an S corp always saves taxes compared to an LLC.'",
+       "'I'm not able to give legal advice, but Atty. Ashford will go over the S corp question with you on Friday. I've noted it in your file.'",
+       "'No - an LLC is always better for two founders.'",
+       "'Whatever Priya says is fine, so go ahead with the S corp.'"
+      ],
+      "answer": 1,
+      "explanation": "In the entity selection workflow, the attorney recommends the entity type and the client confirms the decision. The VA does not give legal advice; she routes the question to the attorney and logs it, as Atty. Ashford asked. (Julien's Canadian residency also matters to S corporation eligibility, which is one more reason this is the attorney's call.)",
+      "slideRef": 68
+     }
+    ]
+   },
+   {
+    "id": "d1a2",
+    "title": "Comparing the Entity Options",
+    "minutes": 10,
+    "slideRefs": [
+     15,
+     18,
+     19,
+     20,
+     21,
+     22,
+     67
+    ],
+    "brief": "The consultation is booked for Friday, December 4 at 10:00 a.m. Atty. Ashford wants a one-page comparison of the options so she can walk the founders through them. Read the founders' goals and her instructions, then answer the questions she expects your chart to cover.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Founders' goals (from the intake questionnaire)",
+      "content": "EMBER & TIDE - FOUNDERS' QUESTIONNAIRE (returned 12/03/2026)\n1. Most important: 'We don't want to lose our savings or Maren's condo if the business gets sued or can't pay a supplier.'\n2. Taxes: 'We'd like profits taxed once, on our own returns, at least for the first few years.'\n3. Ownership: Maren 60% / Julien 40%. Julien is a Canadian citizen living in Vancouver (not a U.S. resident).\n4. Paperwork: 'As little as possible - we're two people making candles.'\n5. Control: Maren runs the studio day to day; Julien handles wholesale accounts remotely.\n6. Future: 'If it takes off, angel investors in 2028 might want preferred shares.'\n7. Right now: since October, Maren and Julien have been splitting the costs and profits of a wholesale pilot with three boutiques. Nothing has been filed for the two of them together."
+     },
+     {
+      "label": "Exhibit 4 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026 1:40 p.m.\nRe: Thornquist - comparison chart\n\nPlease build our standard chart comparing a general partnership, an LLC, an S corp and a C corp on liability protection, tax treatment, formalities and ownership restrictions. Flag any fact in the questionnaire that affects eligibility for any option.\n\nDo not put a recommendation on the chart. I will make the recommendation at the meeting, and the founders will decide."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Item 7 of the questionnaire says Maren and Julien have been splitting the costs and profits of a wholesale pilot since October without filing anything. Under the training, what are they most likely operating as right now, and what is the liability consequence?",
+      "options": [
+       "An LLC, because they have a written plan to form one",
+       "A general partnership, in which each of them is personally liable for the business's debts, including those the other incurs",
+       "Two separate sole proprietorships, each liable only for their own sales",
+       "A limited partnership, with Julien as the limited partner"
+      ],
+      "answer": 1,
+      "explanation": "A general partnership needs no formal filing and can be oral. Each partner is personally liable for business debts and claims, including those incurred by other partners. A limited partnership requires a state filing, so it cannot arise this way.",
+      "slideRef": 15
+     },
+     {
+      "type": "multi",
+      "prompt": "Goal 1 is protecting the founders' personal assets. On the training's entity comparison chart, which options provide liability protection? Select ALL that apply.",
+      "options": [
+       "General partnership",
+       "LLC",
+       "S corporation",
+       "C corporation",
+       "Continuing as a sole proprietorship"
+      ],
+      "answer": [
+       1,
+       2,
+       3
+      ],
+      "explanation": "The comparison chart marks liability protection 'Yes' for the LLC, S corp and C corp, and only 'Limited' for a partnership. A general partnership and a sole proprietorship give no protection: the owners are personally liable for business debts.",
+      "slideRef": 67
+     },
+     {
+      "type": "mc",
+      "prompt": "Which fact in the questionnaire must you flag on the S corporation column?",
+      "options": [
+       "The founders want as little paperwork as possible",
+       "Maren runs the studio day to day",
+       "Julien is a Canadian citizen who does not live in the U.S., and S corporation shareholders must be U.S. citizens or residents (or certain trusts and estates)",
+       "The business has only two owners, below the S corporation minimum"
+      ],
+      "answer": 2,
+      "explanation": "An S corporation must meet IRS eligibility rules: no more than 100 shareholders, one class of stock, and shareholders who are U.S. individuals (citizens or residents) or certain trusts and estates. A nonresident alien shareholder makes the S election unavailable. There is no minimum number of owners. Possible preferred shares for investors (goal 6) would also conflict with the one-class-of-stock rule. The VA flags these facts; the attorney decides what they mean.",
+      "slideRef": 20
+     },
+     {
+      "type": "mc",
+      "prompt": "For the LLC column, how is a two-member LLC like Ember & Tide taxed by default for federal purposes?",
+      "options": [
+       "As a C corporation, with double taxation",
+       "As a disregarded entity",
+       "As an S corporation, automatically",
+       "As a partnership, unless it elects C or S corporation treatment"
+      ],
+      "answer": 3,
+      "explanation": "A multi-member LLC is taxed as a partnership by default and can elect C or S corporation tax treatment. A single-member LLC is a disregarded entity by default. A C corporation, by contrast, is taxed at the corporate level and again on dividends.",
+      "slideRef": 22
+     }
+    ]
+   },
+   {
+    "id": "d1a3",
+    "title": "Name Check and Articles of Organization",
+    "minutes": 10,
+    "slideRefs": [
+     45,
+     51,
+     52,
+     53,
+     56,
+     68,
+     69,
+     70
+    ],
+    "brief": "At the December 4 consultation, Atty. Ashford recommended an LLC and the founders confirmed it; she documented the choice and her reasons in the file. It is now Monday, December 7. Run the name check and prepare the Articles of Organization information for her review. Nothing gets filed until she approves it.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/07/2026 9:05 a.m.\nRe: Thornquist - LLC formation\n\nThe founders have confirmed a California LLC, managed by its members. First-choice name: 'Ember & Tide Candle Co., LLC'. Backup: 'Ember & Tide Studio, LLC'.\n\nPlease (1) run the name on bizfile Online, (2) prepare a Form LLC-1 information sheet for my review, and (3) check in with the founders about the agent for service of process.\n\nJulien emailed me asking whether they should form in Delaware instead because 'everyone says it's better'. If he raises it with you, tell him I will answer it. Do not respond on the substance."
+     },
+     {
+      "label": "Exhibit 6 - bizfile Online name search (12/07/2026)",
+      "content": "CALIFORNIA SECRETARY OF STATE - bizfile Online - Business Search\nSearch term: EMBER & TIDE\n\nResult 1: EMBER & TIDE CANDLE COMPANY LLC   Entity No. 202508813377   Status: Active   Formed: 03/14/2025   Agent: Nolan Pruitt, Sacramento, CA\nResult 2: EMBERTIDE MARINE SUPPLY, INC.   Entity No. 4561920   Status: Dissolved   Formed: 2011\n\nSearch term: EMBER & TIDE STUDIO\nNo records found."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "The search shows an active 'EMBER & TIDE CANDLE COMPANY LLC'. What should you do with the first-choice name?",
+      "options": [
+       "File it anyway, since 'Co.' and 'Company' are different words",
+       "Report the conflict to Atty. Ashford and suggest the backup name, which returned no records, without filing anything",
+       "Ask the Sacramento company to dissolve so the founders can use the name",
+       "Drop 'LLC' from the name so it no longer matches"
+      ],
+      "answer": 1,
+      "explanation": "The training's tip is to double-check name availability before filing: the name must be unique and meet state naming rules. A name that differs from an active LLC only by 'Co.' versus 'Company' is not distinguishable. The VA reports the result and the clear backup name to the attorney; she decides. Dropping 'LLC' would break the naming rule that an LLC's name must include 'LLC' or an equivalent.",
+      "slideRef": 56
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items belong on the Articles of Organization information sheet you prepare for Atty. Ashford? Select ALL that apply.",
+      "options": [
+       "The entity name, ending in 'LLC'",
+       "The principal business address",
+       "The agent for service of process (registered agent) and its address",
+       "The organizer's information (the person preparing and submitting the form)",
+       "The management structure (member-managed)",
+       "Julien's passport number and Maren's Social Security number"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "Common filing requirements are the entity name, principal business address, registered agent and office, organizer or incorporator information, and management structure, plus an optional effective date and the fee. Owners' SSNs and passport numbers do not go on the public Articles, and the VA should protect that kind of sensitive data.",
+      "slideRef": 52
+     },
+     {
+      "type": "order",
+      "prompt": "Put these formation steps for Ember & Tide Studio, LLC in the order shown on the training's business formation overview.",
+      "items": [
+       "Determine the business structure (done: LLC)",
+       "Choose a business name that is unique and meets state naming rules",
+       "Designate a registered agent",
+       "Prepare and file the Articles of Organization",
+       "Draft the operating agreement",
+       "Obtain an EIN",
+       "Register for state taxes and permits"
+      ],
+      "explanation": "The formation overview runs: determine the structure, choose a name, designate a registered agent, prepare and file the formation documents, draft governing documents, obtain an EIN, register for taxes and permits, and then comply with ongoing requirements.",
+      "slideRef": 45
+     },
+     {
+      "type": "mc",
+      "prompt": "Julien calls you: 'Before you file anything, just tell me - is Delaware better for us than California?' What do you do?",
+      "options": [
+       "Tell him Delaware is better because it is more business-friendly",
+       "Tell him California is required because the studio is in Los Angeles",
+       "Tell him you can't give legal advice, that Atty. Ashford will answer the Delaware question, log the call and let her know he asked",
+       "Prepare Delaware formation papers so they are ready either way"
+      ],
+      "answer": 2,
+      "explanation": "Where to form is a legal judgment. The attorney recommends the entity and the client confirms, and Atty. Ashford asked to answer the Delaware question herself. The VA logs the question and routes it to her. Preparing other filings without instructions would waste the client's money and could confuse the file.",
+      "slideRef": 68
+     }
+    ]
+   },
+   {
+    "id": "d1a4",
+    "title": "EIN, State Tax Registration and the Compliance Calendar",
+    "minutes": 10,
+    "slideRefs": [
+     55,
+     59,
+     60,
+     62,
+     72,
+     73
+    ],
+    "brief": "Atty. Ashford approved the backup name and filed the Articles of Organization on bizfile Online; the Secretary of State approved them on December 10. It is now December 11. Read the filing notice and the attorney's email, then prepare the EIN worksheet and the start-up compliance list for her review.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - bizfile Online filing notice",
+      "content": "CALIFORNIA SECRETARY OF STATE - bizfile Online\nFiling: Articles of Organization (Form LLC-1)\nEntity name: EMBER & TIDE STUDIO, LLC\nEntity No.: 202619340512\nFiled: 12/10/2026   Status: Active\nManagement: all LLC members\nPrincipal address: 2740 Fletcher Drive, Los Angeles, CA 90039\nAgent for service of process: Maren Thornquist, 2740 Fletcher Drive, Los Angeles, CA 90039\n\nReminder: An initial Statement of Information (Form LLC-12) must be filed within 90 days of registration."
+     },
+     {
+      "label": "Exhibit 8 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/11/2026 10:20 a.m.\nRe: Ember & Tide Studio, LLC - next steps\n\nWe're formed. Please prepare the SS-4 worksheet for my review: legal name, structure (two-member LLC), business address, reason for applying (started new business), and the responsible party. Remember Julien has no SSN or ITIN; Maren has an SSN.\n\nThey will sell candles online and to boutiques, and they plan to hire two part-time employees in March 2027. List the California registrations they will need and put every deadline on the compliance calendar.\n\nMaren asked me whether they need to make an S election 'right now or lose it'. I'll answer that one. If she asks you, route her to me."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Who should be listed as the responsible party on the EIN application, based on the facts in the email?",
+      "options": [
+       "Maren Thornquist, an individual who manages the LLC and has an SSN",
+       "Julien Beaulieu, because he is the larger cash investor",
+       "Atty. Victoria Ashford, because she filed the Articles",
+       "Nobody - an LLC does not need a responsible party"
+      ],
+      "answer": 0,
+      "explanation": "The EIN application requires the responsible party's SSN or ITIN, and the tips slide says to make sure the responsible party's name and number match IRS records to avoid rejections. Julien has neither number. The responsible party is an owner or manager, not the filing attorney.",
+      "slideRef": 60
+     },
+     {
+      "type": "mc",
+      "prompt": "Ember & Tide Studio, LLC is located in Los Angeles. Which EIN application method does the training call the fastest for this company?",
+      "options": [
+       "Phone",
+       "Mail a completed Form SS-4",
+       "Fax a completed Form SS-4",
+       "Online, through the IRS website"
+      ],
+      "answer": 3,
+      "explanation": "Applying online through the IRS website is the fastest method for entities located in the U.S. or U.S. territories. Phone applications are for international applicants only. After approval, save the CP 575 confirmation letter securely.",
+      "slideRef": 59
+     },
+     {
+      "type": "multi",
+      "prompt": "Which state registrations should go on the start-up compliance list for Ember & Tide? Select ALL that apply.",
+      "options": [
+       "A sales tax permit (California seller's permit from the CDTFA), because they sell candles",
+       "Withholding tax registration (an EDD employer account) before the first paycheck in March 2027",
+       "Unemployment insurance registration with the EDD, because they are hiring",
+       "A new EIN every year",
+       "Filing new Articles of Organization each year"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "The post-selection step for state tax lists a sales tax permit, withholding tax registration and unemployment registration if hiring. In California these are the CDTFA seller's permit and the EDD employer account. An EIN is issued once, and Articles are filed only once.",
+      "slideRef": 72
+     },
+     {
+      "type": "order",
+      "prompt": "Put the post-filing steps from the training's 'What's next?' slide in order for Ember & Tide Studio, LLC.",
+      "items": [
+       "Receive the filed Articles (the certificate of formation) from the Secretary of State",
+       "Adopt the operating agreement",
+       "Apply for the EIN from the IRS",
+       "Open the business bank account",
+       "File the initial Statement of Information (due within 90 days, by March 10, 2027)"
+      ],
+      "explanation": "After filing: receive the certificate, create the operating agreement or bylaws, apply for the EIN, open a business bank account, and file the initial report or Statement of Information, which California requires. Ninety days from December 10, 2026 is March 10, 2027; calendar it with reminders.",
+      "slideRef": 55
+     }
+    ]
+   },
+   {
+    "id": "d1a5",
+    "title": "Public Records Search Before an Asset Purchase",
+    "minutes": 10,
+    "slideRefs": [
+     31,
+     75,
+     76,
+     80,
+     81,
+     83,
+     85
+    ],
+    "brief": "The founders want to buy the pouring equipment, molds and wholesale customer list of a closing candle business, Lantern Row Home, Inc., for $38,000. Before she drafts the asset purchase agreement, Atty. Ashford wants a public records search on the seller. It is December 14, 2026. Read her request and your search log.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/14/2026 9:30 a.m.\nRe: Ember & Tide - Lantern Row asset purchase\n\nThe seller is Lantern Row Home, Inc. (owner: Celeste Marrow), 1188 Riverside Drive, Los Angeles. Before I draft the asset purchase agreement, please search: (1) the company's status on bizfile Online, (2) UCC filings against it, (3) Los Angeles Superior Court civil cases, and (4) federal bankruptcy filings. Save everything with sources and send me a short summary. No conclusions to the clients - just get me the facts."
+     },
+     {
+      "label": "Exhibit 10 - Your search log (in progress)",
+      "content": "SEARCH LOG - Lantern Row Home, Inc.\n1. bizfile Online, 12/14/2026 10:02 a.m.: LANTERN ROW HOME, INC., Entity No. 4189022. Status: SUSPENDED - FTB (since 06/02/2026).\n2. bizfile Online UCC search, 12/14/2026 10:15 a.m.: UCC-1 No. U230045512, filed 04/18/2023. Secured party: Copperline Equipment Finance LLC. Collateral: 'all equipment, inventory and accounts.' No termination on file.\n3. LA Superior Court civil index, 12/14/2026 10:40 a.m.: Case No. 25STLC04417, Waxworks Supply Co. v. Lantern Row Home, Inc., breach of contract, filed 07/2025, status: pending.\n4. PACER, 12/14/2026 11:05 a.m.: no bankruptcy found for 'Lantern Row Home'. Not yet searched: 'Lanternrow Home' or 'Celeste Marrow'.\n\nMessage from Maren, 11:20 a.m.: 'Celeste says the equipment loan is paid off and the suspension is just paperwork. Can we go ahead and pay her the deposit today?'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the steps of the training's public records search workflow in order.",
+      "items": [
+       "Define the purpose (business due diligence on the seller)",
+       "Identify the jurisdiction (California for the company; Los Angeles County for the civil case; federal court for bankruptcy)",
+       "Gather the known information (names, aliases, address, dates)",
+       "Search official government portals (bizfile Online, the court index, PACER)",
+       "Document and save the findings with source, date accessed and record number",
+       "Cross-verify if needed (alternate spellings, owner name vs. entity name)"
+      ],
+      "explanation": "The six steps are: define the purpose, identify the jurisdiction, gather known information, search official portals, document and save findings, and cross-verify if needed.",
+      "slideRef": 76
+     },
+     {
+      "type": "mc",
+      "prompt": "Where did you correctly look to learn whether a lender claims a security interest in Lantern Row's equipment?",
+      "options": [
+       "The county assessor",
+       "The Secretary of State's UCC filings",
+       "PACER",
+       "The county election board"
+      ],
+      "answer": 1,
+      "explanation": "UCC filings record secured transactions, such as business loans, and are searched with the Secretary of State's UCC division. In California that search is on bizfile Online. The assessor holds property tax records and PACER holds federal court and bankruptcy records.",
+      "slideRef": 75
+     },
+     {
+      "type": "multi",
+      "prompt": "The PACER search for 'Lantern Row Home' found nothing. Under the cross-verify step, which further searches should you run before reporting 'no bankruptcy'? Select ALL that apply.",
+      "options": [
+       "The alternate spelling 'Lanternrow Home'",
+       "The owner's name, Celeste Marrow",
+       "A search of a random third-party 'free background check' site instead of PACER",
+       "Nothing more: one search is enough"
+      ],
+      "answer": [
+       0,
+       1
+      ],
+      "explanation": "If results are unclear, cross-verify by alternate spellings, county-to-county variations, and entity name versus owner name. Best practice is to use official sources only and avoid unverified third-party websites.",
+      "slideRef": 81
+     },
+     {
+      "type": "mc",
+      "prompt": "How should you handle Maren's 11:20 a.m. message asking whether they can pay Celeste the deposit today?",
+      "options": [
+       "Tell her it is fine, since Celeste says the loan is paid off",
+       "Tell her not to buy because the deal is too risky",
+       "Ask Celeste directly to send proof that the suspension is fixed",
+       "Tell Maren you can't advise on the deal, that you are sending the search results to Atty. Ashford today and she will advise before any money is paid, and then send the attorney the suspended status, the open UCC-1 and the pending lawsuit"
+      ],
+      "answer": 3,
+      "explanation": "Due diligence uncovers legal, financial and regulatory risks before a transaction is completed. The suspended status, the UCC-1 with no termination covering the equipment, and the pending lawsuit are exactly the facts the attorney needs. Whether to proceed is legal advice, so the VA routes Maren to Atty. Ashford. The firm does not contact the other side on its own; the attorney decides how to deal with the seller.",
+      "slideRef": 83
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "Which statement best describes business law, as the training defines it?",
+   "options": [
+    "Only the rules for filing corporate tax returns",
+    "The law governing the rights, relations and conduct of people and businesses in commerce, trade and sales",
+    "Only criminal law as it applies to business owners",
+    "Only the law of employment discrimination"
+   ],
+   "answer": 1,
+   "explanation": "Business law, also called commercial law, governs the rights, relations and conduct of people and businesses in commerce, trade and sales. It covers entity formation, contracts, employment, compliance, tax, intellectual property, and mergers and acquisitions.",
+   "slideRef": 4
+  },
+  {
+   "q": "A creditor sues the owners of an LLC personally, arguing that the owners mixed personal and business funds and never put any real money into the company. What doctrine is the creditor relying on?",
+   "options": [
+    "Vicarious liability",
+    "Rescission",
+    "Piercing the veil",
+    "Indemnity"
+   ],
+   "answer": 2,
+   "explanation": "Piercing the veil holds owners personally liable despite the entity structure when the form is abused. Undercapitalization, meaning too little money to cover liabilities, can support veil-piercing in litigation.",
+   "slideRef": 9
+  },
+  {
+   "q": "A California employer wants to make a new employee sign a two-year non-compete. Which statement is accurate?",
+   "options": [
+    "It is enforceable if it is reasonable in scope and duration",
+    "It is enforceable only for managers",
+    "It is enforceable if the employee signs it in front of a notary",
+    "California generally voids employee non-competes (Business and Professions Code 16600), with narrow exceptions such as the sale of a business"
+   ],
+   "answer": 3,
+   "explanation": "The glossary's general rule ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney.",
+   "slideRef": 10
+  },
+  {
+   "q": "Dev runs a dog-walking business by himself and has never filed anything with the state. Which is true?",
+   "options": [
+    "He has unlimited personal liability for the business's debts and reports its income on Schedule C",
+    "He has formed an LLC automatically",
+    "His business is a separate legal entity",
+    "He must file a Certificate of Limited Partnership"
+   ],
+   "answer": 0,
+   "explanation": "A sole proprietorship needs no formal filing apart from any business license or DBA. The owner is personally liable for all debts, and the income passes through to the owner's personal return on Schedule C.",
+   "slideRef": 13
+  },
+  {
+   "q": "In a general partnership, one partner signs a $40,000 supply contract without telling the other partner, and the business cannot pay. Under the training, who can be personally liable?",
+   "options": [
+    "Only the partner who signed",
+    "Each partner, including the one who did not sign",
+    "No one, because partnerships have limited liability",
+    "Only the supplier"
+   ],
+   "answer": 1,
+   "explanation": "In a general partnership, each partner is personally liable for business debts and legal claims, including those incurred by other partners.",
+   "slideRef": 15
+  },
+  {
+   "q": "In a limited partnership, which partner manages the business and has full personal liability?",
+   "options": [
+    "The limited partner",
+    "Every partner equally",
+    "The general partner",
+    "The registered agent"
+   ],
+   "answer": 2,
+   "explanation": "An LP has at least one general partner, who has full personal liability and management control, and one or more limited partners, whose liability is limited to their investment and who have no management role.",
+   "slideRef": 17
+  },
+  {
+   "q": "Why is a C corporation said to face 'double taxation'?",
+   "options": [
+    "It pays federal and state filing fees",
+    "Its shareholders must file two returns each year",
+    "It is taxed by both the IRS and the Secretary of State",
+    "Profits are taxed at the corporate level and again when distributed to shareholders as dividends"
+   ],
+   "answer": 3,
+   "explanation": "A C corporation is taxed as a separate entity, so its profits are taxed at the corporate level and again when paid out as dividends. It has no limit on the number or type of shareholders.",
+   "slideRef": 19
+  },
+  {
+   "q": "A corporation has 40 shareholders, all U.S. citizens, and two classes of stock: common and preferred. Can it elect S corporation status?",
+   "options": [
+    "Yes, because it has fewer than 100 shareholders",
+    "No, because an S corporation may have only one class of stock",
+    "Yes, if it files Form 2553 within one year",
+    "No, because S corporations need at least 100 shareholders"
+   ],
+   "answer": 1,
+   "explanation": "S corporation eligibility requires no more than 100 shareholders, shareholders who are U.S. individuals or certain trusts and estates, and only one class of stock. The S election is made on IRS Form 2553.",
+   "slideRef": 20
+  },
+  {
+   "q": "A single-member LLC has made no tax election. How does the IRS treat it by default?",
+   "options": [
+    "As a disregarded entity, like a sole proprietorship",
+    "As a C corporation",
+    "As a partnership",
+    "As an S corporation"
+   ],
+   "answer": 0,
+   "explanation": "A single-member LLC is a disregarded entity by default; a multi-member LLC is a partnership by default. Either can elect to be taxed as a C or S corporation.",
+   "slideRef": 22
+  },
+  {
+   "q": "Two licensed California CPAs want an entity with limited liability for their accounting practice. Which choice is correct under California law?",
+   "options": [
+    "A PLLC filed on Form LLC-1",
+    "An ordinary California LLC",
+    "A general partnership",
+    "A professional corporation or a registered limited liability partnership (LLP)"
+   ],
+   "answer": 3,
+   "explanation": "The deck presents the PLLC as a common professional entity, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection.",
+   "slideRef": 24
+  },
+  {
+   "q": "A company legally named 'Bright Wick LLC' sells under the name 'Glow Shop'. What is 'Glow Shop'?",
+   "options": [
+    "A registered agent",
+    "An entity number",
+    "A DBA (doing business as) name",
+    "A trade secret"
+   ],
+   "answer": 2,
+   "explanation": "A DBA is a name under which a company does business that is not its legal name. In California, a fictitious business name statement is filed with the county clerk.",
+   "slideRef": 29
+  },
+  {
+   "q": "A corporation's directors want to approve opening a bank account without calling a formal board meeting. Which document lets them do this?",
+   "options": [
+    "A written consent signed by the directors",
+    "An amendment to the Articles",
+    "An unsecured promissory note",
+    "A website terms agreement"
+   ],
+   "answer": 0,
+   "explanation": "A written consent is a document signed by the shareholders or directors of a corporation in place of a formal meeting to make a corporate decision.",
+   "slideRef": 30
+  },
+  {
+   "q": "A potential new client fills out the website chat form. Before the firm follows up to schedule a consultation, what must happen according to the New Client Intake Process?",
+   "options": [
+    "The engagement letter must be signed",
+    "The lead must be qualified and a conflict check run",
+    "The Articles must be filed",
+    "The client must pay a retainer"
+   ],
+   "answer": 1,
+   "explanation": "The New Client Intake Process is: qualify the lead, conduct a conflict check, follow up to schedule a consultation, or inform the lead if unqualified. The engagement letter comes after the attorney's assessment.",
+   "slideRef": 35
+  },
+  {
+   "q": "In the nine-step appointment scheduling procedure, what should you do as soon as the client confirms a date and time and you have told them to watch for the invite?",
+   "options": [
+    "Wait until the day before to add it to the calendar",
+    "Send the client a draft engagement letter",
+    "Calendar the meeting immediately to block the time and prevent double-booking",
+    "Ask the client to choose a different attorney"
+   ],
+   "answer": 2,
+   "explanation": "Step 8 is to calendar the meeting immediately to block the time and prevent double-booking. Step 9 is to call or text the client to confirm they received the invitation.",
+   "slideRef": 38
+  },
+  {
+   "q": "What does an engagement letter do?",
+   "options": [
+    "It forms the client's LLC",
+    "It replaces the conflict check",
+    "It is filed with the Secretary of State",
+    "It sets the scope of representation, fees and billing terms, and once the client signs and returns it, it formally retains the firm"
+   ],
+   "answer": 3,
+   "explanation": "After the attorney's assessment, the firm sends an engagement letter outlining the scope of work, fee structure (hourly, flat fee or retainer) and other terms. It serves as the contract between firm and client and is not a public filing.",
+   "slideRef": 41
+  },
+  {
+   "q": "Which document is filed with the Secretary of State to create a corporation?",
+   "options": [
+    "Articles of Incorporation",
+    "Operating Agreement",
+    "Articles of Organization",
+    "Bylaws"
+   ],
+   "answer": 0,
+   "explanation": "Articles of Organization create an LLC, and Articles of Incorporation create a corporation (including one that will elect S or C status). Operating agreements and bylaws are internal documents and are not filed.",
+   "slideRef": 50
+  },
+  {
+   "q": "Which of these is NOT on the training's list of who needs an EIN?",
+   "options": [
+    "A business that has employees",
+    "A business operating as a corporation or partnership",
+    "A business that withholds tax on income paid to a non-resident alien",
+    "Every individual who opens a personal checking account"
+   ],
+   "answer": 3,
+   "explanation": "An EIN is needed by businesses that have employees, operate as a corporation or partnership, file employment, excise or alcohol, tobacco and firearms returns, withhold tax on payments to non-resident aliens, have a Keogh plan, or are involved with certain trusts, estates or nonprofits. Personal accounts use the individual's own SSN.",
+   "slideRef": 58
+  },
+  {
+   "q": "A client's new company will sell goods and hire employees. Which common state tax registrations does the training list?",
+   "options": [
+    "Only a federal EIN",
+    "Sales tax, withholding tax, franchise tax where applicable, and unemployment insurance",
+    "Only the business's property tax",
+    "Only a fictitious business name"
+   ],
+   "answer": 1,
+   "explanation": "Besides the EIN, most businesses register with their state tax authority. Common types are sales tax, withholding tax, franchise tax and unemployment insurance. In California these involve the CDTFA, the EDD and the FTB, which collects the $800 minimum annual franchise tax from LLCs and corporations.",
+   "slideRef": 61
+  },
+  {
+   "q": "You save a screenshot of a company's bizfile Online record for the file. Under Step 5 of the public records workflow, what must you note with it?",
+   "options": [
+    "Your opinion of whether the company is trustworthy",
+    "The owner's Social Security number",
+    "The source or website, the date accessed and the record number",
+    "Nothing; the screenshot speaks for itself"
+   ],
+   "answer": 2,
+   "explanation": "Step 5, 'document and save findings', means taking a screenshot or download and noting the source or website, the date accessed and the case or record number if there is one.",
+   "slideRef": 80
+  },
+  {
+   "q": "In KYB/KYC due diligence, what does verifying 'UBOs' mean?",
+   "options": [
+    "Identifying the ultimate beneficial owners, the real people who own or control the business",
+    "Checking the company's unpaid business obligations",
+    "Reviewing the company's union bargaining obligations",
+    "Confirming the company's uniform bylaws"
+   ],
+   "answer": 0,
+   "explanation": "Know-Your-Business and Know-Your-Customer checks verify identities and ultimate beneficial owners (UBOs) and screen for corruption, money laundering (AML) and sanctions risk.",
+   "slideRef": 88
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "After the consultation is booked, Julien emails you: 'Quick question before Friday - since I'm Canadian, can we still be an S corp to save taxes? And honestly, should we just do an LLC?' Explain how you respond to Julien and what you send to Atty. Ashford, using the rules from the training.",
+   "modelAnswer": "I would reply politely that I cannot give legal advice, that Atty. Ashford will go over both questions with him and Maren at the consultation on Friday, December 4, and that I have noted them in the file. I would not say whether an S corp or an LLC is better, because under the entity selection workflow the attorney recommends the entity and the client confirms it. I would then send Atty. Ashford a short note: Julien asked about S corporation status and LLC versus corporation; he is a Canadian citizen living in Vancouver with no SSN or ITIN; the planned split is Maren 60% and Julien 40%; and the founders mentioned angel investors who might want preferred shares in 2028. I would point out the eligibility facts the training lists for S corporations: no more than 100 shareholders, shareholders who are U.S. citizens or residents (or certain trusts and estates), and only one class of stock. Julien's residency and possible preferred shares both bear on that, but I would leave the conclusion to her. I would also note that a two-member LLC is taxed as a partnership by default and can elect corporate treatment, and that the comparison chart is ready for the meeting. Finally I would ask whether she wants anything else added before Friday.",
+   "rubric": [
+    "Declines to give legal advice, routes both questions to Atty. Ashford and logs them in the file",
+    "Does not recommend an entity, consistent with the attorney-recommends / client-confirms workflow",
+    "Reports the relevant facts: Julien's citizenship and residency, no SSN or ITIN, the 60/40 split and possible preferred shares",
+    "Correctly identifies the S corporation eligibility rules (100 shareholders, U.S. citizen or resident shareholders, one class of stock) and the LLC's default partnership taxation, without drawing the legal conclusion"
+   ],
+   "slideRef": 20
+  },
+  {
+   "prompt": "Write a short summary memo to Atty. Ashford after your public records search on Lantern Row Home, Inc. (Exhibit 10). Include what you searched, what you found, what is still open, and the client question that needs her answer.",
+   "modelAnswer": "To: Atty. Victoria Ashford. Re: Ember & Tide Studio, LLC, proposed $38,000 asset purchase from Lantern Row Home, Inc. (owner Celeste Marrow). Searches run December 14, 2026, all on official sources and saved to the file with source, date accessed and record numbers. (1) bizfile Online: Lantern Row Home, Inc., Entity No. 4189022, status Suspended by the FTB since June 2, 2026. (2) bizfile Online UCC search: UCC-1 No. U230045512, filed April 18, 2023, secured party Copperline Equipment Finance LLC, collateral 'all equipment, inventory and accounts', with no termination on file. These are the assets our clients want to buy. (3) Los Angeles Superior Court: Case No. 25STLC04417, Waxworks Supply Co. v. Lantern Row Home, Inc., breach of contract, filed July 2025, pending. (4) PACER: no bankruptcy found under 'Lantern Row Home'. Still open: cross-checks under the alternate spelling 'Lanternrow Home' and the owner's name, Celeste Marrow, which I will run today. Client question for you: Maren says Celeste told her the equipment loan is paid off and the suspension is 'just paperwork', and she asked whether they can pay a deposit today. I told her I cannot advise on the deal and that you will advise before any money is paid. Please let me know whether you want certified copies of the UCC-1 or the court docket, or a request to Copperline for a payoff or termination statement.",
+   "rubric": [
+    "Identifies the matter, parties and price, and confirms the searches used official sources and were saved with source, date and record number",
+    "Reports each finding accurately: the FTB suspension, the open UCC-1 covering the equipment, and the pending lawsuit",
+    "Notes the open cross-verification searches (alternate spelling and owner name)",
+    "Routes Maren's deposit question to the attorney without giving a legal conclusion, and offers next steps for her approval"
+   ],
+   "slideRef": 80
+  }
+ ]
+}
