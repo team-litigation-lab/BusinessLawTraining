@@ -1,0 +1,1524 @@
+{
+ "day": 5,
+ "title": "Legal Tech, Case Management & Certification",
+ "subtitle": "The systems and habits behind organized legal support: the legal advisory services workflow, using a judge's website and court portals, contract automation and document generation tools, file naming, version control and templates, client file management and intake forms, and calendaring with a case management plan, including the sample phases of a litigation matter.",
+ "objective": "Equip Legal Assistants with the essential tools, systems, and best practices to support Attorneys in document automation, client file management, case calendaring, and compliance with court-specific procedures.",
+ "learningOutcomes": [
+  "Explain what legal advisory services are and how they differ from litigation and transactional work",
+  "Support an advisory matter from intake and matter setup through delivery and closing",
+  "Find and apply a judge's standing orders, calendars and filing preferences, and avoid the common pitfalls",
+  "Generate, review and save automated documents using templates, naming protocols and version control",
+  "Set up and manage client files and intake forms, including a preliminary conflict check",
+  "Build and maintain a legal calendar and a case management plan that tracks every phase of a matter",
+  "Keep calendars, task boards and the case plan in sync with weekly summaries and real-time updates"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Day 5 title slide, the objective and a table of contents with six topics under the heading 'Legal Tech, Case Management & Certification Legal CMS Overview'.",
+   "keyPoints": [
+    "Day 5 equips legal assistants with the tools, systems and best practices to support attorneys in document automation, client file management, case calendaring and compliance with court-specific procedures.",
+    "Topics: Legal Advisory Services Program; Utilization of Judge's Website; Contract Automation and Document Generation Tools; File Naming Protocols, Version Control and Template Systems; Client File Management, Intake Forms, Contract Samples, Fee Agreements and Workflow Tools; Calendaring and Case Management Plan."
+   ]
+  },
+  {
+   "title": "Understanding Legal Advisory Services",
+   "start": 4,
+   "end": 9,
+   "summary": "Legal advisory services are professional legal guidance, analysis or strategic advice given without necessarily litigating or executing a transaction. The deck names four common types and compares advisory, litigation and transactional work.",
+   "keyPoints": [
+    "Advisory attorneys help clients understand legal risks, navigate regulations and make informed business or operational decisions; legal assistants manage documentation, research and client communications.",
+    "Risk assessments evaluate potential legal exposure (for example, reviewing operations for liability risks or regulatory red flags).",
+    "Compliance reviews check that policies or procedures comply with the law (for example, reviewing HR manuals for employment law compliance).",
+    "Internal audits examine internal practices from a legal perspective (for example, privacy and data handling audits under GDPR or HIPAA).",
+    "Policy reviews and development cover drafting or reviewing internal policies such as workplace harassment or whistleblower protection policies.",
+    "Advisory work is proactive and consultative and produces memos, risk reports and compliance guidance; litigation is reactive and adversarial; transactional work is transaction-focused and procedural."
+   ]
+  },
+  {
+   "title": "Legal Advisory Services Workflow",
+   "start": 10,
+   "end": 17,
+   "summary": "A legal assistant edition of the advisory workflow, whose purpose is smooth support of attorneys from intake through delivery while maintaining compliance, organization and efficiency. It runs through six stages, and slide 12 repeats slide 11.",
+   "keyPoints": [
+    "Client intake and matter setup: receive or generate intake forms, create and name the matter in the case management system (e.g., 'ABC Corp - Data Privacy Audit'), set up DMS folders and enter key dates on the advisory calendar.",
+    "Background research and document gathering: collect client documents, research regulations or statutes for attorney review, use checklists and templates, and summarize findings in a memo or table.",
+    "Drafting support: prepare cover letters, transmittals and memo shells, organize attachments and compliance matrices, track edits and versions, and check formatting and branding.",
+    "Project management: keep task lists in tools such as Trello, Clio or Asana, coordinate meetings and status calls, track deliverable timelines and follow up on missing items.",
+    "Delivery: assemble the final memo, report or guide, get attorney sign-off on all materials, send it to the client securely, and save the final files and update matter notes.",
+    "Closing and recordkeeping: archive the matter in the DMS, mark tasks complete, update billing details, notes and closing memo, and prepare a debrief or handoff summary for follow-up work."
+   ]
+  },
+  {
+   "title": "Utilization of Judge's Website: What You Will Find",
+   "start": 18,
+   "end": 23,
+   "summary": "A judge's website or court portal publishes the information legal assistants need before preparing filings or setting hearings: standing orders, hearing calendars, courtroom technology instructions, filing preferences, ex parte rules and clerk contact details.",
+   "keyPoints": [
+    "Standing orders set out courtroom expectations (motion format, proposed orders, courtesy copies, scheduling); always confirm you have the most current version.",
+    "Hearing calendars confirm whether a case is set, the date, time and courtroom, and that the correct matter is on the docket; save or print the calendar the day before.",
+    "Technology instructions cover Zoom or WebEx logins, sharing exhibits, microphone and video rules, and remote interpretation; brief clients and attorneys on how to join.",
+    "Filing preferences can go beyond the local rules: formatting, binders and tabs, email or portal submissions, and paper courtesy copies.",
+    "Ex parte applications are time-sensitive and may require advance notice to the other side, a call to chambers and a declaration of notice attempts (in California, Rule of Court 3.1203 sets notice by 10:00 a.m. the court day before).",
+    "Contact a clerk or judicial assistant only with attorney approval and for procedural questions, be brief and courteous, and never contact the judge directly."
+   ]
+  },
+  {
+   "title": "Navigating Court Websites and Common Pitfalls",
+   "start": 24,
+   "end": 30,
+   "summary": "The deck explains what to check on a court website before filing, before a hearing and during case planning, then lists four common pitfalls.",
+   "keyPoints": [
+    "Before filing: check the judge's formatting and procedural rules, whether courtesy copies are required and how, and any updated standing orders.",
+    "Before a hearing: confirm the time, location or Zoom link and whether the hearing is remote, check docket placement, and prepare exhibits the way the judge prefers.",
+    "During case planning: calendar deadlines that come from judicial preferences and tell the attorney about unusual preferences.",
+    "Pitfalls: failing to check updated rules, assuming one judge's rule applies to all, contacting chambers without permission, and misreading calendars (confirm the courtroom, time zone and docket number)."
+   ]
+  },
+  {
+   "title": "Step-by-Step Access Methods",
+   "start": 31,
+   "end": 35,
+   "summary": "Five ways to find a judge's rules: start at the official court website, open the judge's profile page, use a state judicial portal, check federal court websites and local rules, and bookmark frequently used judges.",
+   "keyPoints": [
+    "Start at the official website of the court where the case is filed and look for 'Judicial Directory', 'Judges', 'Courtroom Information' or 'Departments'.",
+    "The judge's profile page usually links to standing orders, hearing calendars and courtroom assignments, and clerk contact details.",
+    "Some state bars keep central links to standing orders; in California, use the superior court's own website and the California Courts site.",
+    "Federal judges often post 'Chambers Rules' or 'Procedures' pages on their court's website; PACER is used for dockets and filed documents.",
+    "Build a shared reference list of judges with name and department, profile link, and notes on key preferences (e.g., 'Requires hard copies for all MSJs')."
+   ]
+  },
+  {
+   "title": "Contract Automation: Why It Matters and Common Tools",
+   "start": 36,
+   "end": 37,
+   "summary": "Contract automation reduces human error, saves time, keeps legal language and formatting consistent, and supports firm style. The deck compares six common tools and platforms.",
+   "keyPoints": [
+    "Automation reduces errors, saves time, ensures consistent language and formatting, and supports compliance with firm style and best practices.",
+    "HotDocs: complex automation with if-then logic, common in estate planning and corporate work.",
+    "Lawyaw (now Clio Draft): legal form automation from client intake to document, good for state-specific forms.",
+    "Gavel.io (formerly Documate): document workflow builder with public-facing forms and APIs, for firms with client portals.",
+    "Woodpecker: a Word plug-in with fillable fields and clause insertion; DocuSign CLM: contract lifecycle and e-signature for midsize to large firms; Smokeball and Clio Grow: case management with document generation."
+   ]
+  },
+  {
+   "title": "Contract Automation: Legal Assistant Responsibilities",
+   "start": 38,
+   "end": 46,
+   "summary": "The legal assistant's role in automated drafting runs from pre-drafting setup through generation, customization, version control and saving, and fits into the daily workflow. The deck closes with dos and don'ts. Slides 42 and 43 repeat slides 40 and 39.",
+   "keyPoints": [
+    "Pre-drafting: choose the right template for the matter type, confirm the intake data is complete and accurate, and confirm jurisdiction-specific rules or clauses.",
+    "Generation: fill in party names, dates, amounts and key terms, generate the draft, and review it for blank fields, logical errors and inconsistencies.",
+    "Customization: insert pre-approved clauses from the clause library, make only the tweaks firm policy allows, and add metadata in document properties.",
+    "Saving: use firm naming conventions, track changes during attorney review, and keep a Templates / Drafts / Executed / Archive folder structure.",
+    "Daily workflow: intake form submitted, assistant checks completeness, automation tool launched and populated, then draft generated and reviewed (spellcheck, fields, formatting).",
+    "Don't edit critical legal clauses without attorney approval, skip fields, store client documents on a desktop or unsecure platform, or use outdated templates."
+   ]
+  },
+  {
+   "title": "File Naming Protocols, Version Control and Template Systems",
+   "start": 47,
+   "end": 53,
+   "summary": "Consistent file names, disciplined versioning and well-kept templates make documents easy to find and keep the final document based on the right draft. The section ends with a five-step workflow from template to archive.",
+   "keyPoints": [
+    "Standard naming format: [ClientName][DocumentType][Version]_[Date].ext; avoid vague labels, use YYYY-MM-DD dates, never overwrite, and use underscores or camelCase instead of spaces or special characters.",
+    "Version control tracks changes, shows which draft is current, reduces confusion and ensures the final is based on the right version.",
+    "Use consistent suffixes (Draft1, Final, Executed), keep old drafts in a /Versions subfolder, and use a DMS with auto-versioning (e.g., NetDocuments, iManage).",
+    "Templates speed drafting, reduce errors and keep language and branding consistent; never edit the base template (use Save As) and tell attorneys when updates are needed.",
+    "Workflow: start with the correct template, name the draft properly at once, track versions, organize for review (Working, Finalized, Signed), and archive final and executed versions."
+   ]
+  },
+  {
+   "title": "Client File Management, Intake Forms and Workflow Tools",
+   "start": 54,
+   "end": 59,
+   "summary": "Good file management keeps records complete, organized, retrievable and confidential. Intake forms gather the information attorneys need to evaluate the matter, run conflict checks and draft documents, and workflow tools track who does what by when. Slide 59 repeats the five-step template-to-archive workflow as a numbered list.",
+   "keyPoints": [
+    "Set up digital and/or physical files with a consistent structure: client information, engagement agreements, legal work product, filed court documents, billing records, correspondence and final deliverables.",
+    "Label documents with client name, document type and date; avoid labels like 'NewDoc' or 'FinalFinal'; save only to secure firm-approved systems.",
+    "Send the correct intake form for the practice area, make sure required fields are complete, follow up on missing information or signatures, and upload and link the form to the matter.",
+    "Run a preliminary conflict check or collect the conflict data (names of parties, affiliates, prior counsel), and log the date received and key dates.",
+    "Common platforms: Clio Manage or PracticePanther (intake, tasks, documents, calendaring, billing); Trello, Asana or Notion (visual task tracking); Google Workspace or Microsoft Teams (simple lists)."
+   ]
+  },
+  {
+   "title": "Calendaring Essentials",
+   "start": 60,
+   "end": 66,
+   "summary": "Missed deadlines can mean dismissals, sanctions or malpractice claims, so legal assistants are the first line of defense. The deck sets out the key calendaring duties and the types of events to track.",
+   "keyPoints": [
+    "Keep an accurate calendar of all legal, procedural and internal deadlines for each matter.",
+    "Track court-imposed deadlines, statutes of limitations, client and attorney meetings, filing and service windows, and discovery and disclosure cutoffs.",
+    "Set reminders for internal review deadlines and hard external deadlines, and use shared tools (Outlook, Google Calendar, Clio, PracticePanther, MyCase).",
+    "Review notices, orders and scheduling updates daily or weekly; check jurisdiction-specific rules, because holidays, weekends and procedural rules can shift filing windows.",
+    "Event types: client and internal meetings; administrative and regulatory dates (annual filings, UCC renewals, registered agent updates, contract notices); drafting and review benchmarks; statutes of limitations, tolling events and negotiated extensions."
+   ]
+  },
+  {
+   "title": "Creating a Case Management Plan",
+   "start": 67,
+   "end": 71,
+   "summary": "A case management plan is a project plan for a legal matter: phases, major tasks, key deadlines, responsible parties and documents. The deck gives five steps to build one.",
+   "keyPoints": [
+    "Break the matter into phases: client intake, legal research, drafting, discovery, pre-trial or pre-closing, resolution or judgment, and post-case file closure.",
+    "Assign tasks and deadlines to each phase.",
+    "Track the key documents that must be prepared, served, filed or signed in each phase.",
+    "Flag pending items waiting on the client, the attorney or opposing counsel.",
+    "Update the plan as new orders come in or delays arise, and give the attorney consistent status updates."
+   ]
+  },
+  {
+   "title": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+   "start": 72,
+   "end": 81,
+   "summary": "The sample litigation plan begins with intake and opening (review the intake form, conflict check, open the matter, engagement letter, initial calendar entries) and moves to the pleading stage (draft, attorney review, filing, service and responsive deadlines).",
+   "keyPoints": [
+    "Intake: confirm names, addresses, incident timeline and legal goals, and follow up on missing data.",
+    "Run the firm's conflict check and flag any issue for attorney review.",
+    "Open the matter: assign a matter number, create the client folder and label it under the naming protocol.",
+    "Send the engagement letter from the firm's retainer template with the correct fee structure, scope and billing terms, and save the signed copy.",
+    "Calendar the statute of limitations, the first attorney meeting and any pre-filing deadlines.",
+    "Pleadings: draft the complaint or answer from jurisdiction templates, get attorney approval before filing, use the right filing format and check fees and supporting documents, arrange service and file the proof of service, then calendar responsive deadlines."
+   ]
+  },
+  {
+   "title": "Sample Phases: Motions, Pre-Trial and Resolution",
+   "start": 82,
+   "end": 96,
+   "summary": "The plan continues through motions and hearings, pre-trial preparation and post-trial or resolution, with the legal assistant's key tasks at each step.",
+   "keyPoints": [
+    "Motions: draft from templates with facts, legal standards, declarations and exhibits; file and serve properly; reserve a hearing through the judge's website or reservation system and calendar the opposition and reply dates.",
+    "Hearings: prepare exhibit tabs, declarations, proofs of service and binders, and confirm remote or in-person logistics and brief the attorney.",
+    "Pre-trial: exhibit lists, trial binders (pleadings, evidence, motions in limine, witness outlines), witness notices and subpoenas, pre-trial filings (trial brief, statement of the case, jury instructions), and logistics.",
+    "Resolution: draft and confirm signatures on the final judgment or settlement agreement, file final documents (judgment, settlement, dismissal, satisfaction of judgment), and help route settlement funds with distribution summaries.",
+    "Closing: archive the file with confidentiality and retention compliance, mark the matter closed with a closing memo, and document final billing."
+   ]
+  },
+  {
+   "title": "Coordination Strategies to Keep Systems in Sync",
+   "start": 97,
+   "end": 102,
+   "summary": "Five habits keep the calendar, task tools and case plan aligned: calendar every milestone, use task management tools, send weekly deadline summaries, adjust in real time and use consistent naming. The deck closes with a thank-you slide.",
+   "keyPoints": [
+    "Calendar more than court dates: drafting timelines, client follow-ups, internal sign-off periods and administrative tasks; every dated item in the case plan belongs on the shared calendar.",
+    "Use case management tools to assign tasks, set deadlines, attach documents, track progress by phase and link tasks to calendar events.",
+    "Each week, compare the plan and calendar and send the attorney a summary of what is due this week, what is overdue and what is coming next week, highlighting items that need attention.",
+    "When a hearing is continued, a motion arrives early or a client is late, update the calendar and plan at once, adjust dependent tasks and tell the team; never assume someone else will.",
+    "Name entries clearly (e.g., 'Smith - MSJ Draft Due - 07/18/25'), never 'DUE - next week', so calendars are scannable and searchable by case."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Legal advisory services",
+   "definition": "Professional legal guidance, analysis or strategic advice that helps clients understand risks, navigate regulations and make business decisions, without necessarily litigating or closing a transaction. The work is proactive and consultative."
+  },
+  {
+   "term": "Risk assessment",
+   "definition": "An advisory review of a client's potential legal exposure, such as reviewing operations for liability risks or regulatory red flags."
+  },
+  {
+   "term": "Compliance review",
+   "definition": "An advisory review of whether a client's policies or procedures comply with applicable law, such as reviewing an employee handbook for employment law compliance."
+  },
+  {
+   "term": "Standing order",
+   "definition": "A judge's published instructions on courtroom expectations, such as motion format, proposed orders, courtesy copies and hearing scheduling. Standing orders can change during the year, so always check the current version."
+  },
+  {
+   "term": "Courtesy copy",
+   "definition": "An extra copy of a filed document (paper or electronic) delivered to the judge's courtroom when the judge or local rules require it, in the manner the judge specifies."
+  },
+  {
+   "term": "Ex parte application",
+   "definition": "An urgent request to the court for an order on short notice. It has strict procedural rules, such as advance notice to the other side and a declaration describing the notice given; in California, notice is due by 10:00 a.m. the court day before (Rule of Court 3.1203)."
+  },
+  {
+   "term": "PACER",
+   "definition": "Public Access to Court Electronic Records, the federal judiciary's system for viewing federal court dockets and filed documents. Individual judges' procedures are posted on each federal court's own website."
+  },
+  {
+   "term": "Contract automation",
+   "definition": "Software that generates documents from templates and entered data (party names, dates, amounts, key terms) to reduce errors and keep language and formatting consistent. Examples are HotDocs, Clio Draft (formerly Lawyaw), Gavel and Woodpecker."
+  },
+  {
+   "term": "Clause library",
+   "definition": "A firm's collection of pre-approved optional clauses and alternative language that can be inserted into automated documents without new drafting."
+  },
+  {
+   "term": "Document management system (DMS)",
+   "definition": "Secure firm software for storing, organizing and versioning client documents, such as NetDocuments or iManage, often with automatic versioning."
+  },
+  {
+   "term": "Version control",
+   "definition": "The practice of saving each round of changes as a new, clearly labeled version (Draft1, Draft2, Redline, Final, Executed) instead of overwriting, so the team always knows which draft is current."
+  },
+  {
+   "term": "Metadata",
+   "definition": "Information stored in a document's properties, such as author, version and client name, that helps identify and search for the file."
+  },
+  {
+   "term": "Intake form",
+   "definition": "A form that gathers the information about the client and the matter that attorneys need to evaluate the situation, run conflict checks and prepare documents."
+  },
+  {
+   "term": "Conflict check",
+   "definition": "A search of the firm's records for the names of parties, affiliates and prior counsel, to spot conflicts of interest before the firm takes a matter. Any hit is flagged for attorney review."
+  },
+  {
+   "term": "Engagement letter",
+   "definition": "The retainer agreement that sets the scope of services, fee structure and billing terms. It is prepared from the firm's standard template, signed by the client and saved to the file."
+  },
+  {
+   "term": "Case management plan",
+   "definition": "A structured outline that breaks a legal matter into phases, with the major tasks, key deadlines, responsible parties and documents for each stage. It works as a project plan for a case."
+  },
+  {
+   "term": "Statute of limitations",
+   "definition": "The legal deadline for filing a claim. It is calendared at intake, and the assistant watches for tolling events or negotiated extensions that change it."
+  },
+  {
+   "term": "Proof of service",
+   "definition": "The document showing that court papers were served on a party by an authorized method. It is tracked and filed with the court once returned."
+  },
+  {
+   "term": "Motion in limine",
+   "definition": "A pretrial motion asking the court to rule on whether certain evidence may be used at trial. It is one of the tabs in a trial binder."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Business Law Training - Day 5",
+   "text": "Title slide: 'Business Law Training, Day 5' with the Legal Support Help logo, beside a photo of two businesspeople shaking hands over a desk with scales of justice, a gavel and a stack of law books."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: Equip Legal Assistants with the essential tools, systems, and best practices to support Attorneys in document automation, Client file management, case calendaring, and compliance with court-specific procedures."
+  },
+  {
+   "n": 3,
+   "title": "Table of Contents",
+   "text": "Table of Contents: Legal Tech, Case Management & Certification Legal CMS Overview. Legal Advisory Services Program; Utilization of Judge's Website; Contract Automation and Document Generation Tools; File Naming Protocols, Version Control, and Template Systems; Client File Management, Intake Forms, Contract Samples, Fee Agreements and Workflow Tools; Calendaring and Case Management Plan."
+  },
+  {
+   "n": 4,
+   "title": "What Are Legal Advisory Services?",
+   "text": "Understanding Legal Advisory Services. What are legal advisory services? Legal Advisory Services involve providing professional legal guidance, analysis, or strategic advice to clients, without necessarily engaging in litigation or transactional execution. Attorneys in advisory roles help clients understand legal risks, navigate regulations, and make informed business or operational decisions. Legal assistants support this process by managing documentation, research, and client communications."
+  },
+  {
+   "n": 5,
+   "title": "Common Types of Legal Advisory Services: Risk Assessments",
+   "text": "Understanding Legal Advisory Services. Common types of legal advisory services: Risk Assessments. Evaluating a client's potential legal exposure. Example: Reviewing operations for liability risks or regulatory red flags."
+  },
+  {
+   "n": 6,
+   "title": "Common Types of Legal Advisory Services: Compliance Reviews",
+   "text": "Understanding Legal Advisory Services. Common types of legal advisory services: Compliance Reviews. Ensuring client policies or procedures comply with applicable laws. Example: Reviewing HR manuals for employment law compliance."
+  },
+  {
+   "n": 7,
+   "title": "Common Types of Legal Advisory Services: Internal Audits",
+   "text": "Understanding Legal Advisory Services. Common types of legal advisory services: Internal Audits. Helping clients examine internal practices from a legal perspective. Example: Privacy and data handling audits under GDPR or HIPAA."
+  },
+  {
+   "n": 8,
+   "title": "Common Types of Legal Advisory Services: Policy Reviews and Development",
+   "text": "Understanding Legal Advisory Services. Common types of legal advisory services: Policy Reviews and Development. Reviewing or drafting internal corporate policies for legal soundness. Example: Workplace harassment or whistleblower protection policies."
+  },
+  {
+   "n": 9,
+   "title": "Advisory vs. Litigation vs. Transactional Work",
+   "text": "Understanding Legal Advisory Services. Advisory vs. Litigation vs. Transactional Work. Table (Feature: Legal Advisory; Litigation; Transactional). Goal: minimize risk and ensure legal compliance; resolve disputes through courts; draft and close business deals. Legal Assistant Role: support research, organize advisory memos, manage timelines; prepare pleadings, discovery, track court dates; draft contracts, manage closings, file documents. Client Output: memorandums, risk reports, compliance guidance; complaints, motions, court filings; contracts, agreements, closing binders. Nature of Work: proactive, consultative; reactive, adversarial; transaction-focused, procedural."
+  },
+  {
+   "n": 10,
+   "title": "Legal Advisory Services Workflow: Purpose",
+   "text": "Legal Advisory Services Workflow, Legal Assistant Edition. Purpose: To ensure smooth support of attorneys in delivering advisory services, from intake through delivery, while maintaining compliance, organization, and efficiency. Image: a gavel resting on a chalkboard with the words 'Business Law', 'regulations' and 'contracts' written on it."
+  },
+  {
+   "n": 11,
+   "title": "Workflow: Client Intake & Matter Setup",
+   "text": "Legal Advisory Services Workflow, Legal Assistant Edition. Client Intake & Matter Setup. Legal Assistant Tasks: Receive or generate client intake forms. Create and name the client matter in the case management system (e.g., 'ABC Corp - Data Privacy Audit'). Set up folders in the document management system (DMS). Enter key dates and deadlines on the advisory calendar."
+  },
+  {
+   "n": 12,
+   "title": "Workflow: Client Intake & Matter Setup (repeat)",
+   "text": "Legal Advisory Services Workflow, Legal Assistant Edition. Repeat of the previous slide. Client Intake & Matter Setup. Legal Assistant Tasks: Receive or generate client intake forms. Create and name the client matter in the case management system (e.g., 'ABC Corp - Data Privacy Audit'). Set up folders in the document management system (DMS). Enter key dates and deadlines on the advisory calendar."
+  },
+  {
+   "n": 13,
+   "title": "Workflow: Background Research & Document Gathering",
+   "text": "Legal Advisory Services Workflow, Legal Assistant Edition. Background Research & Document Gathering. Legal Assistant Tasks: Collect relevant client documents (policies, procedures, past audits). Research regulations or statutes (for attorney review). Use checklists/templates for common advisory topics (e.g., compliance checklist). Summarize findings in a memo or table format for attorney review."
+  },
+  {
+   "n": 14,
+   "title": "Workflow: Drafting Support",
+   "text": "Legal Advisory Services Workflow, Legal Assistant Edition. Drafting Support. Legal Assistant Tasks: Prepare initial drafts of cover letters, transmittals, or memo shells. Organize attachments, charts, or compliance matrices. Track edits, versions, and reviewer notes (using version control). Ensure formatting and branding compliance."
+  },
+  {
+   "n": 15,
+   "title": "Workflow: Project Management & Workflow Tracking",
+   "text": "Legal Advisory Services Workflow, Legal Assistant Edition. Project Management & Workflow Tracking. Legal Assistant Tasks: Maintain task lists and deadlines in workflow tools (e.g., Trello, Clio, Asana). Coordinate attorney-client meetings and status calls. Track deliverable timelines (e.g., when client needs final report). Follow up on missing items from client or internal team."
+  },
+  {
+   "n": 16,
+   "title": "Workflow: Delivery of Final Work Product",
+   "text": "Legal Advisory Services Workflow, Legal Assistant Edition. Delivery of Final Work Product. Legal Assistant Tasks: Assemble the final advisory memo, audit report, or compliance guide. Ensure attorney sign-off on all materials. Send the finalized documents to the client securely. Save all finalized files in the client folder and update matter notes."
+  },
+  {
+   "n": 17,
+   "title": "Workflow: Closing & Recordkeeping",
+   "text": "Legal Advisory Services Workflow, Legal Assistant Edition. Closing & Recordkeeping. Legal Assistant Tasks: Archive the matter in DMS. Mark all tasks as complete. Update client file with billing details, notes, and closing memo. Prepare a debrief or handoff summary if there's follow-up advisory work."
+  },
+  {
+   "n": 18,
+   "title": "Judge's Website: Standing Orders and Procedures",
+   "text": "Utilization of Judge's Website. What is found on a judge's website or court portal? Standing Orders and Procedures. Judges often publish standing orders that outline their courtroom expectations. These documents are essential references that legal assistants should review before preparing any filings or setting hearings. They may include: how to format and submit motions; procedures for submitting proposed orders; requirements for delivering courtesy copies; preferences on scheduling hearings or appearances. Always confirm you're reviewing the most current version, as these can change during the year."
+  },
+  {
+   "n": 19,
+   "title": "Judge's Website: Hearing Schedules and Calendars",
+   "text": "Utilization of Judge's Website. What is found on a judge's website or court portal? Hearing Schedules and Calendars. Judges may post a daily or weekly courtroom calendar online. Legal assistants should: use this to verify whether a case is set for hearing and confirm the date, time, and location (or courtroom number); double-check that the correct matter is listed on the docket; help attorneys prepare by knowing when motions or appearances are scheduled. Tip: Save or print the hearing calendar the day before to catch last-minute changes."
+  },
+  {
+   "n": 20,
+   "title": "Judge's Website: Courtroom Technology Instructions",
+   "text": "Utilization of Judge's Website. What is found on a judge's website or court portal? Courtroom Technology Instructions. With remote and hybrid hearings now common, legal assistants should always check for courtroom tech instructions. This section may include: Zoom or WebEx login credentials for virtual hearings; rules about screen sharing exhibits or submitting electronic evidence; microphone/video requirements; instructions for remote interpretation services or breakout rooms. Make sure clients and attorneys are briefed on how to join and participate smoothly."
+  },
+  {
+   "n": 21,
+   "title": "Judge's Website: Filing Preferences",
+   "text": "Utilization of Judge's Website. What is found on a judge's website or court portal? Filing Preferences. Judges often have preferences for how documents are filed and submitted, even beyond what local rules require. Look for: specific formatting instructions (e.g., font size, line spacing, tabbing); binder or tab requirements for motions or exhibit books; guidelines for email submissions or online portals; whether paper courtesy copies are required and how to deliver them (by mail, drop box, or e-delivery). Following these preferences shows professionalism and avoids rejected filings."
+  },
+  {
+   "n": 22,
+   "title": "Judge's Website: Rules for Ex Parte Applications or Emergency Motions",
+   "text": "Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to the opposing party within a certain time frame (e.g., 24 hours before filing); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly."
+  },
+  {
+   "n": 23,
+   "title": "Judge's Website: Contact Information for Judicial Assistants or Court Clerks",
+   "text": "Utilization of Judge's Website. What is found on a judge's website or court portal? Contact Information for Judicial Assistants or Court Clerks. Some judge profiles list a courtroom clerk or judicial assistant's contact info. Before using it: confirm that contacting chambers is permitted in your situation; only contact them with attorney approval and for procedural clarifications; always be professional, courteous, and brief in communication; never contact the judge directly. Knowing when and how to reach out, without overstepping, is key to maintaining courtroom professionalism."
+  },
+  {
+   "n": 24,
+   "title": "Navigating Court Websites: Before Filing",
+   "text": "Utilization of Judge's Website. Navigating Court Websites. Before Filing: Check for any formatting requirements or procedural rules specific to the judge. Confirm whether courtesy copies are required (and if so, how and when they must be delivered). Review any updated standing orders that may impact your motion or pleading."
+  },
+  {
+   "n": 25,
+   "title": "Navigating Court Websites: Before a Hearing",
+   "text": "Utilization of Judge's Website. Navigating Court Websites. Before a Hearing: Confirm the time, location (or Zoom link), and whether the hearing is in person or remote. Check the judge's calendar to verify docket placement. Print or prepare exhibits according to the judge's preferences."
+  },
+  {
+   "n": 26,
+   "title": "Navigating Court Websites: During Case Planning",
+   "text": "Utilization of Judge's Website. Navigating Court Websites. During Case Planning: Add relevant deadlines based on judicial preferences (e.g., motion cutoff 45 days before trial). Inform the attorney of any peculiar preferences (e.g., judge requires chambers copies of all discovery motions)."
+  },
+  {
+   "n": 27,
+   "title": "Common Pitfalls: Failing to Check Updated Rules",
+   "text": "Common Pitfalls to Avoid. Failing to check updated rules: Judges may revise their procedures often. Always use the latest posted order or instruction. Image: a team of four young professionals gathered around a desk with a laptop and notes."
+  },
+  {
+   "n": 28,
+   "title": "Common Pitfalls: Assuming One Judge's Rule Applies to All",
+   "text": "Common Pitfalls to Avoid. Assuming one judge's rule applies to all: Don't carry over practices from one courtroom to another. Verify everything. Image: the same team of professionals working around a desk."
+  },
+  {
+   "n": 29,
+   "title": "Common Pitfalls: Contacting Chambers Without Permission",
+   "text": "Common Pitfalls to Avoid. Contacting chambers without permission: Never call or email a judge's staff unless authorized under local rules or with attorney instruction. Image: the same team of professionals working around a desk."
+  },
+  {
+   "n": 30,
+   "title": "Common Pitfalls: Missing Deadlines Due to Misreading Calendars",
+   "text": "Common Pitfalls to Avoid. Missing deadlines due to misreading calendars: Make sure to confirm the correct courtroom, time zone (especially for federal courts), and docket number. Image: the same team of professionals working around a desk."
+  },
+  {
+   "n": 31,
+   "title": "Access Methods: Start at the Official Court Website",
+   "text": "Step-by-Step Access Methods. Start at the official court website: Go to the website for the county, circuit, or federal court where the case is filed. Look for sections labeled 'Judicial Directory,' 'Judges,' 'Courtroom Information,' or 'Departments.' Image: a team of professionals working around a desk."
+  },
+  {
+   "n": 32,
+   "title": "Access Methods: Locate the Judge's Profile Page",
+   "text": "Step-by-Step Access Methods. Locate the judge's profile page: Once inside the directory, click on the specific judge assigned to your case. Their page typically includes links to: standing orders and local procedures; hearing calendars and courtroom assignments; contact details for their courtroom clerk or assistant."
+  },
+  {
+   "n": 33,
+   "title": "Access Methods: Use Your State Bar's Judicial Portal",
+   "text": "Step-by-Step Access Methods. Use your state bar's judicial portal: Some state bars maintain centralized links to judges' standing orders, court policies, or preferred practices. Use this for state-specific rules or updates. Image: a team of professionals working around a desk."
+  },
+  {
+   "n": 34,
+   "title": "Access Methods: For Federal Judges, Check PACER and Local Rules",
+   "text": "Step-by-Step Access Methods. For federal judges, check PACER and local rules: On PACER (Public Access to Court Electronic Records), navigate to the local court's website. Federal judges often have dedicated 'Chambers Rules' or 'Procedures' pages, outlining preferences for filings, motions, and hearings."
+  },
+  {
+   "n": 35,
+   "title": "Access Methods: Bookmark Frequently Used Judges",
+   "text": "Step-by-Step Access Methods. Bookmark frequently used judges: Save the profiles of judges you regularly work with to speed up access. If your firm handles many cases, build a shared reference list or spreadsheet that includes: judge's name and department; direct link to their profile; notes on key preferences (e.g., 'Requires hard copies for all MSJs')."
+  },
+  {
+   "n": 36,
+   "title": "Introduction to Contract Automation: Why It Matters",
+   "text": "Contract Automation & Document Generation Tools. Introduction to Contract Automation. Understanding judge-specific resources. Why It Matters: Reduces human error. Saves time. Ensures consistency in legal language and formatting. Supports compliance with firm style and legal best practices."
+  },
+  {
+   "n": 37,
+   "title": "Overview of Common Tools & Platforms",
+   "text": "Contract Automation & Document Generation Tools. Overview of Common Tools & Platforms. Table (Tool/Platform: Purpose; Features; Notes). HotDocs: complex document automation; logical if-then rules, custom scripts; often used in estate planning and corporate work. Lawyaw: legal form automation; client intake to document flow; great for state-specific forms. Gavel.io (formerly Documate): document workflow builder; public-facing forms, APIs; good for firms with client portals. Woodpecker: MS Word plugin; fillable fields, clause insertion; lightweight for Word-heavy firms. DocuSign CLM: contract lifecycle + e-signature; workflow approval, redlining, signatures; best for midsize-large firms. Smokeball / Clio Grow: case management + doc generation; integrates with practice management; small to midsize firms."
+  },
+  {
+   "n": 38,
+   "title": "Legal Assistant Responsibilities: Pre-Drafting Setup",
+   "text": "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Pre-Drafting Setup: Choose the correct template based on matter type. Double-check that all client intake data is complete and accurate. Confirm jurisdiction-specific rules or clauses (e.g., FL vs. NY NDA language)."
+  },
+  {
+   "n": 39,
+   "title": "Legal Assistant Responsibilities: Document Generation",
+   "text": "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Document Generation: Populate the tool's form or data entry fields with party names, dates, contract amounts and key terms (e.g., confidentiality period). Generate the draft document. Review output for blank fields, logical errors, or inconsistencies."
+  },
+  {
+   "n": 40,
+   "title": "Legal Assistant Responsibilities: Customization",
+   "text": "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Customization: Insert pre-approved optional clauses or alternative language from a clause library. Make small formatting or language tweaks as allowed by firm policy. Add metadata (e.g., author, version, client name) in document properties."
+  },
+  {
+   "n": 41,
+   "title": "Legal Assistant Responsibilities: Version Control and Saving",
+   "text": "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Version Control and Saving: Save the document using firm naming conventions. Track changes during attorney review. Maintain a clear folder structure (Templates / Drafts / Executed / Archive)."
+  },
+  {
+   "n": 42,
+   "title": "Legal Assistant Responsibilities: Customization (repeat)",
+   "text": "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Repeat of the Customization slide: Insert pre-approved optional clauses or alternative language from a clause library. Make small formatting or language tweaks as allowed by firm policy. Add metadata (e.g., author, version, client name) in document properties."
+  },
+  {
+   "n": 43,
+   "title": "Legal Assistant Responsibilities: Document Generation (repeat)",
+   "text": "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Repeat of the Document Generation slide: Populate the tool's form or data entry fields with party names, dates, contract amounts and key terms (e.g., confidentiality period). Generate the draft document. Review output for blank fields, logical errors, or inconsistencies."
+  },
+  {
+   "n": 44,
+   "title": "Workflow Integration",
+   "text": "Contract Automation & Document Generation Tools. Workflow Integration. How automation fits into daily workflows: Client Intake Form Submitted, then the legal assistant reviews data and confirms completeness. Trigger Automation Tool (e.g., Lawyaw), then launch the template and populate it with client details. Generate Draft & Review, then run spellcheck, review fields, verify formatting."
+  },
+  {
+   "n": 45,
+   "title": "Dos and Don'ts: Dos",
+   "text": "Contract Automation & Document Generation Tools. Dos and Don'ts. Dos: Double-check data entry before generating documents. Always verify that template version is up to date. Save drafts in an organized folder structure. (The last point, 'Save drafts in an organized folder structure,' appears twice on the slide.)"
+  },
+  {
+   "n": 46,
+   "title": "Dos and Don'ts: Don'ts",
+   "text": "Contract Automation & Document Generation Tools. Dos and Don'ts. Don'ts: Manually edit critical legal clauses without attorney approval. Skip fields assuming they're 'not important'. Store client documents on local desktop or unsecure platforms. Use outdated templates without confirming validity."
+  },
+  {
+   "n": 47,
+   "title": "File Naming Protocols: Why It Matters",
+   "text": "File Naming Protocols, Version Control, and Template Systems. File Naming Protocols. Why It Matters: Facilitates fast document retrieval. Prevents errors due to incorrect or outdated files. Supports collaboration across teams and offices. Enables smooth client handoffs and audits. Standard Naming Format: [ClientName][DocumentType][Version]_[Date].ext"
+  },
+  {
+   "n": 48,
+   "title": "File Naming Protocols: Best Practices",
+   "text": "File Naming Protocols, Version Control, and Template Systems. File Naming Protocols. Best Practices: Avoid vague labels like 'New Doc' or 'Updated version'. Use consistent date formats (YYYY-MM-DD). Don't overwrite files; create new versions. No special characters or spaces (use underscores or camelCase)."
+  },
+  {
+   "n": 49,
+   "title": "Version Control: Why It Matters",
+   "text": "File Naming Protocols, Version Control, and Template Systems. Version Control. Why It Matters: Tracks changes over time. Clarifies which draft is the most current. Reduces confusion when collaborating. Ensures that the final document is based on the right version."
+  },
+  {
+   "n": 50,
+   "title": "Version Control: How to Manage Versions",
+   "text": "File Naming Protocols, Version Control, and Template Systems. Version Control. How to Manage Versions: Use consistent version suffixes (Draft1, Final, Executed). Store old drafts in a '/Versions' subfolder if needed. Use DMS (Document Management Systems) with auto-versioning when possible (e.g., NetDocuments, iManage)."
+  },
+  {
+   "n": 51,
+   "title": "Template Systems: Purpose of Templates",
+   "text": "File Naming Protocols, Version Control, and Template Systems. Template Systems. Purpose of Templates: Speed up drafting. Reduce errors. Maintain consistent legal language. Preserve firm branding and formatting."
+  },
+  {
+   "n": 52,
+   "title": "Template Systems: Legal Assistant Tasks",
+   "text": "File Naming Protocols, Version Control, and Template Systems. Template Systems. Legal Assistant Tasks: Locate and use the correct template for each matter type. Avoid editing base templates directly; use 'Save As' to work on copies. Keep templates updated with latest approved language and court formatting. Notify attorneys or management if updates are needed (e.g., law changes)."
+  },
+  {
+   "n": 53,
+   "title": "Workflow Integration: From Template to Archive",
+   "text": "File Naming Protocols, Version Control, and Template Systems. Workflow Integration. Start with the correct template: located in shared folder, document library, or automation tool. Use a proper file name when saving the draft: follow protocol immediately (never 'Save As Untitled'). Track versions as the document evolves: save changes as Draft2, Redline, etc. Organize in shared folder or DMS for review: label folders as Working, Finalized, Signed, etc. Archive final and executed versions properly: tag or move to closed-matter folder, and update matter logs."
+  },
+  {
+   "n": 54,
+   "title": "Client File Management: Why It Matters",
+   "text": "Client File Management, Intake Forms, and Workflow Tools. Client File Management. Why It Matters: Proper file management ensures that legal records are complete, organized, and easily retrievable. It helps prevent errors, supports compliance with retention policies, and protects confidentiality. Image: a gavel beside a hand signing papers."
+  },
+  {
+   "n": 55,
+   "title": "Client File Management: Key Responsibilities",
+   "text": "Client File Management, Intake Forms, and Workflow Tools. Client File Management. Key Responsibilities: Set up digital and/or physical files for each client using a consistent folder structure. Organize key materials into clear categories such as: client information; engagement agreements; legal work product; filed court documents; billing records; correspondence; final deliverables. Ensure that documents are labeled clearly and consistently, using a naming protocol that includes the client name, document type, and date. Avoid vague or redundant labels like 'NewDoc' or 'FinalFinal.' Save all client documents to secure firm-approved systems (not local desktops or personal devices)."
+  },
+  {
+   "n": 56,
+   "title": "Intake Forms and Initial Data Collection: Purpose",
+   "text": "Client File Management, Intake Forms, and Workflow Tools. Intake Forms and Initial Data Collection. Purpose: Intake forms gather all relevant information about the client and the legal matter, allowing attorneys to evaluate the situation, conduct conflict checks, and prepare legal documents efficiently."
+  },
+  {
+   "n": 57,
+   "title": "Intake Forms and Initial Data Collection: Legal Assistant Tasks",
+   "text": "Client File Management, Intake Forms, and Workflow Tools. Intake Forms and Initial Data Collection. Legal Assistant Tasks: Send clients the correct intake form based on the practice area (e.g., general form, estate planning, personal injury, business formation, etc.). Ensure all required fields are completed before submitting the form to the attorney. Follow up with the client for any missing information or signatures. Upload completed intake forms into the client file and link them to the matter in the case management system. Run a preliminary conflict check, or assist in collecting the data for the conflict system (names of parties, affiliates, prior counsel). Log the date the intake form was received and note any key dates or deadlines."
+  },
+  {
+   "n": 58,
+   "title": "Workflow and Task Management Tools",
+   "text": "Client File Management, Intake Forms, and Workflow Tools. Workflow and Task Management Tools. Why They're Important: Legal assistants juggle many tasks across multiple cases. Workflow tools help track what needs to be done, when it's due, and who is responsible, reducing the risk of missed deadlines or overlooked steps. Common Platforms Used by Legal Teams: Clio Manage or PracticePanther, used for case intake, task assignment, document storage, calendaring, and billing. Trello, Asana, or Notion, used for visual task tracking using cards, checklists, and tags. Some firms use Google Workspace or Microsoft Teams to track simple task lists or shared checklists."
+  },
+  {
+   "n": 59,
+   "title": "Workflow Integration: Five Steps (numbered)",
+   "text": "File Naming Protocols, Version Control, and Template Systems. Workflow Integration (numbered version of the earlier slide). 1. Start with the correct template: located in shared folder, document library, or automation tool. 2. Use a proper file name when saving the draft: follow protocol immediately (never 'Save As Untitled'). 3. Track versions as the document evolves: save changes as Draft2, Redline, etc. 4. Organize in shared folder or DMS for review: label folders as Working, Finalized, Signed, etc. 5. Archive final and executed versions properly: tag or move to closed-matter folder, and update matter logs."
+  },
+  {
+   "n": 60,
+   "title": "Calendaring & Case Management Plan: Why It Matters",
+   "text": "Calendaring & Case Management Plan. Why It Matters: Deadlines in legal matters are unforgiving. A missed filing date or hearing can lead to serious consequences: dismissals, sanctions, or malpractice claims. Legal assistants are often the first line of defense in deadline tracking. A sound calendaring system, paired with a case management plan, keeps matters on track from start to finish. Image: two professionals reviewing open law books and papers at a table."
+  },
+  {
+   "n": 61,
+   "title": "Legal Calendaring Essentials",
+   "text": "Calendaring & Case Management Plan. Legal Calendaring Essentials: Legal Assistants are critical to ensuring that no deadline is missed. You are responsible for maintaining an accurate and up-to-date calendar that reflects all legal, procedural, and internal deadlines associated with a matter. Image: overhead view of two professionals reviewing law books at a table."
+  },
+  {
+   "n": 62,
+   "title": "Key Duties: Input and Monitor Key Dates",
+   "text": "Calendaring & Case Management Plan. Key Duties. Input and monitor all key dates, such as: court-imposed deadlines; statutes of limitations; client and attorney meetings; filing and service windows; discovery and disclosure cutoff dates."
+  },
+  {
+   "n": 63,
+   "title": "Key Duties: Reminders and Shared Calendars",
+   "text": "Calendaring & Case Management Plan. Key Duties. Set reminders and alerts for both internal review deadlines and hard external deadlines. Use shared calendaring tools to promote visibility and collaboration across the legal team: 1. Microsoft Outlook; 2. Google Calendar; 3. Case management software (Clio, PracticePanther, MyCase, etc.)."
+  },
+  {
+   "n": 64,
+   "title": "Key Duties: Review Notices and Check Jurisdiction Rules",
+   "text": "Calendaring & Case Management Plan. Key Duties. Review court notices, orders, and scheduling updates daily or weekly. Adjust the calendar promptly to reflect any changes. Double-check jurisdiction-specific rules to ensure deadlines are calculated correctly. Local holidays, weekends, and procedural rules may shift filing windows."
+  },
+  {
+   "n": 65,
+   "title": "Types of Calendar Events: Meetings and Administrative & Regulatory Dates",
+   "text": "Calendaring & Case Management Plan. Types of Calendar Events Legal Assistants Must Track. Your calendaring responsibilities will vary depending on the practice area, but the following categories are essential in most matters. Client & Internal Meetings: attorney-client calls; in-house prep sessions; document review appointments. Administrative & Regulatory Dates: annual filings; UCC renewals; registered agent updates; contract renewal or termination notices."
+  },
+  {
+   "n": 66,
+   "title": "Types of Calendar Events: Drafting Benchmarks and Limitations Deadlines",
+   "text": "Calendaring & Case Management Plan. Types of Calendar Events Legal Assistants Must Track. Your calendaring responsibilities will vary depending on the practice area, but the following categories are essential in most matters. Drafting and Review Benchmarks: internal deadlines for preparing or reviewing pleadings, agreements, or correspondence before finalization. Statutes of Limitations & Tolling Deadlines: verify the correct date to preserve claims; watch for tolling events or negotiated extensions."
+  },
+  {
+   "n": 67,
+   "title": "Creating a Case Management Plan",
+   "text": "Calendaring & Case Management Plan. Creating a Case Management Plan: A Case Management Plan is a structured outline that breaks down a legal matter into manageable phases. It includes the major tasks, key deadlines, responsible parties, and important documents that must be completed at each stage. Think of it as a project plan for legal cases, ensuring that Attorneys and support staff stay on track, stay ahead, and stay compliant."
+  },
+  {
+   "n": 68,
+   "title": "Steps to Build a Case Plan: Break the Matter into Phases",
+   "text": "Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Break the matter into phases. Common phases may include: Client Intake; Legal Research; Drafting; Discovery; Pre-Trial or Pre-Closing; Resolution or Judgment; Post-Case File Closure."
+  },
+  {
+   "n": 69,
+   "title": "Steps to Build a Case Plan: Assign Tasks and Track Documents",
+   "text": "Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Assign tasks and deadlines to each phase: Assign Tasks and Deadlines to Each Phase. Track key documents and deliverables: Identify what must be prepared, served, filed, or signed in each phase."
+  },
+  {
+   "n": 70,
+   "title": "Steps to Build a Case Plan: Track Documents and Flag Pending Items",
+   "text": "Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Track key documents and deliverables: Identify what must be prepared, served, filed, or signed in each phase. Flag pending items: Track what's waiting on the client, the attorney, or opposing counsel."
+  },
+  {
+   "n": 71,
+   "title": "Steps to Build a Case Plan: Update the Plan Regularly",
+   "text": "Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Update the plan regularly: As new court orders come in or delays arise, revise the plan accordingly. Communicate status updates to the attorney consistently."
+  },
+  {
+   "n": 72,
+   "title": "Sample Phases - Litigation Matter: Intake & Opening",
+   "text": "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Review Client Intake Form. Ensure all necessary client information has been provided: names, addresses, incident timeline, and legal goals. Follow up for any missing data."
+  },
+  {
+   "n": 73,
+   "title": "Intake & Opening: Perform Conflict Check",
+   "text": "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Perform Conflict Check. Use the firm's conflict check system to screen for potential conflicts of interest. Flag any issues for attorney review."
+  },
+  {
+   "n": 74,
+   "title": "Intake & Opening: Open Case in Firm System",
+   "text": "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Open Case in Firm System. Assign a matter number, create a client folder (digital or physical), and label it according to file naming protocols."
+  },
+  {
+   "n": 75,
+   "title": "Intake & Opening: Draft and Send Engagement Letter",
+   "text": "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Draft and Send Engagement Letter. Use the firm's standard retainer template. Insert correct fee structure, scope of services, and billing terms. Send for client signature and save the executed copy."
+  },
+  {
+   "n": 76,
+   "title": "Intake & Opening: Initial Calendar Entry",
+   "text": "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Initial Calendar Entry. Add statute of limitations, first attorney meeting, and any known pre-filing deadlines to the shared calendar."
+  },
+  {
+   "n": 77,
+   "title": "Pleading Stage: Draft Complaint or Answer",
+   "text": "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Draft Complaint or Answer. Use standard templates or clauses for the jurisdiction. Ensure client facts and legal claims/defenses are clearly and accurately stated."
+  },
+  {
+   "n": 78,
+   "title": "Pleading Stage: Review with Attorney",
+   "text": "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Review with Attorney. Ensure the document is reviewed and approved before filing."
+  },
+  {
+   "n": 79,
+   "title": "Pleading Stage: File with Court",
+   "text": "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: File with Court. Prepare the correct filing format (e-filing, paper filing, or portal upload). Double-check fees and supporting documents (e.g., summons, civil cover sheet)."
+  },
+  {
+   "n": 80,
+   "title": "Pleading Stage: Service of Process",
+   "text": "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Service of Process. Arrange for a process server or authorized method of service. Track proof of service and file it with the court once returned."
+  },
+  {
+   "n": 81,
+   "title": "Pleading Stage: Calendar Responsive Deadlines",
+   "text": "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Calendar Responsive Deadlines. Based on the date of filing or service, calendar opposition, reply, or default cutoffs."
+  },
+  {
+   "n": 82,
+   "title": "Motions & Hearings: Prepare Motion Drafts",
+   "text": "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Prepare Motion Drafts. Use templates or prior examples. Insert facts, legal standards, declarations, and exhibits as needed. Coordinate with attorney for final content."
+  },
+  {
+   "n": 83,
+   "title": "Motions & Hearings: File and Serve Motions",
+   "text": "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: File and Serve Motions. Ensure the motion is formatted properly, e-filed or filed with the clerk, and served on opposing counsel."
+  },
+  {
+   "n": 84,
+   "title": "Motions & Hearings: Schedule Hearing Dates",
+   "text": "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Schedule Hearing Dates. Use the judge's website or court reservation system to confirm a hearing slot. Add to the calendar with all corresponding deadlines (e.g., opposition/reply dates)."
+  },
+  {
+   "n": 85,
+   "title": "Motions & Hearings: Prepare Hearing Materials",
+   "text": "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Prepare Hearing Materials. Create exhibit tabs, compile declarations, and draft any necessary proof of service or hearing binders."
+  },
+  {
+   "n": 86,
+   "title": "Motions & Hearings: Confirm Courtroom Logistics",
+   "text": "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Confirm Courtroom Logistics. Check if the hearing is remote or in-person. Confirm Zoom links or courtroom assignments and ensure attorney is briefed."
+  },
+  {
+   "n": 87,
+   "title": "Pre-Trial Preparation: Prepare Exhibit Lists",
+   "text": "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Prepare Exhibit Lists. Work with the attorney to identify trial exhibits. Organize, label, and number each exhibit properly."
+  },
+  {
+   "n": 88,
+   "title": "Pre-Trial Preparation: Assemble Trial Binders",
+   "text": "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Assemble Trial Binders. Create organized trial notebooks with tabs for pleadings, evidence, motions in limine, and witness outlines."
+  },
+  {
+   "n": 89,
+   "title": "Pre-Trial Preparation: Draft Witness Notices and Subpoenas",
+   "text": "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Draft Witness Notices and Subpoenas. Help prepare and serve notices to witnesses and/or third-party subpoenas for appearance."
+  },
+  {
+   "n": 90,
+   "title": "Pre-Trial Preparation: Submit Pre-Trial Documents",
+   "text": "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Submit Pre-Trial Documents. File required pre-trial filings: trial brief, statement of the case, jury instructions, etc."
+  },
+  {
+   "n": 91,
+   "title": "Pre-Trial Preparation: Coordinate Logistics",
+   "text": "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Coordinate Logistics. Reserve conference rooms, arrange transportation, check courtroom rules, and confirm tech support for exhibits or remote witnesses."
+  },
+  {
+   "n": 92,
+   "title": "Post-Trial or Resolution: Draft Final Judgment or Settlement Agreement",
+   "text": "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Draft Final Judgment or Settlement Agreement. Format the final documents, ensure accuracy, and confirm all parties have signed."
+  },
+  {
+   "n": 93,
+   "title": "Post-Trial or Resolution: File Final Documents with the Court",
+   "text": "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: File Final Documents with the Court. Submit judgment or settlement documents, dismissals, or satisfaction of judgment forms."
+  },
+  {
+   "n": 94,
+   "title": "Post-Trial or Resolution: Disburse Settlement Funds",
+   "text": "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Disburse Settlement Funds. Assist in routing funds to the appropriate recipients if applicable, and prepare distribution summaries."
+  },
+  {
+   "n": 95,
+   "title": "Post-Trial or Resolution: Close the File",
+   "text": "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Close the File. Organize and archive the digital or physical file, ensuring confidentiality and retention compliance."
+  },
+  {
+   "n": 96,
+   "title": "Post-Trial or Resolution: Update Case Management System",
+   "text": "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Update Case Management System. Mark the matter as closed, add closing memo or status, and document final billing if required."
+  },
+  {
+   "n": 97,
+   "title": "Calendar All Major Milestones, Not Just Court Dates",
+   "text": "Coordination Strategies to Keep Systems in Sync. Calendar all major milestones, not just court dates. Legal calendars should include more than hearings and filing deadlines. Add: drafting timelines (e.g., '1st draft due to Attorney'); client communication checkpoints (e.g., 'Client follow-up: discovery responses'); internal sign-off and review periods; administrative tasks (e.g., renewal of UCC filings, closing checklist reviews). Every item in your case plan with a due date should be reflected in your shared calendar."
+  },
+  {
+   "n": 98,
+   "title": "Use Task Management Tools to Track Progress",
+   "text": "Coordination Strategies to Keep Systems in Sync. Use task management tools to track progress. Case Management Systems allow you to: assign tasks to specific team members; set deadlines and attach related documents; create progress bars or checklists per phase; link tasks to calendar events for visibility and reminders. Legal assistants should be comfortable updating task boards and cross-referencing deadlines daily or weekly."
+  },
+  {
+   "n": 99,
+   "title": "Send Weekly Deadline Summaries",
+   "text": "Coordination Strategies to Keep Systems in Sync. Send weekly deadline summaries. At the start of each week: review the case management plan and the calendar side-by-side; prepare a brief summary email or report to the attorney or team showing 1. what's due this week, 2. what's overdue, 3. what's coming up next week; highlight items that need attention (e.g., 'Waiting on client documents' or 'Discovery due Thursday'). These summaries prevent last-minute scrambles and keep the team aligned."
+  },
+  {
+   "n": 100,
+   "title": "Adjust in Real Time",
+   "text": "Coordination Strategies to Keep Systems in Sync. Adjust in real time. Legal deadlines often shift: a hearing may be continued; a motion may be filed earlier than expected; a client may delay a response. When any change happens: immediately update the calendar and case plan; adjust all dependent tasks; communicate changes to the attorney or team. Never assume someone else will update the system; this is a core assistant responsibility."
+  },
+  {
+   "n": 101,
+   "title": "Use Consistent Naming Conventions",
+   "text": "Coordination Strategies to Keep Systems in Sync. Use consistent naming conventions. Clear, standardized naming makes deadlines and tasks instantly recognizable. Examples: Good: 'Smith - MSJ Draft Due - 07/18/25'. Good: 'Johnson - Discovery Cutoff - 08/05/25'. Avoid: 'DUE - next week', 'final edits', or ambiguous labels. This ensures: calendar views are scannable; everyone understands what's due and why; tasks and events can be easily searched or filtered by case. Never assume someone else will update the system; this is a core assistant responsibility."
+  },
+  {
+   "n": 102,
+   "title": "Thank You!",
+   "text": "Closing slide: 'Thank You!' beside an orange scales-of-justice icon, over a photo of a team stacking their hands together in the center."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Halvorsen File",
+  "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+  "caseFile": {
+   "client": "Halvorsen Craft Brewing Co., LLC (\"Halvorsen Brewing\"), a California LLC, through its managing member Ingrid Halvorsen (she/her)",
+   "matter": "Two matters for one client: (1) defense of Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, Los Angeles Superior Court Case No. 26STCV40192, Dept. 47 (Hon. Lillian Castellanos), a $186,400 unpaid-invoice suit; and (2) an advisory compliance review of the company's employee handbook and harassment prevention policy",
+   "summary": "Halvorsen Brewing runs a production brewery and taproom at 1840 E. 7th Street, Los Angeles, CA 90021, with 31 employees, and plans to open a second taproom in Pasadena in February 2027. Ingrid Halvorsen owns 75% and her brother Erik Halvorsen owns 25%. In August and September 2026 Coastline Can & Closure, Inc. (a subsidiary of Meridian Packaging Group, Inc.) delivered 410,000 printed aluminum cans. Ingrid says about 30% had liner defects that spoiled a batch and forced a recall of 1,200 cases, so the company withheld payment. Coastline sued on November 12, 2026 for breach of contract and account stated, and Ingrid was personally served as agent for service of process on November 23, 2026. Coastline is represented by Mitchell Brandt of Brandt & Lowe LLP. Ingrid retained Ashford Business Law Group on December 1, 2026 for the lawsuit and, separately, for a review of the employee handbook before the Pasadena opening. Atty. Victoria Ashford (she/her) is the supervising attorney. Today is December 3, 2026. Your job is to open the file, learn the judge's rules, generate and save the engagement documents, build the calendar and case plan, and keep everything in sync. You do not give Ingrid legal advice; every legal judgment goes to Atty. Ashford."
+  },
+  "activities": [
+   {
+    "id": "d5a1",
+    "title": "Opening the Halvorsen File",
+    "minutes": 10,
+    "slideRefs": [
+     4,
+     9,
+     11,
+     55,
+     57,
+     72,
+     73,
+     74,
+     75,
+     76
+    ],
+    "brief": "Ingrid called on December 1 and Atty. Ashford has agreed to take both matters, subject to a conflict check. Read the intake notes and the attorney's email, then work through the opening steps. You are opening and organizing the file, not answering Ingrid's legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake notes",
+      "content": "ASHFORD BUSINESS LAW GROUP - NEW CLIENT INTAKE\nTaken by: Legal Assistant   Date received: 12/01/2026\n\nClient: Halvorsen Craft Brewing Co., LLC (CA LLC)\nContact: Ingrid Halvorsen, managing member (75%), (213) 555-0148, ingrid.halvorsen@example.com\nOther member: Erik Halvorsen (25%), (213) 555-0162\nAddress: 1840 E. 7th Street, Los Angeles, CA 90021\n\nMatter A - Lawsuit\nCase: Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, LASC No. 26STCV40192, Dept. 47\nClaims: breach of contract, account stated - $186,400 in unpaid invoices\nServed: 11/23/2026, personal delivery to Ingrid as agent for service\nOpposing party's parent: Meridian Packaging Group, Inc.\nOpposing counsel: Mitchell Brandt, Brandt & Lowe LLP, (310) 555-0190, mbrandt@example.com\nClient's story: ~30% of cans had liner defects; spoiled batch, 1,200-case recall in Oct. 2026\nIncident timeline: NOT PROVIDED - Ingrid to send PO, invoices, emails, recall records\n\nMatter B - Advisory\nEmployee handbook (last updated 2021) + harassment prevention policy review before Pasadena taproom opens (Feb. 2027). Ingrid wants a memo by mid-January.\n\nIngrid's questions:\n- 'Should I just pay Coastline's invoice so this goes away?'\n- 'Can I post on Instagram that Coastline's cans ruined our beer?'"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/01/2026\nRe: Halvorsen Brewing - new matters\n\nPlease run conflicts today on everyone connected to the Coastline suit before we do anything else. If conflicts clear, open two matters, set up the folders, and prepare the litigation and advisory engagement letters from our standard templates for my review. Get the incident timeline and documents from Ingrid.\n\nDo not answer Ingrid's questions about paying the invoice or posting online - both have legal consequences. Tell her I will cover them on our call Friday and log them in the file."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Atty. Ashford asked you to run conflicts on everyone connected to the Coastline suit. Select ALL the names the training says belong in the conflict system for this matter.",
+      "options": [
+       "Halvorsen Brewing's taproom customers",
+       "Halvorsen Craft Brewing Co., LLC, Ingrid Halvorsen and Erik Halvorsen",
+       "Mitchell Brandt and Brandt & Lowe LLP (opposing counsel)",
+       "The Pasadena city planning department",
+       "Meridian Packaging Group, Inc. (Coastline's parent, an affiliate)",
+       "Coastline Can & Closure, Inc. (the opposing party)"
+      ],
+      "answer": [
+       1,
+       2,
+       4,
+       5
+      ],
+      "explanation": "The legal assistant runs a preliminary conflict check, or collects the conflict data, covering the names of parties, affiliates and prior or opposing counsel. That means the client and its members, the opposing party, its parent company and opposing counsel. Customers and a city department are not parties to the matter.",
+      "slideRef": 57
+     },
+     {
+      "type": "mc",
+      "prompt": "The conflict search returns a hit: a closed 2024 matter, 'Meridian Packaging Group - Warehouse Lease Review', handled by another Ashford attorney. What should you do?",
+      "options": [
+       "Clear the conflict yourself, because the 2024 matter is closed and involved a different subject",
+       "Flag the hit for Atty. Ashford's review and hold off opening the litigation matter until she decides",
+       "Tell Ingrid the firm cannot take her case",
+       "Delete the 2024 matter from the conflict system so it stops appearing"
+      ],
+      "answer": 1,
+      "explanation": "The training says to use the firm's conflict check system to screen for potential conflicts and to flag any issue for attorney review. Whether a former-client matter creates a conflict is a legal judgment for the attorney, and Atty. Ashford asked for conflicts to clear before anything else is done.",
+      "slideRef": 73
+     },
+     {
+      "type": "order",
+      "prompt": "Put the opening steps for the Coastline litigation matter in the order the training's sample litigation phases present them.",
+      "items": [
+       "Review the intake form and follow up with Ingrid for the missing incident timeline and documents",
+       "Perform the conflict check and flag any issues for attorney review",
+       "Open the case in the firm system: assign a matter number, create the client folder and label it under the naming protocol",
+       "Draft the engagement letter from the firm's retainer template and send it for signature",
+       "Make the initial calendar entries, such as the first attorney meeting and known deadlines, on the shared calendar"
+      ],
+      "explanation": "The intake and opening phase runs: review the client intake form (and follow up on missing data), perform the conflict check, open the case in the firm system, draft and send the engagement letter, and make the initial calendar entry.",
+      "slideRef": 72
+     },
+     {
+      "type": "mc",
+      "prompt": "Ingrid calls back: 'Just tell me, should I pay Coastline and make this go away? And is it okay to post about their cans on Instagram?' What is the best response?",
+      "options": [
+       "Tell her to pay, because paying always ends a lawsuit",
+       "Tell her the post is fine as long as it is true",
+       "Explain that you can't give legal advice, that Atty. Ashford will go over both questions on Friday's call, log the questions in the file, and ask her to send the incident documents",
+       "Email her the firm's form settlement agreement so she can negotiate with Coastline directly"
+      ],
+      "answer": 2,
+      "explanation": "Attorneys give the advice; legal assistants support them by managing documentation, research and client communications. Atty. Ashford asked that both questions be routed to her and logged, and paying or posting both carry legal consequences only she can weigh.",
+      "slideRef": 4
+     }
+    ]
+   },
+   {
+    "id": "d5a2",
+    "title": "Reading Judge Castellanos's Courtroom Page",
+    "minutes": 10,
+    "slideRefs": [
+     18,
+     21,
+     22,
+     23,
+     24,
+     27,
+     28,
+     31,
+     32,
+     35
+    ],
+    "brief": "Conflicts cleared. Atty. Ashford wants a one-page reference sheet on Dept. 47 before she prepares the response. You found the judge's page through the Los Angeles Superior Court website's judicial directory. Read it with the note from the file and answer the questions she will expect you to catch.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Dept. 47 courtroom information page (excerpt)",
+      "content": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES\nStanley Mosk Courthouse - Department 47 - Hon. Lillian Castellanos\nCourtroom Information and Standing Order - REVISED 10/01/2026 (supersedes all prior versions)\n\n1. Hearing reservations: All motions must be reserved through the Court Reservation System (CRS). Do not call the courtroom to reserve dates.\n2. Courtesy copies: Required for any motion, opposition or reply over 25 pages, including exhibits. Deliver to the Dept. 47 drop box, tabbed and bound at the top, by noon the court day after e-filing.\n3. Formatting: Exhibits must be tabbed and bookmarked in e-filed PDFs. Proposed orders lodged separately.\n4. Remote appearances: Permitted for motions and CMCs via LACourtConnect. Evidentiary hearings in person.\n5. Ex parte applications: Comply with Cal. Rules of Court 3.1200-3.1207. Notice must be given by 10:00 a.m. the court day before. Include a declaration describing notice given. Papers must be filed by 10:00 a.m. the court day before the hearing.\n6. Communications: Courtroom clerk email (dept47@example.com) is for procedural questions only. No substantive communications with the court. Counsel and parties must not contact the judge's chambers about the merits."
+     },
+     {
+      "label": "Exhibit 4 - Note left in the file",
+      "content": "From: Jordan (file clerk)\nDate: 12/02/2026\n\nI printed Judge Castellanos's standing order for you - it's the one saved in our 'Judges' folder dated 03/2025. Also FYI, our other case in Dept. 58 never needs courtesy copies, so I wouldn't worry about them for Halvorsen.\n\nAlso, Ingrid called. She wants to email the clerk herself 'to explain the cans were defective, so the judge knows the real story before Coastline spins it.'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Jordan's printout of the standing order is dated March 2025, but the court page shows a version revised October 1, 2026. Which should go on your reference sheet?",
+      "options": [
+       "The October 1, 2026 revision posted on the court's page, because judges may revise their procedures and you must always use the latest posted order",
+       "The March 2025 version, because it is already saved in the firm's folder",
+       "Whichever version is shorter",
+       "Both versions, so the attorney can pick the one she prefers"
+      ],
+      "answer": 0,
+      "explanation": "Failing to check updated rules is a common pitfall. Judges may revise their procedures often, so always use the latest posted order or instruction; this one says it supersedes all prior versions.",
+      "slideRef": 27
+     },
+     {
+      "type": "mc",
+      "prompt": "Jordan says Dept. 58 never needs courtesy copies, so Halvorsen won't either. What is the correct approach?",
+      "options": [
+       "Agree, because all departments in the same courthouse follow the same rules",
+       "Follow Dept. 47's own standing order, which requires courtesy copies for filings over 25 pages; don't carry practices over from one courtroom to another",
+       "Skip courtesy copies unless opposing counsel sends them",
+       "Call Judge Castellanos to ask whether Jordan is right"
+      ],
+      "answer": 1,
+      "explanation": "Assuming one judge's rule applies to all is a listed pitfall: don't carry over practices from one courtroom to another, and verify everything. Dept. 47's page sets its own courtesy copy rule.",
+      "slideRef": 28
+     },
+     {
+      "type": "multi",
+      "prompt": "Before Atty. Ashford files any motion in Dept. 47, which items from the page belong on your 'before filing' checklist? Select ALL that apply.",
+      "options": [
+       "Tab and bookmark exhibits in the e-filed PDF and lodge the proposed order separately",
+       "Use the formatting rules from the firm's last case in a different department",
+       "Call the courtroom to reserve the hearing date",
+       "Deliver tabbed, top-bound courtesy copies to the drop box by noon the court day after e-filing if the papers exceed 25 pages",
+       "Reserve the hearing through the Court Reservation System"
+      ],
+      "answer": [
+       0,
+       3,
+       4
+      ],
+      "explanation": "Before filing, check the judge's formatting and procedural rules, confirm whether courtesy copies are required and how and when to deliver them, and review the current standing order. Dept. 47 forbids calling to reserve dates, and another department's rules do not apply.",
+      "slideRef": 24
+     },
+     {
+      "type": "mc",
+      "prompt": "Ingrid wants to email the Dept. 47 clerk to tell the judge her side of the story. How should this be handled?",
+      "options": [
+       "Give Ingrid the clerk's email, since the page lists it publicly",
+       "Email the clerk on Ingrid's behalf, keeping it brief and courteous",
+       "Tell Ingrid you can't advise her, ask her not to contact the court, and send the request to Atty. Ashford right away; court contact is only for procedural questions with attorney approval, never about the merits and never to the judge directly",
+       "Forward Ingrid's explanation to the judge's chambers by mail instead of email"
+      ],
+      "answer": 2,
+      "explanation": "Contact a clerk or judicial assistant only with attorney approval and only for procedural clarifications, and never contact the judge directly. The standing order bars substantive communications, and what Ingrid should or should not do is for Atty. Ashford to advise.",
+      "slideRef": 23
+     }
+    ]
+   },
+   {
+    "id": "d5a3",
+    "title": "Generating the Engagement Letters",
+    "minutes": 10,
+    "slideRefs": [
+     38,
+     39,
+     41,
+     46,
+     47,
+     48,
+     50,
+     52,
+     59
+    ],
+    "brief": "Atty. Ashford asked for the litigation engagement letter from the firm's automation tool. Review the data sheet and the generated draft, then save and route the letter correctly.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Attorney instructions and data sheet",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Halvorsen engagement letters\n\nUse template 'CA_Litigation_Engagement_Hourly_v2026-2' (NOT the 2024 version still in the old shared drive). Data:\n- Client: Halvorsen Craft Brewing Co., LLC, attn. Ingrid Halvorsen, Managing Member\n- Matter: Defense of Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, LASC No. 26STCV40192\n- Rates: Victoria Ashford $475/hr; legal assistants $165/hr\n- Advance fee deposit: $15,000\n- Billing: monthly\nThe advisory handbook review gets its own letter from the advisory template.\n\nPlease leave the fee-dispute arbitration paragraph exactly as the template has it."
+     },
+     {
+      "label": "Exhibit 6 - Generated draft (excerpt)",
+      "content": "ASHFORD BUSINESS LAW GROUP\nDecember 3, 2026\n\nHalverson Craft Brewing Co., LLC\nAttn: Ingrid Halvorsen, Managing Member\n\nRe: Engagement - Defense of Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, LASC No. 26STCV40192\n\n1. Scope. The Firm will represent Client in the above lawsuit and in the employee handbook compliance review.\n2. Fees. Attorney time: $475 per hour. Legal assistant time: $165 per hour.\n3. Advance Fee Deposit. Client will deposit {{deposit_amount}} before work begins.\n4. Billing. Statements are sent quarterly.\n...\n9. Fee Disputes. [template text]\n\nEmail from Ingrid, 12/03/2026: 'Can you just delete the fee arbitration part? I don't like arbitration.'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Review the generated draft against Atty. Ashford's data sheet. Select ALL the problems you must fix or flag before it goes to her.",
+      "options": [
+       "The client name is misspelled 'Halverson' in the address block",
+       "The case number does not match the intake notes",
+       "The advance fee deposit is a blank merge field ({{deposit_amount}}) instead of $15,000",
+       "The hourly rates do not match the data sheet",
+       "The scope includes the handbook review, which is supposed to get its own advisory letter",
+       "Billing says quarterly, but the instructions say monthly"
+      ],
+      "answer": [
+       0,
+       2,
+       4,
+       5
+      ],
+      "explanation": "After generating a draft, review the output for blank fields, logical errors and inconsistencies. The name, the empty deposit field, the billing frequency and the scope are all wrong. The rates ($475 and $165) and the case number (26STCV40192) match.",
+      "slideRef": 39
+     },
+     {
+      "type": "mc",
+      "prompt": "Which file name follows the training's naming protocol for the first draft of this letter?",
+      "options": [
+       "New Doc - engagement letter (updated version).docx",
+       "HalvorsenBrewing_LitEngagementLetter_Draft1_2026-12-03.docx",
+       "FinalFinal_Halvorsen.docx",
+       "engagement 12/3/26 Halvorsen!!.docx"
+      ],
+      "answer": 1,
+      "explanation": "The standard format is [ClientName][DocumentType][Version]_[Date].ext, with a YYYY-MM-DD date, no vague labels, and no spaces or special characters (use underscores or camelCase).",
+      "slideRef": 47
+     },
+     {
+      "type": "mc",
+      "prompt": "Ingrid asks you to delete the fee arbitration paragraph. The automation tool would let you do it in seconds. What should you do?",
+      "options": [
+       "Leave it unchanged, tell Ingrid that Atty. Ashford will discuss the letter's terms with her, and forward her request to Atty. Ashford",
+       "Delete it, because the client is paying for the letter",
+       "Replace it with a mediation clause from the clause library",
+       "Delete it in the client's copy only and keep it in the firm's copy"
+      ],
+      "answer": 0,
+      "explanation": "One of the don'ts is manually editing critical legal clauses without attorney approval. Atty. Ashford also told you to leave the paragraph exactly as the template has it. Whether to change engagement terms is her decision, not the VA's.",
+      "slideRef": 46
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for handling the engagement letter, from template to archive, in the order the training's workflow integration lists them.",
+      "items": [
+       "Start with the correct template (the v2026-2 template in the automation tool, not the 2024 version)",
+       "Save the draft under a proper file name right away, never 'Untitled'",
+       "Track versions as it evolves (Draft2, Redline after Atty. Ashford's edits)",
+       "Organize it in the DMS for review, in folders labeled Working, Finalized and Signed",
+       "Archive the final signed version properly and update the matter log"
+      ],
+      "explanation": "The five-step workflow is: start with the correct template, use a proper file name when saving the draft, track versions as the document evolves, organize in a shared folder or DMS for review, and archive final and executed versions properly.",
+      "slideRef": 59
+     }
+    ]
+   },
+   {
+    "id": "d5a4",
+    "title": "Building the Calendar and Case Plan",
+    "minutes": 10,
+    "slideRefs": [
+     62,
+     63,
+     65,
+     66,
+     67,
+     68,
+     70,
+     76,
+     81,
+     101
+    ],
+    "brief": "Both engagement letters are signed. Atty. Ashford has confirmed the response deadline and sent you the dates for both matters. Build the calendar entries and the case management plan.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Dates email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Halvorsen - calendar\n\nPlease calendar:\nLITIGATION (26STCV40192)\n- Answer and cross-complaint due 12/23/2026 (30 days after personal service on 11/23 - I have confirmed this)\n- First draft of answer/cross-complaint to me: 12/14/2026\n- Ingrid's review of drafts: by 12/17/2026\n- Case Management Conference: 03/09/2027, 8:30 a.m., Dept. 47 (per court notice)\n- CMC statement due 02/22/2027\nADVISORY (handbook review)\n- Ingrid to send current handbook and policies: 12/10/2026\n- Research summary and memo shell to me: 01/06/2027\n- Final memo to client: 01/15/2027\nCLIENT ADMIN\n- Halvorsen LLC Statement of Information due to the Secretary of State by 02/28/2027 (per bizfile Online notice)"
+     },
+     {
+      "label": "Exhibit 8 - Email from Ingrid",
+      "content": "From: Ingrid Halvorsen\nTo: Legal Assistant\nDate: 12/03/2026\n\nThanks for the calendar invite. One thing - I want to sue Coastline for the spoiled batch. How long do I have to do that? Do I lose my chance if we just answer their complaint?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL the entries from Exhibit 7 that are internal drafting and review benchmarks rather than hard external deadlines.",
+      "options": [
+       "CMC statement due - 02/22/2027",
+       "Ingrid's review of drafts - 12/17/2026",
+       "Case Management Conference - 03/09/2027",
+       "First draft of answer/cross-complaint to Atty. Ashford - 12/14/2026",
+       "Answer and cross-complaint due - 12/23/2026",
+       "Research summary and memo shell to Atty. Ashford - 01/06/2027"
+      ],
+      "answer": [
+       1,
+       3,
+       5
+      ],
+      "explanation": "Drafting and review benchmarks are internal deadlines for preparing or reviewing pleadings, agreements or correspondence before finalization. The answer deadline, the CMC statement and the CMC are court-driven hard deadlines. Set reminders for both kinds.",
+      "slideRef": 66
+     },
+     {
+      "type": "mc",
+      "prompt": "Atty. Ashford also wants the LLC's Statement of Information on the firm calendar. Which type of calendar event is it?",
+      "options": [
+       "A court-imposed deadline",
+       "A statute of limitations",
+       "A drafting and review benchmark",
+       "An administrative and regulatory date, like annual filings and registered agent updates"
+      ],
+      "answer": 3,
+      "explanation": "Administrative and regulatory dates include annual filings, UCC renewals, registered agent updates, and contract renewal or termination notices. They belong on the calendar alongside court dates.",
+      "slideRef": 65
+     },
+     {
+      "type": "mc",
+      "prompt": "Which calendar entry title follows the training's naming convention?",
+      "options": [
+       "DUE - next week",
+       "Halvorsen - Answer & Cross-Complaint Due - 12/23/26",
+       "final edits",
+       "Coastline thing - check"
+      ],
+      "answer": 1,
+      "explanation": "Clear, standardized naming such as 'Smith - MSJ Draft Due - 07/18/25' makes calendar views scannable, shows everyone what is due and why, and lets entries be searched or filtered by case. Avoid 'DUE - next week', 'final edits' and other ambiguous labels.",
+      "slideRef": 101
+     },
+     {
+      "type": "mc",
+      "prompt": "Ingrid asks how long she has to sue Coastline over the spoiled batch and whether answering their complaint affects that. What do you do?",
+      "options": [
+       "Tell her California gives four years for breach of warranty, so there is no rush",
+       "Tell her she must file her own lawsuit by 12/23/2026",
+       "Tell her you can't give legal advice, forward her questions to Atty. Ashford for the deadline analysis, and once the attorney confirms any limitations date, calendar it and flag it in the case plan",
+       "Leave the question for the weekly summary next Monday"
+      ],
+      "answer": 2,
+      "explanation": "Statutes of limitations are key dates the assistant inputs and monitors, but working out the correct date to preserve a claim, and how it interacts with the cross-complaint, is a legal question for the attorney. Route it promptly, then calendar the date the attorney confirms.",
+      "slideRef": 62
+     }
+    ]
+   },
+   {
+    "id": "d5a5",
+    "title": "Hearings, Weekly Summaries and Real-Time Changes",
+    "minutes": 10,
+    "slideRefs": [
+     19,
+     25,
+     84,
+     86,
+     98,
+     99,
+     100
+    ],
+    "brief": "It is now the week of the response. Atty. Ashford will file a motion to strike Coastline's attorney fee allegations with the answer, and the court has issued a new notice. Keep the calendar, the task board and the case plan in sync.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Court notice and attorney note",
+      "content": "NOTICE OF CONTINUANCE - LASC No. 26STCV40192, Dept. 47\nOn the court's own motion, the Case Management Conference set for 03/09/2027 is CONTINUED to 03/23/2027 at 8:30 a.m. in Dept. 47. Remote appearance via LACourtConnect permitted.\n\nNote from Atty. Ashford (12/21/2026): 'Please reserve a hearing date for our motion to strike in Dept. 47 and calendar the opposition and reply dates I'll send you. The CMC statement deadline moves with the CMC - I've confirmed it is now 03/08/2027.'"
+     },
+     {
+      "label": "Exhibit 10 - Task board snapshot (Monday 12/21/2026)",
+      "content": "HALVORSEN - TASK BOARD (Clio)\n[Done] Engagement letters signed (12/04)\n[Done] Conflict check cleared (12/02)\n[Overdue] Ingrid's handbook and policies - due 12/10 - NOT RECEIVED\n[This week] Answer, cross-complaint, motion to strike - file by 12/23\n[This week] Courtesy copies to Dept. 47 drop box if motion exceeds 25 pages\n[Next week] Holiday closure 12/24-12/25; advisory research continues\n[Later] Advisory research summary and memo shell to Atty. Ashford - 01/06/2027\n[Later] CMC statement - 02/22/2027 (old date)\n\nVoicemail from Ingrid: 'Do I have to show up at the hearing on the motion? Should I say something to the judge?'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "How should you get a hearing date for the motion to strike in Dept. 47?",
+      "options": [
+       "Call the Dept. 47 clerk and ask for the next open date",
+       "Use the court's reservation system (CRS), as the judge's page requires, then calendar the hearing with all the opposition and reply dates",
+       "Pick any date at least a month out and put it in the notice of motion",
+       "Ask opposing counsel to reserve the date for both sides"
+      ],
+      "answer": 1,
+      "explanation": "Use the judge's website or the court reservation system to confirm a hearing slot, then add it to the calendar with all corresponding deadlines, such as the opposition and reply dates. Dept. 47's standing order also says not to call the courtroom to reserve dates.",
+      "slideRef": 84
+     },
+     {
+      "type": "multi",
+      "prompt": "The CMC has been continued from 03/09 to 03/23/2027. Select ALL the steps the training says to take now.",
+      "options": [
+       "Leave the old entries in place, because the court will send reminders",
+       "Wait for another staff member to update the system",
+       "Tell Atty. Ashford and the team about the change",
+       "Adjust dependent tasks, moving the CMC statement from 02/22 to the 03/08/2027 date Atty. Ashford confirmed",
+       "Immediately update the calendar and the case plan with the new CMC date"
+      ],
+      "answer": [
+       2,
+       3,
+       4
+      ],
+      "explanation": "Legal deadlines often shift. When one does, immediately update the calendar and case plan, adjust all dependent tasks and tell the attorney or team. Never assume someone else will update the system; that is a core assistant responsibility.",
+      "slideRef": 100
+     },
+     {
+      "type": "multi",
+      "prompt": "You are writing Monday's weekly deadline summary for Atty. Ashford. Select ALL the items the training says it should include.",
+      "options": [
+       "What's due this week: the answer, cross-complaint and motion to strike by 12/23, with courtesy copies if over 25 pages",
+       "Your opinion on whether the motion to strike will be granted",
+       "What's overdue: Ingrid's handbook and policies (due 12/10, not received)",
+       "What's coming next week: the holiday closure, with advisory research continuing",
+       "A highlighted 'Waiting on client documents' flag for the handbook"
+      ],
+      "answer": [
+       0,
+       2,
+       3,
+       4
+      ],
+      "explanation": "At the start of each week, compare the case plan and calendar, then send a brief summary of what is due this week, what is overdue and what is coming next week, highlighting items that need attention, such as 'Waiting on client documents'. Predicting the motion's outcome is legal analysis, not part of the summary.",
+      "slideRef": 99
+     },
+     {
+      "type": "mc",
+      "prompt": "The day before the motion hearing, what should you confirm, and how do you handle Ingrid's voicemail about attending and speaking to the judge?",
+      "options": [
+       "Nothing; hearing details were set when the date was reserved. Call Ingrid back and tell her to attend and speak if she wants to",
+       "Email the clerk to ask whether the judge has already decided the motion",
+       "Tell Ingrid that clients never attend hearings",
+       "Confirm whether the hearing is remote or in person, the LACourtConnect access or courtroom, and docket placement (saving or printing the calendar), brief Atty. Ashford, and pass Ingrid's questions to Atty. Ashford instead of answering them"
+      ],
+      "answer": 3,
+      "explanation": "Before a hearing, confirm the time, location or remote link and whether the hearing is in person or remote, check the judge's calendar for docket placement (saving or printing it the day before catches last-minute changes), and make sure the attorney is briefed. Whether Ingrid should attend or speak is for Atty. Ashford to advise.",
+      "slideRef": 86
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A restaurant group asks the firm to review its operations for liability risks and regulatory red flags before it expands. Which type of legal advisory service is this?",
+   "options": [
+    "A compliance review",
+    "An internal audit",
+    "Litigation support",
+    "A risk assessment"
+   ],
+   "answer": 3,
+   "explanation": "A risk assessment evaluates a client's potential legal exposure, for example by reviewing operations for liability risks or regulatory red flags. A compliance review checks policies against the law, and an internal audit examines internal practices such as data handling.",
+   "slideRef": 5
+  },
+  {
+   "q": "Compared with litigation, how does the training describe the nature of legal advisory work?",
+   "options": [
+    "Proactive and consultative, producing memos, risk reports and compliance guidance",
+    "Reactive and adversarial, producing complaints and motions",
+    "Transaction-focused and procedural, producing closing binders",
+    "Limited to drafting court filings"
+   ],
+   "answer": 0,
+   "explanation": "The comparison table describes advisory work as proactive and consultative, with the goal of minimizing risk and ensuring compliance. Litigation is reactive and adversarial, and transactional work is transaction-focused and procedural.",
+   "slideRef": 9
+  },
+  {
+   "q": "In the advisory workflow, which step belongs to 'Delivery of Final Work Product'?",
+   "options": [
+    "Archiving the matter in the DMS",
+    "Getting attorney sign-off on all materials before sending them securely to the client",
+    "Researching statutes for attorney review",
+    "Creating the matter in the case management system"
+   ],
+   "answer": 1,
+   "explanation": "Delivery means assembling the final memo, report or guide, getting attorney sign-off on all materials, sending the finalized documents to the client securely, and saving the final files and updating matter notes. Archiving happens later, in closing and recordkeeping.",
+   "slideRef": 16
+  },
+  {
+   "q": "Which task is part of the advisory workflow's 'Closing & Recordkeeping' stage?",
+   "options": [
+    "Coordinating attorney-client status calls",
+    "Preparing memo shells and cover letters",
+    "Updating the client file with billing details, notes and a closing memo, and preparing a handoff summary if follow-up work is expected",
+    "Entering key dates on the advisory calendar"
+   ],
+   "answer": 2,
+   "explanation": "Closing and recordkeeping covers archiving the matter in the DMS, marking all tasks complete, updating the client file with billing details, notes and the closing memo, and preparing a debrief or handoff summary for any follow-up advisory work.",
+   "slideRef": 17
+  },
+  {
+   "q": "Before preparing any filing for a new judge, which document should a legal assistant review first, and what should they confirm about it?",
+   "options": [
+    "The judge's biography, to confirm the judge's law school",
+    "The opposing party's website, to confirm their address",
+    "Last year's version of the local rules, to confirm nothing changed",
+    "The judge's standing order, confirming it is the most current version"
+   ],
+   "answer": 3,
+   "explanation": "Standing orders outline courtroom expectations such as motion format, proposed orders, courtesy copies and scheduling. They can change during the year, so always confirm you are reviewing the most current version.",
+   "slideRef": 18
+  },
+  {
+   "q": "A Los Angeles client must make an ex parte application. Under California Rules of Court, when must notice generally be given to the other parties?",
+   "options": [
+    "By 10:00 a.m. the court day before the ex parte appearance",
+    "At least 24 hours after filing",
+    "Only after the judge grants the application",
+    "No notice is needed for ex parte applications"
+   ],
+   "answer": 0,
+   "explanation": "Ex parte filings are time-sensitive and have strict procedural rules. In California, Rule of Court 3.1203 requires notice no later than 10:00 a.m. the court day before the appearance, absent a showing of exceptional circumstances, along with a declaration describing the notice given. Individual judges may add their own requirements.",
+   "slideRef": 22
+  },
+  {
+   "q": "A judge's profile lists the courtroom clerk's email. When may a legal assistant use it?",
+   "options": [
+    "Whenever the client wants to explain their side",
+    "Only with attorney approval and for procedural clarifications, never to contact the judge directly",
+    "Any time, as long as the email is polite",
+    "Only to send the judge a summary of the evidence"
+   ],
+   "answer": 1,
+   "explanation": "Before contacting chambers, confirm it is permitted in your situation, and contact the clerk only with attorney approval and for procedural clarifications. Be professional and brief, and never contact the judge directly.",
+   "slideRef": 23
+  },
+  {
+   "q": "A paralegal wants to find a federal judge's chambers rules. Where should she look?",
+   "options": [
+    "Only in the state bar's member directory",
+    "On the opposing party's website",
+    "On the federal court's own website, where judges often post 'Chambers Rules' or 'Procedures' pages, along with the court's local rules",
+    "In the judge's personal social media accounts"
+   ],
+   "answer": 2,
+   "explanation": "Federal judges often have dedicated 'Chambers Rules' or 'Procedures' pages outlining their preferences for filings, motions and hearings. These are posted on each court's website, which PACER's court directory links to. PACER itself holds dockets and filed documents.",
+   "slideRef": 34
+  },
+  {
+   "q": "Which calendar pitfall does the training highlight, especially for federal courts?",
+   "options": [
+    "Using a shared calendar",
+    "Printing the hearing calendar the day before",
+    "Saving judges' profiles as bookmarks",
+    "Misreading calendars by not confirming the correct courtroom, time zone and docket number"
+   ],
+   "answer": 3,
+   "explanation": "Missing deadlines because of misread calendars is a common pitfall. Always confirm the correct courtroom, time zone (especially for federal courts) and docket number.",
+   "slideRef": 30
+  },
+  {
+   "q": "Your firm handles many cases before the same judges. What does the training suggest?",
+   "options": [
+    "Memorize each judge's preferences",
+    "Build a shared reference list with each judge's name and department, a link to their profile, and notes on key preferences",
+    "Call each courtroom weekly to ask about changes",
+    "Use the same procedures for every courtroom"
+   ],
+   "answer": 1,
+   "explanation": "Bookmark frequently used judges, and if the firm handles many cases, build a shared reference list or spreadsheet with the judge's name and department, a direct link to their profile, and notes on key preferences such as 'Requires hard copies for all MSJs'.",
+   "slideRef": 35
+  },
+  {
+   "q": "Which tool does the training describe as a Microsoft Word plug-in with fillable fields and clause insertion, lightweight for Word-heavy firms?",
+   "options": [
+    "Woodpecker",
+    "HotDocs",
+    "DocuSign CLM",
+    "Smokeball"
+   ],
+   "answer": 0,
+   "explanation": "Woodpecker is the MS Word plug-in. HotDocs handles complex if-then automation, DocuSign CLM covers contract lifecycle and e-signature for larger firms, and Smokeball and Clio Grow combine case management with document generation.",
+   "slideRef": 37
+  },
+  {
+   "q": "After generating a draft NDA in the automation tool, what must the legal assistant do next?",
+   "options": [
+    "Send it straight to the client for signature",
+    "Overwrite the base template with the finished draft",
+    "Review the output for blank fields, logical errors and inconsistencies",
+    "Delete the intake data to protect confidentiality"
+   ],
+   "answer": 2,
+   "explanation": "Document generation means populating the data fields, generating the draft, and then reviewing the output for blank fields, logical errors or inconsistencies before it goes to the attorney.",
+   "slideRef": 39
+  },
+  {
+   "q": "Which folder structure does the training recommend for saving automated documents?",
+   "options": [
+    "Desktop / Downloads / Email",
+    "Client A / Client B / Misc",
+    "New / Newer / Newest",
+    "Templates / Drafts / Executed / Archive"
+   ],
+   "answer": 3,
+   "explanation": "Version control and saving means saving with firm naming conventions, tracking changes during attorney review, and keeping a clear folder structure: Templates / Drafts / Executed / Archive.",
+   "slideRef": 41
+  },
+  {
+   "q": "Which date format does the training say to use consistently in file names?",
+   "options": [
+    "YYYY-MM-DD",
+    "MM-DD-YY",
+    "Month Day, Year",
+    "DD/MM/YYYY"
+   ],
+   "answer": 0,
+   "explanation": "File naming best practices: avoid vague labels, use a consistent YYYY-MM-DD date format, never overwrite files, and avoid special characters or spaces.",
+   "slideRef": 48
+  },
+  {
+   "q": "You need to draft a new operating agreement from the firm's template. What is the right way to start?",
+   "options": [
+    "Open the base template and type over it",
+    "Use 'Save As' to work on a copy, leaving the base template unchanged",
+    "Copy last year's agreement for another client and edit the names",
+    "Ask the client to fill in the template themselves"
+   ],
+   "answer": 1,
+   "explanation": "Template tasks: locate and use the correct template for the matter type, avoid editing base templates directly (use 'Save As' to work on copies), keep templates updated with approved language, and tell attorneys or management when updates are needed.",
+   "slideRef": 52
+  },
+  {
+   "q": "According to the training, what is the main purpose of a client intake form?",
+   "options": [
+    "To collect the retainer payment",
+    "To replace the engagement letter",
+    "To gather information about the client and the matter so attorneys can evaluate it, run conflict checks and prepare documents efficiently",
+    "To serve the opposing party"
+   ],
+   "answer": 2,
+   "explanation": "Intake forms gather all relevant information about the client and the legal matter, allowing attorneys to evaluate the situation, conduct conflict checks and prepare legal documents efficiently.",
+   "slideRef": 56
+  },
+  {
+   "q": "A Friday filing deadline falls on a court holiday. What does the training say about calculating deadlines like this?",
+   "options": [
+    "Always file a day early regardless of rules",
+    "Holidays never affect court deadlines",
+    "Ignore it, because e-filing is available every day",
+    "Double-check jurisdiction-specific rules, because local holidays, weekends and procedural rules may shift filing windows"
+   ],
+   "answer": 3,
+   "explanation": "Key duties include double-checking jurisdiction-specific rules so deadlines are calculated correctly, because local holidays, weekends and procedural rules may shift filing windows. The attorney confirms the final date.",
+   "slideRef": 64
+  },
+  {
+   "q": "In a case management plan, what does 'flag pending items' mean?",
+   "options": [
+    "Track what is waiting on the client, the attorney or opposing counsel",
+    "Mark items the judge has ruled on",
+    "Highlight billing entries that are unpaid",
+    "Delete tasks that are overdue"
+   ],
+   "answer": 0,
+   "explanation": "The steps to build an effective case plan include flagging pending items: tracking what is waiting on the client, the attorney or opposing counsel, so nothing stalls unnoticed.",
+   "slideRef": 70
+  },
+  {
+   "q": "At the pleading stage, after the complaint is served, what does the training say to do with the proof of service?",
+   "options": [
+    "Keep it in the attorney's desk drawer",
+    "Track it and file it with the court once it is returned",
+    "Send it to the client instead of filing it",
+    "Destroy it once the defendant answers"
+   ],
+   "answer": 1,
+   "explanation": "Service of process means arranging a process server or another authorized method of service, tracking the proof of service, and filing it with the court once returned. Responsive deadlines are then calendared from the filing or service date.",
+   "slideRef": 80
+  },
+  {
+   "q": "In the post-trial or resolution phase, which of these is a 'Close the File' task?",
+   "options": [
+    "Drafting jury instructions",
+    "Reserving a hearing date",
+    "Organizing and archiving the digital or physical file, ensuring confidentiality and retention compliance",
+    "Preparing witness subpoenas"
+   ],
+   "answer": 2,
+   "explanation": "Closing the file means organizing and archiving the digital or physical file while ensuring confidentiality and compliance with retention rules. The case management system is then updated to mark the matter closed, with a closing memo and final billing.",
+   "slideRef": 95
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Ingrid Halvorsen calls you: 'I want to email Judge Castellanos's clerk to explain that Coastline's cans were defective. And honestly, should I just pay their $186,400 invoice to make this go away?' Explain how you respond to Ingrid and what you send to Atty. Ashford, using the rules from the training.",
+   "modelAnswer": "I would tell Ingrid politely that I cannot give legal advice and that Atty. Ashford will go over both questions with her. I would ask her not to contact the court in the meantime and log both questions in the file. I would then email Atty. Ashford right away, because the court-contact question is urgent. My note would say that Ingrid wants to email the Dept. 47 clerk about the merits, and that the judge's standing order (revised 10/01/2026) limits the clerk's email to procedural questions and bars substantive communications with the court. The training's rule is that court staff are contacted only with attorney approval, only for procedural clarifications, and never the judge directly. I would add that Ingrid is asking whether to pay the $186,400 claim in Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC (LASC No. 26STCV40192), that she says about 30% of the cans were defective and led to a 1,200-case recall, and that we are still waiting on her purchase orders, invoices, emails and recall records. I would remind her that the answer and cross-complaint are due 12/23/2026, and ask whether she wants to schedule a call with Ingrid before the Friday meeting.",
+   "rubric": [
+    "Declines to give legal advice, routes both questions to Atty. Ashford and logs them in the file",
+    "Asks Ingrid not to contact the court and explains the rule that court staff are contacted only with attorney approval, for procedural questions, never the judge",
+    "Cites the current Dept. 47 standing order instead of an outdated version or another courtroom's practice",
+    "Gives the attorney the relevant facts (case number, claim amount, defect story, missing documents) and the upcoming 12/23/2026 deadline without stating legal conclusions"
+   ],
+   "slideRef": 23
+  },
+  {
+   "prompt": "Write the Monday, December 21, 2026 weekly deadline summary email to Atty. Ashford for the Halvorsen file, covering both matters and the CMC continuance. Use the structure the training recommends.",
+   "modelAnswer": "Subject: Halvorsen - Weekly Deadline Summary - 2026-12-21. Due this week: (1) Answer and cross-complaint in Coastline Can & Closure v. Halvorsen Craft Brewing, LASC No. 26STCV40192, due Wed 12/23/2026, with the motion to strike filed alongside; I will confirm the page count and deliver tabbed, top-bound courtesy copies to the Dept. 47 drop box by noon the court day after e-filing if the motion exceeds 25 pages. (2) Hearing on the motion to strike: once you approve, I will reserve the date through the Court Reservation System and calendar the opposition and reply dates you send me. Overdue: Ingrid's current employee handbook and policies for the advisory review were due 12/10 and have not arrived. Flagged 'Waiting on client documents'; I followed up today and will call her Wednesday. Coming up next week: the office is closed 12/24-12/25; advisory research continues toward the 01/06/2027 research summary and memo shell, with the final memo due to Ingrid 01/15/2027. Changes this week: the court continued the CMC from 03/09/2027 to 03/23/2027 at 8:30 a.m. in Dept. 47 (LACourtConnect allowed). I updated the calendar and case plan and moved the CMC statement deadline to 03/08/2027 as you confirmed. Also on the calendar: the LLC Statement of Information is due to the Secretary of State by 02/28/2027. Client questions waiting for you: Ingrid asked how long she has to sue Coastline over the spoiled batch, and whether she must attend the motion hearing or speak to the judge.",
+   "rubric": [
+    "Uses the weekly summary structure: due this week, overdue, coming up next week, with items that need attention highlighted",
+    "Lists the 12/23 filing, courtesy copy and CRS reservation steps correctly for Dept. 47",
+    "Reports the CMC continuance and shows the calendar, case plan and dependent CMC statement deadline were updated",
+    "Flags the overdue client documents and the administrative Statement of Information date",
+    "Routes Ingrid's legal questions to the attorney without answering them, and uses clear, consistent names and dates"
+   ],
+   "slideRef": 99
+  }
+ ]
+}

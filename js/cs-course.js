@@ -1,5 +1,5 @@
 /* ============================================================
-   📚 The Family Law course, in the CM course's format:
+   📚 The Business Law course, in the CM course's format:
    the dashboard's Day cards → a day's Objectives page (what the trainee
    will be able to do, and the day's outline) → the day's steps, one at a
    time: the Training Agenda, then each module, then Day complete.
@@ -12,61 +12,68 @@
                 renumber a day.
    modules    — kind "slides" (the lesson deck, js/cs-decks.js), "guide"
                 (the day's Legal Updates), "practice" (the Practice Lab and the
-                Knowledge Check, js/fl-practice.js) and "files" (handouts).
+                Knowledge Check, js/bl-practice.js) and "files" (handouts).
    ============================================================ */
 window.LN_COURSE = {
- "title": "Family Law Training",
- "track": "Family Law Track",
- "headline": "Family Law Professional Training Workshop",
- "role": "Family Law Legal Assistant",
- "strapline": "Five days for family law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.",
+ "title": "Business Law Training",
+ "track": "Business Law Track",
+ "headline": "Business Law Professional Training Workshop",
+ "role": "Business Law Legal Assistant",
+ "strapline": "Five days for business law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.",
  "days": [
   {
    "day": 1,
-   "title": "Introduction to Family Law",
-   "theme": "Foundations, Terms, Process & Retainers",
-   "icon": "⚖️",
+   "title": "Business Law Foundations and Legal Assistant Responsibilities",
+   "theme": "Entities, Formation, Intake & Due Diligence",
+   "icon": "💼",
    "objectives": [
-    "Describe what family law covers and its main branches",
-    "Define the family law terms a legal assistant uses every day",
-    "Put the stages of a family law case in order, from intake to case closure",
-    "Explain marriage, domestic partnership and dissolution, including California's no-fault rule",
-    "Distinguish legal and physical custody, and how domestic violence affects a case",
-    "Explain retainers, billable hours, evergreen retainers and client trust balances"
+    "Explain what business law covers and how legal assistants support business attorneys",
+    "Compare sole proprietorships, partnerships, LLCs, corporations and professional entities on liability, tax and formalities",
+    "Run the client intake, conflict check, scheduling and engagement steps for a new business client",
+    "Prepare a name check and the information for Articles of Organization or Incorporation",
+    "Explain how to obtain an EIN and which state tax registrations a new business needs",
+    "Conduct and document a public records search from official sources",
+    "Describe the main due diligence techniques used before a business transaction"
    ],
    "topics": [
     {
-     "h": "Introduction to Family Law"
+     "h": "Business Law and Its Principles"
     },
     {
-     "h": "Branches of Family Law"
+     "h": "Business Law Glossary"
     },
     {
-     "h": "Family Law Common Terms"
+     "h": "Sole Proprietorships and Partnerships"
     },
     {
-     "h": "Family Law Process Flow"
+     "h": "Corporations and LLCs"
     },
     {
-     "h": "Foundations, Core Areas and Legal Framework"
+     "h": "Professional Entities, LLPs and Entity Comparison"
     },
     {
-     "h": "Marriage, Civil Unions and Domestic Partnerships"
+     "h": "Common Business Contract Terms and Drafting"
     },
     {
-     "h": "Dissolution: Divorce, Annulment, Property and Support"
+     "h": "Pre-Intake, Scheduling and Onboarding"
     },
     {
-     "h": "Ethics and Domestic Violence"
+     "h": "Overview of Business Formation"
     },
     {
-     "h": "Parenting and Children"
+     "h": "Filing Articles of Organization/Incorporation"
     },
     {
-     "h": "Retainer Fees and Billable Hours"
+     "h": "EIN and Tax Registration Basics"
     },
     {
-     "h": "Trust Balances"
+     "h": "Client Intake and Entity Selection Workflows"
+    },
+    {
+     "h": "Public Records Search"
+    },
+    {
+     "h": "Due Diligence Techniques"
     }
    ],
    "modules": [
@@ -75,77 +82,76 @@ window.LN_COURSE = {
      "kind": "tools",
      "title": "Know Your Tools",
      "label": "Know Your Tools",
-     "note": "Every tool the family law legal assistant uses. Open each one now, and keep them to hand every day.",
+     "note": "Every tool the business law legal assistant uses. Open each one now, and keep them to hand every day.",
      "items": [
       {
        "icon": "🗂",
-       "name": "The Client File (case management)",
-       "what": "The firm's file of record for each matter: parties, opposing counsel, the court case number, the calendar, documents, notes and the trust ledger.",
-       "how": "Every day. Each Practice Lab hands you a Whitmore Family Law Group client file to work from."
-      },
-      {
-       "icon": "📘",
-       "name": "California Family Code",
-       "what": "The statutes behind every family law case: marriage, dissolution, custody, support, property and domestic violence.",
-       "how": "Days 1 to 5. Look up the section a slide cites; Atty. Whitmore applies it to the client.",
-       "link": "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=FAM"
-      },
-      {
-       "icon": "📄",
-       "name": "Judicial Council Forms",
-       "what": "The mandatory and optional court forms: FL-100 Petition, FL-110 Summons, FL-140 and FL-150 disclosures, FL-300 Request for Order and more.",
-       "how": "Days 2 to 5. Always download the current revision; the date is in the form's footer.",
-       "link": "https://courts.ca.gov/rules-forms/find-your-court-forms"
-      },
-      {
-       "icon": "⚖",
-       "name": "California Rules of Court",
-       "what": "The statewide court rules, including Title 5 (family and juvenile) on filing, service and hearings.",
-       "how": "Whenever you calendar a deadline or prepare a filing.",
-       "link": "https://courts.ca.gov/rules-forms/rules-court"
-      },
-      {
-       "icon": "🧮",
-       "name": "Child Support Guideline Calculator",
-       "what": "The state's official calculator for guideline child support, from each parent's income and timeshare.",
-       "how": "Days 3 and 4. You gather the numbers; the attorney runs and reviews the figure.",
-       "link": "https://childsupport.ca.gov/guideline-calculator/"
+       "name": "The Client File (matter management)",
+       "what": "The firm's file of record for each matter: the client and its owners, the entity details, filing numbers, the deadline calendar, documents, notes and the communications log.",
+       "how": "Every day. Each Practice Lab hands you an Ashford Business Law Group client file to work from."
       },
       {
        "icon": "🏛",
-       "name": "Los Angeles Superior Court",
-       "what": "The local court's family law pages, local rules, case access and e-filing.",
-       "how": "Every filing and hearing date at the Stanley Mosk and district courthouses.",
-       "link": "https://www.lacourt.ca.gov/"
+       "name": "California Secretary of State: bizfile Online",
+       "what": "Business entity search, and online filing of Articles of Organization and Incorporation, Statements of Information, amendments and dissolutions.",
+       "how": "Days 1 to 5. Run the name and status search on every new matter, and check the current fees and forms before you prepare a filing.",
+       "link": "https://bizfileonline.sos.ca.gov/"
       },
       {
-       "icon": "🧭",
-       "name": "California Courts Self-Help",
-       "what": "Plain-English guides to each family law process, useful for explaining steps (never advice) to clients.",
-       "how": "When a client asks what happens next: share the guide, and send legal questions to Atty. Whitmore.",
-       "link": "https://selfhelp.courts.ca.gov/"
+       "icon": "🆔",
+       "name": "IRS: apply for an EIN",
+       "what": "The IRS online EIN application, with the rules for who may apply and what the responsible party must provide.",
+       "how": "Day 1 and whenever a new entity is formed. Prepare the information; the client or the attorney authorizes the application.",
+       "link": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online"
+      },
+      {
+       "icon": "💵",
+       "name": "California Franchise Tax Board (business)",
+       "what": "The annual franchise tax and minimum tax for LLCs and corporations, entity status letters and business tax filing.",
+       "how": "Days 1 and 5. Calendar each entity's tax deadlines, and check good standing before a transaction.",
+       "link": "https://www.ftb.ca.gov/file/business/index.html"
+      },
+      {
+       "icon": "📘",
+       "name": "California Corporations Code",
+       "what": "The statutes behind corporations, LLCs, partnerships, governance, filings and dissolution.",
+       "how": "Days 1 to 5. Look up the section a slide cites; Atty. Ashford applies it to the client.",
+       "link": "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=CORP"
+      },
+      {
+       "icon": "🔎",
+       "name": "SEC EDGAR full-text search",
+       "what": "Public company filings (10-K, 10-Q, 8-K and others), useful for due diligence on a counterparty.",
+       "how": "Days 1 and 4. Pull a public counterparty's filings for the attorney's review.",
+       "link": "https://www.sec.gov/edgar/search/"
+      },
+      {
+       "icon": "✍",
+       "name": "E-signature platform (DocuSign)",
+       "what": "Sends agreements, consents and resolutions for electronic signature, with an audit trail of who signed and when.",
+       "how": "Days 2 to 5. Prepare envelopes for attorney review; never sign or send without approval."
       }
      ]
     },
     {
      "id": "d1-deck",
      "kind": "slides",
-     "deck": "fl-day1",
-     "title": "Family Law Training · Day 1",
-     "slides": 92
+     "deck": "bl-day1",
+     "title": "Business Law Training · Day 1",
+     "slides": 94
     },
     {
      "id": "d1-sim",
      "kind": "practice",
-     "sim": "fl1-sim",
-     "title": "Practice Lab: The Castellanos File",
+     "sim": "bl1-sim",
+     "title": "Practice Lab: The Thornquist File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d1-check",
      "kind": "practice",
-     "sim": "fl1-check",
+     "sim": "bl1-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -158,8 +164,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 1",
-       "link": "/handouts/fl-day1.pdf"
+       "title": "Business Law Training · Day 1",
+       "link": "/handouts/bl-day1.pdf"
       }
      ]
     }
@@ -167,78 +173,79 @@ window.LN_COURSE = {
   },
   {
    "day": 2,
-   "title": "Sources of Family Law and Handling Family Law Cases",
-   "theme": "Sources of Law & Handling Cases",
-   "icon": "📚",
+   "title": "Entity Formation, Governance & Intellectual Property",
+   "theme": "Governance Records, IP & Apostilles",
+   "icon": "🏛️",
    "objectives": [
-    "Name the five sources of family law and how each shapes a case",
-    "Identify the key statutory areas of family law",
-    "Describe major statutes such as the UCCJEA, FMLA and CAPTA",
-    "Explain administrative rules and the constitutional principles behind family law",
-    "Recognize how treaties, such as the Hague Convention, affect cross-border cases",
-    "Follow the steps of a family law case while staying within the legal assistant's role"
+    "Explain the purpose of LLC operating agreements and corporate bylaws and list their key provisions",
+    "Spot common drafting errors and organize governance documents in a minute book",
+    "Prepare minutes and resolutions and route them for review and signature",
+    "Maintain and reconcile a stock ledger for issuances and transfers",
+    "Distinguish trademarks, copyrights, patents and trade secrets and support IP filings",
+    "Support federal trademark clearance, filing and maintenance deadlines",
+    "Coordinate notarization, apostilles and legalization for business documents"
    ],
    "topics": [
     {
-     "h": "Sources of Family Law and Statutory Law"
+     "h": "Operating Agreements and Bylaws: Purpose and Legal Function"
     },
     {
-     "h": "Statutory Law: Divorce, Custody and Child Support"
+     "h": "Required Components and Clauses of an LLC Operating Agreement"
     },
     {
-     "h": "Statutory Law: Adoption, Domestic Violence, Spousal Support and Reproductive Law"
+     "h": "Bylaws (Corporations)"
     },
     {
-     "h": "Examples of Statutory Laws in Family Law"
+     "h": "Drafting Considerations and Common Errors"
     },
     {
-     "h": "Importance and Challenges of Statutory Law"
+     "h": "Best Practices for Organization and Storage"
     },
     {
-     "h": "Case Law"
+     "h": "Key Tips, Summary and Practical Example"
     },
     {
-     "h": "Administrative Rules"
+     "h": "Corporate Record-Keeping: Minutes and Resolutions"
     },
     {
-     "h": "Constitutional Law"
+     "h": "Corporate Record-Keeping: Stock Ledgers and Best Practices"
     },
     {
-     "h": "International Treaties"
+     "h": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)"
     },
     {
-     "h": "Handling Family Law Cases: Consultation, Strategy and Filing"
+     "h": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets"
     },
     {
-     "h": "Handling Family Law Cases: Discovery, Mediation and Court"
+     "h": "Trademark Filing Procedures and Name Protection Methods"
     },
     {
-     "h": "Normal Cases in Family Law"
+     "h": "Notarization and Apostille Procedures for Business Clients"
     },
     {
-     "h": "Steps for Handling Normal Cases"
+     "h": "Due Diligence and Close"
     }
    ],
    "modules": [
     {
      "id": "d2-deck",
      "kind": "slides",
-     "deck": "fl-day2",
-     "title": "Family Law Training · Day 2",
-     "slides": 98
+     "deck": "bl-day2",
+     "title": "Business Law Training · Day 2",
+     "slides": 108
     },
     {
      "id": "d2-sim",
      "kind": "practice",
-     "sim": "fl2-sim",
-     "title": "Practice Lab: The Delgado File",
+     "sim": "bl2-sim",
+     "title": "Practice Lab: The Lindqvist File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d2-check",
      "kind": "practice",
-     "sim": "fl2-check",
+     "sim": "bl2-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -251,8 +258,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 2",
-       "link": "/handouts/fl-day2.pdf"
+       "title": "Business Law Training · Day 2",
+       "link": "/handouts/bl-day2.pdf"
       }
      ]
     }
@@ -260,69 +267,85 @@ window.LN_COURSE = {
   },
   {
    "day": 3,
-   "title": "Divorce, Support and Other Family Court Proceedings",
-   "theme": "Divorce, Support & Court Proceedings",
-   "icon": "👨‍👩‍👧",
+   "title": "Contracts, Transactions & Bankruptcy",
+   "theme": "Contracts, E-Signatures & Bankruptcy",
+   "icon": "✍️",
    "objectives": [
-    "Distinguish the types of divorce and put the divorce process in order",
-    "Explain what a paralegal may and may not do under attorney supervision",
-    "Describe how custody and child support are decided, modified and enforced",
-    "Explain the roles of a Guardian ad Litem and DCFS",
-    "Identify the types of spousal support and how debts are allocated",
-    "Outline protective orders, paternity, adoption and name changes"
+    "Redline a commercial contract with clean version control and summarize it in objective language",
+    "Follow standard contract execution steps and confirm the signer's authority",
+    "Explain when electronic signatures are valid under the E-SIGN Act and UETA, and what they exclude",
+    "Compare Chapter 7, Chapter 11 (including Subchapter V) and Chapter 13 for business clients and explain the automatic stay",
+    "Support a 341 meeting and manage creditor communications and proofs of claim",
+    "Review and track NDAs, service agreements and vendor contracts",
+    "Draft a professional business demand letter for attorney review"
    ],
    "topics": [
     {
-     "h": "Divorce: Types and Process"
+     "h": "Redlining and Summarizing Commercial Contracts"
     },
     {
-     "h": "LLPs and Paralegals in Divorce Cases"
+     "h": "Contract Execution Procedures"
     },
     {
-     "h": "Child Custody and Child Support"
+     "h": "E-Signature Platforms and Legal Compliance"
     },
     {
-     "h": "Guardian ad Litem"
+     "h": "Bankruptcy Overview for Business Clients"
     },
     {
-     "h": "DCFS in Juvenile Cases"
+     "h": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13"
     },
     {
-     "h": "Alimony / Spousal Support"
+     "h": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives"
     },
     {
-     "h": "Debt Allocation"
+     "h": "Supporting 341 Meetings"
     },
     {
-     "h": "Protective Orders and Paternity"
+     "h": "Managing Communications with Creditors"
     },
     {
-     "h": "Modification and Enforcement"
+     "h": "Review and Management of NDAs, Service Agreements and Vendor Contracts"
     },
     {
-     "h": "Adoption and Name Change"
+     "h": "Best Practices, Checklist and Contract Tracker"
+    },
+    {
+     "h": "Drafting Business Demand Letters"
+    },
+    {
+     "h": "Corporate Record-Keeping: Resolutions"
+    },
+    {
+     "h": "Other Legal Assistant Tasks in Bankruptcy Cases"
+    },
+    {
+     "h": "Trustee and Court Procedures"
+    },
+    {
+     "h": "Sample Templates"
     }
    ],
    "modules": [
     {
      "id": "d3-deck",
      "kind": "slides",
-     "deck": "fl-day3",
-     "title": "Family Law Training · Day 3",
-     "slides": 112
+     "deck": "bl-day3",
+     "title": "Business Law Training · Day 3",
+     "slides": 111
     },
     {
      "id": "d3-sim",
      "kind": "practice",
-     "sim": "fl3-sim",
-     "title": "Practice Lab: The Harmon File",
+     "sim": "bl3-sim",
+     "title": "Practice Lab: The Takahara File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d3-check",
      "kind": "practice",
-     "sim": "fl3-check",
+     "sim": "bl3-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -335,8 +358,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 3",
-       "link": "/handouts/fl-day3.pdf"
+       "title": "Business Law Training · Day 3",
+       "link": "/handouts/bl-day3.pdf"
       }
      ]
     }
@@ -344,87 +367,79 @@ window.LN_COURSE = {
   },
   {
    "day": 4,
-   "title": "Specialized Areas of Family Law",
-   "theme": "Protective Orders, Grandparents, Surrogacy & Juvenile",
-   "icon": "🛡️",
+   "title": "Business Litigation, Compliance & Mergers",
+   "theme": "Litigation, Compliance, M&A & Cap Tables",
+   "icon": "⚖️",
    "objectives": [
-    "Recognize the forms of domestic violence and the types of protective orders",
-    "Describe how a protective order is obtained and enforced",
-    "Explain when grandparents can seek visitation, custody or guardianship",
-    "Compare traditional and gestational surrogacy and the law that governs them",
-    "Contrast cohabitation, domestic partnership and marriage",
-    "Describe juvenile law and the child welfare system"
+    "Prepare a demand letter from a firm template, route it for attorney review, send it and docket the response deadline",
+    "Support a civil complaint from draft to filing and service, and support each stage of discovery",
+    "Calculate, calendar and report litigation deadlines, accounting for weekends, holidays and service method",
+    "Organize employment, data privacy and industry compliance records and flag issues for the attorney",
+    "Support M&A due diligence, data rooms and letters of intent while protecting confidentiality",
+    "Update corporate records and draft post-closing resolutions for attorney review",
+    "Run UCC lien searches, prepare UCC-1 and UCC-3 filings, and maintain an accurate cap table"
    ],
    "topics": [
     {
-     "h": "Domestic Violence Defined"
+     "h": "Litigation Support: Demand Letters"
     },
     {
-     "h": "Types of Protective Orders and How to Obtain One"
+     "h": "Litigation Support: Complaints"
     },
     {
-     "h": "Remedies, Enforcement and Consequences"
+     "h": "Litigation Support: Discovery"
     },
     {
-     "h": "Resources for Victims"
+     "h": "Litigation Support: Calendaring"
     },
     {
-     "h": "Grandparents' Rights: Visitation, Custody and Guardianship"
+     "h": "Regulatory Compliance: Employment Law Basics"
     },
     {
-     "h": "When and How Grandparents Seek Rights"
+     "h": "Regulatory Compliance: Data Privacy"
     },
     {
-     "h": "Limits on Grandparents' Rights and How Courts Decide"
+     "h": "Regulatory Compliance: Industry-Specific Rules"
     },
     {
-     "h": "Surrogacy: Types and Legal Framework"
+     "h": "Mergers & Acquisitions: Due Diligence"
     },
     {
-     "h": "Surrogacy Issues, Surrogates and Intended Parents"
+     "h": "Mergers & Acquisitions: Letters of Intent"
     },
     {
-     "h": "Ethics and Other Assisted Reproductive Technologies"
+     "h": "Updating Corporate Records and Drafting Resolutions After M&A"
     },
     {
-     "h": "Cohabitation, Domestic Partnership and Marriage"
+     "h": "UCC Filings: Lien Searches, UCC-1s and Terminations"
     },
     {
-     "h": "Rights and Responsibilities of Cohabiting Couples"
+     "h": "Managing Investor and Cap Tables"
     },
     {
-     "h": "Ending Relationships and Legal and Social Considerations"
-    },
-    {
-     "h": "Juvenile Law"
-    },
-    {
-     "h": "Child Welfare"
-    },
-    {
-     "h": "Legal Considerations, Challenges and Reforms"
+     "h": "Notarization, Due Diligence Takeaway and Wrap-up"
     }
    ],
    "modules": [
     {
      "id": "d4-deck",
      "kind": "slides",
-     "deck": "fl-day4",
-     "title": "Family Law Training · Day 4",
-     "slides": 101
+     "deck": "bl-day4",
+     "title": "Business Law Training · Day 4",
+     "slides": 106
     },
     {
      "id": "d4-sim",
      "kind": "practice",
-     "sim": "fl4-sim",
-     "title": "Practice Lab: The Navarro File",
+     "sim": "bl4-sim",
+     "title": "Practice Lab: The Valdivia File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d4-check",
      "kind": "practice",
-     "sim": "fl4-check",
+     "sim": "bl4-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -437,8 +452,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 4",
-       "link": "/handouts/fl-day4.pdf"
+       "title": "Business Law Training · Day 4",
+       "link": "/handouts/bl-day4.pdf"
       }
      ]
     }
@@ -446,75 +461,82 @@ window.LN_COURSE = {
   },
   {
    "day": 5,
-   "title": "Ethics, Changing Family Law, Roles and Common Documents",
-   "theme": "Ethics, Roles & Common Documents",
+   "title": "Legal Tech, Case Management & Certification",
+   "theme": "Legal Tech, Calendars & Case Management",
    "icon": "🗂️",
    "objectives": [
-    "Recognize ethical dilemmas in family law and route them to the attorney",
-    "Explain how family law has changed with society",
-    "Describe a legal assistant's client, case and scheduling duties",
-    "Describe a family law paralegal's research, discovery and court support",
-    "Identify common family law documents and their California forms",
-    "Apply the key California deadlines and filing rules"
+    "Explain what legal advisory services are and how they differ from litigation and transactional work",
+    "Support an advisory matter from intake and matter setup through delivery and closing",
+    "Find and apply a judge's standing orders, calendars and filing preferences, and avoid the common pitfalls",
+    "Generate, review and save automated documents using templates, naming protocols and version control",
+    "Set up and manage client files and intake forms, including a preliminary conflict check",
+    "Build and maintain a legal calendar and a case management plan that tracks every phase of a matter",
+    "Keep calendars, task boards and the case plan in sync with weekly summaries and real-time updates"
    ],
    "topics": [
     {
-     "h": "Ethical Dilemmas in Family Law Practice"
+     "h": "Understanding Legal Advisory Services"
     },
     {
-     "h": "Family Law in a Changing Society"
+     "h": "Legal Advisory Services Workflow"
     },
     {
-     "h": "Technology, Divorce Trends and Domestic Violence"
+     "h": "Utilization of Judge's Website: What You Will Find"
     },
     {
-     "h": "Cultural and Economic Factors"
+     "h": "Navigating Court Websites and Common Pitfalls"
     },
     {
-     "h": "The Role of a Legal Assistant: Client Work"
+     "h": "Step-by-Step Access Methods"
     },
     {
-     "h": "The Role of a Legal Assistant: Case Management and Skills"
+     "h": "Contract Automation: Why It Matters and Common Tools"
     },
     {
-     "h": "The Role of a Paralegal: Research, Discovery and Court Support"
+     "h": "Contract Automation: Legal Assistant Responsibilities"
     },
     {
-     "h": "The Role of a Paralegal: Sensitive Matters and Support"
+     "h": "File Naming Protocols, Version Control and Template Systems"
     },
     {
-     "h": "Key Responsibilities and Skills of a Paralegal"
+     "h": "Client File Management, Intake Forms and Workflow Tools"
     },
     {
-     "h": "Common Documents: Pleadings, Orders and Summons"
+     "h": "Calendaring Essentials"
     },
     {
-     "h": "Common Documents: Service, Disclosure, Defaults and Notices"
+     "h": "Creating a Case Management Plan"
     },
     {
-     "h": "Conclusion"
+     "h": "Sample Phases of a Litigation Matter: Intake and Pleadings"
+    },
+    {
+     "h": "Sample Phases: Motions, Pre-Trial and Resolution"
+    },
+    {
+     "h": "Coordination Strategies to Keep Systems in Sync"
     }
    ],
    "modules": [
     {
      "id": "d5-deck",
      "kind": "slides",
-     "deck": "fl-day5",
-     "title": "Family Law Training · Day 5",
-     "slides": 95
+     "deck": "bl-day5",
+     "title": "Business Law Training · Day 5",
+     "slides": 102
     },
     {
      "id": "d5-sim",
      "kind": "practice",
-     "sim": "fl5-sim",
-     "title": "Practice Lab: The Pham File",
+     "sim": "bl5-sim",
+     "title": "Practice Lab: The Halvorsen File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d5-check",
      "kind": "practice",
-     "sim": "fl5-check",
+     "sim": "bl5-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -527,8 +549,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 5",
-       "link": "/handouts/fl-day5.pdf"
+       "title": "Business Law Training · Day 5",
+       "link": "/handouts/bl-day5.pdf"
       }
      ]
     }

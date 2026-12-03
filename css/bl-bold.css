@@ -53,3 +53,10 @@
 /* 🏅 the Scorecard (js/lsh-scorecard.js): the trainee's name, pills and tables a step heavier */
 .lsc-pt-name{font-weight:900 !important;}
 .lsc-pt-t,.lsc-parts{font-weight:700 !important;}
+
+/* 📱 a phone: "BUSINESS LAW TRACK" gives way so the ☰ Menu button stays on screen (the brand ellipsizes instead) */
+@media (max-width: 480px){
+  html body .topbar .brand{max-width:calc(100vw - 130px) !important;gap:12px !important;overflow:hidden !important;}
+  html body .topbar .brand-text{flex:1 1 0 !important;}
+  html body .topbar .brand-text b{letter-spacing:.04em !important;}
+}

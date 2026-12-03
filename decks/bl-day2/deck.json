@@ -1,0 +1,623 @@
+{
+ "title": "Business Law Training · Day 2",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   10,
+   "Operating Agreements and Bylaws: Purpose and Legal Function"
+  ],
+  [
+   11,
+   20,
+   "Required Components and Clauses of an LLC Operating Agreement"
+  ],
+  [
+   21,
+   24,
+   "Bylaws (Corporations)"
+  ],
+  [
+   25,
+   30,
+   "Drafting Considerations and Common Errors"
+  ],
+  [
+   31,
+   37,
+   "Best Practices for Organization and Storage"
+  ],
+  [
+   38,
+   43,
+   "Key Tips, Summary and Practical Example"
+  ],
+  [
+   44,
+   50,
+   "Corporate Record-Keeping: Minutes and Resolutions"
+  ],
+  [
+   51,
+   57,
+   "Corporate Record-Keeping: Stock Ledgers and Best Practices"
+  ],
+  [
+   58,
+   66,
+   "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)"
+  ],
+  [
+   67,
+   82,
+   "Introduction to Trademarks, Copyrights, Patents and Trade Secrets"
+  ],
+  [
+   83,
+   94,
+   "Trademark Filing Procedures and Name Protection Methods"
+  ],
+  [
+   95,
+   105,
+   "Notarization and Apostille Procedures for Business Clients"
+  ],
+  [
+   106,
+   108,
+   "Due Diligence and Close"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "bl-day2",
+   "n": 1
+  },
+  {
+   "src": "bl-day2",
+   "n": 2
+  },
+  {
+   "src": "bl-day2",
+   "n": 3
+  },
+  {
+   "src": "bl-day2",
+   "n": 4
+  },
+  {
+   "src": "bl-day2",
+   "n": 5
+  },
+  {
+   "src": "bl-day2",
+   "n": 6
+  },
+  {
+   "src": "bl-day2",
+   "n": 7
+  },
+  {
+   "src": "bl-day2",
+   "n": 8
+  },
+  {
+   "src": "bl-day2",
+   "n": 9
+  },
+  {
+   "src": "bl-day2",
+   "n": 10
+  },
+  {
+   "src": "bl-day2",
+   "n": 11
+  },
+  {
+   "src": "bl-day2",
+   "n": 12
+  },
+  {
+   "src": "bl-day2",
+   "n": 13
+  },
+  {
+   "src": "bl-day2",
+   "n": 14
+  },
+  {
+   "src": "bl-day2",
+   "n": 15
+  },
+  {
+   "src": "bl-day2",
+   "n": 16
+  },
+  {
+   "src": "bl-day2",
+   "n": 17
+  },
+  {
+   "src": "bl-day2",
+   "n": 18
+  },
+  {
+   "src": "bl-day2",
+   "n": 19
+  },
+  {
+   "src": "bl-day2",
+   "n": 20
+  },
+  {
+   "src": "bl-day2",
+   "n": 21
+  },
+  {
+   "src": "bl-day2",
+   "n": 22
+  },
+  {
+   "src": "bl-day2",
+   "n": 23
+  },
+  {
+   "src": "bl-day2",
+   "n": 24
+  },
+  {
+   "src": "bl-day2",
+   "n": 25
+  },
+  {
+   "src": "bl-day2",
+   "n": 26
+  },
+  {
+   "src": "bl-day2",
+   "n": 27
+  },
+  {
+   "src": "bl-day2",
+   "n": 28
+  },
+  {
+   "src": "bl-day2",
+   "n": 29
+  },
+  {
+   "src": "bl-day2",
+   "n": 30
+  },
+  {
+   "src": "bl-day2",
+   "n": 31
+  },
+  {
+   "src": "bl-day2",
+   "n": 32
+  },
+  {
+   "src": "bl-day2",
+   "n": 33
+  },
+  {
+   "src": "bl-day2",
+   "n": 34
+  },
+  {
+   "src": "bl-day2",
+   "n": 35
+  },
+  {
+   "src": "bl-day2",
+   "n": 36
+  },
+  {
+   "src": "bl-day2",
+   "n": 37
+  },
+  {
+   "src": "bl-day2",
+   "n": 38
+  },
+  {
+   "src": "bl-day2",
+   "n": 39
+  },
+  {
+   "src": "bl-day2",
+   "n": 40
+  },
+  {
+   "src": "bl-day2",
+   "n": 41
+  },
+  {
+   "src": "bl-day2",
+   "n": 42
+  },
+  {
+   "src": "bl-day2",
+   "n": 43
+  },
+  {
+   "src": "bl-day2",
+   "n": 44
+  },
+  {
+   "src": "bl-day2",
+   "n": 45
+  },
+  {
+   "src": "bl-day2",
+   "n": 46
+  },
+  {
+   "src": "bl-day2",
+   "n": 47
+  },
+  {
+   "src": "bl-day2",
+   "n": 48
+  },
+  {
+   "src": "bl-day2",
+   "n": 49
+  },
+  {
+   "src": "bl-day2",
+   "n": 50
+  },
+  {
+   "src": "bl-day2",
+   "n": 51
+  },
+  {
+   "src": "bl-day2",
+   "n": 52
+  },
+  {
+   "src": "bl-day2",
+   "n": 53
+  },
+  {
+   "src": "bl-day2",
+   "n": 54
+  },
+  {
+   "src": "bl-day2",
+   "n": 55
+  },
+  {
+   "src": "bl-day2",
+   "n": 56
+  },
+  {
+   "src": "bl-day2",
+   "n": 57
+  },
+  {
+   "src": "bl-day2",
+   "n": 58
+  },
+  {
+   "src": "bl-day2",
+   "n": 59
+  },
+  {
+   "src": "bl-day2",
+   "n": 60
+  },
+  {
+   "src": "bl-day2",
+   "n": 61
+  },
+  {
+   "src": "bl-day2",
+   "n": 62
+  },
+  {
+   "src": "bl-day2",
+   "n": 63
+  },
+  {
+   "src": "bl-day2",
+   "n": 64
+  },
+  {
+   "src": "bl-day2",
+   "n": 65
+  },
+  {
+   "src": "bl-day2",
+   "n": 66
+  },
+  {
+   "src": "bl-day2",
+   "n": 67
+  },
+  {
+   "src": "bl-day2",
+   "n": 68
+  },
+  {
+   "src": "bl-day2",
+   "n": 69
+  },
+  {
+   "src": "bl-day2",
+   "n": 70
+  },
+  {
+   "src": "bl-day2",
+   "n": 71
+  },
+  {
+   "src": "bl-day2",
+   "n": 72
+  },
+  {
+   "src": "bl-day2",
+   "n": 73
+  },
+  {
+   "src": "bl-day2",
+   "n": 74
+  },
+  {
+   "src": "bl-day2",
+   "n": 75
+  },
+  {
+   "src": "bl-day2",
+   "n": 76
+  },
+  {
+   "src": "bl-day2",
+   "n": 77
+  },
+  {
+   "src": "bl-day2",
+   "n": 78
+  },
+  {
+   "src": "bl-day2",
+   "n": 79
+  },
+  {
+   "src": "bl-day2",
+   "n": 80
+  },
+  {
+   "src": "bl-day2",
+   "n": 81
+  },
+  {
+   "src": "bl-day2",
+   "n": 82
+  },
+  {
+   "src": "bl-day2",
+   "n": 83
+  },
+  {
+   "src": "bl-day2",
+   "n": 84
+  },
+  {
+   "src": "bl-day2",
+   "n": 85
+  },
+  {
+   "src": "bl-day2",
+   "n": 86
+  },
+  {
+   "src": "bl-day2",
+   "n": 87
+  },
+  {
+   "src": "bl-day2",
+   "n": 88
+  },
+  {
+   "src": "bl-day2",
+   "n": 89
+  },
+  {
+   "src": "bl-day2",
+   "n": 90
+  },
+  {
+   "src": "bl-day2",
+   "n": 91
+  },
+  {
+   "src": "bl-day2",
+   "n": 92
+  },
+  {
+   "src": "bl-day2",
+   "n": 93
+  },
+  {
+   "src": "bl-day2",
+   "n": 94
+  },
+  {
+   "src": "bl-day2",
+   "n": 95
+  },
+  {
+   "src": "bl-day2",
+   "n": 96
+  },
+  {
+   "src": "bl-day2",
+   "n": 97
+  },
+  {
+   "src": "bl-day2",
+   "n": 98
+  },
+  {
+   "src": "bl-day2",
+   "n": 99
+  },
+  {
+   "src": "bl-day2",
+   "n": 100
+  },
+  {
+   "src": "bl-day2",
+   "n": 101
+  },
+  {
+   "src": "bl-day2",
+   "n": 102
+  },
+  {
+   "src": "bl-day2",
+   "n": 103
+  },
+  {
+   "src": "bl-day2",
+   "n": 104
+  },
+  {
+   "src": "bl-day2",
+   "n": 105
+  },
+  {
+   "src": "bl-day2",
+   "n": 106
+  },
+  {
+   "src": "bl-day2",
+   "n": 107
+  },
+  {
+   "src": "bl-day2",
+   "n": 108
+  }
+ ],
+ "titles": [
+  "Business Law Training - Day 2",
+  "Objective",
+  "Table of Contents",
+  "Introduction: Operating Agreement (OA)",
+  "Purpose and Legal Function: The Operating Agreement",
+  "Purpose and Legal Function: The OA as a Contract",
+  "Purpose and Legal Function: Why Single-Member LLCs Need an OA",
+  "Purpose and Legal Function: Corporate Bylaws",
+  "Purpose and Legal Function: What Bylaws Do",
+  "Purpose and Legal Function: Bylaws Are Not Filed",
+  "Required Components: Entity Information",
+  "Required Components: Statement of Intent and Purpose",
+  "Required Components: Members and Ownership",
+  "Required Components: Profit/Loss Distribution",
+  "Required Components: Capital Accounts and Distributions",
+  "Required Components: Meetings and Records",
+  "Required Components: Membership Changes",
+  "Required Components: Transfer Restrictions",
+  "Required Components: Dissolution and Winding Up",
+  "Required Components: Miscellaneous",
+  "Bylaws (Corporations): Directors, Officers and Board Meetings",
+  "Bylaws (Corporations): Directors, Officers and Board Meetings (continued)",
+  "Bylaws (Corporations): Shareholders, Shares and Dividends",
+  "Bylaws (Corporations): Records, Indemnification and Amendment",
+  "Drafting Considerations: Avoiding Ambiguity",
+  "Drafting Considerations: Customize, Don't Just Copy a Template",
+  "Drafting Considerations: State-Specific Requirements",
+  "Drafting Considerations: Regular Updates and Reviews",
+  "Drafting Considerations: Complete Key Provisions",
+  "Drafting Considerations: Consistent and Enforceable",
+  "Best Practices for Organization and Storage",
+  "Organization and Storage: Corporate Minute Book",
+  "Organization and Storage: LLC Records",
+  "Organization and Storage: Digital Storage and Backup",
+  "Organization and Storage: Access and Confidentiality",
+  "Organization and Storage: Record Retention Policy",
+  "Organization and Storage: Record Retention Policy (continued)",
+  "Key Tips for Legal Assistants",
+  "Summary: Operating Agreements (LLCs)",
+  "Summary: Bylaws (Corporations)",
+  "Summary: Organization & Storage",
+  "Practical Example",
+  "Final Reminder",
+  "Corporate Record-Keeping: Minutes, Resolutions, and Stock Ledgers",
+  "Meeting Minutes and Types of Meetings",
+  "What Minutes Should Include",
+  "Minutes: Legal Assistant Tasks",
+  "Resolutions",
+  "Resolutions: Format",
+  "Resolutions: Legal Assistant Tasks",
+  "Stock Ledgers",
+  "Stock Ledgers: Importance",
+  "Stock Ledgers: Legal Assistant Tasks",
+  "Record-Keeping Best Practices: Minute Book Tabs",
+  "Record-Keeping Best Practices: Naming, Signatures and Backups",
+  "Record-Keeping: Red Flags to Avoid",
+  "Quick Checklist for Legal Assistants",
+  "Stock Ledgers: The Official Record",
+  "A Stock Ledger (Shareholder Register)",
+  "Legal Assistant Responsibilities: Recording New Issuances",
+  "Legal Assistant Responsibilities: Tracking Transfers",
+  "Legal Assistant Responsibilities: Reconciling Records",
+  "Legal Assistant Responsibilities: Storing and Organizing",
+  "Stock Ledgers: Best Practices",
+  "Stock Ledgers: Common Mistakes to Avoid",
+  "Sample Stock Ledger Entry",
+  "Introduction to IP: Overview",
+  "Trademarks: What They Protect",
+  "Trademarks: Example, Lifespan and Legal Basis",
+  "Trademarks: Legal Assistant's Role",
+  "Copyrights: What They Protect",
+  "Copyrights: Example, Lifespan and Legal Basis",
+  "Copyrights: Legal Assistant's Role",
+  "Patents: What They Protect",
+  "Patents: Example and Types",
+  "Patents: Legal Assistant's Role",
+  "Trade Secrets: What They Protect",
+  "Trade Secrets: Example and Legal Basis",
+  "Trade Secrets: Legal Assistant's Role",
+  "IP Comparison Table",
+  "IP: Best Practices for Legal Assistants",
+  "IP: Quick Checklist",
+  "Trademark Filing Procedures and Name Protection Methods",
+  "What Is a Trademark?",
+  "Name Protection: State-Level Name Reservation & Registration",
+  "Name Protection: Preliminary Trademark Search",
+  "Name Protection: Filing State Trademarks (Optional)",
+  "Federal Trademark Filing Procedures (USPTO)",
+  "Maintaining and Enforcing Trademark Rights",
+  "Trademark Maintenance: Legal Assistants Should",
+  "Monitoring for Infringement",
+  "Trademark Symbols",
+  "Legal Assistant Checklist: Trademark Filing Support",
+  "Example Scenario: GlowPure",
+  "Notarization and Apostille Procedures: Overview",
+  "Notarization: Purpose and Role",
+  "Common Business Documents Requiring Notarization",
+  "Notarization: Legal Assistant Tasks",
+  "Apostille: What, When, and Why",
+  "When Business Clients Need Apostilles",
+  "Apostille vs. Legalization",
+  "Legal Assistant Quick Checklist: Apostille",
+  "Notarized or Apostilled Documents for Business Entities",
+  "Notarization: Purpose and Process",
+  "Notarization: Common Business Documents",
+  "Due Diligence Checklist (Summary Table)",
+  "Due Diligence: Takeaway",
+  "Thank You!"
+ ],
+ "handouts": {
+  "bl-day2": "/handouts/bl-day2.pdf"
+ },
+ "updates": {}
+}

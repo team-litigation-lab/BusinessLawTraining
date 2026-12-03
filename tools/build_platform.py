@@ -29,11 +29,11 @@ COURSE = {
 }
 # The Day card's short theme and icon, per day (filled from each day's deck).
 THEME = {
-    1: ("Business Law Foundations & Entity Formation", "💼"),
-    2: ("Day 2", "📑"),
-    3: ("Day 3", "✍️"),
-    4: ("Day 4", "🏛"),
-    5: ("Day 5", "⚖️"),
+    1: ("Entities, Formation, Intake & Due Diligence", "💼"),
+    2: ("Governance Records, IP & Apostilles", "🏛️"),
+    3: ("Contracts, E-Signatures & Bankruptcy", "✍️"),
+    4: ("Litigation, Compliance, M&A & Cap Tables", "⚖️"),
+    5: ("Legal Tech, Calendars & Case Management", "🗂️"),
 }
 FIRM = "Ashford Business Law Group"
 ATTY = "Atty. Victoria Ashford"

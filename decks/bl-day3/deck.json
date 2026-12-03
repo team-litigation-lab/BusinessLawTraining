@@ -1,0 +1,653 @@
+{
+ "title": "Business Law Training · Day 3",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   13,
+   "Redlining and Summarizing Commercial Contracts"
+  ],
+  [
+   14,
+   16,
+   "Contract Execution Procedures"
+  ],
+  [
+   17,
+   28,
+   "E-Signature Platforms and Legal Compliance"
+  ],
+  [
+   29,
+   37,
+   "Bankruptcy Overview for Business Clients"
+  ],
+  [
+   38,
+   42,
+   "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13"
+  ],
+  [
+   43,
+   48,
+   "Bankruptcy: Legal Assistant Notes, Summary and Alternatives"
+  ],
+  [
+   49,
+   54,
+   "Supporting 341 Meetings"
+  ],
+  [
+   55,
+   59,
+   "Managing Communications with Creditors"
+  ],
+  [
+   60,
+   72,
+   "Review and Management of NDAs, Service Agreements and Vendor Contracts"
+  ],
+  [
+   73,
+   75,
+   "Best Practices, Checklist and Contract Tracker"
+  ],
+  [
+   76,
+   86,
+   "Drafting Business Demand Letters"
+  ],
+  [
+   87,
+   87,
+   "Corporate Record-Keeping: Resolutions"
+  ],
+  [
+   88,
+   100,
+   "Other Legal Assistant Tasks in Bankruptcy Cases"
+  ],
+  [
+   101,
+   104,
+   "Trustee and Court Procedures"
+  ],
+  [
+   105,
+   110,
+   "Sample Templates"
+  ],
+  [
+   111,
+   111,
+   "Wrap-up"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "bl-day3",
+   "n": 1
+  },
+  {
+   "src": "bl-day3",
+   "n": 2
+  },
+  {
+   "src": "bl-day3",
+   "n": 3
+  },
+  {
+   "src": "bl-day3",
+   "n": 4
+  },
+  {
+   "src": "bl-day3",
+   "n": 5
+  },
+  {
+   "src": "bl-day3",
+   "n": 6
+  },
+  {
+   "src": "bl-day3",
+   "n": 7
+  },
+  {
+   "src": "bl-day3",
+   "n": 8
+  },
+  {
+   "src": "bl-day3",
+   "n": 9
+  },
+  {
+   "src": "bl-day3",
+   "n": 10
+  },
+  {
+   "src": "bl-day3",
+   "n": 11
+  },
+  {
+   "src": "bl-day3",
+   "n": 12
+  },
+  {
+   "src": "bl-day3",
+   "n": 13
+  },
+  {
+   "src": "bl-day3",
+   "n": 14
+  },
+  {
+   "src": "bl-day3",
+   "n": 15
+  },
+  {
+   "src": "bl-day3",
+   "n": 16
+  },
+  {
+   "src": "bl-day3",
+   "n": 17
+  },
+  {
+   "src": "bl-day3",
+   "n": 18
+  },
+  {
+   "src": "bl-day3",
+   "n": 19
+  },
+  {
+   "src": "bl-day3",
+   "n": 20
+  },
+  {
+   "src": "bl-day3",
+   "n": 21
+  },
+  {
+   "src": "bl-day3",
+   "n": 22
+  },
+  {
+   "src": "bl-day3",
+   "n": 23
+  },
+  {
+   "src": "bl-day3",
+   "n": 24
+  },
+  {
+   "src": "bl-day3",
+   "n": 25
+  },
+  {
+   "src": "bl-day3",
+   "n": 26
+  },
+  {
+   "src": "bl-day3",
+   "n": 27
+  },
+  {
+   "src": "bl-day3",
+   "n": 28
+  },
+  {
+   "src": "bl-day3",
+   "n": 29
+  },
+  {
+   "src": "bl-day3",
+   "n": 30
+  },
+  {
+   "src": "bl-day3",
+   "n": 31
+  },
+  {
+   "src": "bl-day3",
+   "n": 32
+  },
+  {
+   "src": "bl-day3",
+   "n": 33
+  },
+  {
+   "src": "bl-day3",
+   "n": 34
+  },
+  {
+   "src": "bl-day3",
+   "n": 35
+  },
+  {
+   "src": "bl-day3",
+   "n": 36
+  },
+  {
+   "src": "bl-day3",
+   "n": 37
+  },
+  {
+   "src": "bl-day3",
+   "n": 38
+  },
+  {
+   "src": "bl-day3",
+   "n": 39
+  },
+  {
+   "src": "bl-day3",
+   "n": 40
+  },
+  {
+   "src": "bl-day3",
+   "n": 41
+  },
+  {
+   "src": "bl-day3",
+   "n": 42
+  },
+  {
+   "src": "bl-day3",
+   "n": 43
+  },
+  {
+   "src": "bl-day3",
+   "n": 44
+  },
+  {
+   "src": "bl-day3",
+   "n": 45
+  },
+  {
+   "src": "bl-day3",
+   "n": 46
+  },
+  {
+   "src": "bl-day3",
+   "n": 47
+  },
+  {
+   "src": "bl-day3",
+   "n": 48
+  },
+  {
+   "src": "bl-day3",
+   "n": 49
+  },
+  {
+   "src": "bl-day3",
+   "n": 50
+  },
+  {
+   "src": "bl-day3",
+   "n": 51
+  },
+  {
+   "src": "bl-day3",
+   "n": 52
+  },
+  {
+   "src": "bl-day3",
+   "n": 53
+  },
+  {
+   "src": "bl-day3",
+   "n": 54
+  },
+  {
+   "src": "bl-day3",
+   "n": 55
+  },
+  {
+   "src": "bl-day3",
+   "n": 56
+  },
+  {
+   "src": "bl-day3",
+   "n": 57
+  },
+  {
+   "src": "bl-day3",
+   "n": 58
+  },
+  {
+   "src": "bl-day3",
+   "n": 59
+  },
+  {
+   "src": "bl-day3",
+   "n": 60
+  },
+  {
+   "src": "bl-day3",
+   "n": 61
+  },
+  {
+   "src": "bl-day3",
+   "n": 62
+  },
+  {
+   "src": "bl-day3",
+   "n": 63
+  },
+  {
+   "src": "bl-day3",
+   "n": 64
+  },
+  {
+   "src": "bl-day3",
+   "n": 65
+  },
+  {
+   "src": "bl-day3",
+   "n": 66
+  },
+  {
+   "src": "bl-day3",
+   "n": 67
+  },
+  {
+   "src": "bl-day3",
+   "n": 68
+  },
+  {
+   "src": "bl-day3",
+   "n": 69
+  },
+  {
+   "src": "bl-day3",
+   "n": 70
+  },
+  {
+   "src": "bl-day3",
+   "n": 71
+  },
+  {
+   "src": "bl-day3",
+   "n": 72
+  },
+  {
+   "src": "bl-day3",
+   "n": 73
+  },
+  {
+   "src": "bl-day3",
+   "n": 74
+  },
+  {
+   "src": "bl-day3",
+   "n": 75
+  },
+  {
+   "src": "bl-day3",
+   "n": 76
+  },
+  {
+   "src": "bl-day3",
+   "n": 77
+  },
+  {
+   "src": "bl-day3",
+   "n": 78
+  },
+  {
+   "src": "bl-day3",
+   "n": 79
+  },
+  {
+   "src": "bl-day3",
+   "n": 80
+  },
+  {
+   "src": "bl-day3",
+   "n": 81
+  },
+  {
+   "src": "bl-day3",
+   "n": 82
+  },
+  {
+   "src": "bl-day3",
+   "n": 83
+  },
+  {
+   "src": "bl-day3",
+   "n": 84
+  },
+  {
+   "src": "bl-day3",
+   "n": 85
+  },
+  {
+   "src": "bl-day3",
+   "n": 86
+  },
+  {
+   "src": "bl-day3",
+   "n": 87
+  },
+  {
+   "src": "bl-day3",
+   "n": 88
+  },
+  {
+   "src": "bl-day3",
+   "n": 89
+  },
+  {
+   "src": "bl-day3",
+   "n": 90
+  },
+  {
+   "src": "bl-day3",
+   "n": 91
+  },
+  {
+   "src": "bl-day3",
+   "n": 92
+  },
+  {
+   "src": "bl-day3",
+   "n": 93
+  },
+  {
+   "src": "bl-day3",
+   "n": 94
+  },
+  {
+   "src": "bl-day3",
+   "n": 95
+  },
+  {
+   "src": "bl-day3",
+   "n": 96
+  },
+  {
+   "src": "bl-day3",
+   "n": 97
+  },
+  {
+   "src": "bl-day3",
+   "n": 98
+  },
+  {
+   "src": "bl-day3",
+   "n": 99
+  },
+  {
+   "src": "bl-day3",
+   "n": 100
+  },
+  {
+   "src": "bl-day3",
+   "n": 101
+  },
+  {
+   "src": "bl-day3",
+   "n": 102
+  },
+  {
+   "src": "bl-day3",
+   "n": 103
+  },
+  {
+   "src": "bl-day3",
+   "n": 104
+  },
+  {
+   "src": "bl-day3",
+   "n": 105
+  },
+  {
+   "src": "bl-day3",
+   "n": 106
+  },
+  {
+   "src": "bl-day3",
+   "n": 107
+  },
+  {
+   "src": "bl-day3",
+   "n": 108
+  },
+  {
+   "src": "bl-day3",
+   "n": 109
+  },
+  {
+   "src": "bl-day3",
+   "n": 110
+  },
+  {
+   "src": "bl-day3",
+   "n": 111
+  }
+ ],
+ "titles": [
+  "Business Law Training - Day 3",
+  "Objective",
+  "Table of Contents",
+  "Redlining and Summarizing Commercial Contracts: What Is Redlining?",
+  "Redlining and Summarizing Commercial Contracts: Common Tools",
+  "Redlining and Summarizing Commercial Contracts: Standard Redline Indicators",
+  "Redlining and Summarizing Commercial Contracts: What to Focus On When Reviewing/Redlining",
+  "Redlining and Summarizing Commercial Contracts: Sample Redline Language",
+  "Redlining and Summarizing Commercial Contracts: Why Summarize?",
+  "Redlining and Summarizing Commercial Contracts: How to Summarize a Contract",
+  "Redlining and Summarizing Commercial Contracts: Common Summary Headings",
+  "Redlining and Summarizing Commercial Contracts: Example Summary",
+  "Redlining and Summarizing Commercial Contracts: Tools & Templates",
+  "Contract Execution Procedures & E-Signature Platform Overview: What Is Contract Execution?",
+  "Contract Execution Procedures & E-Signature Platform Overview: Standard Execution Procedures",
+  "Contract Execution Procedures & E-Signature Platform Overview: Tips for Legal Assistants",
+  "E-Signature Platform Overview: Operating Common E-Signature Platforms",
+  "E-Signature Platform Overview: E-Signature Legal Compliance",
+  "E-Signature Platform Overview: E-SIGN Act (Federal Law)",
+  "E-Signature Platform Overview: E-SIGN Act Key Provisions",
+  "E-Signature Platform Overview: E-SIGN Act Key Provisions (continued)",
+  "E-Signature Platform Overview: UETA (State Law)",
+  "E-Signature Platform Overview: UETA Key Provisions",
+  "E-Signature Platform Overview: How E-SIGN Act and UETA Work Together",
+  "E-Signature Platform Overview: Exclusions",
+  "E-Signature Platform Overview: Exclusions (continued)",
+  "E-Signature Platform Overview: E-Signature Security Features",
+  "E-Signature Platform Overview: Signature Block Sample (Corporation)",
+  "Bankruptcy Overview for Business Clients: What Is Bankruptcy?",
+  "Bankruptcy Overview for Business Clients: Purpose and Courts",
+  "Bankruptcy Overview for Business Clients: Who May File for Bankruptcy?",
+  "Bankruptcy Overview for Business Clients: Automatic Stay (11 U.S.C. 362)",
+  "Bankruptcy Overview for Business Clients: Discharge of Debts",
+  "Types of Bankruptcy: Chapter 7 - Liquidation",
+  "Bankruptcy Overview for Business Clients: Automatic Stay (repeated)",
+  "Bankruptcy Overview for Business Clients: Discharge of Debts (repeated)",
+  "Bankruptcy Overview for Business Clients: Chapter Comparison Snapshot",
+  "Chapter 7 Bankruptcy: Liquidation",
+  "Chapter 11 Bankruptcy: Reorganization",
+  "Subchapter V: Small Business Debtor Reorganization",
+  "Chapter 13 Bankruptcy: Repayment Plan",
+  "Chapter Comparison Snapshot",
+  "Bankruptcy: Legal Assistant Notes & Reminders",
+  "Bankruptcy: Available Tools and Resources",
+  "Bankruptcy: Summary",
+  "Bankruptcy: Summary (continued)",
+  "Bankruptcy: Alternatives to Bankruptcy",
+  "Bankruptcy: Possible Benefits of Bankruptcy",
+  "Supporting 341 Meetings: What Is a 341 Meeting?",
+  "Supporting 341 Meetings: Before the Meeting - Calendar and Remind",
+  "Supporting 341 Meetings: Before the Meeting - Required Documents",
+  "Supporting 341 Meetings: Before the Meeting - Organize and Prepare",
+  "Supporting 341 Meetings: During the Meeting",
+  "Supporting 341 Meetings: After the Meeting",
+  "Managing Communications with Creditors: Initial Notification",
+  "Managing Communications with Creditors: Ongoing Communications",
+  "Managing Communications with Creditors: Proof of Claim Coordination",
+  "Managing Communications with Creditors: Collection Attempts and Plan Communication",
+  "Best Practices for Legal Assistants",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Legal Assistant Responsibilities",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Legal Assistant Tasks (NDAs)",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Non-Disclosure Agreements (NDAs)",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: NDA Key Clauses to Review",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: NDA Key Clauses to Review (continued)",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreements",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Key Clauses",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Key Clauses (continued)",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Legal Assistant Tasks",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreements",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Key Clauses",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Key Clauses (continued)",
+  "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Legal Assistant Tasks",
+  "Best Practices for Managing All Business Contracts",
+  "Contract Review Checklist",
+  "Contract Tracker Format",
+  "Drafting Business Demand Letters: Purpose of a Business Demand Letter",
+  "Drafting Business Demand Letters: Standard Structure - Letterhead and Recipient",
+  "Drafting Business Demand Letters: Standard Structure - Subject Line",
+  "Drafting Business Demand Letters: Standard Structure - Introduction",
+  "Drafting Business Demand Letters: Standard Structure - Factual Background",
+  "Drafting Business Demand Letters: Standard Structure - Legal Basis and Demand",
+  "Drafting Business Demand Letters: Standard Structure - Consequences of Non-Compliance",
+  "Drafting Business Demand Letters: Standard Structure - Closing and Signature",
+  "Sample Demand Letters: Unpaid Invoices",
+  "Sample Demand Letters: Breach of Contract",
+  "Sample Demand Letters: Return of Property",
+  "Corporate Record-Keeping: Resolutions",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Initial Client Intake & Document Gathering",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Petition & Schedules Preparation",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Creditor Matrix & Notice Preparation",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Court Filing & Deadline Tracking",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Client Communication & Education",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Drafting Bankruptcy Motions & Notices (Under Supervision)",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Claims and Creditor Disputes",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Chapter 13 Plan Support",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Asset & Exemption Review",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Conversions, Amendments & Case Closures",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Post-Filing Client Support",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Compliance and Ethics Reminders",
+  "Other Legal Assistant Tasks in Bankruptcy Cases: Common Bankruptcy Case Filings & Motions",
+  "Trustee and Court Procedures: Trustee's Objection to Exemptions",
+  "Trustee and Court Procedures: Objection Template - Jurisdiction and Background",
+  "Trustee and Court Procedures: Objection Template - Debtor's Claimed Exemptions",
+  "Trustee and Court Procedures: Objection Template - Basis for Objection",
+  "Sample Templates: Motion to Avoid Lien",
+  "Sample Templates: Motion to Avoid Lien (continued)",
+  "Sample Templates: Order Granting Motion to Avoid Judicial Lien",
+  "Sample Templates: Notice of Bankruptcy",
+  "Sample Templates: Notice of Bankruptcy (Voluntary Petition)",
+  "Sample Templates: Lease Abandonment Notice",
+  "Thank You!"
+ ],
+ "handouts": {
+  "bl-day3": "/handouts/bl-day3.pdf"
+ },
+ "updates": {}
+}
