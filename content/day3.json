@@ -1,0 +1,1578 @@
+{
+ "day": 3,
+ "title": "Contracts, Transactions & Bankruptcy",
+ "subtitle": "Contract and bankruptcy support for business law legal assistants: redlining and summarizing commercial contracts, execution procedures and e-signature platforms and law (E-SIGN and UETA), business bankruptcy under Chapters 7, 11 (including Subchapter V) and 13, supporting 341 meetings and managing creditor communications, reviewing and tracking NDAs, service agreements and vendor contracts, and drafting business demand letters.",
+ "objective": "To develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with intellectual property filings and notarization/apostille procedures for business clients.",
+ "learningOutcomes": [
+  "Redline a commercial contract with clean version control and summarize it in objective language",
+  "Follow standard contract execution steps and confirm the signer's authority",
+  "Explain when electronic signatures are valid under the E-SIGN Act and UETA, and what they exclude",
+  "Compare Chapter 7, Chapter 11 (including Subchapter V) and Chapter 13 for business clients and explain the automatic stay",
+  "Support a 341 meeting and manage creditor communications and proofs of claim",
+  "Review and track NDAs, service agreements and vendor contracts",
+  "Draft a professional business demand letter for attorney review"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Day 3 title, the objective slide and a table of contents for 'Contracts, Transactions & Bankruptcy'. The objective slide repeats wording about governance documents, corporate records, IP filings and apostilles; the day itself covers contracts, e-signatures, bankruptcy, creditor work, commercial agreements and demand letters.",
+   "keyPoints": [
+    "Day 3 covers redlining and summarizing commercial contracts, contract execution and e-signature platforms, business bankruptcy (Chapters 7, 11 and 13), 341 meetings and creditor communications, NDAs, service and vendor agreements, and business demand letters.",
+    "The objective slide speaks of drafting governance documents, maintaining corporate records, tracking compliance and assisting with IP filings and notarization/apostille procedures for business clients.",
+    "Throughout the day the legal assistant prepares, organizes and tracks; the attorney reviews, decides and advises."
+   ]
+  },
+  {
+   "title": "Redlining and Summarizing Commercial Contracts",
+   "start": 4,
+   "end": 13,
+   "summary": "Redlining marks up a contract to show additions, deletions and changes so the parties can track revisions during negotiation. The deck covers the tools, standard redline practices, what to focus on, a sample clause-level redline, and how to summarize a contract with standard headings and objective language.",
+   "keyPoints": [
+    "Tools: Microsoft Word Track Changes, Adobe Acrobat for PDFs, and contract management platforms such as DocuSign CLM, Ironclad and ContractSafe.",
+    "Turn on Track Changes before editing, write precise and professional comments, keep formatting and numbering, avoid unnecessary edits, and save a clean and a redlined version separately with clear version-controlled file names.",
+    "Focus areas: parties and definitions, term and termination, payment terms, confidentiality, limitation of liability, indemnification, dispute resolution, force majeure and governing law.",
+    "Contract summaries let attorneys and clients see key terms and flag obligations and risks quickly; use a template with key headings and clear, objective language with no legal advice.",
+    "Standard headings: parties, effective date and term, scope of services, payment terms, confidentiality, termination, liability/indemnification, governing law and venue, and special clauses.",
+    "Keep a clause library of preferred language to speed up redlines."
+   ]
+  },
+  {
+   "title": "Contract Execution Procedures",
+   "start": 14,
+   "end": 16,
+   "summary": "Contract execution is signing an agreement to make it legally binding. The deck sets out the standard execution steps and tips for legal assistants.",
+   "keyPoints": [
+    "Steps: final attorney review, determine authorized signatories, prepare signature blocks, check witness or notary requirements, handle counterparts if used, deliver final signed copies and retain them in the DMS.",
+    "Signature blocks include the name, title, date and company name.",
+    "Do not pre-fill date fields unless required, and confirm corporate capacity: that the signer is legally allowed to bind the company.",
+    "Watch for counterparts and electronic signature clauses, and check jurisdictional rules for notary or witness requirements."
+   ]
+  },
+  {
+   "title": "E-Signature Platforms and Legal Compliance",
+   "start": 17,
+   "end": 28,
+   "summary": "The deck compares common e-signature platforms, then explains the two U.S. laws that give electronic signatures legal effect, the federal E-SIGN Act (2000) and the state-level UETA (1999), how they work together, what they exclude, platform security features and a corporate signature block.",
+   "keyPoints": [
+    "Platforms: DocuSign, Adobe Sign, Dropbox Sign (HelloSign), PandaDoc and SignNow.",
+    "An e-signature is valid when the signer intends to sign, the parties consent to e-signing, the signature is attributable and stored securely, and the record is retained and reproducible.",
+    "E-SIGN gives electronic signatures the same effect as handwritten ones, requires consent and consumer disclosures, and preempts state law unless the state adopted UETA consistently; UETA has been adopted by 49 states (not New York), D.C., Puerto Rico and the U.S. Virgin Islands. California's version is Civil Code 1633.1 et seq.",
+    "Typical exclusions: wills, codicils and testamentary trusts; family law matters; certain court documents; notices of utility termination, foreclosure and eviction; and health and life insurance cancellation notices.",
+    "Security features: multi-factor authentication, IP tracking, time-stamped audit trails, tamper-proof PDFs and custom signing order and reminders.",
+    "Add a 'Date Signed' line only if it matters apart from the effective date, keep executed copies in PDF and Word, and make sure signature pages match the final version."
+   ]
+  },
+  {
+   "title": "Bankruptcy Overview for Business Clients",
+   "start": 29,
+   "end": 37,
+   "summary": "Bankruptcy is a federal court process to eliminate or restructure debt under the U.S. Bankruptcy Code, handled in bankruptcy courts that are units of the federal district courts. The deck covers who may file, the automatic stay, discharge, Chapter 7 and a chapter comparison.",
+   "keyPoints": [
+    "Bankruptcy aims to give debtors relief through discharge or reorganization, distribute fairly to creditors, and give a fresh start or a structured solution.",
+    "Individuals may use Chapters 7, 11 or 13; sole proprietors are treated as individuals; partnerships, corporations and LLCs use Chapter 7 or 11.",
+    "The automatic stay (11 U.S.C. 362) takes effect on filing and halts most creditor actions, including lawsuits, foreclosures, repossessions and wage garnishments.",
+    "A discharge ends the legal obligation to pay certain debts, but many taxes, support, most student loans and fraud debts are not dischargeable.",
+    "Chapter 7 liquidates; Chapter 11 reorganizes with the debtor usually in control; Chapter 13 is an individual's 3-5 year repayment plan."
+   ]
+  },
+  {
+   "title": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13",
+   "start": 38,
+   "end": 42,
+   "summary": "The deck profiles each chapter: who it is best for, its key features and an example, including Subchapter V, the streamlined Chapter 11 for small businesses.",
+   "keyPoints": [
+    "Chapter 7: a trustee sells non-exempt assets and pays creditors in priority order; corporations and LLCs do not receive a discharge, and owners stay liable on debts they personally guaranteed.",
+    "Chapter 11: the debtor-in-possession keeps running the business, proposes a reorganization plan that creditors and the court must approve, and can renegotiate leases and contracts.",
+    "Subchapter V: a faster, simpler Chapter 11 for businesses with under $7.5 million in debt; Congress made that limit permanent for cases filed on or after November 10, 2026.",
+    "Chapter 13: individuals only (including sole proprietors), a 3-5 year plan, a debt limit (a single $2.75 million combined limit for cases filed on or after November 10, 2026), and a way to catch up on mortgage, tax or equipment loan arrears."
+   ]
+  },
+  {
+   "title": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives",
+   "start": 43,
+   "end": 48,
+   "summary": "Reminders for the legal assistant on documents, entity type, guarantees and filing tools, followed by the deck's summary, alternatives to bankruptcy and its possible benefits.",
+   "keyPoints": [
+    "Collect tax returns, balance sheets, a debt list and an asset inventory; confirm the entity type; identify personally guaranteed debts.",
+    "Tools: PACER for records and dockets, CM/ECF for e-filing, the U.S. Trustee Program, petition software such as Best Case or CINcompass, and templates.",
+    "Bankruptcy filings are public; be mindful of fraudulent transfer lookback periods; confirm local rules; never give legal advice.",
+    "Alternatives include negotiating with creditors, selling the business or assets, seeking investors or loans, and merging; benefits include debt relief, a fresh start and the automatic stay."
+   ]
+  },
+  {
+   "title": "Supporting 341 Meetings",
+   "start": 49,
+   "end": 54,
+   "summary": "The 341 meeting of creditors, named after Bankruptcy Code section 341, is where the debtor is questioned under oath about its finances and filing. The deck sets out the legal assistant's work before, during and after it.",
+   "keyPoints": [
+    "Before: calendar the meeting (the rules set it 21-40 days after filing in Chapters 7 and 11, 21-50 in Chapter 13) and send reminders to the client and attorney.",
+    "Make sure the schedules, Statement of Financial Affairs, most recent tax return and identification are filed, served or ready.",
+    "Organize financial documents, coordinate any interpreter, and help the attorney prepare the client for questions about assets, transfers and income.",
+    "During: attend if the attorney permits, take notes of questions, objections and document requests, and note which creditors attend.",
+    "After: follow up on requested documents, update the file with a summary, track deadlines and any continued meeting."
+   ]
+  },
+  {
+   "title": "Managing Communications with Creditors",
+   "start": 55,
+   "end": 59,
+   "summary": "The legal assistant supports notice to creditors, ongoing creditor inquiries, proof of claim tracking, responses to collection attempts and plan communications, with best practices for communication logs and confidentiality.",
+   "keyPoints": [
+    "The court sends the notice of the bankruptcy filing; confirm service and resend to missing or new creditors.",
+    "Field and log creditor inquiries about status, claims, the meeting and distributions; keep records of all correspondence.",
+    "Track proofs of claim on PACER or CM/ECF and tell the attorney about claims that look fraudulent or duplicated.",
+    "If a creditor keeps collecting after the stay, draft or send a cease and desist letter only with attorney approval.",
+    "Coordinate with the attorney before sharing information or making statements."
+   ]
+  },
+  {
+   "title": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+   "start": 60,
+   "end": 72,
+   "summary": "Reviewing and managing NDAs, service agreements and vendor contracts is a core legal assistant task. For each type the deck gives the purpose, the key clauses to review and the assistant's tasks.",
+   "keyPoints": [
+    "NDAs protect confidential information; keep NDA logs, track expirations and renewals, and flag one-way NDAs when sensitive information flows both ways.",
+    "NDA clauses: parties bound, definition of confidential information, receiving party obligations, exclusions, term (perpetual vs. 2-5 years) and remedies.",
+    "Service agreements: scope of work, compensation and invoicing, term and termination, IP ownership, liability and indemnity, and dispute resolution.",
+    "Vendor agreements: deliverables and performance standards, SLAs, payment terms, warranties, termination for cause or convenience, and compliance requirements.",
+    "Track renewal and auto-renewal dates, flag insurance requirements and liability caps, and keep a vendor contract matrix."
+   ]
+  },
+  {
+   "title": "Best Practices, Checklist and Contract Tracker",
+   "start": 73,
+   "end": 75,
+   "summary": "Best practices for all business contracts, a contract review checklist for NDAs, service agreements and vendor contracts, and a sample contract tracker.",
+   "keyPoints": [
+    "Keep a contract calendar for renewal, review and expiration dates, use clearly named files, and save tracked and final versions separately.",
+    "The checklist covers each contract type plus a general review: signatures and dates, standard file names, plain language, obligations logged and deadlines calendared.",
+    "The tracker records contract type, party, effective and expiration dates, auto-renewal, termination notice period, reviewer, status and notes."
+   ]
+  },
+  {
+   "title": "Drafting Business Demand Letters",
+   "start": 76,
+   "end": 86,
+   "summary": "A business demand letter is a formal notice that asks for payment, cure of a breach, an end to an IP violation or other action, and sets the stage for litigation. The deck gives a ten-part structure and three sample letters.",
+   "keyPoints": [
+    "Structure: letterhead and date, recipient information, subject line, introduction, factual background, legal basis, demand for relief, consequences of non-compliance, closing and signature block.",
+    "State exactly what is demanded and give a specific deadline, usually 7-14 business days.",
+    "State possible consequences (litigation, interest, a complaint or lien) in professional, non-threatening language; in California a lawyer may not threaten criminal charges to gain an advantage in a civil dispute.",
+    "Samples cover unpaid invoices, breach of contract and return of property."
+   ]
+  },
+  {
+   "title": "Corporate Record-Keeping: Resolutions",
+   "start": 87,
+   "end": 87,
+   "summary": "A single slide on corporate resolutions appears between the demand letter and bankruptcy units.",
+   "keyPoints": [
+    "Resolutions are formal written actions or decisions approved by the board or shareholders.",
+    "Common resolutions: electing officers or directors, issuing stock, opening or changing bank accounts, and approving contracts or mergers."
+   ]
+  },
+  {
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases",
+   "start": 88,
+   "end": 100,
+   "summary": "The deck lists the legal assistant's bankruptcy tasks from intake to case closing: gathering documents, preparing the petition and schedules, the creditor matrix, filing and deadlines, client communication, motions under supervision, claims, Chapter 13 plans, exemptions, amendments and conversions, post-filing support, ethics, and the common filings and motions.",
+   "keyPoints": [
+    "Gather financial documents, prepare intake questionnaires and run background checks on PACER, court records and credit reports.",
+    "Draft petitions and schedules in software such as Best Case, CINcompass or NextChapter, including assets and liabilities, income and expenses, the SOFA and the means test, and verify every entry.",
+    "Build an accurate creditor matrix and prepare notices; file through CM/ECF; calendar the 341 meeting, discharge objection deadlines, lease deadlines and plan confirmation hearings.",
+    "Draft motions only under supervision; track proofs of claim and the bar date.",
+    "Help identify exempt and non-exempt assets; in California, debtors choose between two state exemption systems rather than the federal list.",
+    "Never give legal advice, protect confidential financial information and follow local rules."
+   ]
+  },
+  {
+   "title": "Trustee and Court Procedures",
+   "start": 101,
+   "end": 104,
+   "summary": "A trustee's objection to exemptions is a common filing when the trustee believes a debtor has improperly claimed an exemption under 11 U.S.C. 522. The deck walks through a template's sections.",
+   "keyPoints": [
+    "Objections arise in Chapter 7 and 13 cases over overstated amounts, non-exempt property or misclassification.",
+    "Template sections: jurisdiction and background (petition date and 341 meeting date), the debtor's claimed exemptions, and the basis for objection.",
+    "Grounds include exceeding the statutory limit, property that does not qualify, mischaracterized assets, non-exempt equity, and claiming exemptions the debtor is not entitled to under 522(b)."
+   ]
+  },
+  {
+   "title": "Sample Templates",
+   "start": 105,
+   "end": 110,
+   "summary": "Images of sample bankruptcy documents: a stipulation and an order on motions to avoid liens, a notice of bankruptcy and automatic stay filed in a state court case, Official Form 201 (voluntary petition for non-individuals) and a lease abandonment notice.",
+   "keyPoints": [
+    "A motion to avoid a lien asks the court to remove a lien that impairs an exemption (522(f)) or a wholly unsecured junior lien.",
+    "A notice of bankruptcy filed in a pending lawsuit tells the court and parties that the automatic stay applies.",
+    "Official Form 201 is the voluntary petition used by corporations, LLCs and partnerships.",
+    "The lease abandonment sample is a Missouri form; California uses its own notice under Civil Code 1951.3."
+   ]
+  },
+  {
+   "title": "Wrap-up",
+   "start": 111,
+   "end": 111,
+   "summary": "The deck closes with a thank-you slide.",
+   "keyPoints": [
+    "Review the redline practices, the automatic stay, the chapter comparison and the demand letter structure before Day 4."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Redlining",
+   "definition": "Marking up a contract to show additions, deletions and changes, usually with Word Track Changes, so the parties can follow revisions during negotiation."
+  },
+  {
+   "term": "Clean and redlined versions",
+   "definition": "Two saved copies of a draft: the redline shows every tracked change, and the clean version shows the text with the changes accepted. Both are kept, with version-controlled file names."
+  },
+  {
+   "term": "Contract summary",
+   "definition": "A short, objective outline of a contract's key terms under standard headings (parties, term, scope, payment, confidentiality, termination, liability, governing law, special clauses). It contains no legal advice."
+  },
+  {
+   "term": "Clause library",
+   "definition": "A firm's collection of frequently used or preferred clause language, used to make redlines faster and consistent."
+  },
+  {
+   "term": "Contract execution",
+   "definition": "Signing an agreement so it becomes legally binding, following steps from final attorney review through delivery and retention."
+  },
+  {
+   "term": "Counterparts",
+   "definition": "Separate signed copies of the same agreement, each signed by one or more parties, that together form one agreement when the contract allows it."
+  },
+  {
+   "term": "Corporate capacity",
+   "definition": "The signer's legal authority to bind the company, such as a CEO or an LLC's managing member. The legal assistant confirms it with the attorney before signing."
+  },
+  {
+   "term": "E-SIGN Act",
+   "definition": "The federal Electronic Signatures in Global and National Commerce Act (2000), which gives electronic signatures and records the same legal effect as paper and requires consumer consent and disclosures."
+  },
+  {
+   "term": "UETA",
+   "definition": "The Uniform Electronic Transactions Act (1999), a uniform state law adopted by 49 states (not New York), D.C., Puerto Rico and the U.S. Virgin Islands. California's version is Civil Code 1633.1 et seq."
+  },
+  {
+   "term": "Audit trail",
+   "definition": "An e-signature platform's time-stamped record of who viewed and signed a document, when and from where, used to show that a signature is attributable to the signer."
+  },
+  {
+   "term": "Automatic stay",
+   "definition": "The injunction that arises the moment a bankruptcy petition is filed (11 U.S.C. 362) and halts most collection actions against the debtor, including lawsuits, foreclosures, repossessions and garnishments."
+  },
+  {
+   "term": "Discharge",
+   "definition": "A bankruptcy court order that ends a debtor's legal obligation to pay certain debts. Corporations and LLCs do not receive a Chapter 7 discharge."
+  },
+  {
+   "term": "Debtor-in-possession",
+   "definition": "A Chapter 11 debtor that keeps control of its business and property while it reorganizes, instead of a trustee taking over."
+  },
+  {
+   "term": "Subchapter V",
+   "definition": "A streamlined form of Chapter 11 for small business debtors, with a trustee who facilitates a plan and no creditors' committee in most cases. The debt limit is $7.5 million for cases filed on or after November 10, 2026."
+  },
+  {
+   "term": "341 meeting (meeting of creditors)",
+   "definition": "A meeting required by Bankruptcy Code section 341 where the debtor answers questions under oath from the trustee (or U.S. Trustee in Chapter 11) and creditors. It is not a court hearing and the judge does not attend."
+  },
+  {
+   "term": "Proof of claim",
+   "definition": "The form a creditor files with the bankruptcy court to state the amount and basis of what the debtor owes it."
+  },
+  {
+   "term": "Bar date",
+   "definition": "The court-set deadline for creditors to file proofs of claim."
+  },
+  {
+   "term": "Creditor matrix",
+   "definition": "The list of every creditor's name and mailing address filed with the petition and used by the court to send notices."
+  },
+  {
+   "term": "Non-disclosure agreement (NDA)",
+   "definition": "A contract that protects confidential information. A mutual NDA protects both parties; a one-way NDA protects only the disclosing party."
+  },
+  {
+   "term": "Demand letter",
+   "definition": "A formal letter demanding payment, performance, the return of property or an end to a violation by a specific deadline, often the last step before litigation."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Business Law Training - Day 3",
+   "text": "Title slide: 'Business Law Training, Day 3' with the Legal Support Help logo, beside a photo of two businesspeople shaking hands across a desk with the scales of justice, a gavel and stacked law books."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: To develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with intellectual property filings and notarization/apostille procedures for business clients. (Shown beside a Lady Justice statue, a gavel and a laptop.)"
+  },
+  {
+   "n": 3,
+   "title": "Table of Contents",
+   "text": "Table of Contents. Contracts, Transactions & Bankruptcy; Review and Management of NDAs, Service Agreements, Vendor Contracts. Topics: Redlining and Summarizing Commercial Contracts; Execution Procedures and E-signature platform overview; Bankruptcy, Overview of Chapter 7, 11, and 13 Bankruptcy as applied to Business Clients; Supporting 341 meetings and Managing communications with Creditors; Review and Management of NDAs, Service Agreements, Vendor Contracts; Drafting Business Demand Letters."
+  },
+  {
+   "n": 4,
+   "title": "Redlining and Summarizing Commercial Contracts: What Is Redlining?",
+   "text": "Redlining and Summarizing Commercial Contracts. (Banner label: 'Key provisions in an LLC operating agreement generally include:'.) What is redlining? Redlining is the process of marking up a contract to show additions, deletions, or changes. This helps parties track revisions during negotiations."
+  },
+  {
+   "n": 5,
+   "title": "Redlining and Summarizing Commercial Contracts: Common Tools",
+   "text": "Common tools: Microsoft Word's 'Track Changes,' Adobe Acrobat (for PDFs), or Contract Management Platforms like DocuSign CLM, Ironclad, or ContractSafe."
+  },
+  {
+   "n": 6,
+   "title": "Redlining and Summarizing Commercial Contracts: Standard Redline Indicators",
+   "text": "Standard redline indicators: Enable Track Changes BEFORE you edit. Be precise and professional with comments (e.g., 'Suggest changing governing law to NY as client is based there.'). Maintain formatting and clause numbering. Keep redlines clean and easy to follow; avoid unnecessary edits like formatting unless requested. Always save a clean version and a redlined version separately. Use version control: label files clearly (e.g., Agreement_Name_Client_Redline_v2_070725.docx)."
+  },
+  {
+   "n": 7,
+   "title": "Redlining and Summarizing Commercial Contracts: What to Focus On When Reviewing/Redlining",
+   "text": "What to focus on when reviewing/redlining: Parties and Definitions: are they correct and consistent? Term and Termination: clear start date, renewal, and termination provisions? Payment Terms: correct amounts, due dates, and late fees? Confidentiality: scope and duration? Limitation of Liability: capped or uncapped liability? Indemnification: who is protecting whom from what? Dispute Resolution: mediation, arbitration, jurisdiction? Force Majeure: broad enough to cover client's risks? Governing Law: does it match the client's location or interest?"
+  },
+  {
+   "n": 8,
+   "title": "Redlining and Summarizing Commercial Contracts: Sample Redline Language",
+   "text": "Sample redline language (clause-level example). Original clause: 'This Agreement shall be governed by the laws of California.' Redlined suggestion: 'This Agreement shall be governed by the laws of [Delaware] California.' (Delaware inserted, California struck.) Comment: Client prefers Delaware due to Corporate Registration."
+  },
+  {
+   "n": 9,
+   "title": "Redlining and Summarizing Commercial Contracts: Why Summarize?",
+   "text": "Summarizing commercial contracts. Why summarize? Contract summaries allow attorneys or clients to quickly understand key terms and flag important obligations or risks."
+  },
+  {
+   "n": 10,
+   "title": "Redlining and Summarizing Commercial Contracts: How to Summarize a Contract",
+   "text": "How to summarize a contract: Use a Contract Summary Template with key headings. Summarize using clear, objective language (no legal advice)."
+  },
+  {
+   "n": 11,
+   "title": "Redlining and Summarizing Commercial Contracts: Common Summary Headings",
+   "text": "Common summary headings (Section: What to include). Parties: legal names, roles (e.g., 'Client' vs. 'Vendor'). Effective Date & Term: start date, duration, renewal conditions. Scope of Services: what is being provided or promised. Payment Terms: fees, milestones, late fees, currency. Confidentiality: obligations and duration. Termination Clause: how and when either party can terminate. Liability/Indemnification: caps, exclusions, indemnification scope. Governing Law & Venue: state/country law and dispute forum. Special Clauses: exclusivity, non-compete, change of control, etc."
+  },
+  {
+   "n": 12,
+   "title": "Redlining and Summarizing Commercial Contracts: Example Summary",
+   "text": "Example summary. Parties: ABC Corp. (Client) and XYZ Inc. (Vendor). Effective Date: July 1, 2025 - June 30, 2026 (1-year term, auto-renew). Scope: monthly software support services + quarterly updates. Payment: $10,000/month, due 15th of each month. Termination: either party with 60 days' notice. Indemnification: Vendor indemnifies Client for third-party IP claims. Governing Law: State of New York."
+  },
+  {
+   "n": 13,
+   "title": "Redlining and Summarizing Commercial Contracts: Tools & Templates",
+   "text": "Tools & templates: Track Changes Guides: Microsoft Word Help. Contract Summary Template: Excel/Word table format. Clause Library: maintain frequently used or preferred clause language for faster redlines."
+  },
+  {
+   "n": 14,
+   "title": "Contract Execution Procedures & E-Signature Platform Overview: What Is Contract Execution?",
+   "text": "What is contract execution? Contract execution is the process of signing an agreement to make it legally binding. Proper execution ensures the contract is enforceable and accepted by all parties. (Shown beside a photo of a team reviewing documents at a laptop.)"
+  },
+  {
+   "n": 15,
+   "title": "Contract Execution Procedures & E-Signature Platform Overview: Standard Execution Procedures",
+   "text": "Standard execution procedures (Step: Details). Final Review: attorney confirms terms, parties, and exhibits are correct. Determine Signatories: identify authorized signers (e.g., CEO, managing member). Signature Blocks: include name, title, date, and company name. Witness or Notary?: required for some documents (e.g., wills, powers of attorney). Dual Execution (Optional): some agreements require each party to sign separately (counterparts). Delivery: distribute final signed copies (PDF or original). Retention: save in firm's DMS (document management system) or cloud storage."
+  },
+  {
+   "n": 16,
+   "title": "Contract Execution Procedures & E-Signature Platform Overview: Tips for Legal Assistants",
+   "text": "Tips for legal assistants: Check jurisdictional rules for notary or witness requirements (esp. in estate planning). Ensure date fields are not pre-filled unless required. Confirm corporate capacity: that the signer is legally allowed to bind the company. Watch for execution in counterparts and electronic signatures clauses."
+  },
+  {
+   "n": 17,
+   "title": "E-Signature Platform Overview: Operating Common E-Signature Platforms",
+   "text": "Operating common e-signature platforms (Platform: Key features). DocuSign: industry leader; audit trails, templates, secure & compliant globally. Adobe Sign: deep Adobe integration; customizable workflows. HelloSign (Dropbox Sign): simple UI, legally binding in U.S. and EU. PandaDoc: includes proposal/quote builder + CRM integration. SignNow: cost-effective, HIPAA compliant options available."
+  },
+  {
+   "n": 18,
+   "title": "E-Signature Platform Overview: E-Signature Legal Compliance",
+   "text": "E-signature legal compliance. U.S.: governed by the E-SIGN Act and UETA. The E-SIGN Act (Electronic Signatures in Global and National Commerce Act) and the UETA (Uniform Electronic Transactions Act) are two key laws in the United States that give legal recognition to electronic signatures and records. Electronic signatures are valid if: 1. the signer intends to sign; 2. parties consent to e-sign; 3. the signature is attributable and stored securely; 4. the record is retained and reproducible. International: varies by country; the eIDAS regulation applies in the EU."
+  },
+  {
+   "n": 19,
+   "title": "E-Signature Platform Overview: E-SIGN Act (Federal Law)",
+   "text": "E-SIGN Act (federal law). Full name: Electronic Signatures in Global and National Commerce Act. Enacted: 2000. Applies to: all U.S. states (including those that haven't adopted UETA), federal transactions, and interstate commerce."
+  },
+  {
+   "n": 20,
+   "title": "E-Signature Platform Overview: E-SIGN Act Key Provisions",
+   "text": "E-SIGN Act (federal law), key provisions: Electronic signatures have the same legal effect as handwritten signatures. Parties must consent to use electronic records and signatures. Consumers must be provided disclosure and retainable access to the electronic records. The law preempts state laws, unless the state adopted UETA in a form consistent with the federal act."
+  },
+  {
+   "n": 21,
+   "title": "E-Signature Platform Overview: E-SIGN Act Key Provisions (continued)",
+   "text": "E-SIGN Act (federal law), key provisions (repeated): Electronic signatures have the same legal effect as handwritten signatures. Parties must consent to use electronic records and signatures. Consumers must be provided disclosure and retainable access to the electronic records. The law preempts state laws, unless the state adopted UETA in a form consistent with the federal act."
+  },
+  {
+   "n": 22,
+   "title": "E-Signature Platform Overview: UETA (State Law)",
+   "text": "UETA (state law). Full name: Uniform Electronic Transactions Act. Promulgated by: Uniform Law Commission (1999). Adopted by: 49 U.S. states (except New York), D.C., Puerto Rico, and the U.S. Virgin Islands."
+  },
+  {
+   "n": 23,
+   "title": "E-Signature Platform Overview: UETA Key Provisions",
+   "text": "UETA (state law), key provisions: Full name: Uniform Electronic Transactions Act. Promulgated by: Uniform Law Commission (1999). Adopted by: 49 U.S. states (except New York), D.C., Puerto Rico, and the U.S. Virgin Islands."
+  },
+  {
+   "n": 24,
+   "title": "E-Signature Platform Overview: How E-SIGN Act and UETA Work Together",
+   "text": "How the E-SIGN Act and UETA work together (Aspect: UETA (state level) / E-SIGN (federal level)). Scope: intra-state transactions / interstate & global commerce. Application: if state adopts UETA / default if UETA not adopted or inconsistent. Preemption: not applicable / preempts inconsistent state laws. Opt-in: requires mutual agreement / requires consumer consent & disclosures."
+  },
+  {
+   "n": 25,
+   "title": "E-Signature Platform Overview: Exclusions",
+   "text": "Exclusions (what E-SIGN and UETA typically don't cover): wills, codicils, and testamentary trusts; divorce, adoption, and family law matters; certain court documents and official court filings; notices of utility termination, foreclosure, and eviction; health and life insurance cancellation notices."
+  },
+  {
+   "n": 26,
+   "title": "E-Signature Platform Overview: Exclusions (continued)",
+   "text": "Exclusions (what E-SIGN and UETA typically don't cover), repeated: wills, codicils, and testamentary trusts; divorce, adoption, and family law matters; certain court documents and official court filings; notices of utility termination, foreclosure, and eviction; health and life insurance cancellation notices."
+  },
+  {
+   "n": 27,
+   "title": "E-Signature Platform Overview: E-Signature Security Features",
+   "text": "E-signature security features: multi-factor authentication (MFA); IP address tracking; time-stamped audit trails; tamper-proof PDF downloads; custom signing order and reminders."
+  },
+  {
+   "n": 28,
+   "title": "E-Signature Platform Overview: Signature Block Sample (Corporation)",
+   "text": "Signature block sample (corporation): 'IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above. ABC CORPORATION. By: ________ Name: Jane Doe. Title: Chief Executive Officer. Date: ________.' Pro tips: Add a 'Date Signed' line only if the date matters independently of the effective date. Always retain executed copies, ideally in both PDF and source format (Word). Make sure signature pages match the final version of the agreement."
+  },
+  {
+   "n": 29,
+   "title": "Bankruptcy Overview for Business Clients: What Is Bankruptcy?",
+   "text": "Bankruptcy is a legal process that allows individuals or businesses to eliminate or restructure debt under federal court protection. It is governed by the U.S. Bankruptcy Code and handled in federal bankruptcy courts."
+  },
+  {
+   "n": 30,
+   "title": "Bankruptcy Overview for Business Clients: Purpose and Courts",
+   "text": "It is designed to: provide relief to debtors through discharge or reorganization; ensure fair distribution to creditors; offer a fresh start for individuals and a structured solution for businesses. Bankruptcy cases are filed in U.S. Bankruptcy Courts, which are units of federal district courts."
+  },
+  {
+   "n": 31,
+   "title": "Bankruptcy Overview for Business Clients: Who May File for Bankruptcy?",
+   "text": "Who may file for bankruptcy? (Entity type: eligible? / notes). Individuals: yes; Chapters 7, 11, or 13. Sole proprietors: yes; treated as individuals (business + personal assets combined). Partnerships: yes (Ch. 7 or 11); partners may also be personally liable for debts. Corporations & LLCs: yes (Ch. 7 or 11); entity files separately from shareholders. Nonprofits: yes; may file under Chapter 11 to reorganize."
+  },
+  {
+   "n": 32,
+   "title": "Bankruptcy Overview for Business Clients: Automatic Stay (11 U.S.C. 362)",
+   "text": "Core bankruptcy concepts. Automatic stay (11 U.S.C. 362): once a bankruptcy is filed, an automatic stay goes into effect, immediately halting most creditor actions, including lawsuits, foreclosures, repossessions, and wage garnishments."
+  },
+  {
+   "n": 33,
+   "title": "Bankruptcy Overview for Business Clients: Discharge of Debts",
+   "text": "Core bankruptcy concepts. Discharge of debts: in most cases, bankruptcy provides a discharge, meaning the debtor is no longer legally obligated to pay certain debts. Not all debts are dischargeable: taxes (in many cases); child support/alimony; student loans (unless undue hardship is proven); fraud-related debts."
+  },
+  {
+   "n": 34,
+   "title": "Types of Bankruptcy: Chapter 7 - Liquidation",
+   "text": "Core bankruptcy concepts. Chapter 7 - Liquidation: a bankruptcy process where a debtor's non-exempt assets are sold to pay creditors, with remaining eligible debts typically discharged."
+  },
+  {
+   "n": 35,
+   "title": "Bankruptcy Overview for Business Clients: Automatic Stay (repeated)",
+   "text": "Core bankruptcy concepts. Automatic stay (11 U.S.C. 362): once a bankruptcy is filed, an automatic stay goes into effect, immediately halting most creditor actions, including lawsuits, foreclosures, repossessions, and wage garnishments."
+  },
+  {
+   "n": 36,
+   "title": "Bankruptcy Overview for Business Clients: Discharge of Debts (repeated)",
+   "text": "Core bankruptcy concepts. Discharge of debts: in most cases, bankruptcy provides a discharge, meaning the debtor is no longer legally obligated to pay certain debts. Not all debts are dischargeable: taxes (in many cases); child support/alimony; student loans (unless undue hardship is proven); fraud-related debts."
+  },
+  {
+   "n": 37,
+   "title": "Bankruptcy Overview for Business Clients: Chapter Comparison Snapshot",
+   "text": "Chapter comparison snapshot (Feature: Chapter 7 / Chapter 11 / Chapter 13). Type: liquidation / reorganization / wage earner's plan. Who can file: individuals & businesses / businesses (mostly corporations) / individuals only (sole proprietors). Goal: discharge debts via liquidation / restructure debt and stay open / repay debts through a court plan. Business closure: yes, business ends / no, business continues operating / N/A for incorporated businesses. Trustee involvement: yes, takes control of assets / usually debtor stays in control / yes, administers repayment plan. Duration: 4-6 months / months to years / 3-5 years."
+  },
+  {
+   "n": 38,
+   "title": "Chapter 7 Bankruptcy: Liquidation",
+   "text": "Types of bankruptcy: Chapter 7 (liquidation). Best for: small businesses that are shutting down and have little to no viable future; sole proprietors who want a fast discharge. Key features: a court-appointed trustee sells the business's non-exempt assets. Proceeds are used to pay creditors in priority order. Unsecured debts (credit cards, vendor bills) may be discharged. Corporations and LLCs cannot receive a discharge, but assets are liquidated. Owners may remain personally liable if they personally guaranteed debts."
+  },
+  {
+   "n": 39,
+   "title": "Chapter 11 Bankruptcy: Reorganization",
+   "text": "Types of bankruptcy: Chapter 11 (reorganization). Best for: midsize to large companies seeking to stay in business; businesses that need time to restructure debts and operations; also available to individuals with large debts exceeding Chapter 13 limits. Key features: debtor remains 'debtor-in-possession' (keeps control of operations). Files a reorganization plan to repay some debts and cancel or reduce others. Must get plan approved by creditors and court. Can renegotiate leases, contracts, and shed liabilities. Example: a small LLC with no ongoing revenue and only equipment/assets can file Chapter 7 to liquidate and wind down formally."
+  },
+  {
+   "n": 40,
+   "title": "Subchapter V: Small Business Debtor Reorganization",
+   "text": "Types of bankruptcy: Subchapter V (small business debtor reorganization). Streamlined Chapter 11 option for businesses with less than $7.5M in debt. Less creditor involvement, faster confirmation process. Example: a restaurant chain hit by economic downturn files Chapter 11 to restructure leases and debt while keeping key locations open."
+  },
+  {
+   "n": 41,
+   "title": "Chapter 13 Bankruptcy: Repayment Plan",
+   "text": "Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits (as of 2025, approx. $2.75M combined secured/unsecured). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home."
+  },
+  {
+   "n": 42,
+   "title": "Chapter Comparison Snapshot",
+   "text": "Types of bankruptcy: chapter comparison snapshot (repeats the table on slide 37). Type: Chapter 7 liquidation; Chapter 11 reorganization; Chapter 13 wage earner's plan. Who can file: individuals & businesses; businesses (mostly corporations); individuals only (sole proprietors). Goal: discharge debts via liquidation; restructure debt and stay open; repay debts through a court plan. Business closure: yes, business ends; no, business continues operating; N/A for incorporated businesses. Trustee involvement: yes, takes control of assets; usually debtor stays in control; yes, administers repayment plan. Duration: 4-6 months; months to years; 3-5 years."
+  },
+  {
+   "n": 43,
+   "title": "Bankruptcy: Legal Assistant Notes & Reminders",
+   "text": "Legal assistant notes & reminders: Collect key documents: tax returns, balance sheets, debts list, asset inventory. Check entity type: is the client a sole proprietor, LLC, or corporation? Identify personally guaranteed debts. Use the bankruptcy court's CM/ECF system (Case Management/Electronic Case Files). Assist with preparing Schedules A-J, Statement of Financial Affairs, and Means Test (for Chapter 7)."
+  },
+  {
+   "n": 44,
+   "title": "Bankruptcy: Available Tools and Resources",
+   "text": "Available tools and resources for legal assistants: PACER: court records and dockets. CM/ECF: electronic case filing system for federal courts. UST (U.S. Trustee Program): monitors bankruptcy compliance. Bankruptcy petition software: tools like Best Case or CINcompass. Templates: schedules, client questionnaires, checklists."
+  },
+  {
+   "n": 45,
+   "title": "Bankruptcy: Summary",
+   "text": "Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2-4 years depending on state). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines."
+  },
+  {
+   "n": 46,
+   "title": "Bankruptcy: Summary (continued)",
+   "text": "Summary: Bankruptcy is a major decision often reflecting systemic financial distress. While it can be devastating, it also offers a structured way to deal with unmanageable debt and potentially re-emerge stronger. Professional legal and financial advice is essential to navigate this complex process effectively."
+  },
+  {
+   "n": 47,
+   "title": "Bankruptcy: Alternatives to Bankruptcy",
+   "text": "Alternatives to bankruptcy. Before filing, small business owners might consider: debt restructuring/negotiation with creditors; selling the business or assets to cover debts; seeking investors or loans (difficult if in financial distress); merging with another business to pool resources."
+  },
+  {
+   "n": 48,
+   "title": "Bankruptcy: Possible Benefits of Bankruptcy",
+   "text": "Possible benefits of bankruptcy: Debt relief: discharges or reorganizes overwhelming debt burdens. Fresh start: can allow entrepreneurs to start anew or save the business under more manageable terms. Protection from creditors: the automatic stay halts collection actions during proceedings."
+  },
+  {
+   "n": 49,
+   "title": "Supporting 341 Meetings: What Is a 341 Meeting?",
+   "text": "What is a 341 meeting? A 341 meeting is a mandatory meeting where the debtor is questioned under oath by the bankruptcy trustee and creditors about the financial affairs and bankruptcy filing. It is named after Section 341 of the Bankruptcy Code."
+  },
+  {
+   "n": 50,
+   "title": "Supporting 341 Meetings: Before the Meeting - Calendar and Remind",
+   "text": "Legal assistant's role, before the meeting: Calendar the meeting date (usually 20-40 days after filing). Send reminders to the debtor (client) and attorney."
+  },
+  {
+   "n": 51,
+   "title": "Supporting 341 Meetings: Before the Meeting - Required Documents",
+   "text": "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax returns (most recent year); proof of identification and Social Security (e.g., driver's license + SSN card)."
+  },
+  {
+   "n": 52,
+   "title": "Supporting 341 Meetings: Before the Meeting - Organize and Prepare",
+   "text": "Legal assistant's role, before the meeting: Organize and summarize financial documents for easy reference (bank statements, leases, contracts, etc.). Coordinate interpreter services, if needed. Prepare the client (with the attorney) for typical questions asked by the trustee (e.g., asset ownership, transfers, income sources)."
+  },
+  {
+   "n": 53,
+   "title": "Supporting 341 Meetings: During the Meeting",
+   "text": "Legal assistant's role, during the meeting: Attend virtually or in person, if permitted by the attorney. Take notes of questions asked, objections raised, or additional documentation requested by the trustee or creditors. Monitor attendance of any creditors."
+  },
+  {
+   "n": 54,
+   "title": "Supporting 341 Meetings: After the Meeting",
+   "text": "Legal assistant's role, after the meeting: Follow up on any documents requested by the trustee or creditors. Update the case file with a meeting summary and status notes. Ensure compliance with deadlines (e.g., filing amendments, responding to objections). Track continuances or adjourned meetings."
+  },
+  {
+   "n": 55,
+   "title": "Managing Communications with Creditors: Initial Notification",
+   "text": "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Filing. You may need to confirm proper service or resend to missing or new creditors."
+  },
+  {
+   "n": 56,
+   "title": "Managing Communications with Creditors: Ongoing Communications",
+   "text": "Legal assistant's tasks in creditor communications. Ongoing communications: field and organize inquiries from creditors regarding filing status, claim process, meeting attendance, and payments/distributions. Keep records of all correspondence (email, fax, mail)."
+  },
+  {
+   "n": 57,
+   "title": "Managing Communications with Creditors: Proof of Claim Coordination",
+   "text": "Legal assistant's tasks in creditor communications. Proof of claim coordination: Assist with tracking filed Proofs of Claim using court dockets (PACER or CM/ECF). Notify the attorney if a creditor files a claim that appears fraudulent or duplicative. Help organize objections to claims, if applicable."
+  },
+  {
+   "n": 58,
+   "title": "Managing Communications with Creditors: Collection Attempts and Plan Communication",
+   "text": "Legal assistant's tasks in creditor communications. Responding to collection attempts: if a creditor continues collection efforts after the automatic stay, draft or send a cease and desist letter (with attorney approval). Plan communication (Chapter 11/13): help coordinate service of reorganization plans and notices of plan confirmation. Monitor objections or ballots from creditors regarding the plan."
+  },
+  {
+   "n": 59,
+   "title": "Best Practices for Legal Assistants",
+   "text": "Best practices for legal assistants: Stay organized with a communication log and timeline of events. Keep the client informed of creditor activity and trustee demands. Coordinate closely with the bankruptcy attorney before sharing information or making statements. Maintain confidentiality and accuracy in all communications. Use templates for creditor responses, meeting reminders, and document request letters."
+  },
+  {
+   "n": 60,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Legal Assistant Responsibilities",
+   "text": "Legal assistant responsibilities: Reviewing and managing NDAs, service agreements, and vendor contracts is a crucial responsibility for legal assistants and paralegals supporting business law attorneys."
+  },
+  {
+   "n": 61,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Legal Assistant Tasks (NDAs)",
+   "text": "Legal assistant tasks: Maintain NDA logs by client, date, and type. Track expiration dates and renewal terms. Flag any non-mutual (one-way) NDAs for attorney review if sensitive info is shared both ways."
+  },
+  {
+   "n": 62,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Non-Disclosure Agreements (NDAs)",
+   "text": "Non-Disclosure Agreements (NDAs). Purpose: NDAs protect confidential information shared between businesses, vendors, contractors, or employees."
+  },
+  {
+   "n": 63,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: NDA Key Clauses to Review",
+   "text": "Key clauses to review: Parties Bound: ensure all entities sharing/receiving information are correctly named. Definition of Confidential Information: broad enough to cover sensitive data, yet specific. Obligations of the Receiving Party: what actions are prohibited (e.g., sharing, copying)?"
+  },
+  {
+   "n": 64,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: NDA Key Clauses to Review (continued)",
+   "text": "Key clauses to review: Exclusions: commonly excludes public info or prior known info. Term/Duration: watch for perpetual obligations vs. reasonable time limits (e.g., 2-5 years). Remedies for Breach: injunctions, damages, or attorney's fees."
+  },
+  {
+   "n": 65,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreements",
+   "text": "Service agreements (independent contractor / client contracts). Purpose: outlines the scope of services, payment terms, timelines, and rights of both parties in a business relationship."
+  },
+  {
+   "n": 66,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Key Clauses",
+   "text": "Key clauses to review: Scope of Work (SOW): is it clearly defined? Compensation & Invoicing Terms: flat fee, hourly, retainer? Net-30? Term and Termination: notice requirements and early termination rights."
+  },
+  {
+   "n": 67,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Key Clauses (continued)",
+   "text": "Key clauses to review: IP Ownership: does the client or provider own created work? Liability & Indemnity: limitations and responsibilities. Dispute Resolution: venue, arbitration, mediation?"
+  },
+  {
+   "n": 68,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Legal Assistant Tasks",
+   "text": "Legal assistant tasks: Confirm signatures and dates are present. Enter contracts into a contract management system or spreadsheet (party, term, renewal, etc.). Use a review checklist for intake and flag missing or vague clauses for attorney attention. Prepare summary sheets for internal team reference."
+  },
+  {
+   "n": 69,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreements",
+   "text": "Vendor agreements (procurement/business services). Purpose: formal agreement with third-party suppliers for goods or services."
+  },
+  {
+   "n": 70,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Key Clauses",
+   "text": "Key clauses to review: Deliverables and Performance Standards: are quality or quantity guarantees outlined? Service Level Agreements (SLAs): required for tech, logistics, or managed services. Payment Terms: early payment discounts, penalties for late delivery."
+  },
+  {
+   "n": 71,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Key Clauses (continued)",
+   "text": "Key clauses to review: Warranties: what does the vendor guarantee, and for how long? Termination for Cause/Convenience: what happens if the vendor underperforms? Compliance Requirements: particularly for data handling or international vendors."
+  },
+  {
+   "n": 72,
+   "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Legal Assistant Tasks",
+   "text": "Legal assistant tasks: Track renewal and auto-renew dates to prevent unintentional extensions. Flag vendor insurance requirements or liability caps. Maintain a vendor contract matrix with contact info, contract value, renewal terms, and key obligations."
+  },
+  {
+   "n": 73,
+   "title": "Best Practices for Managing All Business Contracts",
+   "text": "Best practices for managing all business contracts. Legal assistant tasks: Contract Calendar: maintain reminders for renewal, review, and expiration dates. Version Control: use clearly named files (e.g., 'ABC_Service_Agreement_Executed_2025-03-01'). Redline Management: save tracked changes and final versions separately."
+  },
+  {
+   "n": 74,
+   "title": "Contract Review Checklist",
+   "text": "Contract Review Checklist - NDAs, Service Agreements, Vendor Contracts (Contract Review Checklist for Legal Assistants). I. NDA: correct identification of parties; definition of 'Confidential Information' is clear; mutual vs. one-way NDA confirmed; term/duration of confidentiality obligation defined; exclusions from confidentiality (e.g., public knowledge); obligations upon termination (return or destroy data); jurisdiction and remedies for breach. II. Service Agreement: Scope of Work (SOW) is clearly defined; fee/payment structure is detailed; milestones or deadlines are included; termination rights and notice period specified; ownership of deliverables/IP addressed; dispute resolution clause (arbitration/venue); indemnity and limitation of liability clauses. III. Vendor Contract: vendor name and services/products are accurate; SLAs or quality/performance standards specified; payment schedule and late penalties detailed; termination for cause/convenience defined; warranty/defect remedy clause included; insurance and compliance clauses (if applicable); renewal or auto-renewal clause flagged. IV. General Review: signatures & dates present; contract version/file name standardized; clauses use plain, understandable language; key obligations logged in contract tracker; deadlines entered into calendar."
+  },
+  {
+   "n": 75,
+   "title": "Contract Tracker Format",
+   "text": "Contract tracker format (columns: Contract Type, Party Name, Effective Date, Expiration Date, Auto-Renewal, Termination Notice Period, Assigned Reviewer, Status, Notes). NDA: ABC Tech Inc.; Jan 10, 2025; Jan 10, 2026; No; 30 days; Jane Smith; Active; Mutual NDA. Service Agreement: John Doe Consulting; Feb 15, 2025; Feb 15, 2026; Yes; 15 days; Tom Lee; Pending Renewal; Hourly consulting. Vendor Agreement: Global Supplies LLC; Mar 1, 2025; Mar 1, 2026; Yes; 60 days; Nina Chen; Active; Includes supply SLA."
+  },
+  {
+   "n": 76,
+   "title": "Drafting Business Demand Letters: Purpose of a Business Demand Letter",
+   "text": "Purpose of a business demand letter: A business demand letter is a formal notice sent to an individual or entity to: request payment of a debt; resolve a breach of contract; address an intellectual property violation; demand performance or action; set the stage for potential litigation if the issue is not resolved."
+  },
+  {
+   "n": 77,
+   "title": "Drafting Business Demand Letters: Standard Structure - Letterhead and Recipient",
+   "text": "Standard structure: 1. Letterhead: firm name and contact info; date. 2. Recipient information: name of the recipient; title/position (if applicable); business address."
+  },
+  {
+   "n": 78,
+   "title": "Drafting Business Demand Letters: Standard Structure - Subject Line",
+   "text": "Standard structure: 3. Subject line (optional but useful). Example: 'RE: Demand for Payment - Invoice #4562 - Past Due'."
+  },
+  {
+   "n": 79,
+   "title": "Drafting Business Demand Letters: Standard Structure - Introduction",
+   "text": "Standard structure: 4. Introduction: identify the sender and their role (e.g., legal representative of XYZ Corp.); briefly state the purpose of the letter. Example: 'We represent ABC Technologies, Inc., and are writing to formally demand payment in the amount of $14,750 for services rendered on May 15, 2025, under contract #2025-317.'"
+  },
+  {
+   "n": 80,
+   "title": "Drafting Business Demand Letters: Standard Structure - Factual Background",
+   "text": "Standard structure: 5. Factual background: describe the situation clearly and chronologically; reference contracts, communications, or invoices involved; include key dates, amounts owed, or terms violated."
+  },
+  {
+   "n": 81,
+   "title": "Drafting Business Demand Letters: Standard Structure - Legal Basis and Demand",
+   "text": "Standard structure: 6. Legal basis (if applicable): cite any breached contract terms or applicable laws/statutes. 7. Demand for relief: state exactly what you're demanding (e.g., payment amount, return of property, compliance with contract); include a specific deadline (usually 7-14 business days)."
+  },
+  {
+   "n": 82,
+   "title": "Drafting Business Demand Letters: Standard Structure - Consequences of Non-Compliance",
+   "text": "Standard structure: 8. Consequences of non-compliance: state potential actions (e.g., litigation, interest accrual, filing of complaint, lien, etc.). Use professional, non-threatening language."
+  },
+  {
+   "n": 83,
+   "title": "Drafting Business Demand Letters: Standard Structure - Closing and Signature",
+   "text": "Standard structure: 9. Closing: invite resolution; provide contact information for follow-up. 10. Signature block: attorney or authorized representative (include title)."
+  },
+  {
+   "n": 84,
+   "title": "Sample Demand Letters: Unpaid Invoices",
+   "text": "Sample demand letter, unpaid invoices: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; [Recipient's Name], [Recipient's Business Name], [Address], [Email Address]. Re: Demand for Payment - Invoice #[Invoice Number]. Dear [Recipient's Name]: We represent [Your Client's Name / Business Name]. This letter serves as a formal demand for payment of the outstanding balance of $[Amount Due] related to Invoice #[Invoice Number], issued on [Invoice Date], for [Brief Description of Goods/Services]. Despite previous attempts to collect payment, the balance remains unpaid beyond the agreed-upon terms of [Net 30, etc.]. This constitutes a breach of the contract entered on [Date of Agreement]. We hereby demand payment of the full amount owed by [Final Due Date, e.g., 'July 20, 2025']. Failure to comply may result in legal action to recover the debt, interest, and any attorney's fees as permitted under the agreement. Please contact our office if you wish to discuss this matter further. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
+  },
+  {
+   "n": 85,
+   "title": "Sample Demand Letters: Breach of Contract",
+   "text": "Sample demand letter, breach of contract: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Demand for Compliance with Contractual Obligations - [Project or Agreement Name]. Dear [Recipient's Name]: We are writing regarding your failure to perform under the agreement dated [Contract Date] between [Your Business Name] and [Recipient's Business Name]. Specifically, you have failed to [briefly describe the issue, e.g., 'deliver materials,' 'complete services,' 'meet production deadlines'], despite multiple requests and sufficient time to cure the default. You are hereby given [X days, e.g., 10 business days] from the date of this letter to fully comply with the contract. If this matter is not resolved by [Final Deadline Date], we will pursue all available legal remedies, including but not limited to cancellation of the contract, claim for damages, and attorney's fees. We encourage you to resolve this amicably to avoid unnecessary escalation. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
+  },
+  {
+   "n": 86,
+   "title": "Sample Demand Letters: Return of Property",
+   "text": "Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may be considered conversion of property, which is subject to civil and criminal penalties. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
+  },
+  {
+   "n": 87,
+   "title": "Corporate Record-Keeping: Resolutions",
+   "text": "Corporate record-keeping - minutes, resolutions, and stock ledgers. Resolutions. Definition: formal written actions or decisions approved by the board or shareholders. Common corporate resolutions: electing officers or directors; issuing stock; opening or changing a bank account; approving contracts or mergers."
+  },
+  {
+   "n": 88,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Initial Client Intake & Document Gathering",
+   "text": "Initial client intake & document gathering: Gather financial documents (tax returns, bank statements, pay stubs, loan agreements). Prepare and review bankruptcy intake questionnaires. Conduct background checks (PACER, court records, credit reports)."
+  },
+  {
+   "n": 89,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Petition & Schedules Preparation",
+   "text": "Petition & schedules preparation: Draft bankruptcy petitions and schedules (A-J) using software (e.g., Best Case, CINcompass, NextChapter). Input data related to: assets and liabilities; income and expenses; Statement of Financial Affairs (SOFA); Means Test (Ch. 7 eligibility or Ch. 13 payment calculation). Verify accuracy and completeness of entries."
+  },
+  {
+   "n": 90,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Creditor Matrix & Notice Preparation",
+   "text": "Creditor matrix & notice preparation: Compile a creditor mailing matrix. Ensure accuracy of creditor names, addresses, and account numbers. Prepare notice forms (e.g., Notice of Bankruptcy Filing) for service."
+  },
+  {
+   "n": 91,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Court Filing & Deadline Tracking",
+   "text": "Court filing & deadline tracking: File petitions, motions, and schedules through CM/ECF (Electronic Court Filing). Calendar important dates: 341 meeting; objection to discharge deadlines; deadlines to assume/reject leases; plan confirmation hearings (Chapter 13/11)."
+  },
+  {
+   "n": 92,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Client Communication & Education",
+   "text": "Client communication & education: Explain the bankruptcy process in layman's terms. Provide status updates. Request missing information or clarifications. Assist with post-filing requirements (e.g., financial management course certificates)."
+  },
+  {
+   "n": 93,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Drafting Bankruptcy Motions & Notices (Under Supervision)",
+   "text": "Drafting bankruptcy motions & notices (under supervision): Motion to Extend/Impose Automatic Stay; Motion to Avoid Judicial Lien; Motion to Convert/Dismiss Case; Objection to Claims; Notice of Intent to Abandon Property."
+  },
+  {
+   "n": 94,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Claims and Creditor Disputes",
+   "text": "Claims and creditor disputes: Review and track Proofs of Claim. Assist with preparing objections to improper or duplicate claims. Track the bar date (deadline for creditors to file claims)."
+  },
+  {
+   "n": 95,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Chapter 13 Plan Support",
+   "text": "Chapter 13 plan support: Assist in drafting Chapter 13 plans. Calculate proposed payment plans and monthly disposable income. Track plan payments and trustee correspondence."
+  },
+  {
+   "n": 96,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Asset & Exemption Review",
+   "text": "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California vs. federal exemptions). Maintain asset valuation documentation."
+  },
+  {
+   "n": 97,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Conversions, Amendments & Case Closures",
+   "text": "Conversions, amendments & case closures: Draft and file amendments to schedules. Support Chapter 7 to Chapter 13 conversions (and back). Prepare final report or motion for case closure/discharge."
+  },
+  {
+   "n": 98,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Post-Filing Client Support",
+   "text": "Post-filing client support: Help clients monitor credit post-discharge. Assist in removing discharged debts from credit reports. Prepare motions to reopen case (e.g., to add creditor)."
+  },
+  {
+   "n": 99,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Compliance and Ethics Reminders",
+   "text": "Compliance and ethics reminders: Do not give legal advice; always defer to the attorney. Ensure confidentiality of financial and sensitive information. Follow court-specific local rules and filing procedures."
+  },
+  {
+   "n": 100,
+   "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Common Bankruptcy Case Filings & Motions",
+   "text": "Common bankruptcy case filings & motions: Petition and Schedules A-J; Statement of Financial Affairs (SOFA); Means Test (Forms 122A or 122C); Plan of Reorganization (Chapter 13/11); Certificate of Credit Counseling; Motion to Extend Time to File Schedules; Motion to Approve Mortgage Modification; Motion to Compel Turnover of Property; Motion for Relief from Stay; Motion to Approve Settlement or Compromise."
+  },
+  {
+   "n": 101,
+   "title": "Trustee and Court Procedures: Trustee's Objection to Exemptions",
+   "text": "Trustee's objection to exemptions: A common filing when the bankruptcy trustee believes a debtor is improperly claiming an exemption under 11 U.S.C. 522. This can occur in either Chapter 7 or Chapter 13 cases and typically relates to overstated exemption amounts, non-exempt property, or misclassification."
+  },
+  {
+   "n": 102,
+   "title": "Trustee and Court Procedures: Objection Template - Jurisdiction and Background",
+   "text": "Trustee's objection to debtor's claimed exemptions. 1. Jurisdiction and background: Debtor filed a voluntary petition for relief under Chapter [7/13] of the Bankruptcy Code on [Date]. The 341(a) Meeting of Creditors was held on [Date]."
+  },
+  {
+   "n": 103,
+   "title": "Trustee and Court Procedures: Objection Template - Debtor's Claimed Exemptions",
+   "text": "Trustee's objection to debtor's claimed exemptions. 2. Debtor's claimed exemptions: Debtor has elected to exempt property pursuant to [State Exemption Law OR 11 U.S.C. 522(d) (Federal Exemptions)]."
+  },
+  {
+   "n": 104,
+   "title": "Trustee and Court Procedures: Objection Template - Basis for Objection",
+   "text": "Trustee's objection to debtor's claimed exemptions. 3. Basis for objection: The Trustee objects to the exemption claimed in the [Property] because: the exemption exceeds the allowable statutory limit under [cite statute]; the property does not qualify under the selected exemption statute; the Debtor has mischaracterized the asset to improperly claim exemption; the value of the property exceeds the exemption and results in non-exempt equity for creditors; the Debtor is not entitled to claim [Federal/State] exemptions under 11 U.S.C. 522(b)."
+  },
+  {
+   "n": 105,
+   "title": "Sample Templates: Motion to Avoid Lien",
+   "text": "Sample template, Motion to Avoid Lien: image of a stipulation filed in the U.S. Bankruptcy Court, Central District of California, Santa Ana Division (Chapter 13), titled 'Stipulation on Debtor's Motion to Avoid Junior Lien on Principal Residence [11 U.S.C. 506(d)]', with a caption, hearing details and recitals describing the debtors' note, the junior deed of trust and the confirmed Chapter 13 plan."
+  },
+  {
+   "n": 106,
+   "title": "Sample Templates: Motion to Avoid Lien (continued)",
+   "text": "Sample template, Motion to Avoid Lien (continued): image of the stipulation's remaining terms, providing that the creditor retains its lien until the debtors complete their Chapter 13 plan and receive a discharge, that the lien survives if the case is dismissed or converted, that each party bears its own fees, and signature lines for the debtors, their law office and the creditor."
+  },
+  {
+   "n": 107,
+   "title": "Sample Templates: Order Granting Motion to Avoid Judicial Lien",
+   "text": "Sample template, Order Granting Motion to Avoid Judicial Lien: image of an order from the U.S. Bankruptcy Court, Middle District of Florida, Tampa Division, finding that a final judgment in favor of ABC Finance Corporation is a judicial lien that impairs the debtor's homestead exemption, and ordering that under 11 U.S.C. 522(f) the judicial lien is avoided and deemed void upon entry of the debtor's discharge."
+  },
+  {
+   "n": 108,
+   "title": "Sample Templates: Notice of Bankruptcy",
+   "text": "Sample template, Notice of Bankruptcy: image of a 'Notice of Bankruptcy Filing and Imposition of Automatic Stay Pursuant to Section 362(a) of the Bankruptcy Code' filed in a Florida state circuit court case, stating that the defendants filed Chapter 11 cases in the District of Delaware, that the filing operates as a stay of actions against the debtors, that actions taken in violation of the stay may be void and lead to contempt, and listing debtors' counsel."
+  },
+  {
+   "n": 109,
+   "title": "Sample Templates: Notice of Bankruptcy (Voluntary Petition)",
+   "text": "Sample template, Notice of Bankruptcy: images of the first pages of Official Form 201, 'Voluntary Petition for Non-Individuals Filing for Bankruptcy', showing the debtor's name, EIN, address, type of debtor, nature of business, the chapter being filed under (Chapter 11), prior and pending cases, and estimated numbers of creditors, assets and liabilities."
+  },
+  {
+   "n": 110,
+   "title": "Sample Templates: Lease Abandonment Notice",
+   "text": "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature."
+  },
+  {
+   "n": 111,
+   "title": "Thank You!",
+   "text": "Closing slide: 'Thank You!' with the scales-of-justice icon over a photo of a team stacking their hands together."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Takahara File",
+  "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+  "caseFile": {
+   "client": "Takahara Cold Brew Co., LLC, a California LLC (debtor-in-possession), through its managing member Midori Takahara",
+   "matter": "Chapter 11, Subchapter V case In re Takahara Cold Brew Co., LLC (U.S. Bankruptcy Court, C.D. Cal., Los Angeles Division, Case No. 2:26-bk-19482), plus related contract work: a co-packing agreement, an investor NDA and collection of a customer receivable",
+   "summary": "Takahara Cold Brew Co., LLC makes bottled cold brew coffee in a leased plant at 4120 Empire Avenue, Burbank, CA 91505. Midori Takahara is its sole member and managing member; Devin Ruiz is its operations manager. After losing a regional grocery contract in 2026, the company fell behind on its bank loan, equipment lease and rent. On November 17, 2026, Atty. Victoria Ashford (she/her) filed a voluntary Chapter 11 petition for the LLC and elected Subchapter V. The schedules list $2,386,400 in debts, including a $940,000 loan from Pacific Harbor Bank that Midori personally guaranteed, a $312,000 bottling-line lease with Coastline Equipment Finance, $96,500 in back rent owed to Verdugo Industrial Partners and about $610,000 owed to vendors. Andrea Moretti has been appointed Subchapter V trustee. To keep operating and fund a plan, the company is negotiating a co-packing agreement with Arroyo Seco Bottling Co., talking to a possible investor, Redwood Hollow Capital LLC, and trying to collect $38,400 that its customer Brightwater Markets, Inc. owes it. Today is December 3, 2026. You support Atty. Ashford on the bankruptcy and the contracts. You do not give Midori or anyone else legal advice; every legal judgment goes to Atty. Ashford."
+  },
+  "activities": [
+   {
+    "id": "d3a1",
+    "title": "The Petition and the Automatic Stay",
+    "minutes": 10,
+    "slideRefs": [
+     31,
+     32,
+     38,
+     40,
+     43,
+     58,
+     59,
+     108
+    ],
+    "brief": "The petition was filed two weeks ago, and creditors are still calling. Read the file-opening notes and the call log, then sort out what the filing means for each creditor and what goes to Atty. Ashford.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - File-opening notes",
+      "content": "ASHFORD BUSINESS LAW GROUP - MATTER NOTES\nClient: Takahara Cold Brew Co., LLC (California LLC, Secretary of State file no. 202110559873)\nManaging member: Midori Takahara, (818) 555-0142, midori@takaharacoldbrew.example.com\nOperations manager: Devin Ruiz, (818) 555-0167\nCase: In re Takahara Cold Brew Co., LLC, Bankr. C.D. Cal. (Los Angeles), No. 2:26-bk-19482\nFiled: 11/17/2026, voluntary Chapter 11, Subchapter V election checked\nSubchapter V trustee: Andrea Moretti\nTotal scheduled debts: $2,386,400 (noncontingent, liquidated)\nKey creditors:\n- Pacific Harbor Bank - $940,000 term loan; PERSONAL GUARANTY signed by Midori Takahara\n- Coastline Equipment Finance - $312,000, bottling line lease\n- Verdugo Industrial Partners (landlord) - $96,500 back rent\n- Pacific Paper & Packaging - $41,700; lawsuit pending in L.A. Superior Court, hearing set 12/09/2026\n- Other trade vendors - approx. $568,000\nCustomer receivable: Brightwater Markets, Inc. owes the company $38,400"
+     },
+     {
+      "label": "Exhibit 2 - Call log and email from Atty. Ashford",
+      "content": "CALL LOG 12/02/2026\n9:14 a.m. - Rick Dunlap, Coastline Equipment Finance: says the account is 'in default' and they will 'send a truck Friday to pick up the bottling line.' Was told nothing about a bankruptcy.\n11:40 a.m. - Midori Takahara: 'Pacific Harbor emailed ME, not the company, demanding the loan balance. Does the bankruptcy mean I'm off the hook on my personal guaranty?'\n\nFrom: Victoria Ashford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Takahara - creditor calls\nCheck the creditor matrix for Coastline's address - they may not have received the court's notice. Prepare a notice of bankruptcy and stay for the Pacific Paper case so it is filed before the 12/09 hearing. Draft a stay letter to Coastline for my approval; do not send anything on your own. Anything Midori asks about her personal liability comes to me."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Devin asks why the company could use Subchapter V instead of 'regular' Chapter 11. Based on the training and the file, which statement is accurate?",
+      "options": [
+       "Subchapter V is a streamlined Chapter 11 for small businesses, and the company's $2,386,400 in debts is under the $7.5 million limit that applies to cases filed on or after November 10, 2026",
+       "Subchapter V is only for sole proprietors, so the company must have dissolved first",
+       "Subchapter V is a form of Chapter 13, which any LLC can use if its debts are under $2.75 million",
+       "Subchapter V is a liquidation in which a trustee sells the bottling line and closes the business"
+      ],
+      "answer": 0,
+      "explanation": "Subchapter V is a streamlined Chapter 11 option for small business debtors with less creditor involvement and faster confirmation. The Bankruptcy Threshold Adjustment Act restored the $7.5 million debt limit, permanently, for cases filed on or after November 10, 2026; this case was filed November 17. Chapter 13 is for individuals only, and Chapter 7 is the liquidation chapter.",
+      "slideRef": 40
+     },
+     {
+      "type": "multi",
+      "prompt": "Which of these actions are generally halted by the automatic stay that arose when the company filed on November 17? Select ALL that apply.",
+      "options": [
+       "Coastline Equipment Finance repossessing the bottling line from the Burbank plant",
+       "Pacific Paper & Packaging going forward with its collection lawsuit against the company at the December 9 hearing",
+       "Brightwater Markets' obligation to pay the company the $38,400 it owes",
+       "A collection agency's calls and letters to the company demanding payment of a pre-petition vendor bill",
+       "The company's own effort to collect its receivables from customers"
+      ],
+      "answer": [
+       0,
+       1,
+       3
+      ],
+      "explanation": "Once a bankruptcy is filed, the automatic stay (11 U.S.C. 362) immediately halts most creditor actions against the debtor, including lawsuits, repossessions and collection efforts. It protects the debtor; it does not stop the debtor from collecting what its own customers owe it, so Brightwater still has to pay. Whether Pacific Harbor can pursue Midori personally on her guaranty is a separate question for the attorney.",
+      "slideRef": 32
+     },
+     {
+      "type": "mc",
+      "prompt": "Coastline says it will send a truck on Friday. What is the right next step for you?",
+      "options": [
+       "Call Coastline back and tell them they will be held in contempt if they come",
+       "Do nothing, because the court already mailed notice to every creditor",
+       "Tell Midori to lock the plant and refuse entry, since that is what the stay means",
+       "Alert Atty. Ashford right away, confirm Coastline's address on the creditor matrix, and prepare the stay (cease and desist) letter with the case number for her approval before it goes out; log the call"
+      ],
+      "answer": 3,
+      "explanation": "If a creditor keeps collecting after the automatic stay, the legal assistant drafts or sends a cease and desist letter only with attorney approval. The court's notice may not have reached a creditor with a wrong address, so you also confirm proper service and resend if needed. You do not make threats or give the client instructions on your own.",
+      "slideRef": 58
+     },
+     {
+      "type": "mc",
+      "prompt": "Midori asks: 'Does the bankruptcy mean I'm off the hook on my personal guaranty?' How do you respond?",
+      "options": [
+       "'Yes. Once the company files, the stay protects you too.'",
+       "'No. You will have to pay the full $940,000 yourself.'",
+       "'Only if the plan is confirmed, so don't worry about it for now.'",
+       "'That is a legal question I can't answer. I'll pass it to Atty. Ashford today with the bank's email, and she will go over it with you.' Then log the question and forward the email."
+      ],
+      "answer": 3,
+      "explanation": "The training warns that owners may remain personally liable on debts they personally guaranteed, and tells the legal assistant to identify personally guaranteed debts. Whether and how Midori is protected is legal advice that only the attorney gives. The VA routes the question, sends the bank's email to the attorney and logs it.",
+      "slideRef": 38
+     }
+    ]
+   },
+   {
+    "id": "d3a2",
+    "title": "Preparing for the 341 Meeting",
+    "minutes": 10,
+    "slideRefs": [
+     45,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     91
+    ],
+    "brief": "The court's notice has arrived with the meeting of creditors date. Read it and Midori's email, then plan the work before, during and after the meeting.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Notice of Chapter 11 Bankruptcy Case (excerpt)",
+      "content": "UNITED STATES BANKRUPTCY COURT, CENTRAL DISTRICT OF CALIFORNIA, LOS ANGELES DIVISION\nNotice of Chapter 11 Bankruptcy Case (Subchapter V)\nDebtor: Takahara Cold Brew Co., LLC   EIN: 87-xxx4419\nCase number: 2:26-bk-19482   Date filed: 11/17/2026\nSubchapter V trustee: Andrea Moretti\n\nMeeting of creditors (11 U.S.C. 341(a)):\nDecember 16, 2026 at 10:00 a.m., by video conference. Meeting ID and passcode as stated by the Office of the U.S. Trustee.\nThe debtor's representative must attend and answer questions under oath and bring photo identification.\n\nDeadline to file a proof of claim: January 26, 2027 (non-governmental units)\nStatus conference: January 13, 2027 at 9:30 a.m."
+     },
+     {
+      "label": "Exhibit 4 - Email from Midori Takahara",
+      "content": "From: Midori Takahara\nTo: Legal Assistant\nDate: 12/02/2026\nSubject: the meeting on the 16th\n\nHi - a few things.\n1. My bookkeeper says the trustee wants our 2025 tax return and the last few bank statements. Where do I send those?\n2. My dad speaks mostly Japanese and wants to listen in. Is that OK?\n3. Can Devin go instead of me? I'm terrible with numbers.\n4. Back in March I sold our old delivery van to my cousin for $1 so it wouldn't get repossessed. Do I have to bring that up?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the legal assistant's 341 meeting tasks in the order the training presents them.",
+      "items": [
+       "Calendar the December 16 meeting and send reminders to Midori and Atty. Ashford",
+       "Make sure the schedules, Statement of Financial Affairs and the most recent tax return are filed or provided, and that Midori has photo ID",
+       "Organize and summarize the bank statements, leases and contracts, and help Atty. Ashford prepare Midori for typical trustee questions",
+       "During the meeting, take notes of questions, objections and document requests, and note which creditors attend",
+       "After the meeting, follow up on requested documents and update the file with a meeting summary"
+      ],
+      "explanation": "The training splits the assistant's role into before the meeting (calendar and remind; required documents; organize and prepare the client with the attorney), during the meeting (notes and creditor attendance) and after the meeting (follow-up, file summary, deadlines and continuances).",
+      "slideRef": 50
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items should be ready before December 16? Select ALL that apply.",
+      "options": [
+       "A draft Chapter 13 repayment plan for the LLC",
+       "The company's filed schedules and Statement of Financial Affairs",
+       "The company's most recent (2025) federal tax return, for the trustee",
+       "Midori's driver's license or other photo ID, since she will testify for the company",
+       "An organized set of recent bank statements, the plant lease and key contracts",
+       "Midori's personal will"
+      ],
+      "answer": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "Before the meeting the assistant makes sure the schedules, the Statement of Financial Affairs, the most recent tax return and identification are filed or ready, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case.",
+      "slideRef": 51
+     },
+     {
+      "type": "mc",
+      "prompt": "Midori asks whether she has to bring up the van she sold to her cousin for $1 in March. What do you do?",
+      "options": [
+       "Tell her not to mention it unless the trustee asks",
+       "Tell her the sale was more than two years ago, so it doesn't matter",
+       "Don't answer the question yourself. Tell her Atty. Ashford will speak with her about it before the meeting, flag it to the attorney today as a possible transfer issue, and log it",
+       "Add the van back onto the schedules yourself so the problem goes away"
+      ],
+      "answer": 2,
+      "explanation": "Transfers before filing are exactly what the trustee asks about, and the training warns legal assistants to be mindful of fraudulent transfer lookback periods. Whether and how to disclose or amend is a legal judgment, and legal assistants cannot give legal advice, so the VA flags it to the attorney at once and does not change filings on their own. (The sale was in March 2026, well inside any lookback period.)",
+      "slideRef": 45
+     },
+     {
+      "type": "mc",
+      "prompt": "At the meeting, the trustee asks for six months of bank statements by December 30 and continues the meeting to January 6, 2027. Which follow-up matches the training?",
+      "options": [
+       "Calendar December 30 and January 6, request the statements from Midori, send them to the attorney for review before they go to the trustee, and update the file with a meeting summary",
+       "Nothing; the meeting is over, so the trustee will call if anything else is needed",
+       "Email the bank statements straight from Midori to every creditor who attended",
+       "Wait for the January 13 status conference and raise it there"
+      ],
+      "answer": 0,
+      "explanation": "After the meeting the assistant follows up on documents the trustee or creditors requested, updates the case file with a summary and status notes, tracks deadlines and tracks continued or adjourned meetings. Documents go through the attorney.",
+      "slideRef": 54
+     }
+    ]
+   },
+   {
+    "id": "d3a3",
+    "title": "Redlining and Summarizing the Co-Packing Agreement",
+    "minutes": 10,
+    "slideRefs": [
+     6,
+     7,
+     10,
+     11,
+     66,
+     67,
+     70,
+     71,
+     72
+    ],
+    "brief": "Arroyo Seco Bottling Co. sent its draft co-packing agreement. Atty. Ashford wants a first-pass redline and a one-page summary. Read her instructions and the key clauses, then work through the tasks.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Takahara / Arroyo Seco co-packing draft\n\nAttached is Arroyo Seco's draft (Arroyo_Seco_CoPacking_Agreement_v1.docx). Please (1) prepare a first-pass redline with comments flagging the issues for me - don't rewrite their business terms, just flag; (2) prepare our standard one-page summary. Use our naming convention. Midori asked whether she can 'just sign it so production keeps running' - please tell her I'll review it first and call her."
+     },
+     {
+      "label": "Exhibit 6 - Draft co-packing agreement (key clauses)",
+      "content": "CO-PACKING AGREEMENT between ARROYO SECO BOTTLING CO., a Nevada corporation ('Co-Packer'), and TAKAHARA COLD BREW CO., LLC ('Customer')\n2. Term. Begins January 1, 2027 and continues for three (3) years. It renews automatically for successive one-year terms unless either party gives written notice of non-renewal at least 90 days before the end of the then-current term.\n4. Pricing and Payment. $0.42 per bottle filled. Invoices are due Net 15. Late balances bear a late charge of 1.5% per month.\n7. Formulas. All formulations, recipes and process improvements developed or used in performing this Agreement shall be the sole property of Co-Packer.\n9. Limitation of Liability. Co-Packer's total liability shall not exceed the fees paid in the prior 30 days. Customer's liability is not limited.\n10. Termination. Co-Packer may terminate for convenience on 30 days' written notice. Customer may terminate only for Co-Packer's uncured material breach.\n12. Governing Law. This Agreement is governed by the laws of the State of Nevada, with exclusive venue in Clark County, Nevada."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which steps follow the training's standard redline practices? Select ALL that apply.",
+      "options": [
+       "Turn on Track Changes before you make any edits",
+       "Reformat the whole agreement into the firm's house style while you are in it",
+       "Save the redline as Arroyo_Seco_CoPacking_Agreement_Takahara_Redline_v2_120326.docx",
+       "Overwrite Arroyo Seco's original v1 file so there is only one version",
+       "Keep the clause numbering and formatting as they are, and save a clean version separately from the redline"
+      ],
+      "answer": [
+       0,
+       2,
+       4
+      ],
+      "explanation": "Enable Track Changes before editing, keep formatting and clause numbering, avoid unnecessary formatting edits unless requested, save a clean and a redlined version separately, and label files clearly with version control (name, client, redline, version and date).",
+      "slideRef": 6
+     },
+     {
+      "type": "mc",
+      "prompt": "Takahara is based in Burbank, California. Which comment on Section 12 best fits the training?",
+      "options": [
+       "'This is a terrible clause - reject it.'",
+       "'Suggest changing governing law and venue to California (Los Angeles County), as client is based there.'",
+       "Delete Section 12 silently and leave no comment",
+       "'Change to Delaware because Delaware law is always better.'"
+      ],
+      "answer": 1,
+      "explanation": "Comments should be precise and professional, like the training's example 'Suggest changing governing law to NY as client is based there.' When reviewing governing law, ask whether it matches the client's location or interest. Silent deletions defeat the purpose of a redline.",
+      "slideRef": 7
+     },
+     {
+      "type": "multi",
+      "prompt": "Which clauses should your comments flag for Atty. Ashford's attention? Select ALL that apply.",
+      "options": [
+       "Section 7: Co-Packer would own all formulations and recipes, including Takahara's own cold brew recipe",
+       "Section 9: liability is capped for Co-Packer only, while Takahara's liability is unlimited",
+       "Section 2: a three-year term that auto-renews unless notice is given at least 90 days before the term ends",
+       "Section 10: only Co-Packer can terminate for convenience",
+       "The parties' names, which are stated consistently with their entity types"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The training's focus areas include IP ownership, limitation of liability and indemnity, and term and termination, and it tells assistants to track auto-renewal dates to prevent unintended extensions. The parties are correctly and consistently named, so there is nothing to flag there. You flag; the attorney decides what to negotiate.",
+      "slideRef": 67
+     },
+     {
+      "type": "mc",
+      "prompt": "Which entry belongs in the one-page contract summary?",
+      "options": [
+       "'Term: way too long; client should refuse to sign.'",
+       "'Payment: the 1.5% late fee is probably unenforceable.'",
+       "'Term: 3 years from January 1, 2027; auto-renews for 1-year terms unless either party gives written non-renewal notice at least 90 days before the term ends'.",
+       "'Governing law: Nevada, which is fine.'"
+      ],
+      "answer": 2,
+      "explanation": "Summaries use a template with key headings and clear, objective language with no legal advice. The Effective Date and Term heading records the start date, duration and renewal conditions; opinions about enforceability or whether to sign are for the attorney. Also calendar the non-renewal window: the first term ends December 31, 2029, so notice is due by October 2, 2029.",
+      "slideRef": 10
+     }
+    ]
+   },
+   {
+    "id": "d3a4",
+    "title": "The Investor NDA and Signing It Right",
+    "minutes": 10,
+    "slideRefs": [
+     15,
+     16,
+     18,
+     27,
+     28,
+     61,
+     63,
+     64
+    ],
+    "brief": "Redwood Hollow Capital LLC may invest in the company's plan. Before Midori shares financials and recipes, Redwood wants its NDA signed in DocuSign. Read the NDA excerpt and Devin's email.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Redwood Hollow NDA (excerpt)",
+      "content": "CONFIDENTIALITY AGREEMENT\nParties: Redwood Hollow Capital LLC ('Discloser') and Takahara Cold Brew Co., LLC ('Recipient')\n1. 'Confidential Information' means all non-public information disclosed by Discloser, including its term sheets and investment criteria.\n2. Recipient shall not disclose, copy or use Discloser's Confidential Information except to evaluate the proposed investment.\n3. Exclusions: information that is public or was known to Recipient before disclosure.\n4. Term: Recipient's obligations survive perpetually.\n5. Remedies: Discloser is entitled to injunctive relief and its attorney's fees.\n6. Counterparts; Electronic Signatures. This Agreement may be executed in counterparts and by electronic signature, each of which is deemed an original.\n[Signature block: TAKAHARA COLD BREW CO., LLC  By: ____  Date: 12/03/2026]"
+     },
+     {
+      "label": "Exhibit 8 - Email from Devin Ruiz",
+      "content": "From: Devin Ruiz\nTo: Legal Assistant\nDate: 12/03/2026\nSubject: Redwood NDA\n\nMidori is slammed, so I'll sign the NDA for the company in DocuSign today. I already typed today's date into the signature block. Next week we'll send Redwood our P&L, the cold brew recipe and our customer list. Midori also wants to know if signing this while we're in bankruptcy needs the judge's OK."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Using the training's NDA review points, which issues should you flag for Atty. Ashford? Select ALL that apply.",
+      "options": [
+       "The NDA is one-way: it protects only Redwood's information, but Takahara is about to share its P&L, recipe and customer list",
+       "Takahara's confidentiality obligations last forever rather than for a set period such as 2-5 years",
+       "The remedies clause gives injunctive relief and attorney's fees only to Redwood",
+       "The exclusions for public and previously known information",
+       "The counterparts and electronic signature clause, which should be noted before execution"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       4
+      ],
+      "explanation": "Flag non-mutual (one-way) NDAs for attorney review when sensitive information is shared both ways, watch for perpetual obligations instead of reasonable time limits, and review the remedies. Standard exclusions for public or previously known information are common and not a red flag. Counterparts and e-signature clauses are something the training says to watch for.",
+      "slideRef": 61
+     },
+     {
+      "type": "order",
+      "prompt": "Once Atty. Ashford has negotiated the NDA, put the execution steps in the order the training lists them.",
+      "items": [
+       "Final review: Atty. Ashford confirms the terms, parties and exhibits",
+       "Determine signatories: confirm who is authorized to sign for the LLC",
+       "Signature blocks: include the name, title, date line and company name",
+       "Delivery: send the final signed copies to both parties",
+       "Retention: save the executed NDA in the firm's DMS and log it in the NDA tracker"
+      ],
+      "explanation": "Standard execution runs from final attorney review, to identifying authorized signers, to signature blocks (with witness, notary and counterpart questions handled where they apply), to delivery of final signed copies and retention in the document management system.",
+      "slideRef": 15
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you respond to Devin's email?",
+      "options": [
+       "Let Devin sign, since he is a manager and the NDA allows e-signatures",
+       "Ask Devin to hold off. Atty. Ashford must confirm who has authority to bind the LLC, the pre-typed date should be cleared, and Midori's question about court approval goes to the attorney. Then tell the attorney and log it",
+       "Tell Midori that NDAs never need court approval in bankruptcy",
+       "Sign it yourself with Midori's DocuSign login to save time"
+      ],
+      "answer": 1,
+      "explanation": "Confirm corporate capacity, meaning the signer is legally allowed to bind the company, and make sure date fields are not pre-filled unless required. An operations manager is not automatically authorized to sign for an LLC. Whether a debtor-in-possession needs court approval is legal advice for the attorney, and using someone else's login defeats the attribution that makes an e-signature valid.",
+      "slideRef": 16
+     },
+     {
+      "type": "mc",
+      "prompt": "Which signature block for the client fits the training's sample and tips?",
+      "options": [
+       "'Midori' with no company name or title",
+       "'TAKAHARA COLD BREW CO., LLC, a California limited liability company. By: ________ Name: Midori Takahara. Title: Managing Member. Date: ________'",
+       "'Devin Ruiz, for Midori'",
+       "'Takahara Cold Brew. Signed: 12/03/2026' with the date pre-typed"
+      ],
+      "answer": 1,
+      "explanation": "A signature block includes the company name, a 'By' line, the signer's name and title, and a date line left blank for signing. The signer must be someone authorized to bind the company, such as the LLC's managing member.",
+      "slideRef": 28
+     }
+    ]
+   },
+   {
+    "id": "d3a5",
+    "title": "The Brightwater Demand Letter",
+    "minutes": 10,
+    "slideRefs": [
+     76,
+     77,
+     80,
+     81,
+     82,
+     83,
+     84
+    ],
+    "brief": "Brightwater Markets, Inc. has not paid three invoices, and the money matters to the company's plan. Atty. Ashford has asked you to prepare a draft demand letter for her signature. Read the account summary and the emails.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Account summary: Brightwater Markets, Inc.",
+      "content": "Customer: Brightwater Markets, Inc., Attn: Laura Chen, Director of Purchasing, 900 Harbor Way, Long Beach, CA 90802, lchen@brightwatermarkets.example.com\nWholesale Supply Agreement dated 02/01/2026 (Sec. 5: payment Net 30; Sec. 5.3: past-due amounts bear interest at 10% per year; Sec. 14: prevailing party recovers attorney's fees)\nInvoice #4471 - delivered 08/14/2026 - $12,800 - due 09/13/2026 - unpaid\nInvoice #4488 - delivered 09/03/2026 - $14,200 - due 10/03/2026 - unpaid\nInvoice #4502 - delivered 09/22/2026 - $11,400 - due 10/22/2026 - unpaid\nTotal past due: $38,400\nReminders: emails from Devin Ruiz 10/05, 10/26 and 11/09/2026; no response except 10/27 'we're looking into it.'"
+     },
+     {
+      "label": "Exhibit 10 - Emails",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Brightwater\nPlease draft a demand letter for my signature using our unpaid-invoice template. Ten business days to pay. Keep it professional.\n\nFrom: Midori Takahara\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Brightwater\nCan the letter say we'll report them to the police for stealing our product if they don't pay? And add 25% interest - they deserve it."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put these parts of the Brightwater letter in the standard order.",
+      "items": [
+       "Ashford Business Law Group letterhead and the date",
+       "Laura Chen's name, title and Brightwater's business address",
+       "Subject line: 'RE: Demand for Payment - Invoices #4471, #4488, #4502 - Past Due'",
+       "Introduction: we represent Takahara Cold Brew Co., LLC and demand payment of $38,400",
+       "Factual background: the supply agreement, the three deliveries, the due dates and the unanswered reminders",
+       "Demand for payment by a specific deadline",
+       "Closing and Atty. Ashford's signature block"
+      ],
+      "explanation": "The standard structure runs: letterhead and date, recipient information, subject line, introduction, factual background, legal basis, demand for relief, consequences of non-compliance, closing and signature block.",
+      "slideRef": 77
+     },
+     {
+      "type": "multi",
+      "prompt": "What belongs in the factual background? Select ALL that apply.",
+      "options": [
+       "Takahara's plan to use the money to fund its Subchapter V plan",
+       "The Wholesale Supply Agreement dated February 1, 2026, with Net 30 payment terms",
+       "Each invoice number, delivery date, amount and due date",
+       "Midori's opinion that Brightwater's purchasing director is dishonest",
+       "The reminder emails of October 5, October 26 and November 9 and Brightwater's October 27 reply",
+       "The total past due of $38,400"
+      ],
+      "answer": [
+       1,
+       2,
+       4,
+       5
+      ],
+      "explanation": "The factual background describes the situation clearly and in date order, references the contracts, communications and invoices, and includes key dates and amounts owed. The client's internal plans and personal opinions do not belong in the letter.",
+      "slideRef": 80
+     },
+     {
+      "type": "mc",
+      "prompt": "The letter is dated Thursday, December 3, 2026, and Atty. Ashford wants ten business days. Which demand wording fits the training?",
+      "options": [
+       "'Please pay when you can.'",
+       "'Pay $38,400 immediately or else.'",
+       "'Pay $38,400 within 90 days.'",
+       "'We demand payment of $38,400 in full no later than Thursday, December 17, 2026, which is ten business days from the date of this letter.'"
+      ],
+      "answer": 3,
+      "explanation": "The demand states exactly what is demanded and gives a specific deadline, usually 7-14 business days. Counting business days from Friday, December 4, the tenth is Thursday, December 17.",
+      "slideRef": 81
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you handle Midori's request to threaten a police report and add 25% interest?",
+      "options": [
+       "Tell her you can't decide what the letter says, that Atty. Ashford will review her request, and keep the draft professional, stating only consequences the attorney approves (such as legal action to recover the debt, contract interest and attorney's fees under the agreement); log the request and forward it",
+       "Add both, since the client is in charge",
+       "Add the police threat but leave out the interest",
+       "Tell Brightwater by phone that Midori is thinking of calling the police"
+      ],
+      "answer": 0,
+      "explanation": "The consequences section states potential actions such as litigation or interest in professional, non-threatening language. The contract allows 10% interest, not 25%, and in California a lawyer may not threaten criminal charges to gain an advantage in a civil dispute (Rule of Professional Conduct 3.10). Decisions on content are the attorney's, so the VA routes the request.",
+      "slideRef": 82
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "What is redlining?",
+   "options": [
+    "Signing a contract electronically",
+    "Marking up a contract to show additions, deletions or changes so the parties can track revisions",
+    "Filing a contract with the Secretary of State",
+    "Summarizing a contract for a client"
+   ],
+   "answer": 1,
+   "explanation": "Redlining is the process of marking up a contract to show additions, deletions or changes, which helps the parties track revisions during negotiations.",
+   "slideRef": 4
+  },
+  {
+   "q": "You are asked to redline a vendor's draft in Word. When should you turn on Track Changes?",
+   "options": [
+    "After you finish editing, so the changes are easier to read",
+    "Only if the other side asks for it",
+    "Before you make any edits",
+    "Never; send a clean version instead"
+   ],
+   "answer": 2,
+   "explanation": "The training says to enable Track Changes BEFORE you edit, so every change is captured. You then save a clean version and a redlined version separately.",
+   "slideRef": 6
+  },
+  {
+   "q": "Which of these is a good file name under the training's version-control practice?",
+   "options": [
+    "final FINAL contract.docx",
+    "contract(2).docx",
+    "redline.docx",
+    "CoPacking_Agreement_Takahara_Redline_v2_120326.docx"
+   ],
+   "answer": 3,
+   "explanation": "Label files clearly with the agreement name, client, redline or clean status, version number and date, like the training's Agreement_Name_Client_Redline_v2_070725.docx.",
+   "slideRef": 6
+  },
+  {
+   "q": "A contract summary you prepare for the attorney should use:",
+   "options": [
+    "Clear, objective language under standard headings, with no legal advice",
+    "Your recommendation on whether the client should sign",
+    "Only the payment terms",
+    "A copy of the entire contract"
+   ],
+   "answer": 0,
+   "explanation": "Use a Contract Summary Template with key headings and summarize in clear, objective language with no legal advice, so attorneys and clients can quickly see key terms, obligations and risks.",
+   "slideRef": 10
+  },
+  {
+   "q": "An operations manager offers to sign a contract for an LLC because the managing member is busy. What does the training say to confirm first?",
+   "options": [
+    "That the contract has a force majeure clause",
+    "Corporate capacity: that the signer is legally allowed to bind the company",
+    "That a notary is available",
+    "That the date has been typed in for him"
+   ],
+   "answer": 1,
+   "explanation": "Confirm corporate capacity, meaning the signer is legally allowed to bind the company, and make sure date fields are not pre-filled unless required.",
+   "slideRef": 16
+  },
+  {
+   "q": "Under the training, an electronic signature is valid when the signer intends to sign, the parties consent to e-signing, the signature is attributable and stored securely, and:",
+   "options": [
+    "the document is notarized",
+    "the signer uses DocuSign",
+    "the record is retained and reproducible",
+    "the signer is in the same state as the other party"
+   ],
+   "answer": 2,
+   "explanation": "The four conditions are intent to sign, consent to e-sign, a signature that is attributable and stored securely, and a record that is retained and reproducible.",
+   "slideRef": 18
+  },
+  {
+   "q": "Which law is the federal law giving electronic signatures the same legal effect as handwritten signatures?",
+   "options": [
+    "UETA, promulgated in 1999",
+    "eIDAS",
+    "The Bankruptcy Code",
+    "The E-SIGN Act, enacted in 2000"
+   ],
+   "answer": 3,
+   "explanation": "The Electronic Signatures in Global and National Commerce (E-SIGN) Act, enacted in 2000, is the federal law. UETA is the uniform state law, and eIDAS applies in the EU.",
+   "slideRef": 19
+  },
+  {
+   "q": "Which state has NOT adopted the Uniform Electronic Transactions Act?",
+   "options": [
+    "New York",
+    "California",
+    "Texas",
+    "Florida"
+   ],
+   "answer": 0,
+   "explanation": "UETA has been adopted by 49 states, D.C., Puerto Rico and the U.S. Virgin Islands. New York has not adopted it and relies on its own law and the federal E-SIGN Act. California's version is Civil Code 1633.1 et seq.",
+   "slideRef": 22
+  },
+  {
+   "q": "A client wants to sign a new will through an e-signature platform. What should you flag?",
+   "options": [
+    "Nothing; E-SIGN covers all documents",
+    "Wills, codicils and testamentary trusts are typically excluded from E-SIGN and UETA, so flag it for the attorney",
+    "Wills only need IP address tracking",
+    "Wills may be e-signed if both parties consent"
+   ],
+   "answer": 1,
+   "explanation": "E-SIGN and UETA typically do not cover wills, codicils and testamentary trusts, family law matters, certain court filings, and notices of utility termination, foreclosure, eviction and insurance cancellation.",
+   "slideRef": 25
+  },
+  {
+   "q": "Which feature lets a firm show when and from where each person signed an e-signed contract?",
+   "options": [
+    "Custom branding",
+    "A clause library",
+    "A time-stamped audit trail with IP address tracking",
+    "Auto-renewal"
+   ],
+   "answer": 2,
+   "explanation": "E-signature security features include multi-factor authentication, IP address tracking, time-stamped audit trails, tamper-proof PDFs and custom signing order and reminders.",
+   "slideRef": 27
+  },
+  {
+   "q": "Where are bankruptcy cases filed?",
+   "options": [
+    "In state superior court",
+    "With the Secretary of State",
+    "With the IRS",
+    "In U.S. Bankruptcy Courts, which are units of the federal district courts"
+   ],
+   "answer": 3,
+   "explanation": "Bankruptcy is governed by the federal Bankruptcy Code, and cases are filed in U.S. Bankruptcy Courts, which are units of the federal district courts.",
+   "slideRef": 30
+  },
+  {
+   "q": "An LLC client is insolvent. Under which chapters may the LLC itself file?",
+   "options": [
+    "Chapter 7 or Chapter 11",
+    "Chapter 13 only",
+    "Chapter 7 or Chapter 13",
+    "None; only its members can file"
+   ],
+   "answer": 0,
+   "explanation": "Corporations and LLCs may file under Chapter 7 or 11 and file separately from their owners. Chapter 13 is only for individuals, including sole proprietors.",
+   "slideRef": 31
+  },
+  {
+   "q": "A landlord's eviction suit, a lender's repossession and a creditor's lawsuit against a business were all pending when it filed bankruptcy. What generally happens to them?",
+   "options": [
+    "They continue unless the debtor wins a hearing",
+    "The automatic stay immediately halts most of them",
+    "Only the lawsuit stops",
+    "They stop only after the 341 meeting"
+   ],
+   "answer": 1,
+   "explanation": "Once a bankruptcy is filed, the automatic stay (11 U.S.C. 362) goes into effect and immediately halts most creditor actions, including lawsuits, foreclosures, repossessions and wage garnishments.",
+   "slideRef": 32
+  },
+  {
+   "q": "Which debt is generally NOT dischargeable in bankruptcy?",
+   "options": [
+    "A credit card balance",
+    "An unpaid vendor invoice",
+    "Child support or alimony",
+    "A utility bill"
+   ],
+   "answer": 2,
+   "explanation": "Not all debts are dischargeable: many taxes, child support and alimony, student loans (unless undue hardship is proven) and fraud-related debts survive a discharge.",
+   "slideRef": 33
+  },
+  {
+   "q": "A corporation finishes a Chapter 7 case. What happens to its debts and its owners?",
+   "options": [
+    "The corporation receives a discharge, and the owners are released from their guaranties",
+    "The corporation keeps operating under a plan",
+    "The trustee pays all debts in full",
+    "The corporation does not receive a discharge; its assets are liquidated, and owners may stay liable on debts they personally guaranteed"
+   ],
+   "answer": 3,
+   "explanation": "In Chapter 7, corporations and LLCs cannot receive a discharge, but their assets are liquidated. Owners may remain personally liable on debts they personally guaranteed.",
+   "slideRef": 38
+  },
+  {
+   "q": "A small manufacturer with $5.1 million in qualifying debts files Chapter 11 in December 2026. Which statement about Subchapter V is correct?",
+   "options": [
+    "It can elect Subchapter V, because the debt limit is $7.5 million for cases filed on or after November 10, 2026",
+    "It cannot use Subchapter V, because the limit is about $3.4 million",
+    "Subchapter V is only for individuals",
+    "Subchapter V requires a creditors' committee and takes longer"
+   ],
+   "answer": 0,
+   "explanation": "Subchapter V is a streamlined Chapter 11 for small businesses, with less creditor involvement and faster confirmation. The Bankruptcy Threshold Adjustment Act permanently restored the $7.5 million debt limit for cases filed on or after November 10, 2026. Between June 2024 and that date the limit had been about $3 million.",
+   "slideRef": 40
+  },
+  {
+   "q": "What is a 341 meeting?",
+   "options": [
+    "A hearing where the judge decides whether to grant a discharge",
+    "A meeting where the debtor is questioned under oath by the trustee and creditors about its finances and filing",
+    "A mediation between the debtor and its largest creditor",
+    "A meeting of the company's board to approve the filing"
+   ],
+   "answer": 1,
+   "explanation": "A 341 meeting, named after section 341 of the Bankruptcy Code, is a mandatory meeting where the debtor answers questions under oath from the trustee and creditors. The judge does not attend.",
+   "slideRef": 49
+  },
+  {
+   "q": "A creditor files a proof of claim for the same invoice it already claimed last month. What should you do?",
+   "options": [
+    "Ignore it; the court will catch it",
+    "Call the creditor and tell them the claim is invalid",
+    "Note it on the claims tracker and tell the attorney that the claim appears duplicative",
+    "Withdraw the claim on CM/ECF"
+   ],
+   "answer": 2,
+   "explanation": "Track filed proofs of claim on PACER or CM/ECF, notify the attorney if a claim appears fraudulent or duplicative, and help organize objections to claims if the attorney decides to object.",
+   "slideRef": 57
+  },
+  {
+   "q": "A client is about to share its financials with a potential partner, but the NDA only protects the partner's information. What does the training say to do?",
+   "options": [
+    "Sign it; NDAs are standard",
+    "Delete the one-way language yourself",
+    "Tell the client not to share anything",
+    "Flag the one-way NDA for attorney review because sensitive information is going both ways"
+   ],
+   "answer": 3,
+   "explanation": "Flag any non-mutual (one-way) NDA for attorney review if sensitive information is shared both ways. Also watch for perpetual obligations versus reasonable time limits such as 2-5 years.",
+   "slideRef": 61
+  },
+  {
+   "q": "A California debtor asks you which exemptions she can claim. What is correct?",
+   "options": [
+    "California debtors choose between two California exemption systems; the federal exemptions in 11 U.S.C. 522(d) are not available, and the choice is the attorney's advice to give",
+    "California debtors always use the federal exemptions",
+    "Exemptions only apply in Chapter 11",
+    "The legal assistant should pick whichever list protects more"
+   ],
+   "answer": 0,
+   "explanation": "Researching state-specific exemptions is a legal assistant task, but California has opted out of the federal exemption list (Code of Civil Procedure 703.130). Debtors choose between the general exemptions (CCP 704.010 et seq.) and the alternative set (CCP 703.140(b)). Which to choose is legal advice for the attorney.",
+   "slideRef": 96
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Midori Takahara calls you on December 4: 'Coastline says their truck is coming today for the bottling line, and Pacific Harbor Bank just emailed me personally demanding the full loan balance on my guaranty. Should I let Coastline in, and does the bankruptcy protect me too?' Explain how you respond to Midori and what you do and send to Atty. Ashford, using the rules from the training.",
+   "modelAnswer": "I would stay calm and tell Midori that I cannot give legal advice, but that I am alerting Atty. Ashford right now and that the attorney or I will call her back as soon as possible, before the truck is due if at all possible. I would not tell her to lock the plant or confront anyone, and I would not answer the guaranty question. I would then message and call Atty. Ashford immediately with the facts: the case number (2:26-bk-19482), the November 17, 2026 filing date, Coastline's threat to repossess today, the name of the Coastline caller and the time of each call, and Pacific Harbor's email to Midori personally. I would note the general rules from the training: the automatic stay under 11 U.S.C. 362 took effect on filing and halts most creditor actions against the debtor, including repossessions; if a creditor keeps collecting after the stay, a cease and desist letter goes out with attorney approval; and owners may remain personally liable on debts they personally guaranteed, so Midori's guaranty is a separate question for the attorney. I would check the creditor matrix to confirm Coastline's address and whether it received the court's notice, have the draft stay letter to Coastline ready with the case number and a copy of the notice for the attorney's approval, and forward the bank's email. Finally, I would log both calls and the email in the communication log.",
+   "rubric": [
+    "Declines to give legal advice and routes both questions to Atty. Ashford urgently, without instructing Midori what to do",
+    "Explains the automatic stay in general terms and that the cease and desist letter goes out only with attorney approval",
+    "Flags the personal guaranty as a separate issue, because owners may remain liable on guaranteed debts",
+    "Checks the creditor matrix and service of notice on Coastline, prepares the letter for approval, and logs the calls and email"
+   ],
+   "slideRef": 58
+  },
+  {
+   "prompt": "Prepare the one-page contract summary of Arroyo Seco's draft co-packing agreement for Atty. Ashford, using the training's standard summary headings, and list the items you flagged in the redline.",
+   "modelAnswer": "Contract summary: Arroyo Seco Co-Packing Agreement (draft v1, received December 2026). Parties: Arroyo Seco Bottling Co., a Nevada corporation (Co-Packer), and Takahara Cold Brew Co., LLC (Customer). Effective date and term: January 1, 2027 for three years, ending December 31, 2029; renews automatically for one-year terms unless either party gives written notice of non-renewal at least 90 days before the term ends (calendar notice well before October 2, 2029). Scope of services: Co-Packer fills and packages Takahara's cold brew products. Payment terms: $0.42 per bottle filled; invoices due Net 15; late charge of 1.5% per month on late balances; currency USD. Confidentiality: no separate clause in the excerpt provided; to be confirmed in the full draft. Termination: Co-Packer may terminate for convenience on 30 days' written notice; Customer may terminate only for Co-Packer's uncured material breach. Liability and indemnification: Co-Packer's liability is capped at fees paid in the prior 30 days; Customer's liability is unlimited; no indemnity terms in the excerpt. Governing law and venue: Nevada law, exclusive venue in Clark County, Nevada. Special clauses: Section 7 gives Co-Packer ownership of all formulations, recipes and process improvements developed or used under the agreement. Items flagged in the redline comments for attorney review: Section 7 ownership of formulations (it could cover Takahara's own recipe); Section 9's one-sided liability cap; Section 10's one-sided termination for convenience; Section 2's auto-renewal and 90-day notice window; Section 4's Net 15 terms and 1.5% monthly late charge; and Section 12, with the comment 'Suggest changing governing law and venue to California (Los Angeles County), as client is based there.' Files: Arroyo_Seco_CoPacking_Agreement_Takahara_Redline_v2_120326.docx and a separate clean version. Midori's question about signing right away has been passed to you, as you asked.",
+   "rubric": [
+    "Uses the standard headings (parties, effective date and term, scope, payment, confidentiality, termination, liability/indemnification, governing law and venue, special clauses)",
+    "States the terms accurately and objectively, including the renewal notice window, with no legal opinions",
+    "Lists the flagged clauses: IP/formulations, one-sided liability cap, one-sided termination, auto-renewal, payment and late fee, governing law",
+    "Follows version-control practice and routes the client's signing question to the attorney"
+   ],
+   "slideRef": 11
+  }
+ ]
+}
