@@ -85,7 +85,7 @@
     "LLCs should keep the signed OA and articles of organization together, with amendments and important decision minutes.",
     "Use a secure, encrypted, access-controlled cloud repository with backups and date-stamped file names (for example, '2024-Amended-Bylaws.pdf').",
     "Shareholders can request bylaws and members can access the OA; the legal assistant manages requests and protects signed originals.",
-    "Keep bylaws and OAs indefinitely (bylaws do not expire), together with prior versions, to show a clear history. (Slide 33 wrongly says corporations must file bylaws; they are kept, not filed.)"
+    "Keep bylaws and OAs indefinitely (bylaws do not expire), together with prior versions, to show a clear history. (Bylaws are kept at the principal office, not filed with the state.)"
    ]
   },
   {
@@ -162,7 +162,7 @@
    "keyPoints": [
     "A trademark identifies and distinguishes the source of goods; a service mark does the same for services.",
     "Check name availability with the Secretary of State, reserve the name if allowed, and check for conflicts with other entity names and DBAs.",
-    "Search before filing. The deck says to use TESS, but TESS was retired in 2023 and replaced by the USPTO's Trademark Search system. Also check common-law use online and state databases.",
+    "Search before filing. Use the USPTO's Trademark Search system (it replaced TESS, retired in 2023). Also check common-law use online and state databases.",
     "Federal steps: clearance search, filing basis (1(a) use or 1(b) intent to use), mark format, Nice class, preparing the application, filing, fee, monitoring, and a Statement of Use for 1(b). Since January 2025 the base fee is $350 per class.",
     "Maintenance: Section 8 declaration between years 5 and 6, Section 9 renewal every 10 years, and the optional Section 15 declaration of incontestability.",
     "Use ™ or ℠ for unregistered marks; ® only after the USPTO grants federal registration."
@@ -177,7 +177,7 @@
     "Documents commonly notarized: articles (for banks or foreign filings), operating agreements, board resolutions, powers of attorney, affidavits, corporate authorization forms, lease or real estate documents, and bank authorization letters.",
     "Before notarization, make sure the document is complete with no blanks and the signer has valid ID; afterwards, log it in the document register and scan it to the client file.",
     "An apostille is issued by the Secretary of State (the state authority) under the 1961 Hague Apostille Convention. It is typically needed for foreign bank accounts, subsidiaries, international representatives, cross-border agreements and international IP assignments.",
-    "Legalization for non-Hague countries takes several steps (Secretary of State, then the U.S. Department of State, then the foreign embassy) and can take weeks. China (2023) and Saudi Arabia (2022) have since joined the Apostille Convention, though the slide lists them as legalization countries.",
+    "Legalization for non-Hague countries takes several steps (Secretary of State, then the U.S. Department of State, then the foreign embassy) and can take weeks. China (2023) and Saudi Arabia (2022) have joined the Apostille Convention, so they now use apostilles.",
     "Apostille checklist: confirm notarization and ID, schedule the notary, complete the correct state's request form, confirm eligibility, submit and track, and file the final document."
    ]
   },
@@ -438,7 +438,7 @@
   {
    "n": 33,
    "title": "Organization and Storage: LLC Records",
-   "text": "LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations must file bylaws, and many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended."
+   "text": "LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations keep bylaws internally; many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended."
   },
   {
    "n": 34,
@@ -703,7 +703,7 @@
   {
    "n": 86,
    "title": "Name Protection: Preliminary Trademark Search",
-   "text": "Preliminary Trademark Search. Before filing a federal application: use the USPTO's TESS (Trademark Electronic Search System) to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable)."
+   "text": "Preliminary Trademark Search. Before filing a federal application: use the USPTO Trademark Search system to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable)."
   },
   {
    "n": 87,
@@ -713,7 +713,7 @@
   {
    "n": 88,
    "title": "Federal Trademark Filing Procedures (USPTO)",
-   "text": "Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO TESS search to ensure the mark isn't already registered. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through TEAS Standard or TEAS Plus on www.uspto.gov. 7. Pay Filing Fee: $250-$350 per class, depending on form used. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce."
+   "text": "Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO Trademark Search to confirm the mark is available. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through the USPTO base application on www.uspto.gov. 7. Pay Filing Fee: $350 per class, plus surcharges if applicable. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce."
   },
   {
    "n": 89,
@@ -738,12 +738,12 @@
   {
    "n": 93,
    "title": "Legal Assistant Checklist: Trademark Filing Support",
-   "text": "Legal Assistant Checklist - Trademark Filing Support: conduct TESS search; confirm proper class of goods/services; gather required specimens (if filing under use); draft TEAS application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse."
+   "text": "Legal Assistant Checklist - Trademark Filing Support: conduct USPTO Trademark Search; confirm proper class of goods/services; gather required specimens (if filing under use); draft USPTO base application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse."
   },
   {
    "n": 94,
    "title": "Example Scenario: GlowPure",
-   "text": "Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: search TESS for 'GlowPure' conflicts; prepare intent-to-use TEAS application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration."
+   "text": "Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: check USPTO Trademark Search for 'GlowPure'; prepare intent-to-use USPTO base application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration."
   },
   {
    "n": 95,
@@ -778,7 +778,7 @@
   {
    "n": 101,
    "title": "Apostille vs. Legalization",
-   "text": "Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE, China). Issued by: apostille - U.S. Secretary of State or local state authority; legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in Saudi Arabia."
+   "text": "Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE). Issued by: apostille - Secretary of State (state docs) or U.S. Dept. of State (federal docs); legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in the UAE."
   },
   {
    "n": 102,
@@ -816,7 +816,71 @@
    "text": "Closing slide: 'Thank You!' with a scales-of-justice icon over a photo of a team stacking their hands together."
   }
  ],
- "updates": [],
+ "updates": [
+  {
+   "kind": "Outdated",
+   "title": "USPTO trademark filing: one base application, $350 per class",
+   "text": "TEAS Plus and TEAS Standard ended on January 18, 2025. Trademark applications are now filed as a single USPTO base application at $350 per class, plus surcharges if applicable (for example, for free-form identifications or long descriptions).",
+   "slides": [
+    88
+   ],
+   "sources": [
+    {
+     "label": "USPTO, Summary of 2025 trademark fee changes",
+     "url": "https://www.uspto.gov/trademarks/fees-payment-information/summary-2025-trademark-fee-changes"
+    }
+   ]
+  },
+  {
+   "kind": "Outdated",
+   "title": "TESS retired: use USPTO Trademark Search",
+   "text": "The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.",
+   "slides": [
+    86,
+    88,
+    93,
+    94
+   ],
+   "sources": [
+    {
+     "label": "USPTO, Retiring TESS: what to know about the new Trademark Search system",
+     "url": "https://www.uspto.gov/subscription-center/2023/retiring-tess-what-know-about-new-trademark-search-system"
+    }
+   ]
+  },
+  {
+   "kind": "Outdated",
+   "title": "China and Saudi Arabia now accept apostilles",
+   "text": "China (November 7, 2023) and Saudi Arabia (December 7, 2022) joined the Hague Apostille Convention, so documents for them need an apostille, not embassy legalization; the UAE still requires legalization. Apostilles come from the state Secretary of State for state documents and the U.S. Department of State for federal documents.",
+   "slides": [
+    101
+   ],
+   "sources": [
+    {
+     "label": "HCCH, Apostille Convention status table",
+     "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    },
+    {
+     "label": "California Secretary of State, Apostille FAQs",
+     "url": "https://www.sos.ca.gov/notary/apostille-faqs"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "Bylaws are kept by the corporation, not filed",
+   "text": "Corporate bylaws are not filed with the state. In California the corporation keeps the original or a copy of its bylaws at its principal executive office (Corp. Code 213).",
+   "slides": [
+    33
+   ],
+   "sources": [
+    {
+     "label": "Cal. Corp. Code section 213",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=213"
+    }
+   ]
+  }
+ ],
  "practiceLab": {
   "title": "Practice Lab: The Lindqvist File",
   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
@@ -1210,7 +1274,7 @@
        "Intent to use (1(b)); $700 ($350 for each of the two classes)"
       ],
       "answer": 3,
-      "explanation": "NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The slide's '$250-$350 depending on form' is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges.",
+      "explanation": "NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The old '$250-$350 depending on form' fee is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges.",
       "slideRef": 88
      },
      {
@@ -1464,7 +1528,7 @@
     "Use in commerce (1(a)); $350 per application regardless of classes"
    ],
    "answer": 1,
-   "explanation": "Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The slide's TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges.",
+   "explanation": "Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The old TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges.",
    "slideRef": 88
   },
   {
@@ -1488,7 +1552,7 @@
     "A USPTO certificate"
    ],
    "answer": 1,
-   "explanation": "An apostille is issued by the Secretary of State for documents used in Hague Convention countries. The slide lists China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE.",
+   "explanation": "An apostille is issued by the Secretary of State for documents used in Hague Convention countries. Older materials list China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE.",
    "slideRef": 101
   },
   {
