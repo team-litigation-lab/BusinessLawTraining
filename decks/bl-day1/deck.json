@@ -544,5 +544,122 @@
  "handouts": {
   "bl-day1": "/handouts/bl-day1.pdf"
  },
- "updates": {}
+ "updates": {
+  "10": {
+   "kind": "Error corrected",
+   "title": "Employee non-competes are void in California",
+   "text": "The slide gave the out-of-state rule that a non-compete must be reasonable in scope and duration. In California, employee non-competes are void and unlawful to enter into or enforce (Bus. & Prof. Code 16600, 16600.1, 16600.5), with narrow exceptions such as the sale of a business (16601-16602.5).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Morgan Lewis: California further bolsters its prohibitions on noncompete agreements",
+     "u": "https://www.morganlewis.com/pubs/2023/10/california-further-bolsters-its-prohibitions-on-noncompete-agreements"
+    },
+    {
+     "t": "Holland & Knight: California regulation impacting noncompete agreements",
+     "u": "https://hklaw.com/en/insights/publications/2024/02/california-regulation-impacting-noncompete-agreements-requires"
+    }
+   ]
+  },
+  "25": {
+   "kind": "Context added",
+   "title": "No PLLCs in California: professionals use a PC",
+   "text": "California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Corp. Code 17701.04 (Justia)",
+     "u": "https://law.justia.com/codes/california/code-corp/title-2-6/article-1/section-17701-04/"
+    },
+    {
+     "t": "California Lawyers Association: Professional services as an LLC?",
+     "u": "https://calawyers.org/business-law/professional-services-as-an-llc-yes-or-no/"
+    }
+   ]
+  },
+  "26": {
+   "kind": "Context added",
+   "title": "No PLLCs in California: professionals use a PC",
+   "text": "California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Corp. Code 17701.04 (Justia)",
+     "u": "https://law.justia.com/codes/california/code-corp/title-2-6/article-1/section-17701-04/"
+    },
+    {
+     "t": "California Lawyers Association: Professional services as an LLC?",
+     "u": "https://calawyers.org/business-law/professional-services-as-an-llc-yes-or-no/"
+    }
+   ]
+  },
+  "28": {
+   "kind": "Context added",
+   "title": "No PLLCs in California: professionals use a PC",
+   "text": "California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Corp. Code 17701.04 (Justia)",
+     "u": "https://law.justia.com/codes/california/code-corp/title-2-6/article-1/section-17701-04/"
+    },
+    {
+     "t": "California Lawyers Association: Professional services as an LLC?",
+     "u": "https://calawyers.org/business-law/professional-services-as-an-llc-yes-or-no/"
+    }
+   ]
+  },
+  "27": {
+   "kind": "Context added",
+   "title": "California LLPs: only certain licensed professions",
+   "text": "The slide said any two or more licensed professionals or business partners may form an LLP. In California only certain licensed professions, such as law and public accountancy, may register an LLP (Corp. Code 16101).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "State Bar of California: Limited liability partnerships",
+     "u": "https://www.calbar.ca.gov/legal-professionals/entities/limited-liability-partnerships"
+    }
+   ]
+  },
+  "70": {
+   "kind": "Error corrected",
+   "title": "Partnership agreements are not filed with the state",
+   "text": "The slide listed the partnership agreement as the formation document submitted to the Secretary of State. A partnership agreement is a private document and is not filed, and a general partnership needs no state filing. A limited partnership files a Certificate of Limited Partnership (Form LP-1) and an LLP files a Registration (Form LLP-1).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Secretary of State, business entity forms",
+     "u": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+    }
+   ]
+  },
+  "55": {
+   "kind": "Error corrected",
+   "title": "Statement of Information within 90 days (CA); FL and NY have no initial report",
+   "text": "The slide said an initial report or Statement of Information is required in CA, FL, NY and other states. Florida and New York have no initial report. In California, an LLC or corporation files its first Statement of Information within 90 days of formation; other states' rules vary.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Secretary of State: Statements of Information",
+     "u": "https://www.sos.ca.gov/business-programs/business-entities/statements"
+    },
+    {
+     "t": "New York Department of State: Biennial statements",
+     "u": "https://dos.ny.gov/biennial-statements-business-corporations-and-limited-liability-companies"
+    }
+   ]
+  },
+  "51": {
+   "kind": "Context added",
+   "title": "CA Articles of Incorporation: purpose statement required, no par value",
+   "text": "California Articles of Incorporation must include the statutory purpose statement (Corp. Code 202(b)) and state the number of authorized shares. California shares have no par value, so no par value is stated.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Secretary of State: Articles of Incorporation (Form ARTS-GS)",
+     "u": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+    }
+   ]
+  }
+ }
 }

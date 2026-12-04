@@ -614,5 +614,82 @@
  "handouts": {
   "bl-day2": "/handouts/bl-day2.pdf"
  },
- "updates": {}
+ "updates": {
+  "88": {
+   "kind": "Rule updated",
+   "title": "USPTO trademark filing: one base application, $350 per class",
+   "text": "TEAS Plus and TEAS Standard ended on January 18, 2025. Trademark applications are now filed as a single USPTO base application at $350 per class, plus surcharges if applicable (for example, for free-form identifications or long descriptions).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "USPTO, Summary of 2025 trademark fee changes",
+     "u": "https://www.uspto.gov/trademarks/fees-payment-information/summary-2025-trademark-fee-changes"
+    }
+   ]
+  },
+  "86": {
+   "kind": "Rule updated",
+   "title": "TESS retired: use USPTO Trademark Search",
+   "text": "The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "USPTO, Retiring TESS: what to know about the new Trademark Search system",
+     "u": "https://www.uspto.gov/subscription-center/2023/retiring-tess-what-know-about-new-trademark-search-system"
+    }
+   ]
+  },
+  "93": {
+   "kind": "Rule updated",
+   "title": "TESS retired: use USPTO Trademark Search",
+   "text": "The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "USPTO, Retiring TESS: what to know about the new Trademark Search system",
+     "u": "https://www.uspto.gov/subscription-center/2023/retiring-tess-what-know-about-new-trademark-search-system"
+    }
+   ]
+  },
+  "94": {
+   "kind": "Rule updated",
+   "title": "TESS retired: use USPTO Trademark Search",
+   "text": "The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "USPTO, Retiring TESS: what to know about the new Trademark Search system",
+     "u": "https://www.uspto.gov/subscription-center/2023/retiring-tess-what-know-about-new-trademark-search-system"
+    }
+   ]
+  },
+  "101": {
+   "kind": "Rule updated",
+   "title": "China and Saudi Arabia now accept apostilles",
+   "text": "China (November 7, 2023) and Saudi Arabia (December 7, 2022) joined the Hague Apostille Convention, so documents for them need an apostille, not embassy legalization; the UAE still requires legalization. Apostilles come from the state Secretary of State for state documents and the U.S. Department of State for federal documents.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "HCCH, Apostille Convention status table",
+     "u": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    },
+    {
+     "t": "California Secretary of State, Apostille FAQs",
+     "u": "https://www.sos.ca.gov/notary/apostille-faqs"
+    }
+   ]
+  },
+  "33": {
+   "kind": "Error corrected",
+   "title": "Bylaws are kept by the corporation, not filed",
+   "text": "Corporate bylaws are not filed with the state. In California the corporation keeps the original or a copy of its bylaws at its principal executive office (Corp. Code 213).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Corp. Code section 213",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=213"
+    }
+   ]
+  }
+ }
 }

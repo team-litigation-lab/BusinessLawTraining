@@ -1033,20 +1033,20 @@ Object.assign(window.CS_PRACTICE, {
       "options": [
        {
         "a": "It is enforceable if it is reasonable in scope and duration",
-        "fb": "Not quite. The glossary's general rule ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney."
+        "fb": "Not quite. The rule used in many other states ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney."
        },
        {
         "a": "It is enforceable only for managers",
-        "fb": "Not quite. The glossary's general rule ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney."
+        "fb": "Not quite. The rule used in many other states ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney."
        },
        {
         "a": "It is enforceable if the employee signs it in front of a notary",
-        "fb": "Not quite. The glossary's general rule ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney."
+        "fb": "Not quite. The rule used in many other states ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney."
        },
        {
         "a": "California generally voids employee non-competes (Business and Professions Code 16600), with narrow exceptions such as the sale of a business",
         "ok": true,
-        "fb": "Right. The glossary's general rule ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney."
+        "fb": "Right. The rule used in many other states ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney."
        }
       ]
      },
@@ -1194,20 +1194,20 @@ Object.assign(window.CS_PRACTICE, {
       "options": [
        {
         "a": "A PLLC filed on Form LLC-1",
-        "fb": "Not quite. The deck presents the PLLC as a common professional entity, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection."
+        "fb": "Not quite. Many other states offer the PLLC, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection."
        },
        {
         "a": "An ordinary California LLC",
-        "fb": "Not quite. The deck presents the PLLC as a common professional entity, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection."
+        "fb": "Not quite. Many other states offer the PLLC, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection."
        },
        {
         "a": "A general partnership",
-        "fb": "Not quite. The deck presents the PLLC as a common professional entity, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection."
+        "fb": "Not quite. Many other states offer the PLLC, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection."
        },
        {
         "a": "A professional corporation or a registered limited liability partnership (LLP)",
         "ok": true,
-        "fb": "Right. The deck presents the PLLC as a common professional entity, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection."
+        "fb": "Right. Many other states offer the PLLC, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection."
        }
       ]
      },
@@ -1973,20 +1973,20 @@ Object.assign(window.CS_PRACTICE, {
       "options": [
        {
         "a": "Use in commerce (1(a)); $250",
-        "fb": "Not quite. NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The slide's '$250-$350 depending on form' is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges."
+        "fb": "Not quite. NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The old '$250-$350 depending on form' fee is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges."
        },
        {
         "a": "Intent to use (1(b)); $350 for one application covering both classes",
-        "fb": "Not quite. NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The slide's '$250-$350 depending on form' is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges."
+        "fb": "Not quite. NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The old '$250-$350 depending on form' fee is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges."
        },
        {
         "a": "Use in commerce (1(a)); $500 for two classes",
-        "fb": "Not quite. NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The slide's '$250-$350 depending on form' is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges."
+        "fb": "Not quite. NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The old '$250-$350 depending on form' fee is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges."
        },
        {
         "a": "Intent to use (1(b)); $700 ($350 for each of the two classes)",
         "ok": true,
-        "fb": "Right. NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The slide's '$250-$350 depending on form' is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges."
+        "fb": "Right. NORTHFERN has not been used yet, so the basis is intent to use (1(b)), followed later by a Statement of Use. The old '$250-$350 depending on form' fee is outdated: since January 18, 2025 the USPTO charges a single base fee of $350 per class, so two classes cost $700 before any surcharges."
        }
       ]
      },
@@ -2799,20 +2799,20 @@ Object.assign(window.CS_PRACTICE, {
       "options": [
        {
         "a": "Use in commerce (1(a)); $250 per class with TEAS Plus",
-        "fb": "Not quite. Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The slide's TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges."
+        "fb": "Not quite. Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The old TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges."
        },
        {
         "a": "Intent to use (1(b)); $350 per class (the single base application fee since January 18, 2025)",
         "ok": true,
-        "fb": "Right. Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The slide's TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges."
+        "fb": "Right. Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The old TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges."
        },
        {
         "a": "Intent to use (1(b)); no fee until registration",
-        "fb": "Not quite. Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The slide's TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges."
+        "fb": "Not quite. Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The old TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges."
        },
        {
         "a": "Use in commerce (1(a)); $350 per application regardless of classes",
-        "fb": "Not quite. Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The slide's TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges."
+        "fb": "Not quite. Marks not yet in use are filed on an intent-to-use (1(b)) basis, with a Statement of Use later. The old TEAS Plus and Standard fees were replaced on January 18, 2025 by a single $350 base fee per class, plus any surcharges."
        }
       ]
      },
@@ -2845,20 +2845,20 @@ Object.assign(window.CS_PRACTICE, {
       "options": [
        {
         "a": "Embassy legalization only, because China is a non-Hague country",
-        "fb": "Not quite. An apostille is issued by the Secretary of State for documents used in Hague Convention countries. The slide lists China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE."
+        "fb": "Not quite. An apostille is issued by the Secretary of State for documents used in Hague Convention countries. Older materials list China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE."
        },
        {
         "a": "An apostille from the California Secretary of State, because China joined the Hague Apostille Convention in 2023",
         "ok": true,
-        "fb": "Right. An apostille is issued by the Secretary of State for documents used in Hague Convention countries. The slide lists China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE."
+        "fb": "Right. An apostille is issued by the Secretary of State for documents used in Hague Convention countries. Older materials list China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE."
        },
        {
         "a": "No authentication; notarization is enough",
-        "fb": "Not quite. An apostille is issued by the Secretary of State for documents used in Hague Convention countries. The slide lists China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE."
+        "fb": "Not quite. An apostille is issued by the Secretary of State for documents used in Hague Convention countries. Older materials list China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE."
        },
        {
         "a": "A USPTO certificate",
-        "fb": "Not quite. An apostille is issued by the Secretary of State for documents used in Hague Convention countries. The slide lists China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE."
+        "fb": "Not quite. An apostille is issued by the Secretary of State for documents used in Hague Convention countries. Older materials list China as a non-Hague country, but the Convention took effect for China on November 7, 2023, so the apostille route now applies. Legalization is still used for non-members such as the UAE."
        }
       ]
      },
@@ -3095,19 +3095,19 @@ Object.assign(window.CS_PRACTICE, {
        {
         "a": "The company's filed schedules and Statement of Financial Affairs + The company's most recent (2025) federal tax return, for the trustee + Midori's driver's license or other photo ID, since she will testify for the company + An organized set of recent bank statements, the plant lease and key contracts",
         "ok": true,
-        "fb": "Right. Before the meeting the assistant makes sure the schedules, the Statement of Financial Affairs, the most recent tax return and identification are filed or ready, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case."
+        "fb": "Right. Before the meeting the assistant makes sure the schedules and the Statement of Financial Affairs are filed, the most recent tax return is filed or provided to the trustee, and the client's photo ID and proof of Social Security number are ready to bring to the meeting, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case."
        },
        {
         "a": "The company's most recent (2025) federal tax return, for the trustee + Midori's driver's license or other photo ID, since she will testify for the company + An organized set of recent bank statements, the plant lease and key contracts",
-        "fb": "Not quite. Before the meeting the assistant makes sure the schedules, the Statement of Financial Affairs, the most recent tax return and identification are filed or ready, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case."
+        "fb": "Not quite. Before the meeting the assistant makes sure the schedules and the Statement of Financial Affairs are filed, the most recent tax return is filed or provided to the trustee, and the client's photo ID and proof of Social Security number are ready to bring to the meeting, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case."
        },
        {
         "a": "The company's filed schedules and Statement of Financial Affairs + Midori's driver's license or other photo ID, since she will testify for the company + An organized set of recent bank statements, the plant lease and key contracts",
-        "fb": "Not quite. Before the meeting the assistant makes sure the schedules, the Statement of Financial Affairs, the most recent tax return and identification are filed or ready, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case."
+        "fb": "Not quite. Before the meeting the assistant makes sure the schedules and the Statement of Financial Affairs are filed, the most recent tax return is filed or provided to the trustee, and the client's photo ID and proof of Social Security number are ready to bring to the meeting, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case."
        },
        {
         "a": "The company's filed schedules and Statement of Financial Affairs + The company's most recent (2025) federal tax return, for the trustee + An organized set of recent bank statements, the plant lease and key contracts",
-        "fb": "Not quite. Before the meeting the assistant makes sure the schedules, the Statement of Financial Affairs, the most recent tax return and identification are filed or ready, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case."
+        "fb": "Not quite. Before the meeting the assistant makes sure the schedules and the Statement of Financial Affairs are filed, the most recent tax return is filed or provided to the trustee, and the client's photo ID and proof of Social Security number are ready to bring to the meeting, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case."
        }
       ]
      },
@@ -5605,20 +5605,20 @@ Object.assign(window.CS_PRACTICE, {
       "options": [
        {
         "a": "15 calendar days",
-        "fb": "Not quite. Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. The slide's '15 days before hearing' is not correct for California (or for federal court, where FRCP 6(c) uses 14 days unless a rule or order says otherwise). Always confirm the rule and the date with the attorney."
+        "fb": "Not quite. Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. In federal court, FRCP 6(c) uses 14 days unless a rule or order says otherwise. Always confirm the rule and the date with the attorney."
        },
        {
         "a": "At least 16 court days",
         "ok": true,
-        "fb": "Right. Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. The slide's '15 days before hearing' is not correct for California (or for federal court, where FRCP 6(c) uses 14 days unless a rule or order says otherwise). Always confirm the rule and the date with the attorney."
+        "fb": "Right. Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. In federal court, FRCP 6(c) uses 14 days unless a rule or order says otherwise. Always confirm the rule and the date with the attorney."
        },
        {
         "a": "21 calendar days",
-        "fb": "Not quite. Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. The slide's '15 days before hearing' is not correct for California (or for federal court, where FRCP 6(c) uses 14 days unless a rule or order says otherwise). Always confirm the rule and the date with the attorney."
+        "fb": "Not quite. Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. In federal court, FRCP 6(c) uses 14 days unless a rule or order says otherwise. Always confirm the rule and the date with the attorney."
        },
        {
         "a": "5 court days",
-        "fb": "Not quite. Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. The slide's '15 days before hearing' is not correct for California (or for federal court, where FRCP 6(c) uses 14 days unless a rule or order says otherwise). Always confirm the rule and the date with the attorney."
+        "fb": "Not quite. Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. In federal court, FRCP 6(c) uses 14 days unless a rule or order says otherwise. Always confirm the rule and the date with the attorney."
        }
       ]
      },
@@ -5720,20 +5720,20 @@ Object.assign(window.CS_PRACTICE, {
       "options": [
        {
         "a": "A state agency that sets minimum wages; the employer files a wage report",
-        "fb": "Not quite. The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. (The slide's first line repeats the FLSA definition by mistake.) California's counterpart is the Civil Rights Department."
+        "fb": "Not quite. The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. California's counterpart is the Civil Rights Department."
        },
        {
         "a": "The U.S. Equal Employment Opportunity Commission, which enforces federal anti-discrimination laws; the employer usually submits a position statement with evidence, often within about 30 days",
         "ok": true,
-        "fb": "Right. The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. (The slide's first line repeats the FLSA definition by mistake.) California's counterpart is the Civil Rights Department."
+        "fb": "Right. The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. California's counterpart is the Civil Rights Department."
        },
        {
         "a": "A federal court that hears employment lawsuits; the employer files an answer within 21 days",
-        "fb": "Not quite. The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. (The slide's first line repeats the FLSA definition by mistake.) California's counterpart is the Civil Rights Department."
+        "fb": "Not quite. The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. California's counterpart is the Civil Rights Department."
        },
        {
         "a": "A private mediation service; the employer may ignore the charge",
-        "fb": "Not quite. The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. (The slide's first line repeats the FLSA definition by mistake.) California's counterpart is the Civil Rights Department."
+        "fb": "Not quite. The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. California's counterpart is the Civil Rights Department."
        }
       ]
      },
@@ -5766,20 +5766,20 @@ Object.assign(window.CS_PRACTICE, {
       "options": [
        {
         "a": "Any collection of personal information by any business",
-        "fb": "Not quite. The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection, as the slide's table suggests."
+        "fb": "Not quite. The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection."
        },
        {
         "a": "Receiving a privacy policy",
-        "fb": "Not quite. The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection, as the slide's table suggests."
+        "fb": "Not quite. The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection."
        },
        {
         "a": "Identity verification for requests",
-        "fb": "Not quite. The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection, as the slide's table suggests."
+        "fb": "Not quite. The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection."
        },
        {
         "a": "The sale or sharing of their personal information",
         "ok": true,
-        "fb": "Right. The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection, as the slide's table suggests."
+        "fb": "Right. The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection."
        }
       ]
      },

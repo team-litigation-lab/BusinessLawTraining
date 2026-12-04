@@ -24,7 +24,7 @@ Every page fits one screen with no scrolling at 1280×720 and up (`.github/scrip
   - **Live Shift** (`liveShift` in `content/dayN.json`): 5 timed events arrive through the day (a call, a text, an email, a portal notice, a calendar alert). For each, the trainee makes the call and writes the reply. Scoring per event: 60 for the right call, 30 for the reply's key points and 10 for answering in time. A model reply is shown afterwards.
   - The page (`js/bl-lab.js`) lists the activities with each one's best. Each activity is started, graded and run again on its own. The lab's score (out of 100) is the average of the activities' bests, with one not yet run counting 0; it is what the Scorecard reads.
 - **Knowledge Check:** each day has 20 questions, with feedback on every answer, scored out of 100. The pass mark is 80 on every graded piece.
-- **Legal review:** the slides have not been corrected yet; every day's `updates` is empty. Where a slide is wrong or outdated, the Practice Lab and Knowledge Check test the current California or federal rule. To correct a slide in the deck, use the slide-correction steps below.
+- **Legal review:** the slides have been corrected (December 2026). 26 corrections across the five days (Day 1: 6, Day 2: 4, Day 3: 8, Day 4: 7, Day 5: 1) are drawn onto the slide images; each day's `updates` lists what changed, on which slides, with official sources, and the deck marks those slides "Updated". The untouched originals are kept in `assets/slides/original/`. To correct another slide, use the slide-correction steps below.
 
 ## Edit content
 Each day lives in `content/dayN.json`, which holds:

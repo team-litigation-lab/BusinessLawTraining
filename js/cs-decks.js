@@ -119,11 +119,27 @@ window.CS_DECKS = {
     "title": "Business Law Glossary: Employment & Operations",
     "section": "Business Law Glossary",
     "text": [
-     "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; must be reasonable in scope and duration. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
+     "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; void for CA employees (B&P 16600), except narrow sale-of-business cases. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
     ],
     "from": "Business Law Training · Day 1, slide 10",
     "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; must be reasonable in scope and duration. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
+    "notes": "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; void for CA employees (B&P 16600), except narrow sale-of-business cases. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc. [Updated December 3, 2026: Employee non-competes are void in California. The slide gave the out-of-state rule that a non-compete must be reasonable in scope and duration. In California, employee non-competes are void and unlawful to enter into or enforce (Bus. & Prof. Code 16600, 16600.1, 16600.5), with narrow exceptions such as the sale of a business (16601-16602.5).]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Employee non-competes are void in California",
+     "text": "The slide gave the out-of-state rule that a non-compete must be reasonable in scope and duration. In California, employee non-competes are void and unlawful to enter into or enforce (Bus. & Prof. Code 16600, 16600.1, 16600.5), with narrow exceptions such as the sale of a business (16601-16602.5).",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Morgan Lewis: California further bolsters its prohibitions on noncompete agreements",
+       "u": "https://www.morganlewis.com/pubs/2023/10/california-further-bolsters-its-prohibitions-on-noncompete-agreements"
+      },
+      {
+       "t": "Holland & Knight: California regulation impacting noncompete agreements",
+       "u": "https://hklaw.com/en/insights/publications/2024/02/california-regulation-impacting-noncompete-agreements-requires"
+      }
+     ]
+    }
    },
    {
     "n": 11,
@@ -299,11 +315,27 @@ window.CS_DECKS = {
     "title": "Professional Entities: Professional Limited Liability Company (PLLC)",
     "section": "Professional Entities, LLPs and Entity Comparison",
     "text": [
-     "Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): a form of LLC specifically for licensed professionals. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
+     "Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): an LLC for licensed professionals. Not available in California. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
     ],
     "from": "Business Law Training · Day 1, slide 25",
     "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): a form of LLC specifically for licensed professionals. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
+    "notes": "Professional Entities, LLPs and Entity Comparison: Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): an LLC for licensed professionals. Not available in California. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations. [Updated December 3, 2026: No PLLCs in California: professionals use a PC. California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.]",
+    "update": {
+     "kind": "Context added",
+     "title": "No PLLCs in California: professionals use a PC",
+     "text": "California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Corp. Code 17701.04 (Justia)",
+       "u": "https://law.justia.com/codes/california/code-corp/title-2-6/article-1/section-17701-04/"
+      },
+      {
+       "t": "California Lawyers Association: Professional services as an LLC?",
+       "u": "https://calawyers.org/business-law/professional-services-as-an-llc-yes-or-no/"
+      }
+     ]
+    }
    },
    {
     "n": 26,
@@ -311,11 +343,27 @@ window.CS_DECKS = {
     "title": "Professional Entities: Legal Assistant Tasks",
     "section": "Professional Entities, LLPs and Entity Comparison",
     "text": [
-     "Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific PLLC formation documents; file Articles of Organization for PLLC with appropriate licensing board approval if required; help prepare a PLLC Operating Agreement."
+     "Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific formation documents; in CA, form a Professional Corporation (ARTS-PC); CA does not permit PLLCs; help prepare PC bylaws (PLLC agreements: other states)."
     ],
     "from": "Business Law Training · Day 1, slide 26",
     "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific PLLC formation documents; file Articles of Organization for PLLC with appropriate licensing board approval if required; help prepare a PLLC Operating Agreement."
+    "notes": "Professional Entities, LLPs and Entity Comparison: Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific formation documents; in CA, form a Professional Corporation (ARTS-PC); CA does not permit PLLCs; help prepare PC bylaws (PLLC agreements: other states). [Updated December 3, 2026: No PLLCs in California: professionals use a PC. California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.]",
+    "update": {
+     "kind": "Context added",
+     "title": "No PLLCs in California: professionals use a PC",
+     "text": "California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Corp. Code 17701.04 (Justia)",
+       "u": "https://law.justia.com/codes/california/code-corp/title-2-6/article-1/section-17701-04/"
+      },
+      {
+       "t": "California Lawyers Association: Professional services as an LLC?",
+       "u": "https://calawyers.org/business-law/professional-services-as-an-llc-yes-or-no/"
+      }
+     ]
+    }
    },
    {
     "n": 27,
@@ -323,11 +371,23 @@ window.CS_DECKS = {
     "title": "Limited Liability Partnership (LLP)",
     "section": "Professional Entities, LLPs and Entity Comparison",
     "text": [
-     "Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: two or more licensed professionals or business partners. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
+     "Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: in CA, only certain licensed professions (e.g., law, accounting) may register. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
     ],
     "from": "Business Law Training · Day 1, slide 27",
     "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: two or more licensed professionals or business partners. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
+    "notes": "Professional Entities, LLPs and Entity Comparison: Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: in CA, only certain licensed professions (e.g., law, accounting) may register. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns). [Updated December 3, 2026: California LLPs: only certain licensed professions. The slide said any two or more licensed professionals or business partners may form an LLP. In California only certain licensed professions, such as law and public accountancy, may register an LLP (Corp. Code 16101).]",
+    "update": {
+     "kind": "Context added",
+     "title": "California LLPs: only certain licensed professions",
+     "text": "The slide said any two or more licensed professionals or business partners may form an LLP. In California only certain licensed professions, such as law and public accountancy, may register an LLP (Corp. Code 16101).",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "State Bar of California: Limited liability partnerships",
+       "u": "https://www.calbar.ca.gov/legal-professionals/entities/limited-liability-partnerships"
+      }
+     ]
+    }
    },
    {
     "n": 28,
@@ -335,11 +395,27 @@ window.CS_DECKS = {
     "title": "Comparison Table of Business Entities",
     "section": "Professional Entities, LLPs and Entity Comparison",
     "text": [
-     "Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only, managed like LLC or corp. Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - 2+ licensed professionals (in some states); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); operating agreement (PLLC) / bylaws (PC). State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); often limited to professionals (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
+     "Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only; managed like a corporation (PC). Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - CA: only certain licensed professions (e.g., law, accounting); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); bylaws (PC); CA does not permit PLLCs. State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); CA: only certain licensed professions (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
     ],
     "from": "Business Law Training · Day 1, slide 28",
     "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only, managed like LLC or corp. Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - 2+ licensed professionals (in some states); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); operating agreement (PLLC) / bylaws (PC). State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); often limited to professionals (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
+    "notes": "Professional Entities, LLPs and Entity Comparison: Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only; managed like a corporation (PC). Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - CA: only certain licensed professions (e.g., law, accounting); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); bylaws (PC); CA does not permit PLLCs. State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); CA: only certain licensed professions (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities). [Updated December 3, 2026: No PLLCs in California: professionals use a PC. California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.]",
+    "update": {
+     "kind": "Context added",
+     "title": "No PLLCs in California: professionals use a PC",
+     "text": "California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Corp. Code 17701.04 (Justia)",
+       "u": "https://law.justia.com/codes/california/code-corp/title-2-6/article-1/section-17701-04/"
+      },
+      {
+       "t": "California Lawyers Association: Professional services as an LLC?",
+       "u": "https://calawyers.org/business-law/professional-services-as-an-llc-yes-or-no/"
+      }
+     ]
+    }
    },
    {
     "n": 29,
@@ -611,11 +687,23 @@ window.CS_DECKS = {
     "title": "Articles of Organization/Incorporation: Comparative Table",
     "section": "Filing Articles of Organization/Incorporation",
     "text": [
-     "Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states. Duration - optional. Stock Information - not required (LLC); required (number of shares, par value) (corporation)."
+     "Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states; required in CA. Duration - optional. Stock Information - not required (LLC); required (number of shares; no par in CA) (corporation)."
     ],
     "from": "Business Law Training · Day 1, slide 51",
     "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states. Duration - optional. Stock Information - not required (LLC); required (number of shares, par value) (corporation)."
+    "notes": "Filing Articles of Organization/Incorporation: Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states; required in CA. Duration - optional. Stock Information - not required (LLC); required (number of shares; no par in CA) (corporation). [Updated December 3, 2026: CA Articles of Incorporation: purpose statement required, no par value. California Articles of Incorporation must include the statutory purpose statement (Corp. Code 202(b)) and state the number of authorized shares. California shares have no par value, so no par value is stated.]",
+    "update": {
+     "kind": "Context added",
+     "title": "CA Articles of Incorporation: purpose statement required, no par value",
+     "text": "California Articles of Incorporation must include the statutory purpose statement (Corp. Code 202(b)) and state the number of authorized shares. California shares have no par value, so no par value is stated.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "California Secretary of State: Articles of Incorporation (Form ARTS-GS)",
+       "u": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+      }
+     ]
+    }
    },
    {
     "n": 52,
@@ -659,11 +747,27 @@ window.CS_DECKS = {
     "title": "What's Next?",
     "section": "Filing Articles of Organization/Incorporation",
     "text": [
-     "What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Initial Report or Statement of Information (required in CA, FL, NY, etc.)."
+     "What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Statement of Information within 90 days of formation (CA); other states vary."
     ],
     "from": "Business Law Training · Day 1, slide 55",
     "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Initial Report or Statement of Information (required in CA, FL, NY, etc.)."
+    "notes": "Filing Articles of Organization/Incorporation: What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Statement of Information within 90 days of formation (CA); other states vary. [Updated December 3, 2026: Statement of Information within 90 days (CA); FL and NY have no initial report. The slide said an initial report or Statement of Information is required in CA, FL, NY and other states. Florida and New York have no initial report. In California, an LLC or corporation files its first Statement of Information within 90 days of formation; other states' rules vary.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Statement of Information within 90 days (CA); FL and NY have no initial report",
+     "text": "The slide said an initial report or Statement of Information is required in CA, FL, NY and other states. Florida and New York have no initial report. In California, an LLC or corporation files its first Statement of Information within 90 days of formation; other states' rules vary.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "California Secretary of State: Statements of Information",
+       "u": "https://www.sos.ca.gov/business-programs/business-entities/statements"
+      },
+      {
+       "t": "New York Department of State: Biennial statements",
+       "u": "https://dos.ny.gov/biennial-statements-business-corporations-and-limited-liability-companies"
+      }
+     ]
+    }
    },
    {
     "n": 56,
@@ -839,11 +943,23 @@ window.CS_DECKS = {
     "title": "Post-Selection Tasks: Step 2 - Draft and File Formation Document",
     "section": "Client Intake and Entity Selection Workflows",
     "text": [
-     "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; Partnership: Partnership Agreement; submit to Secretary of State."
+     "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; LP: Certificate of LP (Form LP-1); LLP: Registration (Form LLP-1); submit to Secretary of State."
     ],
     "from": "Business Law Training · Day 1, slide 70",
     "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; Partnership: Partnership Agreement; submit to Secretary of State."
+    "notes": "Client Intake and Entity Selection Workflows: Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; LP: Certificate of LP (Form LP-1); LLP: Registration (Form LLP-1); submit to Secretary of State. [Updated December 3, 2026: Partnership agreements are not filed with the state. The slide listed the partnership agreement as the formation document submitted to the Secretary of State. A partnership agreement is a private document and is not filed, and a general partnership needs no state filing. A limited partnership files a Certificate of Limited Partnership (Form LP-1) and an LLP files a Registration (Form LLP-1).]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Partnership agreements are not filed with the state",
+     "text": "The slide listed the partnership agreement as the formation document submitted to the Secretary of State. A partnership agreement is a private document and is not filed, and a general partnership needs no state filing. A limited partnership files a Certificate of Limited Partnership (Form LP-1) and an LLP files a Registration (Form LLP-1).",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "California Secretary of State, business entity forms",
+       "u": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+      }
+     ]
+    }
    },
    {
     "n": 71,
@@ -1516,11 +1632,23 @@ window.CS_DECKS = {
     "title": "Organization and Storage: LLC Records",
     "section": "Best Practices for Organization and Storage",
     "text": [
-     "LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations must file bylaws, and many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended."
+     "LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations keep bylaws internally; many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended."
     ],
     "from": "Business Law Training · Day 2, slide 33",
     "handout": "/handouts/bl-day2.pdf",
-    "notes": "Best Practices for Organization and Storage: LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations must file bylaws, and many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended."
+    "notes": "Best Practices for Organization and Storage: LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations keep bylaws internally; many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended. [Updated December 3, 2026: Bylaws are kept by the corporation, not filed. Corporate bylaws are not filed with the state. In California the corporation keeps the original or a copy of its bylaws at its principal executive office (Corp. Code 213).]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Bylaws are kept by the corporation, not filed",
+     "text": "Corporate bylaws are not filed with the state. In California the corporation keeps the original or a copy of its bylaws at its principal executive office (Corp. Code 213).",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Corp. Code section 213",
+       "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=213"
+      }
+     ]
+    }
    },
    {
     "n": 34,
@@ -2152,11 +2280,23 @@ window.CS_DECKS = {
     "title": "Name Protection: Preliminary Trademark Search",
     "section": "Trademark Filing Procedures and Name Protection Methods",
     "text": [
-     "Preliminary Trademark Search. Before filing a federal application: use the USPTO's TESS (Trademark Electronic Search System) to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable)."
+     "Preliminary Trademark Search. Before filing a federal application: use the USPTO Trademark Search system to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable)."
     ],
     "from": "Business Law Training · Day 2, slide 86",
     "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Preliminary Trademark Search. Before filing a federal application: use the USPTO's TESS (Trademark Electronic Search System) to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable)."
+    "notes": "Trademark Filing Procedures and Name Protection Methods: Preliminary Trademark Search. Before filing a federal application: use the USPTO Trademark Search system to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable). [Updated December 3, 2026: TESS retired: use USPTO Trademark Search. The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.]",
+    "update": {
+     "kind": "Rule updated",
+     "title": "TESS retired: use USPTO Trademark Search",
+     "text": "The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "USPTO, Retiring TESS: what to know about the new Trademark Search system",
+       "u": "https://www.uspto.gov/subscription-center/2023/retiring-tess-what-know-about-new-trademark-search-system"
+      }
+     ]
+    }
    },
    {
     "n": 87,
@@ -2176,11 +2316,23 @@ window.CS_DECKS = {
     "title": "Federal Trademark Filing Procedures (USPTO)",
     "section": "Trademark Filing Procedures and Name Protection Methods",
     "text": [
-     "Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO TESS search to ensure the mark isn't already registered. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through TEAS Standard or TEAS Plus on www.uspto.gov. 7. Pay Filing Fee: $250-$350 per class, depending on form used. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce."
+     "Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO Trademark Search to confirm the mark is available. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through the USPTO base application on www.uspto.gov. 7. Pay Filing Fee: $350 per class, plus surcharges if applicable. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce."
     ],
     "from": "Business Law Training · Day 2, slide 88",
     "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO TESS search to ensure the mark isn't already registered. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through TEAS Standard or TEAS Plus on www.uspto.gov. 7. Pay Filing Fee: $250-$350 per class, depending on form used. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce."
+    "notes": "Trademark Filing Procedures and Name Protection Methods: Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO Trademark Search to confirm the mark is available. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through the USPTO base application on www.uspto.gov. 7. Pay Filing Fee: $350 per class, plus surcharges if applicable. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce. [Updated December 3, 2026: USPTO trademark filing: one base application, $350 per class. TEAS Plus and TEAS Standard ended on January 18, 2025. Trademark applications are now filed as a single USPTO base application at $350 per class, plus surcharges if applicable (for example, for free-form identifications or long descriptions).]",
+    "update": {
+     "kind": "Rule updated",
+     "title": "USPTO trademark filing: one base application, $350 per class",
+     "text": "TEAS Plus and TEAS Standard ended on January 18, 2025. Trademark applications are now filed as a single USPTO base application at $350 per class, plus surcharges if applicable (for example, for free-form identifications or long descriptions).",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "USPTO, Summary of 2025 trademark fee changes",
+       "u": "https://www.uspto.gov/trademarks/fees-payment-information/summary-2025-trademark-fee-changes"
+      }
+     ]
+    }
    },
    {
     "n": 89,
@@ -2236,11 +2388,23 @@ window.CS_DECKS = {
     "title": "Legal Assistant Checklist: Trademark Filing Support",
     "section": "Trademark Filing Procedures and Name Protection Methods",
     "text": [
-     "Legal Assistant Checklist - Trademark Filing Support: conduct TESS search; confirm proper class of goods/services; gather required specimens (if filing under use); draft TEAS application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse."
+     "Legal Assistant Checklist - Trademark Filing Support: conduct USPTO Trademark Search; confirm proper class of goods/services; gather required specimens (if filing under use); draft USPTO base application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse."
     ],
     "from": "Business Law Training · Day 2, slide 93",
     "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Legal Assistant Checklist - Trademark Filing Support: conduct TESS search; confirm proper class of goods/services; gather required specimens (if filing under use); draft TEAS application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse."
+    "notes": "Trademark Filing Procedures and Name Protection Methods: Legal Assistant Checklist - Trademark Filing Support: conduct USPTO Trademark Search; confirm proper class of goods/services; gather required specimens (if filing under use); draft USPTO base application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse. [Updated December 3, 2026: TESS retired: use USPTO Trademark Search. The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.]",
+    "update": {
+     "kind": "Rule updated",
+     "title": "TESS retired: use USPTO Trademark Search",
+     "text": "The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "USPTO, Retiring TESS: what to know about the new Trademark Search system",
+       "u": "https://www.uspto.gov/subscription-center/2023/retiring-tess-what-know-about-new-trademark-search-system"
+      }
+     ]
+    }
    },
    {
     "n": 94,
@@ -2248,11 +2412,23 @@ window.CS_DECKS = {
     "title": "Example Scenario: GlowPure",
     "section": "Trademark Filing Procedures and Name Protection Methods",
     "text": [
-     "Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: search TESS for 'GlowPure' conflicts; prepare intent-to-use TEAS application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration."
+     "Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: check USPTO Trademark Search for 'GlowPure'; prepare intent-to-use USPTO base application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration."
     ],
     "from": "Business Law Training · Day 2, slide 94",
     "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: search TESS for 'GlowPure' conflicts; prepare intent-to-use TEAS application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration."
+    "notes": "Trademark Filing Procedures and Name Protection Methods: Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: check USPTO Trademark Search for 'GlowPure'; prepare intent-to-use USPTO base application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration. [Updated December 3, 2026: TESS retired: use USPTO Trademark Search. The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.]",
+    "update": {
+     "kind": "Rule updated",
+     "title": "TESS retired: use USPTO Trademark Search",
+     "text": "The USPTO retired TESS on November 30, 2023 and replaced it with the Trademark Search system. Clearance searches are now run in USPTO Trademark Search.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "USPTO, Retiring TESS: what to know about the new Trademark Search system",
+       "u": "https://www.uspto.gov/subscription-center/2023/retiring-tess-what-know-about-new-trademark-search-system"
+      }
+     ]
+    }
    },
    {
     "n": 95,
@@ -2332,11 +2508,27 @@ window.CS_DECKS = {
     "title": "Apostille vs. Legalization",
     "section": "Notarization and Apostille Procedures for Business Clients",
     "text": [
-     "Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE, China). Issued by: apostille - U.S. Secretary of State or local state authority; legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in Saudi Arabia."
+     "Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE). Issued by: apostille - Secretary of State (state docs) or U.S. Dept. of State (federal docs); legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in the UAE."
     ],
     "from": "Business Law Training · Day 2, slide 101",
     "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE, China). Issued by: apostille - U.S. Secretary of State or local state authority; legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in Saudi Arabia."
+    "notes": "Notarization and Apostille Procedures for Business Clients: Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE). Issued by: apostille - Secretary of State (state docs) or U.S. Dept. of State (federal docs); legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in the UAE. [Updated December 3, 2026: China and Saudi Arabia now accept apostilles. China (November 7, 2023) and Saudi Arabia (December 7, 2022) joined the Hague Apostille Convention, so documents for them need an apostille, not embassy legalization; the UAE still requires legalization. Apostilles come from the state Secretary of State for state documents and the U.S. Department of State for federal documents.]",
+    "update": {
+     "kind": "Rule updated",
+     "title": "China and Saudi Arabia now accept apostilles",
+     "text": "China (November 7, 2023) and Saudi Arabia (December 7, 2022) joined the Hague Apostille Convention, so documents for them need an apostille, not embassy legalization; the UAE still requires legalization. Apostilles come from the state Secretary of State for state documents and the U.S. Department of State for federal documents.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "HCCH, Apostille Convention status table",
+       "u": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+      },
+      {
+       "t": "California Secretary of State, Apostille FAQs",
+       "u": "https://www.sos.ca.gov/notary/apostille-faqs"
+      }
+     ]
+    }
    },
    {
     "n": 102,
@@ -2901,11 +3093,27 @@ window.CS_DECKS = {
     "title": "Chapter 13 Bankruptcy: Repayment Plan",
     "section": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13",
     "text": [
-     "Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits (as of 2025, approx. $2.75M combined secured/unsecured). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home."
+     "Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits ($2.75M combined, cases filed on/after Nov. 10, 2026). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home."
     ],
     "from": "Business Law Training · Day 3, slide 41",
     "handout": "/handouts/bl-day3.pdf",
-    "notes": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13: Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits (as of 2025, approx. $2.75M combined secured/unsecured). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home."
+    "notes": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13: Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits ($2.75M combined, cases filed on/after Nov. 10, 2026). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home. [Updated December 3, 2026: Chapter 13 debt limit: $2.75M combined. The slide's 'as of 2025' figure was wrong: the temporary $2.75 million combined limit lapsed in June 2024. The Bankruptcy Threshold Adjustment Act set a single combined $2.75 million Chapter 13 debt limit for cases filed on or after November 10, 2026.]",
+    "update": {
+     "kind": "Rule updated",
+     "title": "Chapter 13 debt limit: $2.75M combined",
+     "text": "The slide's 'as of 2025' figure was wrong: the temporary $2.75 million combined limit lapsed in June 2024. The Bankruptcy Threshold Adjustment Act set a single combined $2.75 million Chapter 13 debt limit for cases filed on or after November 10, 2026.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "U.S. Bankruptcy Court, N.D. Ill.: Bankruptcy Threshold Adjustment Act signed into law",
+       "u": "https://www.ilnb.uscourts.gov/news/bankruptcy-threshold-adjustment-act-signed-law"
+      },
+      {
+       "t": "H.R. 7730 (119th Congress)",
+       "u": "https://www.congress.gov/bill/119th-congress/house-bill/7730"
+      }
+     ]
+    }
    },
    {
     "n": 42,
@@ -2949,11 +3157,27 @@ window.CS_DECKS = {
     "title": "Bankruptcy: Summary",
     "section": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives",
     "text": [
-     "Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2-4 years depending on state). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines."
+     "Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2 years federal, 11 U.S.C. 548; 4 years in CA, Civ. Code 3439.09). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines."
     ],
     "from": "Business Law Training · Day 3, slide 45",
     "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives: Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2-4 years depending on state). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines."
+    "notes": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives: Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2 years federal, 11 U.S.C. 548; 4 years in CA, Civ. Code 3439.09). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines. [Updated December 3, 2026: Fraudulent transfer lookback: 2 years federal, 4 in California. The bankruptcy trustee can avoid fraudulent transfers made within 2 years before filing (11 U.S.C. 548). Under California's Uniform Voidable Transactions Act, which the trustee can also use, the period is generally 4 years (Civ. Code 3439.09).]",
+    "update": {
+     "kind": "Context added",
+     "title": "Fraudulent transfer lookback: 2 years federal, 4 in California",
+     "text": "The bankruptcy trustee can avoid fraudulent transfers made within 2 years before filing (11 U.S.C. 548). Under California's Uniform Voidable Transactions Act, which the trustee can also use, the period is generally 4 years (Civ. Code 3439.09).",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "11 U.S.C. 548",
+       "u": "https://www.law.cornell.edu/uscode/text/11/548"
+      },
+      {
+       "t": "Cal. Civ. Code 3439.09",
+       "u": "https://codes.findlaw.com/ca/civil-code/civ-sect-3439-09/"
+      }
+     ]
+    }
    },
    {
     "n": 46,
@@ -3009,11 +3233,23 @@ window.CS_DECKS = {
     "title": "Supporting 341 Meetings: Before the Meeting - Calendar and Remind",
     "section": "Supporting 341 Meetings",
     "text": [
-     "Legal assistant's role, before the meeting: Calendar the meeting date (usually 20-40 days after filing). Send reminders to the debtor (client) and attorney."
+     "Legal assistant's role, before the meeting: Calendar the meeting date (21-40 days after filing; up to 50 in Ch. 13). Send reminders to the debtor (client) and attorney."
     ],
     "from": "Business Law Training · Day 3, slide 50",
     "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's role, before the meeting: Calendar the meeting date (usually 20-40 days after filing). Send reminders to the debtor (client) and attorney."
+    "notes": "Legal assistant's role, before the meeting: Calendar the meeting date (21-40 days after filing; up to 50 in Ch. 13). Send reminders to the debtor (client) and attorney. [Updated December 3, 2026: 341 meeting: 21-40 days after filing (up to 50 in Chapter 13). The meeting of creditors is set no fewer than 21 and no more than 40 days after the order for relief in Chapter 7 and 11 cases, and up to 50 days in Chapter 13 (35 in Chapter 12). The slide's '20-40 days' was wrong.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "341 meeting: 21-40 days after filing (up to 50 in Chapter 13)",
+     "text": "The meeting of creditors is set no fewer than 21 and no more than 40 days after the order for relief in Chapter 7 and 11 cases, and up to 50 days in Chapter 13 (35 in Chapter 12). The slide's '20-40 days' was wrong.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Fed. R. Bankr. P. 2003",
+       "u": "https://www.law.cornell.edu/rules/frbp/rule_2003"
+      }
+     ]
+    }
    },
    {
     "n": 51,
@@ -3021,11 +3257,23 @@ window.CS_DECKS = {
     "title": "Supporting 341 Meetings: Before the Meeting - Required Documents",
     "section": "Supporting 341 Meetings",
     "text": [
-     "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax returns (most recent year); proof of identification and Social Security (e.g., driver's license + SSN card)."
+     "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax return to trustee 7+ days pre-meeting; client brings photo ID + SSN proof to the meeting (e.g., driver's license + SSN card)."
     ],
     "from": "Business Law Training · Day 3, slide 51",
     "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax returns (most recent year); proof of identification and Social Security (e.g., driver's license + SSN card)."
+    "notes": "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax return to trustee 7+ days pre-meeting; client brings photo ID + SSN proof to the meeting (e.g., driver's license + SSN card). [Updated December 3, 2026: 341 meeting: tax return goes to the trustee; ID comes to the meeting. The tax return and ID are not filed and served. In Chapter 7 and 13 cases the debtor gives the trustee the most recent federal tax return at least 7 days before the first date set for the 341 meeting (11 U.S.C. 521(e)(2)(A)), and the debtor brings photo ID and proof of Social Security number to the meeting.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "341 meeting: tax return goes to the trustee; ID comes to the meeting",
+     "text": "The tax return and ID are not filed and served. In Chapter 7 and 13 cases the debtor gives the trustee the most recent federal tax return at least 7 days before the first date set for the 341 meeting (11 U.S.C. 521(e)(2)(A)), and the debtor brings photo ID and proof of Social Security number to the meeting.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "11 U.S.C. 521",
+       "u": "https://www.law.cornell.edu/uscode/text/11/521"
+      }
+     ]
+    }
    },
    {
     "n": 52,
@@ -3069,11 +3317,23 @@ window.CS_DECKS = {
     "title": "Managing Communications with Creditors: Initial Notification",
     "section": "Managing Communications with Creditors",
     "text": [
-     "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Filing. You may need to confirm proper service or resend to missing or new creditors."
+     "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Case (Official Form 309). You may need to confirm proper service or resend to missing or new creditors."
     ],
     "from": "Business Law Training · Day 3, slide 55",
     "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Filing. You may need to confirm proper service or resend to missing or new creditors."
+    "notes": "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Case (Official Form 309). You may need to confirm proper service or resend to missing or new creditors. [Updated December 3, 2026: Court's notice to creditors: Official Form 309. The notice the court sends creditors is the Notice of Bankruptcy Case (Official Form 309, in versions by chapter and debtor type), which announces the filing, the 341 meeting and key deadlines.]",
+    "update": {
+     "kind": "Context added",
+     "title": "Court's notice to creditors: Official Form 309",
+     "text": "The notice the court sends creditors is the Notice of Bankruptcy Case (Official Form 309, in versions by chapter and debtor type), which announces the filing, the 341 meeting and key deadlines.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "U.S. Courts: Official Form 309A",
+       "u": "https://www.uscourts.gov/forms/meeting-creditors-notices/notice-chapter-7-bankruptcy-case-no-proof-claim-deadline-individuals"
+      }
+     ]
+    }
    },
    {
     "n": 56,
@@ -3441,11 +3701,23 @@ window.CS_DECKS = {
     "title": "Sample Demand Letters: Return of Property",
     "section": "Drafting Business Demand Letters",
     "text": [
-     "Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may be considered conversion of property, which is subject to civil and criminal penalties. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
+     "Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may constitute conversion, and our client will pursue all available legal remedies. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
     ],
     "from": "Business Law Training · Day 3, slide 86",
     "handout": "/handouts/bl-day3.pdf",
-    "notes": "Drafting Business Demand Letters: Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may be considered conversion of property, which is subject to civil and criminal penalties. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
+    "notes": "Drafting Business Demand Letters: Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may constitute conversion, and our client will pursue all available legal remedies. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]. [Updated December 3, 2026: Demand letter: no threat of criminal penalties. The sample return-of-property letter warned of 'civil and criminal penalties'. California lawyers may not threaten criminal charges to gain an advantage in a civil dispute (Rule of Professional Conduct 3.10), so the letter now says failure to return the property may constitute conversion and the client will pursue all available legal remedies.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Demand letter: no threat of criminal penalties",
+     "text": "The sample return-of-property letter warned of 'civil and criminal penalties'. California lawyers may not threaten criminal charges to gain an advantage in a civil dispute (Rule of Professional Conduct 3.10), so the letter now says failure to return the property may constitute conversion and the client will pursue all available legal remedies.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Rules of Professional Conduct, rule 3.10",
+       "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rules-of-Professional-Conduct-3.pdf"
+      }
+     ]
+    }
    },
    {
     "n": 87,
@@ -3561,11 +3833,27 @@ window.CS_DECKS = {
     "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Asset & Exemption Review",
     "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
     "text": [
-     "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California vs. federal exemptions). Maintain asset valuation documentation."
+     "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California's two systems: CCP 704 vs. CCP 703.140(b)). Maintain asset valuation documentation."
     ],
     "from": "Business Law Training · Day 3, slide 96",
     "handout": "/handouts/bl-day3.pdf",
-    "notes": "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California vs. federal exemptions). Maintain asset valuation documentation."
+    "notes": "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California's two systems: CCP 704 vs. CCP 703.140(b)). Maintain asset valuation documentation. [Updated December 3, 2026: California exemptions: two state systems, not federal. California has opted out of the federal bankruptcy exemptions, so California debtors choose between the general state exemptions (CCP 704) and the alternative set (CCP 703.140(b)). Which to choose is the attorney's advice to give.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "California exemptions: two state systems, not federal",
+     "text": "California has opted out of the federal bankruptcy exemptions, so California debtors choose between the general state exemptions (CCP 704) and the alternative set (CCP 703.140(b)). Which to choose is the attorney's advice to give.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Code Civ. Proc. 703.130",
+       "u": "https://codes.findlaw.com/ca/code-of-civil-procedure/ccp-sect-703-130/"
+      },
+      {
+       "t": "11 U.S.C. 522",
+       "u": "https://www.law.cornell.edu/uscode/text/11/522"
+      }
+     ]
+    }
    },
    {
     "n": 97,
@@ -3729,11 +4017,27 @@ window.CS_DECKS = {
     "title": "Sample Templates: Lease Abandonment Notice",
     "section": "Sample Templates",
     "text": [
-     "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature."
+     "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature. A caption on the slide reads: 'Missouri example only. In California use a Notice of Belief of Abandonment (Civ. Code 1951.3 residential; 1951.35 commercial).'"
     ],
     "from": "Business Law Training · Day 3, slide 110",
     "handout": "/handouts/bl-day3.pdf",
-    "notes": "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature."
+    "notes": "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature. A caption on the slide reads: 'Missouri example only. In California use a Notice of Belief of Abandonment (Civ. Code 1951.3 residential; 1951.35 commercial).' [Updated December 3, 2026: Lease abandonment template is Missouri only. The sample notice is a Missouri form (Sec. 441.065 RSMo, 30 days unpaid rent, 10-day response). In California, a landlord uses a Notice of Belief of Abandonment under Civil Code 1951.3 (residential) or 1951.35 (commercial).]",
+    "update": {
+     "kind": "Context added",
+     "title": "Lease abandonment template is Missouri only",
+     "text": "The sample notice is a Missouri form (Sec. 441.065 RSMo, 30 days unpaid rent, 10-day response). In California, a landlord uses a Notice of Belief of Abandonment under Civil Code 1951.3 (residential) or 1951.35 (commercial).",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Civ. Code 1951.3",
+       "u": "https://codes.findlaw.com/ca/civil-code/civ-sect-1951-3/"
+      },
+      {
+       "t": "Cal. Civ. Code 1951.35",
+       "u": "https://codes.findlaw.com/ca/civil-code/civ-sect-1951-35/"
+      }
+     ]
+    }
    }
   ]
  },
@@ -4142,11 +4446,27 @@ window.CS_DECKS = {
     "title": "Common Litigation Deadlines to Track",
     "section": "Litigation Support: Calendaring",
     "text": [
-     "Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 15 days before hearing. Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction."
+     "Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 16 court days before hearing (CA CCP 1005); 14 days (FRCP 6(c)). Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction."
     ],
     "from": "Business Law Training · Day 4, slide 34",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Calendaring: Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 15 days before hearing. Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction."
+    "notes": "Litigation Support: Calendaring: Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 16 court days before hearing (CA CCP 1005); 14 days (FRCP 6(c)). Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction. [Updated December 3, 2026: Motion papers: 16 court days before the hearing. Slide 34 said motions are filed 15 days before the hearing. In California, moving papers must be filed and served at least 16 court days before the hearing, with more time for mail or electronic service (CCP 1005(b)); in federal court the default is 14 days (FRCP 6(c)) unless a rule or order sets another time.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Motion papers: 16 court days before the hearing",
+     "text": "Slide 34 said motions are filed 15 days before the hearing. In California, moving papers must be filed and served at least 16 court days before the hearing, with more time for mail or electronic service (CCP 1005(b)); in federal court the default is 14 days (FRCP 6(c)) unless a rule or order sets another time.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Code Civ. Proc. § 1005",
+       "u": "https://california.public.law/codes/ca_civ_proc_code_section_1005"
+      },
+      {
+       "t": "FRCP Rule 6",
+       "u": "https://www.law.cornell.edu/rules/frcp/rule_6"
+      }
+     ]
+    }
    },
    {
     "n": 35,
@@ -4226,11 +4546,23 @@ window.CS_DECKS = {
     "title": "Employment Law Basics: I-9 and E-Verify Compliance",
     "section": "Regulatory Compliance: Employment Law Basics",
     "text": [
-     "Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (within 3 business days of hire). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies."
+     "Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (Section 1 by first day of work; Section 2 within 3 business days). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies."
     ],
     "from": "Business Law Training · Day 4, slide 41",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (within 3 business days of hire). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies."
+    "notes": "Regulatory Compliance: Employment Law Basics: Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (Section 1 by first day of work; Section 2 within 3 business days). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies. [Updated December 3, 2026: Form I-9: Section 1 by day one, Section 2 within 3 business days. Slides 41 and 42 said Form I-9 must be completed within 3 business days of hire. The employee must complete Section 1 by the first day of work for pay, and the employer must complete Section 2 within 3 business days of the employee's first day of work.]",
+    "update": {
+     "kind": "Context added",
+     "title": "Form I-9: Section 1 by day one, Section 2 within 3 business days",
+     "text": "Slides 41 and 42 said Form I-9 must be completed within 3 business days of hire. The employee must complete Section 1 by the first day of work for pay, and the employer must complete Section 2 within 3 business days of the employee's first day of work.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "USCIS: Complete and Correct Form I-9",
+       "u": "https://www.uscis.gov/i-9-central/complete-and-correct-form-i-9"
+      }
+     ]
+    }
    },
    {
     "n": 42,
@@ -4238,11 +4570,23 @@ window.CS_DECKS = {
     "title": "What Is Form I-9?",
     "section": "Regulatory Compliance: Employment Law Basics",
     "text": [
-     "What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Must be completed within 3 business days of hire. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.)"
+     "What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Sec. 1 by first day; Sec. 2 within 3 business days. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.)"
     ],
     "from": "Business Law Training · Day 4, slide 42",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Must be completed within 3 business days of hire. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.)"
+    "notes": "Regulatory Compliance: Employment Law Basics: What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Sec. 1 by first day; Sec. 2 within 3 business days. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.) [Updated December 3, 2026: Form I-9: Section 1 by day one, Section 2 within 3 business days. Slides 41 and 42 said Form I-9 must be completed within 3 business days of hire. The employee must complete Section 1 by the first day of work for pay, and the employer must complete Section 2 within 3 business days of the employee's first day of work.]",
+    "update": {
+     "kind": "Context added",
+     "title": "Form I-9: Section 1 by day one, Section 2 within 3 business days",
+     "text": "Slides 41 and 42 said Form I-9 must be completed within 3 business days of hire. The employee must complete Section 1 by the first day of work for pay, and the employer must complete Section 2 within 3 business days of the employee's first day of work.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "USCIS: Complete and Correct Form I-9",
+       "u": "https://www.uscis.gov/i-9-central/complete-and-correct-form-i-9"
+      }
+     ]
+    }
    },
    {
     "n": 43,
@@ -4250,11 +4594,23 @@ window.CS_DECKS = {
     "title": "What Is FLSA?",
     "section": "Regulatory Compliance: Employment Law Basics",
     "text": [
-     "What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Covers meal/rest break laws in conjunction with state laws (e.g., CA, NY)."
+     "What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Does not require meal/rest breaks; state laws (e.g., CA, NY) do."
     ],
     "from": "Business Law Training · Day 4, slide 43",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Covers meal/rest break laws in conjunction with state laws (e.g., CA, NY)."
+    "notes": "Regulatory Compliance: Employment Law Basics: What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Does not require meal/rest breaks; state laws (e.g., CA, NY) do. [Updated December 3, 2026: The FLSA does not require meal or rest breaks. Slide 43 said the FLSA covers meal and rest break laws together with state law. Federal law does not require meal or rest breaks; where they are required, it is under state law, such as California's and New York's.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "The FLSA does not require meal or rest breaks",
+     "text": "Slide 43 said the FLSA covers meal and rest break laws together with state law. Federal law does not require meal or rest breaks; where they are required, it is under state law, such as California's and New York's.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "U.S. Department of Labor: Breaks and Meal Periods",
+       "u": "https://www.dol.gov/general/topic/workhours/breaks"
+      }
+     ]
+    }
    },
    {
     "n": 44,
@@ -4262,11 +4618,23 @@ window.CS_DECKS = {
     "title": "What Is the EEOC?",
     "section": "Regulatory Compliance: Employment Law Basics",
     "text": [
-     "What is the EEOC? The slide's opening line repeats the FLSA definition ('FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL)'); the EEOC is in fact the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies."
+     "What is the EEOC? EEOC stands for the U.S. Equal Employment Opportunity Commission, which enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies."
     ],
     "from": "Business Law Training · Day 4, slide 44",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: What is the EEOC? The slide's opening line repeats the FLSA definition ('FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL)'); the EEOC is in fact the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies."
+    "notes": "Regulatory Compliance: Employment Law Basics: What is the EEOC? EEOC stands for the U.S. Equal Employment Opportunity Commission, which enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies. [Updated December 3, 2026: EEOC slide now defines the EEOC. Slide 44's opening line repeated the FLSA definition. It now says the EEOC is the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "EEOC slide now defines the EEOC",
+     "text": "Slide 44's opening line repeated the FLSA definition. It now says the EEOC is the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "EEOC: Overview",
+       "u": "https://www.eeoc.gov/overview"
+      }
+     ]
+    }
    },
    {
     "n": 45,
@@ -4286,11 +4654,23 @@ window.CS_DECKS = {
     "title": "Key Data Privacy Laws to Know",
     "section": "Regulatory Compliance: Data Privacy",
     "text": [
-     "Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): grants CA residents the right to know, delete, and opt out of data collection; businesses serving CA residents and meeting revenue thresholds. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state."
+     "Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): right to know, delete, correct & opt out of sale/sharing of personal info; businesses in CA meeting one threshold: $26.625M revenue, 100K consumers, or 50% revenue from selling/sharing data. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state."
     ],
     "from": "Business Law Training · Day 4, slide 46",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): grants CA residents the right to know, delete, and opt out of data collection; businesses serving CA residents and meeting revenue thresholds. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state."
+    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): right to know, delete, correct & opt out of sale/sharing of personal info; businesses in CA meeting one threshold: $26.625M revenue, 100K consumers, or 50% revenue from selling/sharing data. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state. [Updated December 3, 2026: CCPA rights and thresholds (as amended by the CPRA). Slide 46 described CCPA rights as know, delete and opt out of data collection, and said it applies to businesses meeting revenue thresholds. Consumers now have the rights to know, delete and correct their personal information and to opt out of its sale or sharing (not collection). A business is covered if it meets any one threshold: annual gross revenue over $26,625,000 (as adjusted), buying, selling or sharing personal information of 100,000 or more consumers or households, or earning 50% or more of revenue from selling or sharing it.]",
+    "update": {
+     "kind": "Rule updated",
+     "title": "CCPA rights and thresholds (as amended by the CPRA)",
+     "text": "Slide 46 described CCPA rights as know, delete and opt out of data collection, and said it applies to businesses meeting revenue thresholds. Consumers now have the rights to know, delete and correct their personal information and to opt out of its sale or sharing (not collection). A business is covered if it meets any one threshold: annual gross revenue over $26,625,000 (as adjusted), buying, selling or sharing personal information of 100,000 or more consumers or households, or earning 50% or more of revenue from selling or sharing it.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "California Privacy Protection Agency: FAQs",
+       "u": "https://cppa.ca.gov/faq.html"
+      }
+     ]
+    }
    },
    {
     "n": 47,
@@ -4346,11 +4726,27 @@ window.CS_DECKS = {
     "title": "Data Privacy - Track and Log Consumer Requests",
     "section": "Regulatory Compliance: Data Privacy",
     "text": [
-     "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (usually within 30-45 days)."
+     "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (CCPA: 45 days; opt-outs 15 business days; GDPR: 1 month)."
     ],
     "from": "Business Law Training · Day 4, slide 51",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (usually within 30-45 days)."
+    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (CCPA: 45 days; opt-outs 15 business days; GDPR: 1 month). [Updated December 3, 2026: Privacy request deadlines: CCPA 45 days, GDPR 1 month. Slide 51 said privacy requests are usually answered within 30-45 days. Under the CCPA, businesses must respond to requests to know, delete or correct within 45 calendar days (extendable once by 45 days with notice) and act on opt-out requests within 15 business days; under the GDPR the deadline is one month, extendable in some cases.]",
+    "update": {
+     "kind": "Context added",
+     "title": "Privacy request deadlines: CCPA 45 days, GDPR 1 month",
+     "text": "Slide 51 said privacy requests are usually answered within 30-45 days. Under the CCPA, businesses must respond to requests to know, delete or correct within 45 calendar days (extendable once by 45 days with notice) and act on opt-out requests within 15 business days; under the GDPR the deadline is one month, extendable in some cases.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "California Privacy Protection Agency: FAQs",
+       "u": "https://cppa.ca.gov/faq.html"
+      },
+      {
+       "t": "GDPR Article 12(3) (EUR-Lex)",
+       "u": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      }
+     ]
+    }
    },
    {
     "n": 52,
@@ -4691,26 +5087,50 @@ window.CS_DECKS = {
    {
     "n": 80,
     "img": "/decks/bl-day4/80.webp",
-    "title": "Sample Resolutions: Name Change, New Officers, Dissolving a Subsidiary",
+    "title": "Sample Resolutions: Name Change, Amended Bylaws, Dissolving a Subsidiary",
     "section": "Updating Corporate Records and Drafting Resolutions After M&A",
     "text": [
-     "Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Appoint New Officers (the text under this heading is actually the bylaws resolution): RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law."
+     "Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Approve Amended and Restated Bylaws / Operating Agreement: RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law."
     ],
     "from": "Business Law Training · Day 4, slide 80",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Appoint New Officers (the text under this heading is actually the bylaws resolution): RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law."
+    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Approve Amended and Restated Bylaws / Operating Agreement: RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law. [Updated December 3, 2026: Sample resolution headings swapped back. On slides 80 and 81 the headings 'Resolution to Appoint New Officers' and 'Resolution to Approve Amended and Restated Bylaws / Operating Agreement' sat over each other's text. Each heading now sits over its own resolution.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Sample resolution headings swapped back",
+     "text": "On slides 80 and 81 the headings 'Resolution to Appoint New Officers' and 'Resolution to Approve Amended and Restated Bylaws / Operating Agreement' sat over each other's text. Each heading now sits over its own resolution.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "California Secretary of State: Business Entities",
+       "u": "https://www.sos.ca.gov/business-programs/business-entities"
+      }
+     ]
+    }
    },
    {
     "n": 81,
     "img": "/decks/bl-day4/81.webp",
-    "title": "Sample Resolutions: Amended Bylaws / Officers and Bank Accounts",
+    "title": "Sample Resolutions: New Officers and Bank Accounts",
     "section": "Updating Corporate Records and Drafting Resolutions After M&A",
     "text": [
-     "Resolution to Approve Amended and Restated Bylaws / Operating Agreement (the text under this heading is actually the officer appointment resolution): RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]."
+     "Resolution to Appoint New Officers: RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]."
     ],
     "from": "Business Law Training · Day 4, slide 81",
     "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Resolution to Approve Amended and Restated Bylaws / Operating Agreement (the text under this heading is actually the officer appointment resolution): RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]."
+    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Resolution to Appoint New Officers: RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]. [Updated December 3, 2026: Sample resolution headings swapped back. On slides 80 and 81 the headings 'Resolution to Appoint New Officers' and 'Resolution to Approve Amended and Restated Bylaws / Operating Agreement' sat over each other's text. Each heading now sits over its own resolution.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Sample resolution headings swapped back",
+     "text": "On slides 80 and 81 the headings 'Resolution to Appoint New Officers' and 'Resolution to Approve Amended and Restated Bylaws / Operating Agreement' sat over each other's text. Each heading now sits over its own resolution.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "California Secretary of State: Business Entities",
+       "u": "https://www.sos.ca.gov/business-programs/business-entities"
+      }
+     ]
+    }
    },
    {
     "n": 82,
@@ -5263,11 +5683,23 @@ window.CS_DECKS = {
     "title": "Judge's Website: Rules for Ex Parte Applications or Emergency Motions",
     "section": "Utilization of Judge's Website: What You Will Find",
     "text": [
-     "Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to the opposing party within a certain time frame (e.g., 24 hours before filing); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly."
+     "Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to all parties by 10:00 a.m. the court day before the hearing (CRC 3.1203); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly."
     ],
     "from": "Business Law Training · Day 5, slide 22",
     "handout": "/handouts/bl-day5.pdf",
-    "notes": "Utilization of Judge's Website: What You Will Find: Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to the opposing party within a certain time frame (e.g., 24 hours before filing); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly."
+    "notes": "Utilization of Judge's Website: What You Will Find: Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to all parties by 10:00 a.m. the court day before the hearing (CRC 3.1203); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly. [Updated December 3, 2026: Ex parte notice: 10 a.m. the court day before. Slide 22 gave '24 hours before filing' as an example notice period for ex parte applications. In California, notice to all parties must be given no later than 10:00 a.m. the court day before the ex parte appearance, absent a showing of exceptional circumstances (Cal. Rules of Court, rule 3.1203(a)). The slide now states that rule.]",
+    "update": {
+     "kind": "Error corrected",
+     "title": "Ex parte notice: 10 a.m. the court day before",
+     "text": "Slide 22 gave '24 hours before filing' as an example notice period for ex parte applications. In California, notice to all parties must be given no later than 10:00 a.m. the court day before the ex parte appearance, absent a showing of exceptional circumstances (Cal. Rules of Court, rule 3.1203(a)). The slide now states that rule.",
+     "reviewed": "December 3, 2026",
+     "sources": [
+      {
+       "t": "Cal. Rules of Court, rule 3.1203",
+       "u": "https://courts.ca.gov/cms/rules/index.cfm?title=three&linkid=rule3_1203"
+      }
+     ]
+    }
    },
    {
     "n": 23,
