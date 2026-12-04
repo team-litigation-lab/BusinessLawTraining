@@ -506,7 +506,7 @@
   {
    "n": 41,
    "title": "Chapter 13 Bankruptcy: Repayment Plan",
-   "text": "Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits (as of 2025, approx. $2.75M combined secured/unsecured). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home."
+   "text": "Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits ($2.75M combined, cases filed on/after Nov. 10, 2026). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home."
   },
   {
    "n": 42,
@@ -526,7 +526,7 @@
   {
    "n": 45,
    "title": "Bankruptcy: Summary",
-   "text": "Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2-4 years depending on state). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines."
+   "text": "Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2 years federal, 11 U.S.C. 548; 4 years in CA, Civ. Code 3439.09). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines."
   },
   {
    "n": 46,
@@ -551,12 +551,12 @@
   {
    "n": 50,
    "title": "Supporting 341 Meetings: Before the Meeting - Calendar and Remind",
-   "text": "Legal assistant's role, before the meeting: Calendar the meeting date (usually 20-40 days after filing). Send reminders to the debtor (client) and attorney."
+   "text": "Legal assistant's role, before the meeting: Calendar the meeting date (21-40 days after filing; up to 50 in Ch. 13). Send reminders to the debtor (client) and attorney."
   },
   {
    "n": 51,
    "title": "Supporting 341 Meetings: Before the Meeting - Required Documents",
-   "text": "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax returns (most recent year); proof of identification and Social Security (e.g., driver's license + SSN card)."
+   "text": "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax return to trustee 7+ days pre-meeting; client brings photo ID + SSN proof to the meeting (e.g., driver's license + SSN card)."
   },
   {
    "n": 52,
@@ -576,7 +576,7 @@
   {
    "n": 55,
    "title": "Managing Communications with Creditors: Initial Notification",
-   "text": "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Filing. You may need to confirm proper service or resend to missing or new creditors."
+   "text": "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Case (Official Form 309). You may need to confirm proper service or resend to missing or new creditors."
   },
   {
    "n": 56,
@@ -731,7 +731,7 @@
   {
    "n": 86,
    "title": "Sample Demand Letters: Return of Property",
-   "text": "Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may be considered conversion of property, which is subject to civil and criminal penalties. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
+   "text": "Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may constitute conversion, and our client will pursue all available legal remedies. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
   },
   {
    "n": 87,
@@ -781,7 +781,7 @@
   {
    "n": 96,
    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Asset & Exemption Review",
-   "text": "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California vs. federal exemptions). Maintain asset valuation documentation."
+   "text": "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California's two systems: CCP 704 vs. CCP 703.140(b)). Maintain asset valuation documentation."
   },
   {
    "n": 97,
@@ -851,7 +851,7 @@
   {
    "n": 110,
    "title": "Sample Templates: Lease Abandonment Notice",
-   "text": "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature."
+   "text": "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature. A caption on the slide reads: 'Missouri example only. In California use a Notice of Belief of Abandonment (Civ. Code 1951.3 residential; 1951.35 commercial).'"
   },
   {
    "n": 111,
@@ -859,7 +859,136 @@
    "text": "Closing slide: 'Thank You!' with the scales-of-justice icon over a photo of a team stacking their hands together."
   }
  ],
- "updates": [],
+ "updates": [
+  {
+   "kind": "Outdated",
+   "title": "Chapter 13 debt limit: $2.75M combined",
+   "text": "The slide's 'as of 2025' figure was wrong: the temporary $2.75 million combined limit lapsed in June 2024. The Bankruptcy Threshold Adjustment Act set a single combined $2.75 million Chapter 13 debt limit for cases filed on or after November 10, 2026.",
+   "slides": [
+    41
+   ],
+   "sources": [
+    {
+     "label": "U.S. Bankruptcy Court, N.D. Ill.: Bankruptcy Threshold Adjustment Act signed into law",
+     "url": "https://www.ilnb.uscourts.gov/news/bankruptcy-threshold-adjustment-act-signed-law"
+    },
+    {
+     "label": "H.R. 7730 (119th Congress)",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7730"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "Fraudulent transfer lookback: 2 years federal, 4 in California",
+   "text": "The bankruptcy trustee can avoid fraudulent transfers made within 2 years before filing (11 U.S.C. 548). Under California's Uniform Voidable Transactions Act, which the trustee can also use, the period is generally 4 years (Civ. Code 3439.09).",
+   "slides": [
+    45
+   ],
+   "sources": [
+    {
+     "label": "11 U.S.C. 548",
+     "url": "https://www.law.cornell.edu/uscode/text/11/548"
+    },
+    {
+     "label": "Cal. Civ. Code 3439.09",
+     "url": "https://codes.findlaw.com/ca/civil-code/civ-sect-3439-09/"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "341 meeting: 21-40 days after filing (up to 50 in Chapter 13)",
+   "text": "The meeting of creditors is set no fewer than 21 and no more than 40 days after the order for relief in Chapter 7 and 11 cases, and up to 50 days in Chapter 13 (35 in Chapter 12). The slide's '20-40 days' was wrong.",
+   "slides": [
+    50
+   ],
+   "sources": [
+    {
+     "label": "Fed. R. Bankr. P. 2003",
+     "url": "https://www.law.cornell.edu/rules/frbp/rule_2003"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "341 meeting: tax return goes to the trustee; ID comes to the meeting",
+   "text": "The tax return and ID are not filed and served. In Chapter 7 and 13 cases the debtor gives the trustee the most recent federal tax return at least 7 days before the first date set for the 341 meeting (11 U.S.C. 521(e)(2)(A)), and the debtor brings photo ID and proof of Social Security number to the meeting.",
+   "slides": [
+    51
+   ],
+   "sources": [
+    {
+     "label": "11 U.S.C. 521",
+     "url": "https://www.law.cornell.edu/uscode/text/11/521"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "Court's notice to creditors: Official Form 309",
+   "text": "The notice the court sends creditors is the Notice of Bankruptcy Case (Official Form 309, in versions by chapter and debtor type), which announces the filing, the 341 meeting and key deadlines.",
+   "slides": [
+    55
+   ],
+   "sources": [
+    {
+     "label": "U.S. Courts: Official Form 309A",
+     "url": "https://www.uscourts.gov/forms/meeting-creditors-notices/notice-chapter-7-bankruptcy-case-no-proof-claim-deadline-individuals"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "Demand letter: no threat of criminal penalties",
+   "text": "The sample return-of-property letter warned of 'civil and criminal penalties'. California lawyers may not threaten criminal charges to gain an advantage in a civil dispute (Rule of Professional Conduct 3.10), so the letter now says failure to return the property may constitute conversion and the client will pursue all available legal remedies.",
+   "slides": [
+    86
+   ],
+   "sources": [
+    {
+     "label": "Cal. Rules of Professional Conduct, rule 3.10",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rules-of-Professional-Conduct-3.pdf"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "California exemptions: two state systems, not federal",
+   "text": "California has opted out of the federal bankruptcy exemptions, so California debtors choose between the general state exemptions (CCP 704) and the alternative set (CCP 703.140(b)). Which to choose is the attorney's advice to give.",
+   "slides": [
+    96
+   ],
+   "sources": [
+    {
+     "label": "Cal. Code Civ. Proc. 703.130",
+     "url": "https://codes.findlaw.com/ca/code-of-civil-procedure/ccp-sect-703-130/"
+    },
+    {
+     "label": "11 U.S.C. 522",
+     "url": "https://www.law.cornell.edu/uscode/text/11/522"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "Lease abandonment template is Missouri only",
+   "text": "The sample notice is a Missouri form (Sec. 441.065 RSMo, 30 days unpaid rent, 10-day response). In California, a landlord uses a Notice of Belief of Abandonment under Civil Code 1951.3 (residential) or 1951.35 (commercial).",
+   "slides": [
+    110
+   ],
+   "sources": [
+    {
+     "label": "Cal. Civ. Code 1951.3",
+     "url": "https://codes.findlaw.com/ca/civil-code/civ-sect-1951-3/"
+    },
+    {
+     "label": "Cal. Civ. Code 1951.35",
+     "url": "https://codes.findlaw.com/ca/civil-code/civ-sect-1951-35/"
+    }
+   ]
+  }
+ ],
  "practiceLab": {
   "title": "Practice Lab: The Takahara File",
   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
@@ -1010,7 +1139,7 @@
        3,
        4
       ],
-      "explanation": "Before the meeting the assistant makes sure the schedules, the Statement of Financial Affairs, the most recent tax return and identification are filed or ready, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case.",
+      "explanation": "Before the meeting the assistant makes sure the schedules and the Statement of Financial Affairs are filed, the most recent tax return is filed or provided to the trustee, and the client's photo ID and proof of Social Security number are ready to bring to the meeting, and organizes financial documents such as bank statements, leases and contracts. An LLC cannot file Chapter 13, and Midori's will has nothing to do with the company's case.",
       "slideRef": 51
      },
      {

@@ -158,7 +158,7 @@
    "summary": "After closing, corporate records must reflect the new owners, management and any entity changes. The deck lists the records to update, gives sample resolutions, a drafting checklist and a table of common post-M&A resolutions.",
    "keyPoints": [
     "Update banking and tax records (for example IRS Form 8822-B), the minute book, the entity name, officers and directors, bylaws or the operating agreement, the registered agent, annual filings and the stock ledger or cap table.",
-    "Sample resolutions: name change, appointing officers, adopting amended and restated bylaws, bank account authority and dissolving a subsidiary. On slides 80-81 the officer and bylaw headings are swapped.",
+    "Sample resolutions: name change, appointing officers, adopting amended and restated bylaws, bank account authority and dissolving a subsidiary.",
     "Drafting checklist: exact entity name and jurisdiction, date and place of the meeting or consent, the right format (board, member or manager), authorized signatories, exhibits, and editable and PDF versions saved to the DMS.",
     "Common post-M&A resolutions: approving or ratifying the deal, appointing officers or directors, adopting bylaws or an OA, opening bank accounts, filing documents, approving a name change and dissolving subsidiaries.",
     "Legal assistants prepare drafts for attorney review."
@@ -454,7 +454,7 @@
   {
    "n": 34,
    "title": "Common Litigation Deadlines to Track",
-   "text": "Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 15 days before hearing. Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction."
+   "text": "Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 16 court days before hearing (CA CCP 1005); 14 days (FRCP 6(c)). Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction."
   },
   {
    "n": 35,
@@ -489,22 +489,22 @@
   {
    "n": 41,
    "title": "Employment Law Basics: I-9 and E-Verify Compliance",
-   "text": "Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (within 3 business days of hire). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies."
+   "text": "Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (Section 1 by first day of work; Section 2 within 3 business days). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies."
   },
   {
    "n": 42,
    "title": "What Is Form I-9?",
-   "text": "What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Must be completed within 3 business days of hire. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.)"
+   "text": "What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Sec. 1 by first day; Sec. 2 within 3 business days. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.)"
   },
   {
    "n": 43,
    "title": "What Is FLSA?",
-   "text": "What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Covers meal/rest break laws in conjunction with state laws (e.g., CA, NY)."
+   "text": "What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Does not require meal/rest breaks; state laws (e.g., CA, NY) do."
   },
   {
    "n": 44,
    "title": "What Is the EEOC?",
-   "text": "What is the EEOC? The slide's opening line repeats the FLSA definition ('FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL)'); the EEOC is in fact the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies."
+   "text": "What is the EEOC? EEOC stands for the U.S. Equal Employment Opportunity Commission, which enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies."
   },
   {
    "n": 45,
@@ -514,7 +514,7 @@
   {
    "n": 46,
    "title": "Key Data Privacy Laws to Know",
-   "text": "Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): grants CA residents the right to know, delete, and opt out of data collection; businesses serving CA residents and meeting revenue thresholds. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state."
+   "text": "Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): right to know, delete, correct & opt out of sale/sharing of personal info; businesses in CA meeting one threshold: $26.625M revenue, 100K consumers, or 50% revenue from selling/sharing data. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state."
   },
   {
    "n": 47,
@@ -539,7 +539,7 @@
   {
    "n": 51,
    "title": "Data Privacy - Track and Log Consumer Requests",
-   "text": "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (usually within 30-45 days)."
+   "text": "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (CCPA: 45 days; opt-outs 15 business days; GDPR: 1 month)."
   },
   {
    "n": 52,
@@ -683,13 +683,13 @@
   },
   {
    "n": 80,
-   "title": "Sample Resolutions: Name Change, New Officers, Dissolving a Subsidiary",
-   "text": "Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Appoint New Officers (the text under this heading is actually the bylaws resolution): RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law."
+   "title": "Sample Resolutions: Name Change, Amended Bylaws, Dissolving a Subsidiary",
+   "text": "Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Approve Amended and Restated Bylaws / Operating Agreement: RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law."
   },
   {
    "n": 81,
-   "title": "Sample Resolutions: Amended Bylaws / Officers and Bank Accounts",
-   "text": "Resolution to Approve Amended and Restated Bylaws / Operating Agreement (the text under this heading is actually the officer appointment resolution): RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]."
+   "title": "Sample Resolutions: New Officers and Bank Accounts",
+   "text": "Resolution to Appoint New Officers: RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]."
   },
   {
    "n": 82,
@@ -817,7 +817,112 @@
    "text": "Closing slide: 'Thank You!' with the Legal Support Help logo and a scales-of-justice icon over a photo of a team stacking their hands together."
   }
  ],
- "updates": [],
+ "updates": [
+  {
+   "kind": "Slide error",
+   "title": "Motion papers: 16 court days before the hearing",
+   "text": "Slide 34 said motions are filed 15 days before the hearing. In California, moving papers must be filed and served at least 16 court days before the hearing, with more time for mail or electronic service (CCP 1005(b)); in federal court the default is 14 days (FRCP 6(c)) unless a rule or order sets another time.",
+   "slides": [
+    34
+   ],
+   "sources": [
+    {
+     "label": "Cal. Code Civ. Proc. § 1005",
+     "url": "https://california.public.law/codes/ca_civ_proc_code_section_1005"
+    },
+    {
+     "label": "FRCP Rule 6",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_6"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "The FLSA does not require meal or rest breaks",
+   "text": "Slide 43 said the FLSA covers meal and rest break laws together with state law. Federal law does not require meal or rest breaks; where they are required, it is under state law, such as California's and New York's.",
+   "slides": [
+    43
+   ],
+   "sources": [
+    {
+     "label": "U.S. Department of Labor: Breaks and Meal Periods",
+     "url": "https://www.dol.gov/general/topic/workhours/breaks"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "EEOC slide now defines the EEOC",
+   "text": "Slide 44's opening line repeated the FLSA definition. It now says the EEOC is the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws.",
+   "slides": [
+    44
+   ],
+   "sources": [
+    {
+     "label": "EEOC: Overview",
+     "url": "https://www.eeoc.gov/overview"
+    }
+   ]
+  },
+  {
+   "kind": "Outdated",
+   "title": "CCPA rights and thresholds (as amended by the CPRA)",
+   "text": "Slide 46 described CCPA rights as know, delete and opt out of data collection, and said it applies to businesses meeting revenue thresholds. Consumers now have the rights to know, delete and correct their personal information and to opt out of its sale or sharing (not collection). A business is covered if it meets any one threshold: annual gross revenue over $26,625,000 (as adjusted), buying, selling or sharing personal information of 100,000 or more consumers or households, or earning 50% or more of revenue from selling or sharing it.",
+   "slides": [
+    46
+   ],
+   "sources": [
+    {
+     "label": "California Privacy Protection Agency: FAQs",
+     "url": "https://cppa.ca.gov/faq.html"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "Sample resolution headings swapped back",
+   "text": "On slides 80 and 81 the headings 'Resolution to Appoint New Officers' and 'Resolution to Approve Amended and Restated Bylaws / Operating Agreement' sat over each other's text. Each heading now sits over its own resolution.",
+   "slides": [
+    80,
+    81
+   ],
+   "sources": [
+    {
+     "label": "California Secretary of State: Business Entities",
+     "url": "https://www.sos.ca.gov/business-programs/business-entities"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "Form I-9: Section 1 by day one, Section 2 within 3 business days",
+   "text": "Slides 41 and 42 said Form I-9 must be completed within 3 business days of hire. The employee must complete Section 1 by the first day of work for pay, and the employer must complete Section 2 within 3 business days of the employee's first day of work.",
+   "slides": [
+    41,
+    42
+   ],
+   "sources": [
+    {
+     "label": "USCIS: Complete and Correct Form I-9",
+     "url": "https://www.uscis.gov/i-9-central/complete-and-correct-form-i-9"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "Privacy request deadlines: CCPA 45 days, GDPR 1 month",
+   "text": "Slide 51 said privacy requests are usually answered within 30-45 days. Under the CCPA, businesses must respond to requests to know, delete or correct within 45 calendar days (extendable once by 45 days with notice) and act on opt-out requests within 15 business days; under the GDPR the deadline is one month, extendable in some cases.",
+   "slides": [
+    51
+   ],
+   "sources": [
+    {
+     "label": "California Privacy Protection Agency: FAQs",
+     "url": "https://cppa.ca.gov/faq.html"
+    }
+   ]
+  }
+ ],
  "practiceLab": {
   "title": "Practice Lab: The Valdivia File",
   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
@@ -1389,7 +1494,7 @@
     "5 court days"
    ],
    "answer": 1,
-   "explanation": "Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. The slide's '15 days before hearing' is not correct for California (or for federal court, where FRCP 6(c) uses 14 days unless a rule or order says otherwise). Always confirm the rule and the date with the attorney.",
+   "explanation": "Under CCP 1005(b), moving papers must be filed and served at least 16 court days before the hearing, with more time added for mail, overnight or electronic service. In federal court, FRCP 6(c) uses 14 days unless a rule or order says otherwise. Always confirm the rule and the date with the attorney.",
    "slideRef": 34
   },
   {
@@ -1449,7 +1554,7 @@
     "A private mediation service; the employer may ignore the charge"
    ],
    "answer": 1,
-   "explanation": "The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. (The slide's first line repeats the FLSA definition by mistake.) California's counterpart is the Civil Rights Department.",
+   "explanation": "The EEOC is the federal agency that enforces federal anti-discrimination laws. It handles charges, may mediate, investigate or sue, and usually asks for a position statement, often within 30 days. California's counterpart is the Civil Rights Department.",
    "slideRef": 44
   },
   {
@@ -1473,7 +1578,7 @@
     "The sale or sharing of their personal information"
    ],
    "answer": 3,
-   "explanation": "The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection, as the slide's table suggests.",
+   "explanation": "The CCPA gives consumers the rights to know, delete and correct their personal information and to opt out of its sale or sharing (and to limit use of sensitive personal information). It does not give a general right to opt out of collection.",
    "slideRef": 46
   },
   {
