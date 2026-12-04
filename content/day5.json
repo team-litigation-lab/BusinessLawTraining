@@ -397,7 +397,7 @@
   {
    "n": 22,
    "title": "Judge's Website: Rules for Ex Parte Applications or Emergency Motions",
-   "text": "Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to the opposing party within a certain time frame (e.g., 24 hours before filing); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly."
+   "text": "Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to all parties by 10:00 a.m. the court day before the hearing (CRC 3.1203); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly."
   },
   {
    "n": 23,
@@ -800,7 +800,15 @@
    "text": "Closing slide: 'Thank You!' beside an orange scales-of-justice icon, over a photo of a team stacking their hands together in the center."
   }
  ],
- "updates": [],
+ "updates": [
+  {
+   "kind": "Slide error",
+   "title": "Ex parte notice: 10 a.m. the court day before",
+   "text": "Slide 22 gave '24 hours before filing' as an example notice period for ex parte applications. In California, notice to all parties must be given no later than 10:00 a.m. the court day before the ex parte appearance, absent a showing of exceptional circumstances (Cal. Rules of Court, rule 3.1203(a)). The slide now states that rule.",
+   "slides": [22],
+   "sources": [{"label": "Cal. Rules of Court, rule 3.1203", "url": "https://courts.ca.gov/cms/rules/index.cfm?title=three&linkid=rule3_1203"}]
+  }
+ ],
  "practiceLab": {
   "title": "Practice Lab: The Halvorsen File",
   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
