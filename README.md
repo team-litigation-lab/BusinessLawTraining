@@ -3,7 +3,7 @@
 Business Law Training (5 days) runs on the standard LSH course engine, in the same format as the Real Estate Law, Family Law, CM and EA / PA courses:
 - the Elite dashboard design;
 - big and bold type (`css/bl-bold.css`);
-- the LSH Nexus design standard (`css/lsh-nexus.css`, loaded last): presentation only. It sets the Nexus tokens: Midnight Navy #1A2238, the gold gradient, Plus Jakarta Sans, Merriweather on the Module hero, Knowledge Check and Scorecard titles, and the standard radii. It changes no route, handler, storage key or score;
+- the LSH Nexus design standard (`css/lsh-nexus.css`, loaded last): presentation only. It sets the Nexus tokens: Midnight Navy #1A2238, the gold gradient, Plus Jakarta Sans, Merriweather on the Module hero, Knowledge Check and Scorecard titles, and the standard radii. Lesson content (every page of the lesson player, the objectives and the Practice Lab) is set in League Spartan, the LSH standard. It changes no route, handler, storage key or score;
 - the standard EA PA Scorecard and Admin shell;
 - standard routing: trainees sign in once on the LSH Training Portal and open the course from there.
 

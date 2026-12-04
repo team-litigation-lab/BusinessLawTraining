@@ -75,3 +75,11 @@ html body :is(.coach,.callout-note,.lsc-passline){background:#FFFBEB !important;
 
 /* the LSH monogram stays in the top bar on every view, the dashboard included (where the hero carries the larger one too) */
 html:root body:not(#ea-hi):not(#nx-a):not(#nx-b).lsh-logo-in-hero .topbar .brand-mark{display:inline-block !important;}
+
+/* ---------- the lesson content: League Spartan, the LSH standard for every lesson page ----------
+   Everything inside the lesson player (the day's steps, the Before-you-start objectives, the Practice Lab page) is set in
+   League Spartan; code-like labels stay monospaced, and the Knowledge Check title keeps its Merriweather. */
+html:root{--nx-lesson:'League Spartan','Plus Jakarta Sans',Inter,system-ui,sans-serif;}
+html:root body:not(#nx-a):not(#nx-b) main.main-player,
+html:root body:not(#nx-a):not(#nx-b) main.main-player :is(*:not(.mono,.mh-day,.qa-count,.clock,.bd-url,.step-count,code,pre,kbd,svg,svg *)){font-family:var(--nx-lesson) !important;}
+html:root body:not(#nx-a):not(#nx-b) main.main-player .stage:has(.px-box[id$="-check"]) > .stage-title{font-family:var(--nx-serif) !important;}
