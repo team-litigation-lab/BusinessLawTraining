@@ -321,7 +321,7 @@
   {
    "n": 10,
    "title": "Business Law Glossary: Employment & Operations",
-   "text": "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; must be reasonable in scope and duration. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
+   "text": "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; void for CA employees (B&P 16600), except narrow sale-of-business cases. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
   },
   {
    "n": 11,
@@ -396,22 +396,22 @@
   {
    "n": 25,
    "title": "Professional Entities: Professional Limited Liability Company (PLLC)",
-   "text": "Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): a form of LLC specifically for licensed professionals. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
+   "text": "Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): an LLC for licensed professionals. Not available in California. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
   },
   {
    "n": 26,
    "title": "Professional Entities: Legal Assistant Tasks",
-   "text": "Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific PLLC formation documents; file Articles of Organization for PLLC with appropriate licensing board approval if required; help prepare a PLLC Operating Agreement."
+   "text": "Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific PLLC formation documents; in CA, form a Professional Corporation (ARTS-PC); CA does not permit PLLCs; help prepare a PLLC Operating Agreement."
   },
   {
    "n": 27,
    "title": "Limited Liability Partnership (LLP)",
-   "text": "Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: two or more licensed professionals or business partners. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
+   "text": "Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: in CA, only certain licensed professions (e.g., law, accounting) may register. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
   },
   {
    "n": 28,
    "title": "Comparison Table of Business Entities",
-   "text": "Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only, managed like LLC or corp. Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - 2+ licensed professionals (in some states); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); operating agreement (PLLC) / bylaws (PC). State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); often limited to professionals (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
+   "text": "Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only; managed like a corporation (PC). Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - CA: only certain licensed professions (e.g., law, accounting); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); bylaws (PC); CA does not permit PLLCs. State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); CA: only certain licensed professions (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
   },
   {
    "n": 29,
@@ -526,7 +526,7 @@
   {
    "n": 51,
    "title": "Articles of Organization/Incorporation: Comparative Table",
-   "text": "Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states. Duration - optional. Stock Information - not required (LLC); required (number of shares, par value) (corporation)."
+   "text": "Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states; required in CA. Duration - optional. Stock Information - not required (LLC); required (number of shares; no par in CA) (corporation)."
   },
   {
    "n": 52,
@@ -546,7 +546,7 @@
   {
    "n": 55,
    "title": "What's Next?",
-   "text": "What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Initial Report or Statement of Information (required in CA, FL, NY, etc.)."
+   "text": "What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Statement of Information within 90 days of formation (CA); other states vary."
   },
   {
    "n": 56,
@@ -621,7 +621,7 @@
   {
    "n": 70,
    "title": "Post-Selection Tasks: Step 2 - Draft and File Formation Document",
-   "text": "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; Partnership: Partnership Agreement; submit to Secretary of State."
+   "text": "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; LP: Certificate of LP (Form LP-1); LLP: Registration (Form LLP-1); submit to Secretary of State."
   },
   {
    "n": 71,
@@ -744,7 +744,107 @@
    "text": "Closing slide: 'Thank You!' with the Legal Support Help scales-of-justice icon, over a photo of a team stacking their hands together."
   }
  ],
- "updates": [],
+ "updates": [
+  {
+   "kind": "Slide error",
+   "title": "Employee non-competes are void in California",
+   "text": "The slide gave the out-of-state rule that a non-compete must be reasonable in scope and duration. In California, employee non-competes are void and unlawful to enter into or enforce (Bus. & Prof. Code 16600, 16600.1, 16600.5), with narrow exceptions such as the sale of a business (16601-16602.5).",
+   "slides": [
+    10
+   ],
+   "sources": [
+    {
+     "label": "Morgan Lewis: California further bolsters its prohibitions on noncompete agreements",
+     "url": "https://www.morganlewis.com/pubs/2023/10/california-further-bolsters-its-prohibitions-on-noncompete-agreements"
+    },
+    {
+     "label": "Holland & Knight: California regulation impacting noncompete agreements",
+     "url": "https://hklaw.com/en/insights/publications/2024/02/california-regulation-impacting-noncompete-agreements-requires"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "No PLLCs in California: professionals use a PC",
+   "text": "California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.",
+   "slides": [
+    25,
+    26,
+    28
+   ],
+   "sources": [
+    {
+     "label": "Cal. Corp. Code 17701.04 (Justia)",
+     "url": "https://law.justia.com/codes/california/code-corp/title-2-6/article-1/section-17701-04/"
+    },
+    {
+     "label": "California Lawyers Association: Professional services as an LLC?",
+     "url": "https://calawyers.org/business-law/professional-services-as-an-llc-yes-or-no/"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "California LLPs: only certain licensed professions",
+   "text": "The slide said any two or more licensed professionals or business partners may form an LLP. In California only certain licensed professions, such as law and public accountancy, may register an LLP (Corp. Code 16101).",
+   "slides": [
+    27,
+    28
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Limited liability partnerships",
+     "url": "https://www.calbar.ca.gov/legal-professionals/entities/limited-liability-partnerships"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "Partnership agreements are not filed with the state",
+   "text": "The slide listed the partnership agreement as the formation document submitted to the Secretary of State. A partnership agreement is a private document and is not filed, and a general partnership needs no state filing. A limited partnership files a Certificate of Limited Partnership (Form LP-1) and an LLP files a Registration (Form LLP-1).",
+   "slides": [
+    70
+   ],
+   "sources": [
+    {
+     "label": "California Secretary of State, business entity forms",
+     "url": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "Statement of Information within 90 days (CA); FL and NY have no initial report",
+   "text": "The slide said an initial report or Statement of Information is required in CA, FL, NY and other states. Florida and New York have no initial report. In California, an LLC or corporation files its first Statement of Information within 90 days of formation; other states' rules vary.",
+   "slides": [
+    55
+   ],
+   "sources": [
+    {
+     "label": "California Secretary of State: Statements of Information",
+     "url": "https://www.sos.ca.gov/business-programs/business-entities/statements"
+    },
+    {
+     "label": "New York Department of State: Biennial statements",
+     "url": "https://dos.ny.gov/biennial-statements-business-corporations-and-limited-liability-companies"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "CA Articles of Incorporation: purpose statement required, no par value",
+   "text": "California Articles of Incorporation must include the statutory purpose statement (Corp. Code 202(b)) and state the number of authorized shares. California shares have no par value, so no par value is stated.",
+   "slides": [
+    51
+   ],
+   "sources": [
+    {
+     "label": "California Secretary of State: Articles of Incorporation (Form ARTS-GS)",
+     "url": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+    }
+   ]
+  }
+ ],
  "practiceLab": {
   "title": "Practice Lab: The Thornquist File",
   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
@@ -1091,7 +1191,7 @@
        "Open the business bank account",
        "File the initial Statement of Information (due within 90 days, by March 10, 2027)"
       ],
-      "explanation": "After filing: receive the certificate, create the operating agreement or bylaws, apply for the EIN, open a business bank account, and file the initial report or Statement of Information, which California requires. Ninety days from December 10, 2026 is March 10, 2027; calendar it with reminders.",
+      "explanation": "After filing: receive the certificate, create the operating agreement or bylaws, apply for the EIN, open a business bank account, and file the Statement of Information, which California requires within 90 days of formation. Ninety days from December 10, 2026 is March 10, 2027; calendar it with reminders.",
       "slideRef": 55
      }
     ]
@@ -1215,7 +1315,7 @@
     "California generally voids employee non-competes (Business and Professions Code 16600), with narrow exceptions such as the sale of a business"
    ],
    "answer": 3,
-   "explanation": "The glossary's general rule ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney.",
+   "explanation": "The rule used in many other states ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney.",
    "slideRef": 10
   },
   {
@@ -1299,7 +1399,7 @@
     "A professional corporation or a registered limited liability partnership (LLP)"
    ],
    "answer": 3,
-   "explanation": "The deck presents the PLLC as a common professional entity, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection.",
+   "explanation": "Many other states offer the PLLC, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection.",
    "slideRef": 24
   },
   {
