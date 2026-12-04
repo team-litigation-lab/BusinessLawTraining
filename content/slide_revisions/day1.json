@@ -42,6 +42,24 @@
      "bg": "rgb(255,255,255)",
      "style": "font-family:'Archivo',sans-serif;font-weight:600;font-size:36.5px;line-height:56px;color:#2e2e3e;padding-left:4px;",
      "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\">In CA, form a Professional Corporation (ARTS-PC);<br>CA does not permit PLLCs"
+    },
+    {
+     "x": 294,
+     "y": 666,
+     "w": 1052,
+     "h": 48,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Archivo',sans-serif;font-weight:600;font-size:36.5px;line-height:46px;color:#2e2e3e;padding-left:4px;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\">Assist with state-specific formation documents"
+    },
+    {
+     "x": 294,
+     "y": 834,
+     "w": 1052,
+     "h": 48,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Archivo',sans-serif;font-weight:600;font-size:36.5px;line-height:46px;color:#2e2e3e;padding-left:4px;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\">Help prepare PC bylaws (PLLC agreements: other states)"
     }
    ]
   },
