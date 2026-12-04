@@ -73,7 +73,7 @@
   ],
   [
    97,
-   102,
+   101,
    "Coordination Strategies to Keep Systems in Sync"
   ]
  ],
@@ -481,10 +481,6 @@
   {
    "src": "bl-day5",
    "n": 101
-  },
-  {
-   "src": "bl-day5",
-   "n": 102
   }
  ],
  "titles": [
@@ -588,11 +584,23 @@
   "Use Task Management Tools to Track Progress",
   "Send Weekly Deadline Summaries",
   "Adjust in Real Time",
-  "Use Consistent Naming Conventions",
-  "Thank You!"
+  "Use Consistent Naming Conventions"
  ],
  "handouts": {
   "bl-day5": "/handouts/bl-day5.pdf"
  },
- "updates": {}
+ "updates": {
+  "22": {
+   "kind": "Error corrected",
+   "title": "Ex parte notice: 10 a.m. the court day before",
+   "text": "Slide 22 gave '24 hours before filing' as an example notice period for ex parte applications. In California, notice to all parties must be given no later than 10:00 a.m. the court day before the ex parte appearance, absent a showing of exceptional circumstances (Cal. Rules of Court, rule 3.1203(a)). The slide now states that rule.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Rules of Court, rule 3.1203",
+     "u": "https://courts.ca.gov/cms/rules/index.cfm?title=three&linkid=rule3_1203"
+    }
+   ]
+  }
+ }
 }

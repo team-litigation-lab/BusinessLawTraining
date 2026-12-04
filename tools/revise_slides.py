@@ -27,6 +27,7 @@ with tempfile.TemporaryDirectory() as tmp:
         day, n = png.stem[3:].split("-")
         Image.open(png).convert("RGB").save(root / f"assets/slides/day{day}/{n}.webp", "WEBP", quality=88, method=6)
         print("wrote", f"assets/slides/day{day}/{n}.webp")
-# Day 3's banner typo is fixed on the image itself (tools/fix_day3_header.py); a slide just re-rendered from its original
-# has it back, so fix it again here.
-subprocess.run([sys.executable, str(root / "tools/fix_day3_header.py")], check=True)
+# A course whose banner typo is fixed on the image itself (tools/fix_day3_header.py, when it has one) fixes it again here,
+# since a slide just re-rendered from its original has it back.
+if (root / "tools/fix_day3_header.py").exists():
+    subprocess.run([sys.executable, str(root / "tools/fix_day3_header.py")], check=True)

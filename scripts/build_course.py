@@ -22,6 +22,19 @@ for f in sorted((root / "content").glob("day*.json"), key=lambda p: int(p.stem[3
         ans = q["answer"] if isinstance(q["answer"], list) else [q["answer"]]
         if any(a >= len(q["options"]) for a in ans):
             errors.append(f"day{n}: answer out of range in {q.get('q') or q.get('prompt')}")
+    ls = d.get("liveShift")
+    if not ls: errors.append(f"day{n}: liveShift is missing (the Practice Lab's ▶ Live Shift)")
+    else:
+        if len(ls.get("events", [])) != 5: errors.append(f"day{n}: liveShift needs 5 events")
+        for e in ls.get("events", []):
+            if len(e["options"]) != 4 or not 0 <= e["answer"] < 4: errors.append(f"day{n}: liveShift {e['at']}: 4 options and an answer 0-3")
+            if not 1 <= e.get("slideRef", 0) <= len(d["slides"]): errors.append(f"day{n}: liveShift {e['at']}: slideRef out of range")
+            if e["channel"] not in ("email", "phone", "chat", "text", "calendar", "portal"): errors.append(f"day{n}: liveShift {e['at']}: unknown channel {e['channel']}")
+            kp = e["reply"]["keyPoints"]
+            model = " " + " ".join(e["reply"]["model"].lower().split()) + " "
+            if not 3 <= len(kp) <= 4: errors.append(f"day{n}: liveShift {e['at']}: 3-4 key points")
+            for k in kp:
+                if not any(str(w).lower() in model for w in k["any"]): errors.append(f"day{n}: liveShift {e['at']}: the model reply misses its own key point '{k['label']}'")
     d.pop("quiz", None); d.pop("lab", None)
     for u in d.get("updates", []):
         if any(not 1 <= s <= len(d["slides"]) for s in u["slides"]):

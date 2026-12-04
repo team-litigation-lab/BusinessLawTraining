@@ -1,0 +1,166 @@
+{
+ "slides": [
+  {
+   "day": 4,
+   "n": 34,
+   "patches": [
+    {
+     "x": 760,
+     "y": 745,
+     "w": 1112,
+     "h": 45,
+     "bg": "rgb(234,234,232)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:700;font-size:35px;color:#111;padding-left:3px;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\">16 court days before hearing (CA CCP 1005); 14 days (FRCP 6(c))"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 41,
+   "patches": [
+    {
+     "x": 238,
+     "y": 739,
+     "w": 1094,
+     "h": 76,
+     "bg": "#fff",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:700;font-size:37px;color:#212035;line-height:37px;padding-left:0;padding-bottom:6px;font-variant-ligatures:none;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\">Ensure timely completion of Form I-9 (Section 1 by first<br>day of work; Section 2 within 3 business days)."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 42,
+   "patches": [
+    {
+     "x": 838,
+     "y": 503,
+     "w": 1052,
+     "h": 47,
+     "bg": "#fff",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:700;font-size:42px;color:#2a2b38;padding-left:3px;font-variant-ligatures:none;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\">Sec. 1 by first day; Sec. 2 within 3 business days."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 43,
+   "patches": [
+    {
+     "x": 834,
+     "y": 806,
+     "w": 1050,
+     "h": 96,
+     "bg": "#fff",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:700;font-size:39px;color:#2a2b38;line-height:37px;padding-left:1px;padding-bottom:22px;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\">Does not require meal/rest breaks; state laws<br>(e.g., CA, NY) do."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 44,
+   "patches": [
+    {
+     "x": 760,
+     "y": 222,
+     "w": 1120,
+     "h": 170,
+     "bg": "#fff",
+     "style": "font-family:Inter,sans-serif;font-weight:600;font-size:41px;color:#2a2b38;line-height:51px;padding-left:4px;padding-right:20px;padding-bottom:10px;",
+     "html": "EEOC stands for the U.S. Equal Employment Opportunity Commission, which enforces federal anti&#8209;discrimination laws."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 46,
+   "patches": [
+    {
+     "x": 1099,
+     "y": 320,
+     "w": 381,
+     "h": 116,
+     "bg": "rgb(217,217,217)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:26px;color:#000;line-height:37px;padding-left:3px;padding-bottom:6px;white-space:nowrap;",
+     "html": "Right to know, delete,<br>correct &amp; opt out of sale/<br>sharing of personal info"
+    },
+    {
+     "x": 1492,
+     "y": 320,
+     "w": 380,
+     "h": 116,
+     "bg": "rgb(217,217,217)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:23.5px;color:#000;line-height:28.5px;padding-left:2px;padding-bottom:2px;white-space:nowrap;",
+     "html": "Businesses in CA meeting one:<br>$26.625M revenue, 100K<br>consumers, or 50% revenue<br>from selling/sharing data"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 51,
+   "patches": [
+    {
+     "x": 744,
+     "y": 845,
+     "w": 1172,
+     "h": 72,
+     "bg": "rgb(43,47,66)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:650;font-size:45.5px;color:#fff;text-shadow:0 4px 8px rgba(0,0,0,.45);padding-left:2px;padding-bottom:6px;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\">supervision (CCPA: 45 days; opt-outs 15 business"
+    },
+    {
+     "x": 744,
+     "y": 930,
+     "w": 880,
+     "h": 84,
+     "bg": "rgb(43,47,66)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:650;font-size:45.5px;color:#fff;text-shadow:0 4px 8px rgba(0,0,0,.45);padding-left:2px;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\">days; GDPR: 1 month)."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 80,
+   "patches": [
+    {
+     "x": 795,
+     "y": 438,
+     "w": 1110,
+     "h": 98,
+     "bg": "rgb(43,47,66)",
+     "style": "font-family:Roboto,sans-serif;font-weight:700;font-size:42px;letter-spacing:2px;color:#fff;text-shadow:0 3px 6px rgba(0,0,0,.5);line-height:41px;white-space:nowrap;padding-left:8px;padding-bottom:10px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=block\" rel=\"stylesheet\">RESOLUTION TO APPROVE AMENDED AND<br>RESTATED BYLAWS / OPERATING AGREEMENT"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 81,
+   "patches": [
+    {
+     "x": 795,
+     "y": 166,
+     "w": 1110,
+     "h": 50,
+     "bg": "rgb(43,47,66)",
+     "style": "font-family:Roboto,sans-serif;font-weight:700;font-size:42px;letter-spacing:2px;color:#fff;text-shadow:0 3px 6px rgba(0,0,0,.5);line-height:41px;white-space:nowrap;padding-left:8px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=block\" rel=\"stylesheet\">RESOLUTION TO APPOINT NEW OFFICERS"
+    },
+    {
+     "x": 795,
+     "y": 216,
+     "w": 1110,
+     "h": 50,
+     "bg": "rgb(43,47,66)",
+     "style": "",
+     "html": ""
+    }
+   ]
+  }
+ ]
+}

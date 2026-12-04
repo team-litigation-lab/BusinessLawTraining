@@ -1,0 +1,187 @@
+{
+ "slides": [
+  {
+   "day": 1,
+   "n": 10,
+   "patches": [
+    {
+     "x": 1024,
+     "y": 518,
+     "w": 481,
+     "h": 91,
+     "bg": "rgb(208,206,223)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:400;font-size:26px;line-height:36px;color:#2b2b33;padding-left:5px;",
+     "html": "Void for CA employees (B&amp;P 16600),<br>except narrow sale-of-business cases."
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 25,
+   "patches": [
+    {
+     "x": 236,
+     "y": 554,
+     "w": 1110,
+     "h": 50,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Archivo',sans-serif;font-weight:600;font-size:36.5px;color:#2e2e3e;padding-left:4px;text-shadow:1px 3px 4px rgba(0,0,0,.22);",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\">An LLC for licensed professionals. Not available in California."
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 26,
+   "patches": [
+    {
+     "x": 294,
+     "y": 722,
+     "w": 1052,
+     "h": 104,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Archivo',sans-serif;font-weight:600;font-size:36.5px;line-height:56px;color:#2e2e3e;padding-left:4px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\">In CA, form a Professional Corporation (ARTS-PC);<br>CA does not permit PLLCs"
+    },
+    {
+     "x": 294,
+     "y": 666,
+     "w": 1052,
+     "h": 48,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Archivo',sans-serif;font-weight:600;font-size:36.5px;line-height:46px;color:#2e2e3e;padding-left:4px;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\">Assist with state-specific formation documents"
+    },
+    {
+     "x": 294,
+     "y": 834,
+     "w": 1052,
+     "h": 48,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Archivo',sans-serif;font-weight:600;font-size:36.5px;line-height:46px;color:#2e2e3e;padding-left:4px;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\">Help prepare PC bylaws (PLLC agreements: other states)"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 27,
+   "patches": [
+    {
+     "x": 499,
+     "y": 601,
+     "w": 800,
+     "h": 78,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:400;font-size:27px;line-height:34px;color:#222;padding-left:3px;",
+     "html": "<div>In CA, only certain <b>licensed professions</b> (e.g., law,<br>accounting) may register</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 28,
+   "patches": [
+    {
+     "x": 873,
+     "y": 613,
+     "w": 179,
+     "h": 69,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:14.5px;line-height:22px;color:#262626;text-align:center;letter-spacing:-0.5px;text-shadow:0 0 0.7px rgba(0,0,0,.45);",
+     "html": "CA: only certain<br>licensed professions<br>(e.g., law, accounting)"
+    },
+    {
+     "x": 873,
+     "y": 900,
+     "w": 179,
+     "h": 58,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:14.5px;line-height:21px;color:#262626;text-align:center;letter-spacing:-0.5px;text-shadow:0 0 0.7px rgba(0,0,0,.45);",
+     "html": "CA: only certain<br>licensed professions"
+    },
+    {
+     "x": 1615,
+     "y": 391,
+     "w": 179,
+     "h": 68,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:14.5px;line-height:22px;color:#262626;text-align:center;letter-spacing:-0.5px;text-shadow:0 0 0.7px rgba(0,0,0,.45);",
+     "html": "Licensed professionals<br>only; managed like a<br>corporation (PC)"
+    },
+    {
+     "x": 1615,
+     "y": 835,
+     "w": 179,
+     "h": 59,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:14.5px;line-height:22px;color:#262626;text-align:center;letter-spacing:-0.5px;text-shadow:0 0 0.7px rgba(0,0,0,.45);",
+     "html": "Bylaws (PC); CA does<br>not permit PLLCs"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 51,
+   "patches": [
+    {
+     "x": 538,
+     "y": 706,
+     "w": 316,
+     "h": 106,
+     "bg": "rgb(252,254,255)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:500;font-size:26px;line-height:35px;color:#151515;text-align:center;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=block\" rel=\"stylesheet\">Optional in most<br>states; required in CA"
+    },
+    {
+     "x": 556,
+     "y": 1008,
+     "w": 296,
+     "h": 37,
+     "bg": "rgb(252,255,254)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:500;font-size:25px;color:#151515;text-align:center;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=block\" rel=\"stylesheet\">shares; no par in CA)"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 55,
+   "patches": [
+    {
+     "x": 832,
+     "y": 858,
+     "w": 900,
+     "h": 98,
+     "bg": "rgb(43,47,66)",
+     "style": "font-family:'Archivo',sans-serif;font-weight:600;font-size:43px;line-height:45px;color:#fff;letter-spacing:-1px;padding-left:4px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\">File Statement of Information within 90 days<br>of formation (CA); other states vary"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 70,
+   "patches": [
+    {
+     "x": 55,
+     "y": 436,
+     "w": 1045,
+     "h": 300,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Archivo',sans-serif;font-weight:800;font-size:54px;line-height:59px;color:#2e2e40;white-space:nowrap;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=block\" rel=\"stylesheet\"><div><span style=\"display:inline-block;width:50px;padding-left:6px\">•</span>LLC <svg width=\"46\" height=\"24\" viewBox=\"0 0 46 24\" style=\"vertical-align:0.12em;margin:0 8px\"><path d=\"M2 12H40M30 3.5L41 12L30 20.5\" fill=\"none\" stroke=\"#2e2e40\" stroke-width=\"4.5\" stroke-linejoin=\"miter\"/></svg> Articles of Organization</div><div><span style=\"display:inline-block;width:50px;padding-left:6px\">•</span>Corp <svg width=\"46\" height=\"24\" viewBox=\"0 0 46 24\" style=\"vertical-align:0.12em;margin:0 8px\"><path d=\"M2 12H40M30 3.5L41 12L30 20.5\" fill=\"none\" stroke=\"#2e2e40\" stroke-width=\"4.5\" stroke-linejoin=\"miter\"/></svg> Articles of Incorporation</div><div><span style=\"display:inline-block;width:50px;padding-left:6px\">•</span>LP <svg width=\"46\" height=\"24\" viewBox=\"0 0 46 24\" style=\"vertical-align:0.12em;margin:0 8px\"><path d=\"M2 12H40M30 3.5L41 12L30 20.5\" fill=\"none\" stroke=\"#2e2e40\" stroke-width=\"4.5\" stroke-linejoin=\"miter\"/></svg> Certificate of LP (Form LP-1)</div><div><span style=\"display:inline-block;width:50px;padding-left:6px\">•</span>LLP <svg width=\"46\" height=\"24\" viewBox=\"0 0 46 24\" style=\"vertical-align:0.12em;margin:0 8px\"><path d=\"M2 12H40M30 3.5L41 12L30 20.5\" fill=\"none\" stroke=\"#2e2e40\" stroke-width=\"4.5\" stroke-linejoin=\"miter\"/></svg> Registration (Form LLP-1)</div><div><span style=\"display:inline-block;width:50px;padding-left:6px\">•</span>Submit to Secretary of State.</div>"
+    },
+    {
+     "x": 1100,
+     "y": 594,
+     "w": 45,
+     "h": 64,
+     "bg": "linear-gradient(to right,#fff 5px,rgb(205,205,205) 5px,rgb(205,205,205) 6px,#fff 6px)",
+     "style": "",
+     "html": ""
+    }
+   ]
+  }
+ ]
+}

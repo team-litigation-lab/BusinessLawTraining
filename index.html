@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=League+Spartan:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=League+Spartan:wght@700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Merriweather:wght@700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 /* The base tokens and building blocks are the CM course's (Case-Management-Training/index.html), so the two
    programs look the same; the classes keep their names there (.topbar, .card, .module-card, .page-hero). */
@@ -649,15 +649,17 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/cs-elite.css?v=2026.11.27b">
 <link rel="stylesheet" href="/css/cs-player.css?v=2026.11.27i">
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
-<link rel="stylesheet" href="/css/bl-bold.css?v=2026.12.03a">   <!-- 🔠 big and bold: the LSH type standard -->
+<link rel="stylesheet" href="/css/bl-bold.css?v=2026.12.03b">   <!-- 🔠 big and bold: the LSH type standard -->
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04b">   <!-- 🎨 LSH Nexus: the master design tokens (presentation only) -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
-<script src="/js/cs-decks.js?v=2026.12.03a"></script>
-<script src="/js/cs-practice.js?v=2026.11.27a"></script>
-<script src="/js/bl-practice.js?v=2026.12.03a"></script>
+<script src="/js/cs-decks.js?v=2026.12.04b"></script>
+<script src="/js/cs-practice.js?v=2026.12.04a"></script>
+<script src="/js/bl-practice.js?v=2026.12.04a"></script>
+<script src="/js/bl-desk.js?v=2026.12.04b"></script>   <!-- 🖥 the Legal Desk: the Practice Lab on the firm's workstation, and the ▶ Live Shift -->
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
-<script src="/js/cs-course.js?v=2026.12.03a"></script>
+<script src="/js/cs-course.js?v=2026.12.04b"></script>
 <script src="/js/lsh-scorecard.js?v=2026.12.03-blue"></script>   <!-- 🏅 the standard LSH Scorecard (EA / PA) -->
 <script src="/js/lsh-admin-shell.js?v=2026.12.03a"></script>   <!-- 🛡 Admin in the EA / PA sections -->
 <script src="/js/cs-scorecard-setup.js?v=2026.12.03-cmfeat"></script>
@@ -1135,13 +1137,13 @@ function viewPlayer(){
     head = m.title; banner = `Day ${d.day} · Module ${s.n} · ${m.group ? m.group : modLabel(m)}${s.slide != null ? ` · Slide ${s.slide + 1} of ${deckOf(m).slides.length}` : ""}`; chip = m.kind === "video" && m.label ? `▶ ${m.label}` : KIND[m.kind].chip;
     body = moduleBody(m);
   } else {
-    const all = d.modules.every((m) => moduleDone(Object.assign({ day: d.day }, m)));
+    const all = d.modules.filter((m) => !(window.BLLab && BLLab.isLab(m))).every((m) => moduleDone(Object.assign({ day: d.day }, m)));   // the Practice Lab is its own page and its own track
     const next = dayByNum(d.day + 1);
     head = "Day Complete"; banner = `Day ${d.day} · ${d.title}`; chip = "🏁 Wrap-up";
     body = `<div class="done-box">
       <div class="done-icon">${state.isAdmin || all ? "🎉" : "🧭"}</div>
       <h2>${state.isAdmin ? "End of the day's steps" : all ? `Day ${d.day} is complete` : "Almost there"}</h2>
-      <p>${state.isAdmin ? "Trainees reach this step after every module; their day is recorded as complete here." : all ? "Every module is done and your progress is saved to your account." : "Go through every module first: a module counts as done once you move on from it with Next."}</p>
+      <p>${state.isAdmin ? "Trainees reach this step after every module; their day is recorded as complete here." : all ? `Every module is done and your progress is saved to your account.${window.BLLab ? `</p><p><button class="btn btn-primary" onclick="BLLab.open(${d.day})">🧪 Open the Practice Lab →</button>` : ""}` : "Go through every module first: a module counts as done once you move on from it with Next."}</p>
       ${d.modules.length > 4 ? `<p class="done-count">${state.isAdmin ? d.modules.length + " modules" : `${dayCount(d)} of ${d.modules.length} modules done`}</p>` : `<ul class="outline">${d.modules.map((m, j) => `<li>${!state.isAdmin && moduleDone(Object.assign({ day: d.day }, m)) ? "✅" : KIND[m.kind].icon} <b>Module ${j + 1}: ${esc(modLabel(m))}</b></li>`).join("")}</ul>`}
       ${d.wrapUp ? `<div class="wrap-box"><h3>${esc(d.wrapUp.h)}</h3><p>${esc(d.wrapUp.p)}</p><ol>${d.wrapUp.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>${d.wrapUp.note ? `<p class="wrap-note">📅 ${esc(d.wrapUp.note)}</p>` : ""}</div>` : ""}
       <div class="done-actions"><button class="btn btn-ghost" onclick="goto('dashboard')">Back to the Dashboard</button>${next ? `<button class="btn btn-primary" onclick="goto('day',${next.day})">Day ${next.day} →</button>` : ""}</div>
@@ -1523,6 +1525,8 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
 <script src="/js/ln-deck.js?v=2026.11.26"></script>
 <script src="/js/ln-desk.js?v=2026.11.26-gold"></script>
 <script src="/js/lsh-hero-logo.js?v=2"></script>
+<script src="/js/bl-lab.js?v=2026.12.04b"></script>   <!-- 🧪 the Practice Lab on its own page (the CM / EA PA way), not a step of the deck -->
+<script src="/js/bl-onescreen.js?v=2026.12.04a"></script>   <!-- 🖥 one screen, no scrolling: the trainee's Scorecard (Day tabs, scaled to the window) -->
     <!-- 🔄 Refresh everyone's Portal and programs: this page reloads the latest version when an LSH admin presses it in the Portal -->
     <script src="https://cm-training-activity.pages.dev/lsh-refresh.js" defer></script>
 </body>

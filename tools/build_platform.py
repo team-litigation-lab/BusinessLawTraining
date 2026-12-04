@@ -59,12 +59,24 @@ def notes_for(d, s, sec):
     return f"{lead}{text}"
 
 
+# The day's closing "Thank You" slide is left out of the deck and the handout: the deck is not the end of the day (the Knowledge
+# Check and the Practice Lab follow it), so a thank-you there would close the day before its modules are finished. The day's
+# own wrap-up step ("Day N is complete") is its ending.
+def is_thanks(s):
+    return bool(re.match(r"\s*thank\s*you\b", s.get("title") or "", re.I))
+
+
+def deck_slides(d):
+    return [s for s in d["slides"] if not is_thanks(s)]
+
+
 def write_deck(d):
     n = d["day"]
     deck = f"bl-day{n}"
     out = ROOT / "decks" / deck
     out.mkdir(parents=True, exist_ok=True)
-    slides = d["slides"]
+    slides = deck_slides(d)
+    last = slides[-1]["n"]
     if not NO_IMAGES:
         for old in out.glob("*.webp"):
             old.unlink()
@@ -76,7 +88,7 @@ def write_deck(d):
     notes = [notes_for(d, s, sec_of(s["n"])) for s in slides]
     spec = {
         "title": deck_title(n),
-        "sections": [[x["start"], x["end"], x["title"]] for x in d["sections"]],
+        "sections": [[x["start"], min(x["end"], last), x["title"]] for x in d["sections"] if x["start"] <= last],
         "sources": [{"src": deck, "n": s["n"]} for s in slides],
         "titles": [s["title"] for s in slides],
         "handouts": {deck: f"/handouts/{deck}.pdf"},
@@ -159,13 +171,27 @@ def practice_for(d):
     sim = {
         "title": lab["title"],
         "intro": f"{cf['summary']} Your role: {lab['role']}. {ATTY} supervises the file and makes every legal call.",
+        # 🖥 the Legal Desk (js/bl-desk.js): each activity opens on the firm's workstation, with the attorney's assignment
+        # in Chat and each exhibit in the app it lives in (Mail, the Matter File, the State Business Portal, Court, Documents).
+        "desk": {"firm": FIRM, "atty": ATTY, "client": cf["client"], "matter": cf["matter"], "role": lab["role"], "day": n},
         "scenarios": [],
     }
     for a in lab["activities"]:
         sim["scenarios"].append({
             "title": a["title"],
             "brief": [a["brief"]] + exhibit_lines(a.get("exhibits", [])),
+            "task": a["brief"], "exhibits": a.get("exhibits", []), "minutes": a.get("minutes", 10),
             "steps": [task_step(t) for t in a["tasks"]],
+        })
+    ls = d.get("liveShift")
+    if ls:   # ▶ the Live Shift: the next morning on the same file, one event at a time, on a clock
+        sim["scenarios"].append({
+            "title": ls["title"], "live": True, "brief": [ls["setting"]] + ls["rules"],
+            "task": ls["setting"], "rules": ls["rules"], "exhibits": [],
+            "minutes": sum(e.get("minutes", 3) for e in ls["events"]),
+            "steps": [{"t": "event", "at": e["at"], "channel": e["channel"], "from": e["from"], "subject": e["subject"],
+                       "body": e["body"], "q": e["q"], "options": e["options"], "answer": e["answer"], "why": e["why"],
+                       "reply": e["reply"], "minutes": e.get("minutes", 3)} for e in ls["events"]],
         })
     check = {
         "title": f"Day {n} Knowledge Check",
@@ -250,11 +276,11 @@ def course_day(d, deck):
              "note": "Every tool the business law legal assistant uses. Open each one now, and keep them to hand every day.",
              "items": TOOLS}] if n == 1 else []
     mods += [
-        {"id": f"d{n}-deck", "kind": "slides", "deck": deck, "title": deck_title(n), "slides": len(d["slides"])},
+        {"id": f"d{n}-deck", "kind": "slides", "deck": deck, "title": deck_title(n), "slides": len(deck_slides(d))},
     ]
     mods += [
         {"id": f"d{n}-sim", "kind": "practice", "sim": f"bl{n}-sim", "title": d["practiceLab"]["title"], "label": "Practice Lab",
-         "note": f"Five activities on one client file at {FIRM}, about 10 minutes each, scored out of 100."},
+         "note": f"Five activities on one client file at {FIRM}'s Legal Desk, then the ▶ Live Shift: the next morning on the same file, live. Scored out of 100."},
         {"id": f"d{n}-check", "kind": "practice", "sim": f"bl{n}-check", "title": "Knowledge Check", "label": "Knowledge Check",
          "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."},
         {"id": f"d{n}-handouts", "kind": "files", "title": "Handouts", "label": "Handouts",

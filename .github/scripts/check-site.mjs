@@ -34,10 +34,12 @@ const { LN_COURSE, lnEmbed, CS_DECKS, CS_PRACTICE } = ctx.window;
 for (const [k, sim] of Object.entries(CS_PRACTICE || {})) for (const sc of sim.scenarios || []) {
   if (!sc.title || !Array.isArray(sc.brief) || !Array.isArray(sc.steps) || !sc.steps.length) fail.push(`js/cs-practice.js ${k}: every scenario needs a title, a brief and steps`);
   for (const st of sc.steps || []) {
-    if (!['choice', 'fields', 'number', 'order'].includes(st.t)) fail.push(`js/cs-practice.js ${k}: unknown step kind ${st.t}`);
+    if (!['choice', 'fields', 'number', 'order', 'event'].includes(st.t)) fail.push(`js/cs-practice.js ${k}: unknown step kind ${st.t}`);
     if (st.t === 'choice' && ((st.options || []).filter((o) => o.ok).length !== 1 || st.options.some((o) => !o.fb))) fail.push(`js/cs-practice.js ${k}: "${st.q}" needs exactly one right option, and feedback on every option`);
     if (st.t === 'fields' && (st.fields || []).some((f) => { try { new RegExp(f.re, 'i'); return !f.answer; } catch (e) { return true; } })) fail.push(`js/cs-practice.js ${k}: "${st.q}" has a box without a valid rule or answer`);
     if (st.t === 'number' && (typeof st.answer !== 'number' || typeof st.tol !== 'number')) fail.push(`js/cs-practice.js ${k}: "${st.q}" needs a numeric answer and tol`);
+    // a Live Shift event: one call to make (an answer index into its options, with why), then a written reply graded on its key points
+    if (st.t === 'event' && (!st.channel || !st.from || !st.body || (st.options || []).length < 2 || !(st.answer >= 0 && st.answer < st.options.length) || !st.why || !st.reply || !((st.reply.keyPoints || []).length >= 2) || st.reply.keyPoints.some((p) => !p.label || !(p.any || []).length) || !st.reply.model)) fail.push(`js/cs-practice.js ${k}: Live Shift event "${st.subject || st.q}" needs a channel, sender, body, options with a right answer and why, and a reply with key points and a model`);
     if (st.t === 'order' && !((st.items || []).length > 2)) fail.push(`js/cs-practice.js ${k}: "${st.q}" needs at least 3 items`);
   }
 }
@@ -54,7 +56,7 @@ for (const d of LN_COURSE.days) {
     ids.add(m.id);
     if (!['practice', 'slides', 'deck', 'video', 'files', 'questions', 'guide', 'lab', 'videos', 'tools', 'netsheet'].includes(m.kind)) fail.push(`js/cs-course.js: ${m.id} kind must be practice, slides, deck, video, files, questions, guide, lab, videos, tools or netsheet`);
     if (m.kind === 'practice' && !(CS_PRACTICE || {})[m.sim]) fail.push(`js/cs-course.js: ${m.id} names sim "${m.sim}", which isn't in js/cs-practice.js`);
-    if (m.kind === 'slides') { const dk = (CS_DECKS || {})[m.deck]; if (!dk || !dk.slides.length) fail.push(`js/cs-course.js: ${m.id} names deck "${m.deck}", which isn't in js/cs-decks.js`); else for (const sl of dk.slides) if (!fs.existsSync(path.join(ROOT, sl.img.replace(/^\//, '')))) fail.push(`js/cs-decks.js: ${m.deck} slide ${sl.n}: ${sl.img} doesn't exist`); }
+    if (m.kind === 'slides') { const dk = (CS_DECKS || {})[m.deck]; if (!dk || !dk.slides.length) fail.push(`js/cs-course.js: ${m.id} names deck "${m.deck}", which isn't in js/cs-decks.js`); else for (const sl of dk.slides) if (/^\s*thank\s*you\b/i.test(sl.title || '')) fail.push(`js/cs-decks.js: ${m.deck} slide ${sl.n} is a "Thank You" slide: the deck isn't the end of the day (tools/build_platform.py deck_slides leaves it out)`); else if (!fs.existsSync(path.join(ROOT, sl.img.replace(/^\//, '')))) fail.push(`js/cs-decks.js: ${m.deck} slide ${sl.n}: ${sl.img} doesn't exist`); }
     if (m.kind === 'netsheet' && !['initial', 'final'].includes(m.stage)) fail.push(`js/cs-course.js: ${m.id} (netsheet) needs stage "initial" or "final"`);
     if (m.kind === 'tools' && (!Array.isArray(m.items) || m.items.some((t) => !t.name || !t.what))) fail.push(`js/cs-course.js: ${m.id} needs items, each a name and what it does`);
     if (m.kind === 'questions' && m.questions && m.questions.some((q) => !Array.isArray(q.keys) || q.keys.length < 3 || q.keys.some((g) => !Array.isArray(g) || !g.length))) fail.push(`js/cs-course.js: ${m.id}: every question needs at least 3 key-concept groups for the automated grader`);

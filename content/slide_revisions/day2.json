@@ -1,0 +1,157 @@
+{
+ "slides": [
+  {
+   "day": 2,
+   "n": 33,
+   "patches": [
+    {
+     "x": 698,
+     "y": 472,
+     "w": 1200,
+     "h": 56,
+     "bg": "rgb(43,47,66)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:700;font-size:50px;color:#fff;white-space:nowrap;line-height:1;text-shadow:2px 3px 6px rgba(0,0,0,.35);padding-left:4px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\"><span>Corporations keep bylaws internally; many states</span>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 86,
+   "patches": [
+    {
+     "x": 730,
+     "y": 565,
+     "w": 1170,
+     "h": 62,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:650;font-size:45.6px;color:#2b2d3e;white-space:nowrap;line-height:1;padding-left:7px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\"><span>Use the USPTO Trademark Search system</span>"
+    },
+    {
+     "x": 730,
+     "y": 632,
+     "w": 1170,
+     "h": 66,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:650;font-size:45.6px;color:#2b2d3e;white-space:nowrap;line-height:1;padding-left:7px;",
+     "html": "<span>to look for existing registered marks</span>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 88,
+   "patches": [
+    {
+     "x": 1048,
+     "y": 410,
+     "w": 862,
+     "h": 58,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:700;font-size:24px;color:#000;white-space:nowrap;line-height:1;padding-left:5px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\"><span>Conduct a USPTO Trademark Search to confirm the mark is available.</span>"
+    },
+    {
+     "x": 1048,
+     "y": 726,
+     "w": 862,
+     "h": 44,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:700;font-size:24px;color:#000;white-space:nowrap;line-height:1;padding-left:5px;",
+     "html": "<span>File online through the USPTO base application on <u style=\"color:#3564d8\">www.uspto.gov</u>.</span>"
+    },
+    {
+     "x": 1048,
+     "y": 777,
+     "w": 862,
+     "h": 47,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:700;font-size:24px;color:#000;white-space:nowrap;line-height:1;padding-left:5px;",
+     "html": "<span>$350 per class, plus surcharges if applicable.</span>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 93,
+   "patches": [
+    {
+     "x": 738,
+     "y": 360,
+     "w": 1170,
+     "h": 58,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:650;font-size:45.6px;color:#2b2d3e;white-space:nowrap;line-height:1;padding-left:5px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\"><span>Conduct USPTO Trademark Search</span>"
+    },
+    {
+     "x": 738,
+     "y": 578,
+     "w": 1170,
+     "h": 60,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:650;font-size:45.6px;color:#2b2d3e;white-space:nowrap;line-height:1;padding-left:5px;",
+     "html": "<span>Draft USPTO base application for attorney review</span>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 94,
+   "patches": [
+    {
+     "x": 745,
+     "y": 650,
+     "w": 1160,
+     "h": 60,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:650;font-size:45.6px;color:#2b2d3e;white-space:nowrap;line-height:1;padding-left:6px;",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=block\" rel=\"stylesheet\"><span>Check USPTO Trademark Search for “GlowPure”</span>"
+    },
+    {
+     "x": 745,
+     "y": 722,
+     "w": 1160,
+     "h": 64,
+     "bg": "rgb(255,255,255)",
+     "style": "font-family:'Kumbh Sans',sans-serif;font-weight:650;font-size:45.6px;color:#2b2d3e;white-space:nowrap;line-height:1;padding-left:6px;",
+     "html": "<span>Prepare intent-to-use USPTO base application</span>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 101,
+   "patches": [
+    {
+     "x": 792,
+     "y": 500,
+     "w": 474,
+     "h": 117,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:26px;color:#222;text-align:center;line-height:37px;filter:blur(0.35px);",
+     "html": "<span>Non-Hague countries (e.g., UAE)</span>"
+    },
+    {
+     "x": 303,
+     "y": 627,
+     "w": 478,
+     "h": 115,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:26px;color:#222;text-align:center;line-height:37px;filter:blur(0.35px);",
+     "html": "<span>Secretary of State (state docs);<br>U.S. Dept. of State (federal docs)</span>"
+    },
+    {
+     "x": 792,
+     "y": 882,
+     "w": 474,
+     "h": 111,
+     "bg": "rgb(249,245,240)",
+     "style": "font-family:'Open Sans',sans-serif;font-weight:700;font-size:26px;color:#222;text-align:center;line-height:37px;filter:blur(0.35px);",
+     "html": "<span>Legalization of a POA for use in<br>the UAE</span>"
+    }
+   ]
+  }
+ ]
+}

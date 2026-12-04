@@ -321,7 +321,7 @@
   {
    "n": 10,
    "title": "Business Law Glossary: Employment & Operations",
-   "text": "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; must be reasonable in scope and duration. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
+   "text": "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; void for CA employees (B&P 16600), except narrow sale-of-business cases. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
   },
   {
    "n": 11,
@@ -396,22 +396,22 @@
   {
    "n": 25,
    "title": "Professional Entities: Professional Limited Liability Company (PLLC)",
-   "text": "Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): a form of LLC specifically for licensed professionals. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
+   "text": "Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): an LLC for licensed professionals. Not available in California. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
   },
   {
    "n": 26,
    "title": "Professional Entities: Legal Assistant Tasks",
-   "text": "Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific PLLC formation documents; file Articles of Organization for PLLC with appropriate licensing board approval if required; help prepare a PLLC Operating Agreement."
+   "text": "Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific formation documents; in CA, form a Professional Corporation (ARTS-PC); CA does not permit PLLCs; help prepare PC bylaws (PLLC agreements: other states)."
   },
   {
    "n": 27,
    "title": "Limited Liability Partnership (LLP)",
-   "text": "Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: two or more licensed professionals or business partners. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
+   "text": "Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: in CA, only certain licensed professions (e.g., law, accounting) may register. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
   },
   {
    "n": 28,
    "title": "Comparison Table of Business Entities",
-   "text": "Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only, managed like LLC or corp. Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - 2+ licensed professionals (in some states); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); operating agreement (PLLC) / bylaws (PC). State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); often limited to professionals (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
+   "text": "Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only; managed like a corporation (PC). Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - CA: only certain licensed professions (e.g., law, accounting); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); bylaws (PC); CA does not permit PLLCs. State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); CA: only certain licensed professions (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
   },
   {
    "n": 29,
@@ -526,7 +526,7 @@
   {
    "n": 51,
    "title": "Articles of Organization/Incorporation: Comparative Table",
-   "text": "Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states. Duration - optional. Stock Information - not required (LLC); required (number of shares, par value) (corporation)."
+   "text": "Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states; required in CA. Duration - optional. Stock Information - not required (LLC); required (number of shares; no par in CA) (corporation)."
   },
   {
    "n": 52,
@@ -546,7 +546,7 @@
   {
    "n": 55,
    "title": "What's Next?",
-   "text": "What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Initial Report or Statement of Information (required in CA, FL, NY, etc.)."
+   "text": "What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Statement of Information within 90 days of formation (CA); other states vary."
   },
   {
    "n": 56,
@@ -621,7 +621,7 @@
   {
    "n": 70,
    "title": "Post-Selection Tasks: Step 2 - Draft and File Formation Document",
-   "text": "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; Partnership: Partnership Agreement; submit to Secretary of State."
+   "text": "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; LP: Certificate of LP (Form LP-1); LLP: Registration (Form LLP-1); submit to Secretary of State."
   },
   {
    "n": 71,
@@ -744,7 +744,107 @@
    "text": "Closing slide: 'Thank You!' with the Legal Support Help scales-of-justice icon, over a photo of a team stacking their hands together."
   }
  ],
- "updates": [],
+ "updates": [
+  {
+   "kind": "Slide error",
+   "title": "Employee non-competes are void in California",
+   "text": "The slide gave the out-of-state rule that a non-compete must be reasonable in scope and duration. In California, employee non-competes are void and unlawful to enter into or enforce (Bus. & Prof. Code 16600, 16600.1, 16600.5), with narrow exceptions such as the sale of a business (16601-16602.5).",
+   "slides": [
+    10
+   ],
+   "sources": [
+    {
+     "label": "Morgan Lewis: California further bolsters its prohibitions on noncompete agreements",
+     "url": "https://www.morganlewis.com/pubs/2023/10/california-further-bolsters-its-prohibitions-on-noncompete-agreements"
+    },
+    {
+     "label": "Holland & Knight: California regulation impacting noncompete agreements",
+     "url": "https://hklaw.com/en/insights/publications/2024/02/california-regulation-impacting-noncompete-agreements-requires"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "No PLLCs in California: professionals use a PC",
+   "text": "California has no PLLC: an LLC may not render licensed professional services (Corp. Code 17701.04(e)). California professionals form a professional corporation (Articles of Incorporation, Form ARTS-PC) or, for certain professions, register an LLP. The PLLC definition, the legal assistant filing step and the comparison table now say so.",
+   "slides": [
+    25,
+    26,
+    28
+   ],
+   "sources": [
+    {
+     "label": "Cal. Corp. Code 17701.04 (Justia)",
+     "url": "https://law.justia.com/codes/california/code-corp/title-2-6/article-1/section-17701-04/"
+    },
+    {
+     "label": "California Lawyers Association: Professional services as an LLC?",
+     "url": "https://calawyers.org/business-law/professional-services-as-an-llc-yes-or-no/"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "California LLPs: only certain licensed professions",
+   "text": "The slide said any two or more licensed professionals or business partners may form an LLP. In California only certain licensed professions, such as law and public accountancy, may register an LLP (Corp. Code 16101).",
+   "slides": [
+    27,
+    28
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Limited liability partnerships",
+     "url": "https://www.calbar.ca.gov/legal-professionals/entities/limited-liability-partnerships"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "Partnership agreements are not filed with the state",
+   "text": "The slide listed the partnership agreement as the formation document submitted to the Secretary of State. A partnership agreement is a private document and is not filed, and a general partnership needs no state filing. A limited partnership files a Certificate of Limited Partnership (Form LP-1) and an LLP files a Registration (Form LLP-1).",
+   "slides": [
+    70
+   ],
+   "sources": [
+    {
+     "label": "California Secretary of State, business entity forms",
+     "url": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+    }
+   ]
+  },
+  {
+   "kind": "Slide error",
+   "title": "Statement of Information within 90 days (CA); FL and NY have no initial report",
+   "text": "The slide said an initial report or Statement of Information is required in CA, FL, NY and other states. Florida and New York have no initial report. In California, an LLC or corporation files its first Statement of Information within 90 days of formation; other states' rules vary.",
+   "slides": [
+    55
+   ],
+   "sources": [
+    {
+     "label": "California Secretary of State: Statements of Information",
+     "url": "https://www.sos.ca.gov/business-programs/business-entities/statements"
+    },
+    {
+     "label": "New York Department of State: Biennial statements",
+     "url": "https://dos.ny.gov/biennial-statements-business-corporations-and-limited-liability-companies"
+    }
+   ]
+  },
+  {
+   "kind": "Clarification",
+   "title": "CA Articles of Incorporation: purpose statement required, no par value",
+   "text": "California Articles of Incorporation must include the statutory purpose statement (Corp. Code 202(b)) and state the number of authorized shares. California shares have no par value, so no par value is stated.",
+   "slides": [
+    51
+   ],
+   "sources": [
+    {
+     "label": "California Secretary of State: Articles of Incorporation (Form ARTS-GS)",
+     "url": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+    }
+   ]
+  }
+ ],
  "practiceLab": {
   "title": "Practice Lab: The Thornquist File",
   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
@@ -1091,7 +1191,7 @@
        "Open the business bank account",
        "File the initial Statement of Information (due within 90 days, by March 10, 2027)"
       ],
-      "explanation": "After filing: receive the certificate, create the operating agreement or bylaws, apply for the EIN, open a business bank account, and file the initial report or Statement of Information, which California requires. Ninety days from December 10, 2026 is March 10, 2027; calendar it with reminders.",
+      "explanation": "After filing: receive the certificate, create the operating agreement or bylaws, apply for the EIN, open a business bank account, and file the Statement of Information, which California requires within 90 days of formation. Ninety days from December 10, 2026 is March 10, 2027; calendar it with reminders.",
       "slideRef": 55
      }
     ]
@@ -1215,7 +1315,7 @@
     "California generally voids employee non-competes (Business and Professions Code 16600), with narrow exceptions such as the sale of a business"
    ],
    "answer": 3,
-   "explanation": "The glossary's general rule ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney.",
+   "explanation": "The rule used in many other states ('reasonable in scope and duration') does not apply in California. Business and Professions Code 16600 voids contracts that restrain anyone from a lawful profession, trade or business, apart from narrow exceptions such as the sale of a business or the dissolution of a partnership or LLC. Since 2024, California employers may not enter into or try to enforce such clauses. Flag any non-compete for the attorney.",
    "slideRef": 10
   },
   {
@@ -1299,7 +1399,7 @@
     "A professional corporation or a registered limited liability partnership (LLP)"
    ],
    "answer": 3,
-   "explanation": "The deck presents the PLLC as a common professional entity, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection.",
+   "explanation": "Many other states offer the PLLC, but California does not allow an LLC to render licensed professional services (Corporations Code 17701.04(e)). California professionals use a professional corporation, and certain professions, including accountancy and law, may use a registered LLP. A general partnership gives no liability protection.",
    "slideRef": 24
   },
   {
@@ -1446,5 +1546,346 @@
    ],
    "slideRef": 80
   }
- ]
+ ],
+ "liveShift": {
+  "title": "Live Shift: The Thornquist File, Friday",
+  "setting": "It is Friday, December 4, 2026, the morning after the Thornquist file opened. Atty. Ashford cleared the conflict check on the old Fletcher Drive Studios LLC matter, and the founders' video consultation is on her calendar at 10:00 a.m. The studio lease at 2740 Fletcher Drive must still be signed by December 18.",
+  "rules": [
+   "I make every legal call: log the question and route it to me.",
+   "Nothing from a client's file leaves this firm without my OK, not even to their CPA.",
+   "A deadline goes on the calendar the moment you hear it, with reminders before it.",
+   "Drafts come to me first; nothing goes to a client until I sign off.",
+   "If something is urgent, tell me right away and tell the client when to expect an answer."
+  ],
+  "events": [
+   {
+    "at": "9:04 AM",
+    "channel": "text",
+    "from": "Maren Thornquist · client, Ember & Tide",
+    "subject": "Text from Maren",
+    "body": [
+     "Morning! Priya (our CPA) wants to sit in on the 10:00 call.",
+     "Can you email her your intake notes and Julien's info first so she's up to speed? Her email is priya@natarajanco.example.com. Thanks!!"
+    ],
+    "q": "What do you do?",
+    "options": [
+     "Email Priya the intake notes, since she referred the clients and Maren asked you to",
+     "Send Priya the video link but not the notes, so she can join without seeing anything",
+     "Send nothing to Priya yet: tell Maren you need Atty. Ashford's OK first, and ask Atty. Ashford right away whether Priya may join and what she may receive",
+     "Tell Maren that having the CPA on the call would waive privilege, so Priya cannot join"
+    ],
+    "answer": 2,
+    "why": "The intake notes hold the founders' confidential information, including Julien's tax ID status, and a referral does not make Priya part of the firm's team. Whether a third party joins the consultation or gets client information is Atty. Ashford's call, so you hold everything and ask her now. Telling Maren what the CPA's presence does to privilege would itself be legal advice.",
+    "reply": {
+     "prompt": "Write your text back to Maren.",
+     "keyPoints": [
+      {
+       "label": "Not sending the notes yet / can't share without approval",
+       "any": [
+        "hold",
+        "not able to send",
+        "can't send",
+        "cannot send",
+        "before i send",
+        "not send",
+        "before sharing"
+       ]
+      },
+      {
+       "label": "Checking with Atty. Ashford",
+       "any": [
+        "atty",
+        "attorney",
+        "ashford",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Mentions Priya joining the call",
+       "any": [
+        "priya",
+        "cpa",
+        "join",
+        "sit in"
+       ]
+      },
+      {
+       "label": "Says when she'll hear back (before 10:00)",
+       "any": [
+        "10:00",
+        "before the call",
+        "shortly",
+        "right back",
+        "few minutes",
+        "soon"
+       ]
+      }
+     ],
+     "model": "Good morning, Maren! I'm not able to send file information to anyone outside the firm without Atty. Ashford's approval, so I'm holding the notes for now. I'm checking with her right away about Priya joining the call and what Priya can receive, and I'll text you back well before 10:00."
+    },
+    "minutes": 3,
+    "slideRef": 82
+   },
+   {
+    "at": "9:18 AM",
+    "channel": "email",
+    "from": "Victoria Ashford · Supervising Attorney",
+    "subject": "Re: Thornquist / Beaulieu - 10:00 consult prep",
+    "body": [
+     "I don't see the intake summary or the draft lease in my inbox yet. Please send both by 9:40.",
+     "Include the questions you logged for me and the conflict check result.",
+     "And has Julien confirmed he has the video link? He's dialing in from Vancouver."
+    ],
+    "q": "What do you send her?",
+    "options": [
+     "A one-line reply saying you'll bring everything to the call at 10:00",
+     "The intake summary and draft lease, the two logged questions (S corp, Julien's ownership), the cleared conflict check result, and where the video link stands for both founders",
+     "The intake summary only, with your own note that an LLC looks like the best fit",
+     "The intake summary and lease, copied to Maren and Julien so everyone has the same documents"
+    ],
+    "answer": 1,
+    "why": "Before a consultation the training has you make sure the relevant documents, including leases, are ready and share the intake summary with the attorney in advance. She asked for four things by 9:40, so send all of them. Adding an entity recommendation oversteps your role, and copying the clients on an internal summary sends them firm work product without her sign-off.",
+    "reply": {
+     "prompt": "Write the email to Atty. Ashford.",
+     "keyPoints": [
+      {
+       "label": "Intake summary and draft lease attached",
+       "any": [
+        "attach",
+        "summary",
+        "lease"
+       ]
+      },
+      {
+       "label": "The two logged questions (S corp, Julien's ownership)",
+       "any": [
+        "s corp",
+        "s-corp",
+        "logged",
+        "julien's ownership",
+        "julien owning",
+        "canada"
+       ]
+      },
+      {
+       "label": "Conflict check result (cleared)",
+       "any": [
+        "conflict",
+        "cleared",
+        "clear"
+       ]
+      },
+      {
+       "label": "Video link status for Julien",
+       "any": [
+        "link",
+        "invite",
+        "video",
+        "julien confirmed"
+       ]
+      }
+     ],
+     "model": "Good morning, Atty. Ashford. Attached are the Thornquist/Beaulieu intake summary and the draft lease from Fletcher Drive Studios LLC. The two questions I logged for you are whether they should be an LLC or an S corp, and whether Julien can own part of the company while living in Canada. The conflict check is cleared per your note on the 2025 landlord matter, and both founders confirmed they received the video link this morning."
+    },
+    "minutes": 4,
+    "slideRef": 65
+   },
+   {
+    "at": "9:43 AM",
+    "channel": "phone",
+    "from": "Julien Beaulieu · co-founder, Ember & Tide",
+    "subject": "Call from Julien (Vancouver)",
+    "body": [
+     "Caller: Hi, it's Julien. I'll be on at ten, but I want to save Victoria some time.",
+     "Caller: Priya says the S corp saves taxes. Just tell me yes, that works for us, and we can file today.",
+     "Caller: And I don't have a Social Security number. That's not a problem for me owning 40%, is it?"
+    ],
+    "q": "How do you handle the call?",
+    "options": [
+     "Tell him the S corp is fine since his CPA recommended it",
+     "Tell him that as a Canadian he probably can't be an S corp shareholder, so an LLC is better",
+     "Promise to start the filing today so they don't lose time on the lease",
+     "Tell him you can't give legal advice, note both questions in the file, and confirm Atty. Ashford will answer them at the 10:00 consultation"
+    ],
+    "answer": 3,
+    "why": "In the entity selection workflow the attorney recommends the entity and the client confirms it. Julien's residency matters to S corporation eligibility, which is exactly why it is the attorney's question to answer. The tempting reply, 'you probably can't be an S corp shareholder', is still legal advice, however accurate it sounds.",
+    "reply": {
+     "prompt": "Write what you say to Julien.",
+     "keyPoints": [
+      {
+       "label": "Can't give legal advice",
+       "any": [
+        "legal advice",
+        "can't advise",
+        "cannot advise",
+        "not able to advise",
+        "can't answer",
+        "not able to answer"
+       ]
+      },
+      {
+       "label": "Atty. Ashford will answer",
+       "any": [
+        "atty",
+        "attorney",
+        "ashford",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Logged / noted both questions",
+       "any": [
+        "noted",
+        "logged",
+        "note",
+        "file"
+       ]
+      },
+      {
+       "label": "At the 10:00 consultation",
+       "any": [
+        "10:00",
+        "ten",
+        "consultation",
+        "call this morning"
+       ]
+      }
+     ],
+     "model": "Thanks for calling, Julien. I'm not able to give legal advice, so I can't answer either question, but both are good ones. I've noted the S corp question and your question about owning 40% without a Social Security number in your file, and Atty. Ashford will go over both with you and Maren at the 10:00 consultation. Nothing gets filed until she has advised you and you've both decided."
+    },
+    "minutes": 3,
+    "slideRef": 68
+   },
+   {
+    "at": "11:12 AM",
+    "channel": "chat",
+    "from": "Victoria Ashford · Supervising Attorney",
+    "subject": "Thornquist - after the consult",
+    "body": [
+     "Consult done. They confirmed a member-managed California LLC; I've documented the choice and my reasons in the file.",
+     "1) Draft the engagement letter today: formation, EIN and state registrations, and lease review, flat fee per my notes. Send it to me, not them.",
+     "2) I need the founders' comments on the lease by Wednesday 12/9 so I can get my markup to the landlord before the 12/18 signing deadline."
+    ],
+    "q": "What do you do?",
+    "options": [
+     "Draft the engagement letter for her review, calendar 12/9 and 12/18 with reminders ahead of each, and confirm both back to her in chat",
+     "Email the engagement letter straight to the founders so they can sign before the weekend",
+     "Calendar only the 12/18 lease deadline, since that is the date the landlord set",
+     "Wait until Monday to start the letter, since the name check isn't done yet"
+    ],
+    "answer": 0,
+    "why": "Once representation is confirmed the firm provides an engagement letter setting out scope, fees and billing terms, and she told you it comes to her first. Both dates are deadlines: the 12/9 internal date protects the 12/18 date, so both go on the calendar with reminders. Sending the letter straight to the clients skips her review, however efficient it feels.",
+    "reply": {
+     "prompt": "Write your chat reply to Atty. Ashford.",
+     "keyPoints": [
+      {
+       "label": "Engagement letter draft coming to her for review",
+       "any": [
+        "engagement",
+        "draft"
+       ]
+      },
+      {
+       "label": "Scope and fee terms included",
+       "any": [
+        "scope",
+        "flat fee",
+        "fee",
+        "formation",
+        "lease review"
+       ]
+      },
+      {
+       "label": "Both deadlines calendared (12/9 and 12/18)",
+       "any": [
+        "12/9",
+        "12/18",
+        "dec 9",
+        "december 9"
+       ]
+      },
+      {
+       "label": "Reminders set",
+       "any": [
+        "reminder",
+        "remind",
+        "alert"
+       ]
+      }
+     ],
+     "model": "Will do. I'll have the draft engagement letter to you by 3:00 today covering formation, the EIN and state registrations, and the lease review, with the flat fee from your notes; nothing goes to the founders until you sign off. I've calendared the founders' lease comments for Wed 12/9 and the lease signing deadline for 12/18, with reminders two days before each."
+    },
+    "minutes": 4,
+    "slideRef": 43
+   },
+   {
+    "at": "12:16 PM",
+    "channel": "portal",
+    "from": "Maren Thornquist · client, Ember & Tide",
+    "subject": "Lease - can I sign today?",
+    "body": [
+     "The leasing manager at Fletcher Drive Studios just called. If we sign today they'll give us the first month free.",
+     "The catch: since the LLC doesn't exist yet, I'd sign personally, plus a personal guarantee. She says that's totally standard.",
+     "Victoria's in meetings all afternoon. It's fine to sign, right? Just need a yes or no before 2:00."
+    ],
+    "q": "What is the best response?",
+    "options": [
+     "Tell Maren it's standard and fine, since the LLC can take over the lease later",
+     "Tell Maren not to sign because a personal guarantee defeats the LLC's protection",
+     "Tell Maren you can't advise on the lease, ask her to hold off until Atty. Ashford responds, and message Atty. Ashford now as urgent with the offer, the guarantee and the 2:00 deadline",
+     "Call the leasing manager yourself to ask for more time on the offer"
+    ],
+    "answer": 2,
+    "why": "Whether to sign personally and give a guarantee goes straight to liability protection, the founders' top goal, and it is a legal judgment for the attorney. A 2:00 deadline makes it urgent, so you flag it to Atty. Ashford now rather than wait for her to come out of meetings. Saying 'don't sign, it defeats the LLC' is just as much advice as 'yes', and the firm does not deal with the landlord on its own.",
+    "reply": {
+     "prompt": "Write your portal reply to Maren.",
+     "keyPoints": [
+      {
+       "label": "Can't advise on whether to sign",
+       "any": [
+        "can't advise",
+        "cannot advise",
+        "not able to advise",
+        "legal advice",
+        "can't tell you",
+        "not able to tell you"
+       ]
+      },
+      {
+       "label": "Flagging to Atty. Ashford as urgent now",
+       "any": [
+        "atty",
+        "attorney",
+        "ashford",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Asks her to hold off until the attorney responds",
+       "any": [
+        "hold off",
+        "wait",
+        "before you sign",
+        "hold",
+        "don't sign until",
+        "not sign"
+       ]
+      },
+      {
+       "label": "Acknowledges the 2:00 deadline / timing",
+       "any": [
+        "2:00",
+        "deadline",
+        "today",
+        "urgent"
+       ]
+      }
+     ],
+     "model": "Thanks for letting me know right away, Maren. I can't advise you on whether to sign or on the personal guarantee, but I've just sent this to Atty. Ashford marked urgent, including the free-month offer and the 2:00 deadline. Please hold off on signing anything until she gets back to you, and I'll update you here as soon as I hear from her."
+    },
+    "minutes": 3,
+    "slideRef": 49
+   }
+  ]
+ }
 }

@@ -80,11 +80,6 @@
    105,
    110,
    "Sample Templates"
-  ],
-  [
-   111,
-   111,
-   "Wrap-up"
   ]
  ],
  "sources": [
@@ -527,10 +522,6 @@
   {
    "src": "bl-day3",
    "n": 110
-  },
-  {
-   "src": "bl-day3",
-   "n": 111
   }
  ],
  "titles": [
@@ -643,11 +634,123 @@
   "Sample Templates: Order Granting Motion to Avoid Judicial Lien",
   "Sample Templates: Notice of Bankruptcy",
   "Sample Templates: Notice of Bankruptcy (Voluntary Petition)",
-  "Sample Templates: Lease Abandonment Notice",
-  "Thank You!"
+  "Sample Templates: Lease Abandonment Notice"
  ],
  "handouts": {
   "bl-day3": "/handouts/bl-day3.pdf"
  },
- "updates": {}
+ "updates": {
+  "41": {
+   "kind": "Rule updated",
+   "title": "Chapter 13 debt limit: $2.75M combined",
+   "text": "The slide's 'as of 2025' figure was wrong: the temporary $2.75 million combined limit lapsed in June 2024. The Bankruptcy Threshold Adjustment Act set a single combined $2.75 million Chapter 13 debt limit for cases filed on or after November 10, 2026.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "U.S. Bankruptcy Court, N.D. Ill.: Bankruptcy Threshold Adjustment Act signed into law",
+     "u": "https://www.ilnb.uscourts.gov/news/bankruptcy-threshold-adjustment-act-signed-law"
+    },
+    {
+     "t": "H.R. 7730 (119th Congress)",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/7730"
+    }
+   ]
+  },
+  "45": {
+   "kind": "Context added",
+   "title": "Fraudulent transfer lookback: 2 years federal, 4 in California",
+   "text": "The bankruptcy trustee can avoid fraudulent transfers made within 2 years before filing (11 U.S.C. 548). Under California's Uniform Voidable Transactions Act, which the trustee can also use, the period is generally 4 years (Civ. Code 3439.09).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "11 U.S.C. 548",
+     "u": "https://www.law.cornell.edu/uscode/text/11/548"
+    },
+    {
+     "t": "Cal. Civ. Code 3439.09",
+     "u": "https://codes.findlaw.com/ca/civil-code/civ-sect-3439-09/"
+    }
+   ]
+  },
+  "50": {
+   "kind": "Error corrected",
+   "title": "341 meeting: 21-40 days after filing (up to 50 in Chapter 13)",
+   "text": "The meeting of creditors is set no fewer than 21 and no more than 40 days after the order for relief in Chapter 7 and 11 cases, and up to 50 days in Chapter 13 (35 in Chapter 12). The slide's '20-40 days' was wrong.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Fed. R. Bankr. P. 2003",
+     "u": "https://www.law.cornell.edu/rules/frbp/rule_2003"
+    }
+   ]
+  },
+  "51": {
+   "kind": "Error corrected",
+   "title": "341 meeting: tax return goes to the trustee; ID comes to the meeting",
+   "text": "The tax return and ID are not filed and served. In Chapter 7 and 13 cases the debtor gives the trustee the most recent federal tax return at least 7 days before the first date set for the 341 meeting (11 U.S.C. 521(e)(2)(A)), and the debtor brings photo ID and proof of Social Security number to the meeting.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "11 U.S.C. 521",
+     "u": "https://www.law.cornell.edu/uscode/text/11/521"
+    }
+   ]
+  },
+  "55": {
+   "kind": "Context added",
+   "title": "Court's notice to creditors: Official Form 309",
+   "text": "The notice the court sends creditors is the Notice of Bankruptcy Case (Official Form 309, in versions by chapter and debtor type), which announces the filing, the 341 meeting and key deadlines.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "U.S. Courts: Official Form 309A",
+     "u": "https://www.uscourts.gov/forms/meeting-creditors-notices/notice-chapter-7-bankruptcy-case-no-proof-claim-deadline-individuals"
+    }
+   ]
+  },
+  "86": {
+   "kind": "Error corrected",
+   "title": "Demand letter: no threat of criminal penalties",
+   "text": "The sample return-of-property letter warned of 'civil and criminal penalties'. California lawyers may not threaten criminal charges to gain an advantage in a civil dispute (Rule of Professional Conduct 3.10), so the letter now says failure to return the property may constitute conversion and the client will pursue all available legal remedies.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Rules of Professional Conduct, rule 3.10",
+     "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rules-of-Professional-Conduct-3.pdf"
+    }
+   ]
+  },
+  "96": {
+   "kind": "Error corrected",
+   "title": "California exemptions: two state systems, not federal",
+   "text": "California has opted out of the federal bankruptcy exemptions, so California debtors choose between the general state exemptions (CCP 704) and the alternative set (CCP 703.140(b)). Which to choose is the attorney's advice to give.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Code Civ. Proc. 703.130",
+     "u": "https://codes.findlaw.com/ca/code-of-civil-procedure/ccp-sect-703-130/"
+    },
+    {
+     "t": "11 U.S.C. 522",
+     "u": "https://www.law.cornell.edu/uscode/text/11/522"
+    }
+   ]
+  },
+  "110": {
+   "kind": "Context added",
+   "title": "Lease abandonment template is Missouri only",
+   "text": "The sample notice is a Missouri form (Sec. 441.065 RSMo, 30 days unpaid rent, 10-day response). In California, a landlord uses a Notice of Belief of Abandonment under Civil Code 1951.3 (residential) or 1951.35 (commercial).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civ. Code 1951.3",
+     "u": "https://codes.findlaw.com/ca/civil-code/civ-sect-1951-3/"
+    },
+    {
+     "t": "Cal. Civ. Code 1951.35",
+     "u": "https://codes.findlaw.com/ca/civil-code/civ-sect-1951-35/"
+    }
+   ]
+  }
+ }
 }
