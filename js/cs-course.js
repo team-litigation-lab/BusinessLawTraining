@@ -138,7 +138,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "bl-day1",
      "title": "Business Law Training · Day 1",
-     "slides": 94
+     "slides": 93
     },
     {
      "id": "d1-sim",
@@ -146,7 +146,7 @@ window.LN_COURSE = {
      "sim": "bl1-sim",
      "title": "Practice Lab: The Thornquist File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group's Legal Desk, then the ▶ Live Shift: the next morning on the same file, live. Scored out of 100."
     },
     {
      "id": "d1-check",
@@ -232,7 +232,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "bl-day2",
      "title": "Business Law Training · Day 2",
-     "slides": 108
+     "slides": 107
     },
     {
      "id": "d2-sim",
@@ -240,7 +240,7 @@ window.LN_COURSE = {
      "sim": "bl2-sim",
      "title": "Practice Lab: The Lindqvist File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group's Legal Desk, then the ▶ Live Shift: the next morning on the same file, live. Scored out of 100."
     },
     {
      "id": "d2-check",
@@ -332,7 +332,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "bl-day3",
      "title": "Business Law Training · Day 3",
-     "slides": 111
+     "slides": 110
     },
     {
      "id": "d3-sim",
@@ -340,7 +340,7 @@ window.LN_COURSE = {
      "sim": "bl3-sim",
      "title": "Practice Lab: The Takahara File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group's Legal Desk, then the ▶ Live Shift: the next morning on the same file, live. Scored out of 100."
     },
     {
      "id": "d3-check",
@@ -426,7 +426,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "bl-day4",
      "title": "Business Law Training · Day 4",
-     "slides": 106
+     "slides": 105
     },
     {
      "id": "d4-sim",
@@ -434,7 +434,7 @@ window.LN_COURSE = {
      "sim": "bl4-sim",
      "title": "Practice Lab: The Valdivia File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group's Legal Desk, then the ▶ Live Shift: the next morning on the same file, live. Scored out of 100."
     },
     {
      "id": "d4-check",
@@ -523,7 +523,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "bl-day5",
      "title": "Business Law Training · Day 5",
-     "slides": 102
+     "slides": 101
     },
     {
      "id": "d5-sim",
@@ -531,7 +531,7 @@ window.LN_COURSE = {
      "sim": "bl5-sim",
      "title": "Practice Lab: The Halvorsen File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Ashford Business Law Group's Legal Desk, then the ▶ Live Shift: the next morning on the same file, live. Scored out of 100."
     },
     {
      "id": "d5-check",

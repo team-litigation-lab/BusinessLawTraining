@@ -73,7 +73,7 @@
   ],
   [
    97,
-   102,
+   101,
    "Coordination Strategies to Keep Systems in Sync"
   ]
  ],
@@ -481,10 +481,6 @@
   {
    "src": "bl-day5",
    "n": 101
-  },
-  {
-   "src": "bl-day5",
-   "n": 102
   }
  ],
  "titles": [
@@ -588,8 +584,7 @@
   "Use Task Management Tools to Track Progress",
   "Send Weekly Deadline Summaries",
   "Adjust in Real Time",
-  "Use Consistent Naming Conventions",
-  "Thank You!"
+  "Use Consistent Naming Conventions"
  ],
  "handouts": {
   "bl-day5": "/handouts/bl-day5.pdf"

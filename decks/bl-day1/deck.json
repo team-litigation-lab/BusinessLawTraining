@@ -68,7 +68,7 @@
   ],
   [
    83,
-   94,
+   93,
    "Due Diligence Techniques"
   ]
  ],
@@ -444,10 +444,6 @@
   {
    "src": "bl-day1",
    "n": 93
-  },
-  {
-   "src": "bl-day1",
-   "n": 94
   }
  ],
  "titles": [
@@ -543,8 +539,7 @@
   "Due Diligence Primary Techniques: Technological Assistance in Document Review",
   "Due Diligence Primary Techniques: Ongoing & Enhanced Due Diligence",
   "Due Diligence Checklist (Summary Table)",
-  "Due Diligence: Key Takeaway",
-  "Thank You!"
+  "Due Diligence: Key Takeaway"
  ],
  "handouts": {
   "bl-day1": "/handouts/bl-day1.pdf"

@@ -1120,18 +1120,6 @@ window.CS_DECKS = {
     "from": "Business Law Training · Day 1, slide 93",
     "handout": "/handouts/bl-day1.pdf",
     "notes": "Due Diligence Techniques: Key takeaway: effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk. Disclaimer: Due Diligence may also be subject to Financial Regulations. Click this link for additional reference."
-   },
-   {
-    "n": 94,
-    "img": "/decks/bl-day1/94.webp",
-    "title": "Thank You!",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help scales-of-justice icon, over a photo of a team stacking their hands together."
-    ],
-    "from": "Business Law Training · Day 1, slide 94",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Closing slide: 'Thank You!' with the Legal Support Help scales-of-justice icon, over a photo of a team stacking their hands together."
    }
   ]
  },
@@ -2421,18 +2409,6 @@ window.CS_DECKS = {
     "from": "Business Law Training · Day 2, slide 107",
     "handout": "/handouts/bl-day2.pdf",
     "notes": "Due Diligence and Close: Due Diligence - Primary Techniques. Takeaway: effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk."
-   },
-   {
-    "n": 108,
-    "img": "/decks/bl-day2/108.webp",
-    "title": "Thank You!",
-    "section": "Due Diligence and Close",
-    "text": [
-     "Closing slide: 'Thank You!' with a scales-of-justice icon over a photo of a team stacking their hands together."
-    ],
-    "from": "Business Law Training · Day 2, slide 108",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Due Diligence and Close: Closing slide: 'Thank You!' with a scales-of-justice icon over a photo of a team stacking their hands together."
    }
   ]
  },
@@ -3758,18 +3734,6 @@ window.CS_DECKS = {
     "from": "Business Law Training · Day 3, slide 110",
     "handout": "/handouts/bl-day3.pdf",
     "notes": "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature."
-   },
-   {
-    "n": 111,
-    "img": "/decks/bl-day3/111.webp",
-    "title": "Thank You!",
-    "section": "Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You!' with the scales-of-justice icon over a photo of a team stacking their hands together."
-    ],
-    "from": "Business Law Training · Day 3, slide 111",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Wrap-up: Closing slide: 'Thank You!' with the scales-of-justice icon over a photo of a team stacking their hands together."
    }
   ]
  },
@@ -5035,18 +4999,6 @@ window.CS_DECKS = {
     "from": "Business Law Training · Day 4, slide 105",
     "handout": "/handouts/bl-day4.pdf",
     "notes": "Notarization, Due Diligence Takeaway and Wrap-up: Due Diligence - Primary Techniques. Takeaway: Effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk."
-   },
-   {
-    "n": 106,
-    "img": "/decks/bl-day4/106.webp",
-    "title": "Thank You",
-    "section": "Notarization, Due Diligence Takeaway and Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help logo and a scales-of-justice icon over a photo of a team stacking their hands together."
-    ],
-    "from": "Business Law Training · Day 4, slide 106",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Notarization, Due Diligence Takeaway and Wrap-up: Closing slide: 'Thank You!' with the Legal Support Help logo and a scales-of-justice icon over a photo of a team stacking their hands together."
    }
   ]
  },
@@ -6264,18 +6216,6 @@ window.CS_DECKS = {
     "from": "Business Law Training · Day 5, slide 101",
     "handout": "/handouts/bl-day5.pdf",
     "notes": "Coordination Strategies to Keep Systems in Sync: Coordination Strategies to Keep Systems in Sync. Use consistent naming conventions. Clear, standardized naming makes deadlines and tasks instantly recognizable. Examples: Good: 'Smith - MSJ Draft Due - 07/18/25'. Good: 'Johnson - Discovery Cutoff - 08/05/25'. Avoid: 'DUE - next week', 'final edits', or ambiguous labels. This ensures: calendar views are scannable; everyone understands what's due and why; tasks and events can be easily searched or filtered by case. Never assume someone else will update the system; this is a core assistant responsibility."
-   },
-   {
-    "n": 102,
-    "img": "/decks/bl-day5/102.webp",
-    "title": "Thank You!",
-    "section": "Coordination Strategies to Keep Systems in Sync",
-    "text": [
-     "Closing slide: 'Thank You!' beside an orange scales-of-justice icon, over a photo of a team stacking their hands together in the center."
-    ],
-    "from": "Business Law Training · Day 5, slide 102",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Coordination Strategies to Keep Systems in Sync: Closing slide: 'Thank You!' beside an orange scales-of-justice icon, over a photo of a team stacking their hands together in the center."
    }
   ]
  }

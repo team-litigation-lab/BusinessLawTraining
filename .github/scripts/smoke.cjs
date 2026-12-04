@@ -116,10 +116,11 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
       await p.click('.next-btn');
       await p.waitForSelector('.stage-done');
       assert.doesNotMatch(await p.textContent('.stage-banner'), /&amp;|&lt;|&gt;|&#39;|&quot;/, `day ${day}: the wrap-up banner shows its title once escaped`);
-      // Days 3 and 5 have a Case Activity: clicking past it doesn't finish the case, so the day isn't complete yet
-      // (.github/scripts/desk.cjs plays the case itself). Days 1, 2 and 4 complete on their steps alone.
-      const hasLab = false;   // no Case Activity in this course: every day completes on its steps
+      // Every day's Practice Lab is on its own page (off the deck) and its own Scorecard track: the day completes on its steps,
+      // and the wrap-up opens the lab (.github/scripts/fit.cjs plays into it).
+      const hasLab = false;
       assert.match(await p.textContent('.done-box h2'), hasLab ? /Almost there/ : new RegExp(`Day ${day} is complete`));
+      assert.equal(await p.locator('.done-box button:has-text("Practice Lab")').count(), 1, `day ${day}: the wrap-up opens the Practice Lab`);
       assert.equal(await p.locator('.wrap-box').count(), 0, 'no role-request instructions');
       assert.equal(await p.locator('.trainer-notes').count(), 0, 'a trainee never sees trainer notes');
       await p.click('.next-btn');   // Finish → the dashboard

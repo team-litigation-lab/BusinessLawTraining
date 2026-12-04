@@ -9,6 +9,10 @@
               rule (re: a regular expression, matched case-insensitively after the text is tidied: dashes made
               plain, spaces squeezed). Worth 1 point per box. answer: what a right answer looks like.
      number — a figure to work out. answer, tol (how close counts), unit ("$" or "%"). Worth 1 point.
+     event  — a Live Shift event (the Business Law desk, js/bl-desk.js): something arrives (an email, a call, a chat …),
+              the trainee picks what to do (options, answer), then writes the reply, graded on its key points
+              (reply.keyPoints: [{label, any: [words]}], a point counts when any of its words is in the reply).
+              Worth 1 point: the call 0.6, the key points 0.3, in time (minutes) 0.1.
      order  — steps to put in order (items, listed in the right order; the page shuffles them). Worth 1
               point per item in its right place.
    The score is the points earned out of the points there are, out of 100. Each run is saved to the trainee's
@@ -357,6 +361,10 @@ window.CS_PRACTICE = {
   function simOf(m){ return sims()[m.sim]; }
   function steps(sim){ return sim.scenarios.flatMap((s, si) => s.steps.map((st, k) => ({ si, k, st }))); }
   function worth(st){ return st.t === "fields" ? st.fields.length : st.t === "order" ? st.items.length : 1; }
+  // A Live Shift reply's key points: which of them the text covers.
+  function keyHits(st, text){ const s = " " + tidy(text).toLowerCase() + " "; return st.reply.keyPoints.map((k) => k.any.some((w) => s.includes(String(w).toLowerCase()))); }
+  function eventScore(st, r){ const hits = r.hits || [], kp = hits.length ? hits.filter(Boolean).length / hits.length : 0;
+    return Math.round(((r.input === st.answer ? 0.6 : 0) + 0.3 * kp + (r.late ? 0 : 0.1)) * 100) / 100; }
   function run(id){ return runs[id] || (runs[id] = { at: 0, got: [], answered: false, input: null }); }
   function saved(id){ return (((window.state || {}).progress || {}).practice || {})[id] || null; }
   const money = (n) => "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -370,11 +378,14 @@ window.CS_PRACTICE = {
     const sim = simOf(m);
     if(!sim) return `<div class="empty">This practice session isn't set up yet.</div>`;
     const r = run(m.id), all = steps(sim), prev = saved(m.id);
-    if(r.at >= all.length) return doneHtml(m, sim, r);
+    const skin = window.CSDesk && window.CSDesk.wants(m, sim) ? window.CSDesk : null;
+    if(r.at >= all.length) return skin ? skin.done(m, sim, r, scoreOf(r), prev) : doneHtml(m, sim, r);
+    if(r.at === 0 && !r.started && skin) return skin.intro(m, sim, all, prev);
     if(r.at === 0 && !r.started) return `<div class="px-card px-intro"><h3>🎯 ${E(sim.title)}</h3><p>${E(sim.intro)}</p>
       <p class="px-meta">${sim.scenarios.length} scenario${sim.scenarios.length === 1 ? "" : "s"} · ${all.length} step${all.length === 1 ? "" : "s"} · scored out of 100${prev ? ` · your best so far: <b>${prev.best}</b>` : ""}</p>
       <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">Start the practice →</button></div>`;
     const cur = all[r.at], sc = sim.scenarios[cur.si], st = cur.st;
+    if(skin) return skin.step(m, sim, r, all, cur, sc, st, stepHtml(m, r, st), scoreOf(r));
     return `<div class="px-head"><span class="mono">Scenario ${cur.si + 1} of ${sim.scenarios.length} · Step ${r.at + 1} of ${all.length}</span><span class="mono">Score so far: ${scoreOf(r)}</span></div>
       <div class="px-card px-brief"><b>${E(sc.title)}</b><ul>${sc.brief.map((b) => `<li>${E(b)}</li>`).join("")}</ul></div>
       <div class="px-card px-step">${st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
@@ -400,6 +411,20 @@ window.CS_PRACTICE = {
       const ok = done && Math.abs(r.input - st.answer) <= st.tol;
       return `<label class="field px-num"><span>${st.unit === "$" ? "Amount ($)" : st.unit === "%" ? "Percent (%)" : "Answer"}</span><input id="px-${id}-n" inputmode="decimal" ${done ? `value="${E(r.input)}" disabled` : ""} autocomplete="off"></label>
         ${done ? `<div class="px-fb ${ok ? "ok" : "bad"}">${ok ? "✅ " : `✗ The answer is ${E(fmt(st, st.answer))}. `}${E(st.fb)}</div>${nextBtn(id)}` : `<button class="btn btn-primary" type="button" onclick="CSPractice.checkNumber('${id}')">Check</button>`}`;
+    }
+    if(st.t === "event"){
+      const decided = r.input !== null && r.input !== undefined;
+      const opts = `<div class="px-opts" role="group" aria-label="What you do">${st.options.map((o, i) => {
+        const cls = !decided ? "" : i === st.answer ? " ok" : r.input === i ? " bad" : "";
+        return `<button class="px-opt${cls}" type="button" ${decided ? "disabled" : `onclick="CSPractice.decide('${id}', ${i})"`}>${E(o)}</button>`; }).join("")}</div>`;
+      if(!decided) return opts;
+      const call = `<div class="px-fb ${r.input === st.answer ? "ok" : "bad"}">${r.input === st.answer ? "✅ Right call. " : "✗ Not the best call. "}${E(st.why)}</div>`;
+      if(!done) return `${call}<label class="field px-reply"><span>${E(st.reply.prompt)}</span><textarea id="px-${id}-reply" rows="4" spellcheck="true" placeholder="Write it as you would send it."></textarea></label>
+        <div class="px-next"><button class="btn btn-primary" type="button" onclick="CSPractice.sendReply('${id}')">Send ➤</button></div>`;
+      const hits = r.hits || [];
+      return `${call}<div class="px-sent"><span class="px-who">You sent</span><p>${E(r.reply)}</p></div>
+        <ul class="px-kp">${st.reply.keyPoints.map((k, i) => `<li class="${hits[i] ? "ok" : "bad"}">${hits[i] ? "✅" : "✗"} ${E(k.label)}</li>`).join("")}${r.late ? `<li class="bad">⏱ Sent after the ${st.minutes}-minute window</li>` : `<li class="ok">⏱ In time</li>`}</ul>
+        <details class="px-model"><summary>A model reply</summary><p>${E(st.reply.model)}</p></details>${nextBtn(id)}`;
     }
     if(st.t === "order"){
       const perm = shuffled(r, st.items.length), picked = r.pick || [];
@@ -441,7 +466,7 @@ window.CS_PRACTICE = {
   }
 
   window.CSPractice = {
-    sims: () => sims(), steps: (sim) => steps(sim), fieldOk,
+    sims: () => sims(), steps: (sim) => steps(sim), fieldOk, keyHits, run: (id) => run(id),
     html: (m) => `<div class="px-box" id="px-${m.id}">${html(m)}</div>`,
     start(id){ const r = run(id); r.started = true; redraw(id); },
     choose(id, i){ const st = current(id), r = run(id); if(r.answered) return; r.input = i; record(id, st, st.options[i].ok ? 1 : 0); redraw(id); },
@@ -454,9 +479,14 @@ window.CS_PRACTICE = {
     pick(id, i){ const st = current(id), r = run(id); r.pick = (r.pick || []).concat(i);
       if(r.pick.length === st.items.length){ r.input = r.pick; record(id, st, r.pick.filter((x, j) => x === j).length); }
       redraw(id); },
+    decide(id, i){ const r = run(id); if(r.input !== null && r.input !== undefined) return; r.input = i; redraw(id); },
+    sendReply(id){ const st = current(id), r = run(id), v = ((document.getElementById(`px-${id}-reply`) || {}).value || "").trim();
+      if(v.length < 12){ window.toast("Write the reply first."); return; }
+      r.reply = v; r.hits = keyHits(st, v); r.late = !!(r.t0 && Date.now() - r.t0 > (st.minutes || 3) * 60000);
+      record(id, st, eventScore(st, r)); redraw(id); },
     unpick(id){ const r = run(id); r.pick = (r.pick || []).slice(0, -1); redraw(id); },
     next(id){ const r = run(id), m = window.moduleById(id), n = steps(simOf(m)).length;
-      r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null;
+      r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null; r.reply = null; r.hits = null; r.late = false; r.t0 = 0;
       if(r.at >= n) finish(id); redraw(id); },
     reset(id){ runs[id] = { at: 0, got: [], answered: false, input: null, started: true }; redraw(id); },
     score: (id) => scoreOf(run(id)),

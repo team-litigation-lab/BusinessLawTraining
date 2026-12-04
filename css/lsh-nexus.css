@@ -1,0 +1,77 @@
+/* ============================================================
+   LSH Nexus: the master design standard, as a presentation layer only.
+
+   Loaded last, after the EA / PA shell (lsh-eapa.css) and the big-and-bold type (bl-bold.css). It only re-points the
+   design tokens and sets fonts, colours, radii and numerals: no markup, route, handler, storage key or score changes.
+     • Tokens: Deep Midnight Navy #1A2238 / #1E2742, Slate Navy #253052 / #2B3654, gold gradient
+       linear-gradient(135deg,#E8B84B,#D49A2A), canvas #F4F6F9, lines #E2E8F0, text #1A2238 / #1E293B / #64748B.
+     • Type: Plus Jakarta Sans for the UI and reading copy; Merriweather (700) only for the Module hero title, the
+       Knowledge Check title and the Scorecard / Batch Sheet header; JetBrains Mono for code-like labels; tabular numerals.
+     • Radii: 14px outer cards, 12px lesson / directory cards, 8px inner bars and text boxes, full pills for tags and nav.
+   ============================================================ */
+
+html:root{
+  --nx-navy:#1A2238; --nx-navy-2:#1E2742; --nx-slate:#253052; --nx-slate-2:#2B3654;
+  --nx-gold:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%); --nx-gold-solid:#E8B84B; --nx-gold-2:#E5A93B;
+  --nx-ember:#D97724; --nx-canvas:#F4F6F9; --nx-line:#E2E8F0;
+  --nx-h:#1A2238; --nx-body:#1E293B; --nx-muted:#64748B; --nx-on-dark-2:#CBD5E1;
+  --nx-sans:'Plus Jakarta Sans',Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --nx-serif:'Merriweather',Georgia,serif;
+  --nx-mono:'JetBrains Mono','IBM Plex Mono',ui-monospace,monospace;
+
+  /* the engine's own tokens, re-pointed */
+  --navy-deep:#1A2238 !important; --navy:#1E2742 !important; --navy-soft:#253052 !important;
+  --cm-navy:#1A2238 !important; --cm-navy2:#253052 !important;
+  --gold:var(--nx-gold) !important; --btn-gold:var(--nx-gold) !important;
+  --gold-hover:linear-gradient(135deg,#F0C766 0%,#DDA73A 100%) !important; --btn-gold-hover:linear-gradient(135deg,#F0C766 0%,#DDA73A 100%) !important;
+  --gold-ink:#1A2238 !important; --btn-gold-ink:#1A2238 !important;
+  --ink:#1A2238 !important; --ink-soft:#334155 !important;
+  --line:#E2E8F0 !important; --bg:#F4F6F9 !important;
+  --font-ui:var(--nx-sans) !important;
+  --dk-mono:var(--nx-mono);
+  --font-mono:var(--nx-mono);
+}
+
+/* ---------- type: one UI family, the serif only where the standard names it ---------- */
+html body, html body :is(h1,h2,h3,h4,h5,h6,.display,button,input,select,textarea,.module-theme,.stat .num,.ag-n,.lsc-hero h2){font-family:var(--nx-sans) !important;}
+html body :is(.topbar,main.main-dash,.footer-note) h1,
+html:root body:not(#a):not(#b) .topbar .brand-text b{font-family:var(--nx-sans) !important;}
+html body :is(.mono,.mh-day,.qa-count,.clock,.build-tag,footer .count,.guide-pre pre,.field input,.bd-url,.ld-att-name,.ld-t output,.ld-grade li b){font-family:var(--nx-mono) !important;}
+html body{font-variant-numeric:tabular-nums;}
+
+/* Merriweather 700: the Module hero title, the Knowledge Check title, the Scorecard / Batch Sheet header */
+html body .dash-hero h1,
+html body :is(.topbar,main.main-dash,.footer-note) .dash-hero h1,
+html body .stage:has(.px-box[id$="-check"]) > .stage-title,
+html body .lsc-hero h2{font-family:var(--nx-serif) !important;font-weight:700 !important;letter-spacing:-.01em !important;}
+html body .stage:has(.px-box[id$="-check"]) > .stage-title::before{content:"✍️ ";}
+
+/* eyebrows and kickers: 11–12px, 700, uppercase, 0.08em, gold on navy */
+html body :is(.lsc-hero .lsc-k,.lab-kick,.eyebrow){letter-spacing:.08em !important;font-weight:700 !important;}
+
+/* ---------- surfaces ---------- */
+html body{background-color:var(--nx-canvas);}
+html body .topbar{background:var(--nx-navy) !important;}
+html body .footer-note.lsh-foot{background:var(--nx-navy) !important;border-top-color:var(--nx-gold-2) !important;}
+
+/* the lesson slide header: navy title block with the 60×3 gold bar, slate sub-banner with a gold bottom border */
+html body .stage > .stage-title{position:relative;}
+html body .stage > .stage-banner{background:var(--nx-slate-2) !important;border-bottom:2px solid var(--nx-gold-2) !important;}
+
+/* ---------- radii ---------- */
+html body :is(.stage,.lsc-sec,.lsc-hero,.lab-head,.lab-side,.lab-main,.dash-top,.qa-sheet){border-radius:14px !important;}
+html body :is(.module-card,.day-card,.kt-card,.lab-act){border-radius:12px !important;}
+html body :is(.ag-row,.bd-q textarea,.px-reply textarea,.qa-list textarea){border-radius:8px !important;}
+html body :is(.stage-chip,.bl-sc-tab,.lsc-res,.lsc-pt-k,.ag-tag,.nav button,.day-pill){border-radius:9999px !important;}
+
+/* ---------- gold CTAs: the gradient, navy text ---------- */
+html body :is(.btn-primary,.next-btn,.module-start-btn,.bl-sc-tab.on){background:var(--nx-gold) !important;color:#1A2238 !important;border-color:#D49A2A !important;}
+html body :is(.btn-primary,.next-btn,.module-start-btn):hover{background:linear-gradient(135deg,#F0C766 0%,#DDA73A 100%) !important;}
+
+/* ---------- callouts ---------- */
+html body :is(.coach,.callout-note,.lsc-passline){background:#FFFBEB !important;border:1px solid #FDE68A !important;color:#1E293B !important;}
+
+@media print{ html body{background:#fff !important;} }
+
+/* the LSH monogram stays in the top bar on every view, the dashboard included (where the hero carries the larger one too) */
+html:root body:not(#ea-hi):not(#nx-a):not(#nx-b).lsh-logo-in-hero .topbar .brand-mark{display:inline-block !important;}

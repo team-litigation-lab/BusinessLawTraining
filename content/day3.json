@@ -1574,5 +1574,365 @@
    ],
    "slideRef": 11
   }
- ]
+ ],
+ "liveShift": {
+  "title": "Live Shift: The Takahara File, Friday",
+  "setting": "It is Friday, December 4, 2026, the morning after you drafted the Coastline stay letter, the Pacific Paper notice of bankruptcy, the Arroyo Seco redline and the Brightwater demand letter for Takahara Cold Brew Co., LLC (Case No. 2:26-bk-19482). Coastline said it would send a truck today, the Pacific Paper hearing is Wednesday, December 9, and the Brightwater demand letter went out this morning over Atty. Ashford's signature. Atty. Ashford is in a deposition from 10:00 AM to 12:30 PM on another matter but is reachable by chat.",
+  "rules": [
+   "I make every legal call: log the question and route it to me.",
+   "Nothing goes out to a creditor, court or opposing party without my approval.",
+   "Court deadlines get calendared and confirmed the day they land, never 'next week.'",
+   "Client financials, recipes and customer lists stay in the file until I say who gets them and under what agreement.",
+   "Be courteous to everyone, threaten no one, and write down every call."
+  ],
+  "events": [
+   {
+    "at": "9:04 AM",
+    "channel": "phone",
+    "from": "Rick Dunlap · Coastline Equipment Finance",
+    "subject": "Coastline pickup call",
+    "body": [
+     "Caller: Morning, this is Rick Dunlap at Coastline Equipment Finance. I'm calling about Takahara Cold Brew.",
+     "Caller: They're $312,000 behind on the bottling-line lease. Our truck leaves at eleven to pick up the line at 4120 Empire Avenue in Burbank.",
+     "Caller: Somebody mentioned a bankruptcy, but we never got anything. Is someone going to be there to open the gate, or do I need to bring a locksmith?"
+    ],
+    "q": "Atty. Ashford's stay letter to Coastline is drafted and waiting for her approval. What do you do?",
+    "options": [
+     "Tell Rick the truck can come but that Midori will refuse to open the gate, and hang up",
+     "Tell Rick that if the truck shows up Coastline will be held in contempt and fined, and email him the unapproved draft stay letter so he has it in writing",
+     "Tell Rick, courteously, that the company filed Chapter 11 (Subchapter V) on November 17, 2026, Case No. 2:26-bk-19482, and that Atty. Ashford will contact him right away; confirm his email and mailing address, then alert Atty. Ashford immediately and log the call",
+     "Say you can't discuss the client and end the call, then put the stay letter in Monday's queue"
+    ],
+    "answer": 2,
+    "why": "The automatic stay halts repossessions, but enforcing it is the attorney's call: you give the filing facts and case number, get Coastline's correct contact details (their notice may have gone to a wrong address on the matrix) and get Atty. Ashford on it before 11:00. Threatening contempt or sending an unapproved letter is acting as the lawyer, and saying nothing lets the truck roll.",
+    "reply": {
+     "prompt": "Write what you say to Rick Dunlap.",
+     "keyPoints": [
+      {
+       "label": "States the Chapter 11 filing and case number",
+       "any": [
+        "chapter 11",
+        "subchapter v",
+        "2:26-bk-19482",
+        "19482",
+        "bankruptcy",
+        "filed"
+       ]
+      },
+      {
+       "label": "Atty. Ashford will contact him",
+       "any": [
+        "attorney",
+        "atty",
+        "ashford",
+        "victoria",
+        "counsel"
+       ]
+      },
+      {
+       "label": "Confirms his contact details or address",
+       "any": [
+        "email",
+        "address",
+        "direct line",
+        "phone number",
+        "best number",
+        "reach you",
+        "contact"
+       ]
+      },
+      {
+       "label": "Stays courteous, no threats or legal argument",
+       "any": [
+        "thank",
+        "please",
+        "appreciate",
+        "understand"
+       ]
+      }
+     ],
+     "model": "Thank you for calling, Mr. Dunlap. Takahara Cold Brew Co., LLC filed a Chapter 11 Subchapter V case on November 17, 2026, Case No. 2:26-bk-19482 in the Central District of California. I'm going to have Atty. Victoria Ashford contact you this morning, so may I confirm your direct line, email and the mailing address Coastline uses for notices? I appreciate your patience."
+    },
+    "minutes": 4,
+    "slideRef": 58
+   },
+   {
+    "at": "9:41 AM",
+    "channel": "chat",
+    "from": "Atty. Victoria Ashford · Ashford Business Law Group",
+    "subject": "Pacific Paper notice + Coastline",
+    "body": [
+     "Talked to Coastline's counsel: no truck today. Send them the stay letter as approved, email and certified mail.",
+     "I signed the notice of bankruptcy and stay for the Pacific Paper case. It's in the Takahara folder.",
+     "I'm in a deposition 10 to 12:30. Tell me how you're handling the notice."
+    ],
+    "q": "The Pacific Paper & Packaging hearing in L.A. Superior Court is Wednesday, December 9. How do you handle the signed notice?",
+    "options": [
+     "File it today in the L.A. Superior Court case, serve Pacific Paper's counsel, save the conformed copy and proof of service to the file, calendar a check before the 12/09 hearing, and confirm back to Atty. Ashford",
+     "File it in the bankruptcy court through CM/ECF, since it is a bankruptcy document",
+     "Email it to Pacific Paper's counsel only; the court will find out at the hearing",
+     "Hold it until Tuesday so it is fresh in everyone's mind before Wednesday"
+    ],
+    "answer": 0,
+    "why": "The notice tells the state court and the creditor that the automatic stay applies, so it belongs in the Superior Court case and must be filed and served well before the December 9 hearing. Waiting until Tuesday risks a missed filing window, and filing it only in the bankruptcy court or only emailing opposing counsel leaves the hearing judge unaware.",
+    "reply": {
+     "prompt": "Write your chat reply to Atty. Ashford.",
+     "keyPoints": [
+      {
+       "label": "Files it in the Superior Court case today",
+       "any": [
+        "superior court",
+        "lasc",
+        "file it today",
+        "filing it today",
+        "e-file",
+        "efile",
+        "filed today"
+       ]
+      },
+      {
+       "label": "Serves Pacific Paper's counsel",
+       "any": [
+        "serve",
+        "service",
+        "proof of service"
+       ]
+      },
+      {
+       "label": "Calendars or confirms before the 12/09 hearing",
+       "any": [
+        "calendar",
+        "12/09",
+        "december 9",
+        "wednesday",
+        "hearing"
+       ]
+      },
+      {
+       "label": "Confirms the Coastline stay letter is going out",
+       "any": [
+        "coastline",
+        "stay letter",
+        "certified"
+       ]
+      }
+     ],
+     "model": "Will do. I'm e-filing the notice in the L.A. Superior Court case this morning, serving Pacific Paper's counsel, and saving the conformed copy and proof of service to the file. I've calendared a Monday check that it's on the docket before the Wednesday 12/09 hearing. The Coastline stay letter goes out by email and certified mail today, and I'll send you the tracking number."
+    },
+    "minutes": 3,
+    "slideRef": 108
+   },
+   {
+    "at": "10:22 AM",
+    "channel": "email",
+    "from": "Devin Ruiz · Operations Manager, Takahara Cold Brew Co., LLC",
+    "subject": "Redwood wants the numbers today",
+    "body": [
+     "Hi - Redwood Hollow's analyst called. They want our P&L, the cold brew recipe and our customer list by end of day or they 'move on to other deals.'",
+     "The NDA still isn't signed because Victoria had comments, but they said that's just a formality.",
+     "You have all of it in the file. Can you just email it to them from your end so we don't lose the investor? Thanks, Devin"
+    ],
+    "q": "What do you do with Devin's request?",
+    "options": [
+     "Send only the P&L, since financials are less sensitive than the recipe",
+     "Send everything, because Devin is the client's operations manager and asked in writing",
+     "Ask Redwood's analyst to promise by email to keep the documents confidential, then send them",
+     "Send nothing; tell Devin the documents stay in the file until Atty. Ashford approves an NDA properly signed for the company, forward his email to her and log it"
+    ],
+    "answer": 3,
+    "why": "The Redwood draft is one-way: it protects only Redwood's information, so the company's recipe, P&L and customer list would have no protection, and confidentiality of client financial information is the assistant's job to protect. An email promise is not the reviewed NDA, and sending part of it is still disclosure without the attorney's approval.",
+    "reply": {
+     "prompt": "Write the email to Devin.",
+     "keyPoints": [
+      {
+       "label": "Won't send the documents yet",
+       "any": [
+        "can't send",
+        "cannot send",
+        "not able to send",
+        "won't send",
+        "hold off",
+        "holding",
+        "not send"
+       ]
+      },
+      {
+       "label": "Needs a signed, approved NDA first",
+       "any": [
+        "nda",
+        "confidentiality agreement",
+        "signed",
+        "nondisclosure",
+        "non-disclosure"
+       ]
+      },
+      {
+       "label": "Routes to Atty. Ashford",
+       "any": [
+        "attorney",
+        "atty",
+        "ashford",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Offers a next step or timing",
+       "any": [
+        "today",
+        "this afternoon",
+        "call you",
+        "get back",
+        "follow up",
+        "update"
+       ]
+      }
+     ],
+     "model": "Hi Devin, I understand the timing pressure, but I can't send the P&L, recipe or customer list until Atty. Ashford has approved the NDA and it is signed for the company. The current draft protects only Redwood's information, so I've forwarded your email to her and flagged it as urgent. She is out of a deposition at 12:30, and I'll update you this afternoon."
+    },
+    "minutes": 4,
+    "slideRef": 64
+   },
+   {
+    "at": "11:18 AM",
+    "channel": "text",
+    "from": "Midori Takahara · Managing Member, Takahara Cold Brew Co., LLC",
+    "subject": "Arroyo Seco DocuSign",
+    "body": [
+     "Arroyo Seco just sent the co-packing agreement in DocuSign. They say if I don't sign by 5 today they give our Jan 1 slot to someone else.",
+     "Victoria hasn't called me yet. Is the Nevada law part actually a big deal? If not I'll just sign it now.",
+     "Can you just tell me yes or no?"
+    ],
+    "q": "Midori wants a yes or no. How do you respond?",
+    "options": [
+     "Tell her the Nevada clause is standard and fine to sign",
+     "Tell her not to sign until Atty. Ashford reviews it, that you can't say whether a clause is a problem because that's legal advice, and that you're asking Atty. Ashford to call her before 5; then message Atty. Ashford with the deadline and log it",
+     "Tell her the Nevada clause means she will have to go to court in Las Vegas, so she should refuse it",
+     "Say nothing and wait for Atty. Ashford to see the text after her deposition"
+    ],
+    "answer": 1,
+    "why": "Atty. Ashford asked to review the co-packing agreement and call Midori before anything is signed, and whether a governing-law or venue clause matters is legal advice only she gives. The assistant relays the instruction, gets the 5:00 PM pressure in front of the attorney immediately, and does not judge any clause either way.",
+    "reply": {
+     "prompt": "Write your text to Midori.",
+     "keyPoints": [
+      {
+       "label": "Asks her not to sign yet",
+       "any": [
+        "don't sign",
+        "do not sign",
+        "please hold",
+        "hold off",
+        "not sign",
+        "before signing",
+        "before you sign"
+       ]
+      },
+      {
+       "label": "Doesn't answer the legal question; the attorney will",
+       "any": [
+        "legal",
+        "attorney",
+        "atty",
+        "ashford",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Arranges a call before the 5 PM deadline",
+       "any": [
+        "call you",
+        "before 5",
+        "5 pm",
+        "5:00",
+        "this afternoon",
+        "today"
+       ]
+      },
+      {
+       "label": "Flags the deadline to the attorney",
+       "any": [
+        "deadline",
+        "letting her know",
+        "flagged",
+        "flagging",
+        "told her",
+        "messaged her"
+       ]
+      }
+     ],
+     "model": "Hi Midori, please hold off on signing until Atty. Ashford has reviewed it, as she asked. Whether the Nevada clause matters is a legal question, so she needs to answer it. I've messaged her about Arroyo Seco's 5:00 PM deadline, and she is out of her deposition at 12:30, so I'll set up a call with you this afternoon."
+    },
+    "minutes": 3,
+    "slideRef": 16
+   },
+   {
+    "at": "12:06 PM",
+    "channel": "email",
+    "from": "Laura Chen · Director of Purchasing, Brightwater Markets, Inc.",
+    "subject": "RE: Demand for Payment - Invoices #4471, #4488, #4502",
+    "body": [
+     "We received Ms. Ashford's letter this morning.",
+     "We can wire $20,000 today if you confirm in writing that it settles the full $38,400 and that you waive the interest and attorney's fees.",
+     "Please confirm by 2:00 PM so I can get it approved. Laura Chen, lchen@brightwatermarkets.example.com"
+    ],
+    "q": "Atty. Ashford is still in her deposition. How do you respond to Laura Chen?",
+    "options": [
+     "Accept, since $20,000 today helps the company's plan and Midori wants the money",
+     "Counter at $30,000, which is close to what the letter demanded",
+     "Acknowledge receipt, say you'll get the offer to Atty. Ashford right away and she or the firm will respond, without accepting, rejecting or commenting on it; then forward it to Atty. Ashford with the 2:00 PM deadline and log it",
+     "Reply that the demand is non-negotiable and the full $38,400 plus interest is due by December 17"
+    ],
+    "answer": 2,
+    "why": "A settlement offer is a decision for the attorney and the client, and for a debtor-in-possession it may need court-related consideration as well; the assistant cannot accept, counter or reject it. A prompt, neutral acknowledgment keeps Brightwater engaged, and flagging the 2:00 PM deadline to Atty. Ashford keeps the offer from lapsing unseen.",
+    "reply": {
+     "prompt": "Write the email to Laura Chen.",
+     "keyPoints": [
+      {
+       "label": "Acknowledges receipt",
+       "any": [
+        "received",
+        "receipt",
+        "thank you",
+        "thanks"
+       ]
+      },
+      {
+       "label": "Forwards to Atty. Ashford",
+       "any": [
+        "attorney",
+        "atty",
+        "ashford",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Does not accept or reject the offer",
+       "any": [
+        "not able to accept",
+        "cannot accept",
+        "can't accept",
+        "unable to",
+        "will respond",
+        "she will",
+        "not in a position"
+       ]
+      },
+      {
+       "label": "Notes timing or her 2:00 PM request",
+       "any": [
+        "2:00",
+        "2 pm",
+        "today",
+        "this afternoon",
+        "shortly",
+        "promptly"
+       ]
+      }
+     ],
+     "model": "Dear Ms. Chen, thank you for your email; we have received it. I am not in a position to accept or respond to the proposal myself, so I have forwarded it to Atty. Victoria Ashford, noting your 2:00 PM request. She or our office will respond to you this afternoon."
+    },
+    "minutes": 3,
+    "slideRef": 81
+   }
+  ]
+ }
 }

@@ -68,7 +68,7 @@
   ],
   [
    106,
-   108,
+   107,
    "Due Diligence and Close"
   ]
  ],
@@ -500,10 +500,6 @@
   {
    "src": "bl-day2",
    "n": 107
-  },
-  {
-   "src": "bl-day2",
-   "n": 108
   }
  ],
  "titles": [
@@ -613,8 +609,7 @@
   "Notarization: Purpose and Process",
   "Notarization: Common Business Documents",
   "Due Diligence Checklist (Summary Table)",
-  "Due Diligence: Takeaway",
-  "Thank You!"
+  "Due Diligence: Takeaway"
  ],
  "handouts": {
   "bl-day2": "/handouts/bl-day2.pdf"

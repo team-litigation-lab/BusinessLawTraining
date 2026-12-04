@@ -1528,5 +1528,358 @@
    ],
    "slideRef": 42
   }
- ]
+ ],
+ "liveShift": {
+  "title": "Live Shift: The Lindqvist File, Friday",
+  "setting": "It is Friday, December 4, 2026, the morning after you opened the Fjord & Fern file. Your gap list, the draft November 20 minutes and resolutions, and the operating agreement issues list are with Atty. Ashford, who is in a client meeting until noon and reachable only by chat. Monday's call with Annika is on the calendar, and the Mexico documents still need a notary and apostilles.",
+  "rules": [
+   "I make every legal call: log the question and route it to me.",
+   "Nothing is signed, recorded in the ledger or sent for signature until I have approved it.",
+   "Client records go only to the client, through the secure portal, never to third parties or by text.",
+   "Minutes record what actually happened. If you cannot confirm it, bracket it; never guess or tidy it up.",
+   "Every deadline goes on the calendar the day you learn it, with a reminder, and I hear about any that is at risk."
+  ],
+  "events": [
+   {
+    "at": "9:04 AM",
+    "channel": "phone",
+    "from": "Annika Lindqvist · CEO, Fjord & Fern Coffee, Inc.",
+    "subject": "Annika: Priya's shares",
+    "body": [
+     "Caller: Morning! Quick one. The board voted Priya her 75,000 shares on the 20th, so can you just add her to the ledger today?",
+     "Caller: I promised her she'd have her shares before the holidays and I want to send her a certificate this afternoon.",
+     "Caller: It's just typing a line into a spreadsheet. Victoria doesn't need to sign off on that, does she?"
+    ],
+    "q": "Annika wants Priya on the ledger today. What do you do?",
+    "options": [
+     "Add C-4 for Priya Raman, 75,000 shares, dated 11/20/2026, since the board voted, and send Annika the updated ledger",
+     "Tell Annika the issuance is invalid because it would exceed the authorized shares",
+     "Explain that ledger entries need Atty. Ashford's sign-off, note that you have flagged a reconciliation issue for her (950,000 issued plus 75,000 would pass the 1,000,000 authorized), and log the request for her and for Monday's call",
+     "Record 50,000 shares now, the amount that still fits under the authorized number, and the remaining 25,000 later"
+    ],
+    "answer": 2,
+    "why": "Before recording an issuance the VA reconciles the ledger with the articles: 950,000 issued plus 75,000 is 1,025,000, more than the 1,000,000 authorized, so the entry cannot simply be typed in, and final entries need the attorney's sign-off. Recording it anyway (or splitting it) creates a ledger error, and telling Annika the grant is invalid is a legal conclusion that belongs to Atty. Ashford.",
+    "reply": {
+     "prompt": "Write what you say to Annika.",
+     "keyPoints": [
+      {
+       "label": "Not recording it today without attorney sign-off",
+       "any": [
+        "sign-off",
+        "sign off",
+        "approv",
+        "can't add",
+        "cannot add",
+        "not add",
+        "hold off",
+        "before i record"
+       ]
+      },
+      {
+       "label": "Flags the authorized-share reconciliation issue",
+       "any": [
+        "authorized",
+        "1,000,000",
+        "1,025,000",
+        "exceed",
+        "reconcil"
+       ]
+      },
+      {
+       "label": "Routes it to Atty. Ashford",
+       "any": [
+        "ashford",
+        "victoria",
+        "attorney",
+        "atty"
+       ]
+      },
+      {
+       "label": "Logs it / sets the follow-up (Monday call)",
+       "any": [
+        "log",
+        "monday",
+        "follow up",
+        "follow-up",
+        "note it",
+        "noted"
+       ]
+      }
+     ],
+     "model": "I understand the timing, Annika, but I can't add Priya to the ledger until Atty. Ashford has signed off on the entry. When I reconciled the ledger, 950,000 shares are already issued and adding 75,000 would go past the 1,000,000 authorized in your articles, so I've flagged that for her. I've logged your request, and she'll go over it with you on Monday's call, or sooner if she can."
+    },
+    "minutes": 3,
+    "slideRef": 62
+   },
+   {
+    "at": "9:38 AM",
+    "channel": "email",
+    "from": "Marco Reyes · member, Fjord & Fern Cold Brew LLC",
+    "subject": "Re: Cold Brew LLC - bank today + my cousin",
+    "body": [
+     "Hi,",
+     "I have a meeting at the bank at 2 PM today to open the Cold Brew LLC account. Please send me the operating agreement in Word with the signature pages so I can sign there.",
+     "Also, please cc my cousin Luis Reyes (luis.reyes@example.com) on everything and send him the draft OA and Fjord & Fern's cap table. He's buying 10% of my share in January and wants to see the numbers.",
+     "Thanks, Marco"
+    ],
+    "q": "How do you handle Marco's email?",
+    "options": [
+     "Send Marco the Word draft with signature pages, since the bank needs it, but leave Luis off",
+     "Reply to Marco only: the draft is unsigned and under Atty. Ashford's review, you can't share firm or client documents with a third party, and she will respond about signing and the transfer. Forward it to her and log it",
+     "Send both of them the draft OA and cap table, because Marco is a member and can authorize access",
+     "Reply-all including Luis to explain that the transfer to him needs the other member's consent"
+    ],
+    "answer": 1,
+    "why": "Operating agreements and the corporation's cap table are confidential; access is limited to the members and relevant parties, and Luis is neither, so nothing goes to him. Sending signature pages for a draft the attorney is redrafting lets an unapproved document get signed, and commenting on whether the transfer needs consent is legal advice, which is Atty. Ashford's call, as is how the firm communicates with Marco.",
+    "reply": {
+     "prompt": "Write the email to Marco.",
+     "keyPoints": [
+      {
+       "label": "Draft is not ready to sign / under attorney review",
+       "any": [
+        "review",
+        "not final",
+        "unsigned",
+        "not ready",
+        "redraft",
+        "before anything is signed"
+       ]
+      },
+      {
+       "label": "Will not share documents with Luis (confidentiality)",
+       "any": [
+        "confidential",
+        "luis",
+        "third part",
+        "can't share",
+        "cannot share",
+        "not able to share"
+       ]
+      },
+      {
+       "label": "Atty. Ashford will respond on signing and the transfer",
+       "any": [
+        "ashford",
+        "victoria",
+        "attorney",
+        "atty"
+       ]
+      },
+      {
+       "label": "No advice given; question forwarded and logged",
+       "any": [
+        "forward",
+        "log",
+        "passed",
+        "pass this",
+        "legal advice"
+       ]
+      }
+     ],
+     "model": "Hi Marco, thanks for the update. The operating agreement is still a draft under Atty. Ashford's review, so I'm not able to send signature pages for today's bank meeting. I also can't share the draft or any Fjord & Fern records with Luis, as they are confidential. I've forwarded your email to Atty. Ashford and logged it, and she will get back to you about signing and the proposed transfer."
+    },
+    "minutes": 4,
+    "slideRef": 35
+   },
+   {
+    "at": "10:12 AM",
+    "channel": "chat",
+    "from": "Atty. Victoria Ashford · supervising attorney",
+    "subject": "Between sessions",
+    "body": [
+     "Five minutes between sessions. Before I review the 11/20 minutes tonight: anything I need to know that isn't obvious from the draft?",
+     "Keep it short."
+    ],
+    "q": "What do you put in your chat reply?",
+    "options": [
+     "Nothing new; the draft is complete and ready for Erik's signature",
+     "A note that you filled in a 6:00 PM start time and recorded Dana as present for the full meeting, since that's what usually happens",
+     "A suggestion that she approve the stock grant by written consent instead, so the minutes don't matter",
+     "The bracketed gaps: no start time or record of who called the meeting, Dana joined about 20 minutes late so attendance and quorum for each vote need confirming, plus the 75,000-share grant exceeds the authorized shares; nothing has gone to Erik"
+    ],
+    "answer": 3,
+    "why": "Minutes must show time, attendees and quorum, votes and resolutions, and the VA marks what the notes do not confirm rather than guessing. Filling in a start time or full attendance invents facts, and proposing written consent is a legal strategy call for the attorney, not the VA.",
+    "reply": {
+     "prompt": "Write your chat reply to Atty. Ashford.",
+     "keyPoints": [
+      {
+       "label": "Bracketed gaps: start time / who called it",
+       "any": [
+        "start time",
+        "bracket",
+        "who called",
+        "time"
+       ]
+      },
+      {
+       "label": "Dana's late arrival: attendance and quorum",
+       "any": [
+        "dana",
+        "quorum",
+        "late",
+        "attend"
+       ]
+      },
+      {
+       "label": "Share grant exceeds authorized shares",
+       "any": [
+        "authorized",
+        "1,000,000",
+        "1,025,000",
+        "exceed",
+        "75,000"
+       ]
+      },
+      {
+       "label": "Nothing sent to Erik yet",
+       "any": [
+        "erik",
+        "not sent",
+        "nothing has gone",
+        "for signature",
+        "holding"
+       ]
+      }
+     ],
+     "model": "Three things: the notes give no start time and no record of who called the meeting, so both are in brackets. Dana joined about 20 minutes late, so attendance and quorum for each vote are bracketed for you to confirm. Also, the 75,000-share grant to Priya would take issued shares to 1,025,000, over the 1,000,000 authorized; nothing has gone to Erik for signature."
+    },
+    "minutes": 3,
+    "slideRef": 46
+   },
+   {
+    "at": "11:06 AM",
+    "channel": "text",
+    "from": "Erik Lindqvist · Secretary and CFO, Fjord & Fern Coffee, Inc.",
+    "subject": "Erik: bylaws + minutes",
+    "body": [
+     "Found the 2021 bylaws in a box in my garage, signed! I'll just text you photos of each page, ok?",
+     "Also, for the 11/20 minutes, just put that Dana was there from the start. She basically was, and it makes the stock vote cleaner.",
+     "Need to sign them today, I'm traveling next week."
+    ],
+    "q": "How do you answer Erik?",
+    "options": [
+     "Thank him, ask him to upload a full scan through the firm's secure client portal (not by text) and keep the signed original safe, and explain the minutes must reflect what actually happened, so that point stays for Atty. Ashford and nothing is signed until she approves",
+     "Accept the photos by text to save time and update the minutes to show Dana present from the start",
+     "Accept the photos by text, but tell him the minutes can't be changed because that would be fraud",
+     "Send him the draft minutes to sign today so he's not held up by his travel"
+    ],
+    "answer": 0,
+    "why": "Signed bylaws are a key confidential record: get a complete scan through the secure portal and keep the original safe, not phone photos over text. Minutes must accurately record attendance, so you never change them to make a vote look cleaner; the question goes to the attorney, and nothing goes out for signature before her review. Calling it 'fraud' is a legal conclusion the VA should not offer.",
+    "reply": {
+     "prompt": "Write the text you send Erik.",
+     "keyPoints": [
+      {
+       "label": "Secure portal upload, not texted photos",
+       "any": [
+        "portal",
+        "secure",
+        "upload",
+        "scan"
+       ]
+      },
+      {
+       "label": "Keep the signed original safe",
+       "any": [
+        "original",
+        "keep",
+        "safe"
+       ]
+      },
+      {
+       "label": "Minutes reflect what actually happened",
+       "any": [
+        "accurate",
+        "actually happened",
+        "as it happened",
+        "notes show",
+        "can't change",
+        "cannot change",
+        "reflect"
+       ]
+      },
+      {
+       "label": "Atty. Ashford reviews before signature",
+       "any": [
+        "ashford",
+        "victoria",
+        "attorney",
+        "atty"
+       ]
+      }
+     ],
+     "model": "Great news, thank you, Erik! Please upload a complete scan through the secure client portal rather than texting photos, and keep the signed original somewhere safe until we collect it. The minutes have to reflect what your notes show, so I can't change Dana's arrival, but I've passed your question to Atty. Ashford. Nothing goes out for signature until she has reviewed it, and I'll let her know about your travel dates."
+    },
+    "minutes": 3,
+    "slideRef": 56
+   },
+   {
+    "at": "11:48 AM",
+    "channel": "calendar",
+    "from": "Firm calendar · automatic reminder",
+    "subject": "F&F Mexico: mobile notary, Annika (POA) and Erik (Secretary's certificate), Tue Dec 8, 10:00 AM",
+    "body": [
+     "Status: TENTATIVE. Notary has not confirmed.",
+     "Note from Lic. Sofia Herrera (12/01): Banorte needs the apostilled originals in Guadalajara by Friday, December 18, 2026.",
+     "Linked documents: Power of attorney (draft); Secretary's certificate attaching Banorte resolution (draft, pending attorney review).",
+     "Erik's text at 11:06 AM: traveling next week."
+    ],
+    "q": "This reminder pops up. What is the right next move?",
+    "options": [
+     "Dismiss it; the appointment is on the calendar and the notary will confirm",
+     "Ask Erik to sign the Secretary's certificate in front of any notary near his hotel next week, and send it straight to the Secretary of State",
+     "Flag the risk to Atty. Ashford now: Erik's travel conflicts with Tuesday, the Banorte resolution and certificate are still drafts awaiting her approval, and the December 18 deadline leaves little time for the California apostille; then confirm the notary and signers' IDs and calendar the apostille steps",
+     "Move the appointment to Monday and book it yourself without telling anyone, so the deadline is safe"
+    ],
+    "answer": 2,
+    "why": "The apostille checklist starts with confirming notarization requirements and signer IDs and scheduling the notary, then submitting and tracking the request, and here every step is under deadline pressure. A document that the attorney has not approved cannot be signed, and a signer conflict is a deadline risk she needs to hear about now. Dismissing the reminder or quietly rescheduling hides the problem.",
+    "reply": {
+     "prompt": "Write the chat message to Atty. Ashford flagging this.",
+     "keyPoints": [
+      {
+       "label": "The December 18 deadline",
+       "any": [
+        "december 18",
+        "dec 18",
+        "dec. 18",
+        "12/18",
+        "deadline"
+       ]
+      },
+      {
+       "label": "Erik's travel conflicts with the Tuesday notary",
+       "any": [
+        "erik",
+        "travel",
+        "conflict",
+        "tuesday"
+       ]
+      },
+      {
+       "label": "Drafts need her approval before signing",
+       "any": [
+        "approv",
+        "draft",
+        "review",
+        "sign-off"
+       ]
+      },
+      {
+       "label": "Next steps: confirm notary, IDs, apostille tracking",
+       "any": [
+        "notary",
+        "apostille",
+        "ids",
+        "identification",
+        "calendar",
+        "confirm"
+       ]
+      }
+     ],
+     "model": "Deadline flag on the Mexico documents: Banorte needs the apostilled originals in Guadalajara by December 18, and the notary for Tuesday, December 8 hasn't confirmed. Erik texted that he's traveling next week, which conflicts with his signing of the Secretary's certificate, and both it and the POA are still drafts awaiting your approval. I'm confirming the notary and the signers' IDs and have calendared the apostille submission and tracking; please let me know how you'd like to handle Erik's signature."
+    },
+    "minutes": 4,
+    "slideRef": 102
+   }
+  ]
+ }
 }

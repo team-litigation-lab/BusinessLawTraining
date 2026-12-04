@@ -80,11 +80,6 @@
    105,
    110,
    "Sample Templates"
-  ],
-  [
-   111,
-   111,
-   "Wrap-up"
   ]
  ],
  "sources": [
@@ -527,10 +522,6 @@
   {
    "src": "bl-day3",
    "n": 110
-  },
-  {
-   "src": "bl-day3",
-   "n": 111
   }
  ],
  "titles": [
@@ -643,8 +634,7 @@
   "Sample Templates: Order Granting Motion to Avoid Judicial Lien",
   "Sample Templates: Notice of Bankruptcy",
   "Sample Templates: Notice of Bankruptcy (Voluntary Petition)",
-  "Sample Templates: Lease Abandonment Notice",
-  "Thank You!"
+  "Sample Templates: Lease Abandonment Notice"
  ],
  "handouts": {
   "bl-day3": "/handouts/bl-day3.pdf"

@@ -1520,5 +1520,369 @@
    ],
    "slideRef": 99
   }
- ]
+ ],
+ "liveShift": {
+  "title": "Live Shift: The Halvorsen File, Friday",
+  "setting": "It is Friday, December 4, 2026, the morning after you opened the Halvorsen file. The answer and cross-complaint in Coastline v. Halvorsen (LASC No. 26STCV40192, Dept. 47) are due December 23, the first draft is due to Atty. Ashford on December 14, and her call with Ingrid Halvorsen is on the calendar for 2:00 PM today. Ingrid's incident timeline and documents are still outstanding.",
+  "rules": [
+   "I make every legal call: log the question and route it to me.",
+   "Nothing about the client's case goes to anyone outside the firm, including family members and opposing counsel, without my OK.",
+   "Every notice gets calendared the day it arrives, and I confirm any deadline you calculate.",
+   "Save everything to the client folder under our naming protocol; never overwrite a version.",
+   "If something waits on the client, me or opposing counsel, flag it. Don't assume someone else will."
+  ],
+  "events": [
+   {
+    "at": "9:04 AM",
+    "channel": "email",
+    "from": "Ingrid Halvorsen · Managing Member, Halvorsen Craft Brewing Co., LLC",
+    "subject": "Signed letters + quick question before 2pm",
+    "body": [
+     "Hi! Both engagement letters are signed and attached, along with the Coastline PO, the invoices and our October recall log.",
+     "Weird thing: Mitchell Brandt emailed me directly last night. He says Coastline will knock 10% off the $186,400 if we pay by Monday.",
+     "That's almost $19,000 off. Should I take it? Just a yes or no is fine, I don't need to wait for the call.",
+     "Ingrid"
+    ],
+    "q": "Ingrid wants a yes or no on Coastline's offer before the 2:00 PM call. What do you do?",
+    "options": [
+     "Tell her 10% off is a good deal and that most clients take early-payment discounts",
+     "Reply 'no' so she doesn't pay before Atty. Ashford has looked at it",
+     "Thank her for the letters and documents and save them, tell her you can't advise on the offer but Atty. Ashford will cover it on today's 2:00 PM call, ask her to forward Brandt's email and hold off replying to him, then flag it to Atty. Ashford right away",
+     "Forward the offer to Erik Halvorsen, since as a 25% owner he should help decide"
+    ],
+    "answer": 2,
+    "why": "Whether to accept a settlement offer is legal advice, so it goes to Atty. Ashford, and a direct contact from opposing counsel to a represented client is something she needs to know about right away. A plain 'no' is tempting because it seems cautious, but it is still advice the VA isn't allowed to give.",
+    "reply": {
+     "prompt": "Write your email reply to Ingrid.",
+     "keyPoints": [
+      {
+       "label": "Confirms the signed letters and documents were received",
+       "any": [
+        "received",
+        "got the",
+        "signed",
+        "attached",
+        "thank you for",
+        "thanks for"
+       ]
+      },
+      {
+       "label": "Doesn't advise; routes the offer to Atty. Ashford for the 2 PM call",
+       "any": [
+        "attorney",
+        "atty",
+        "ashford",
+        "victoria",
+        "2:00",
+        "2 pm",
+        "today's call",
+        "on the call"
+       ]
+      },
+      {
+       "label": "Asks her to forward Brandt's email",
+       "any": [
+        "forward",
+        "send me",
+        "send us",
+        "pass along",
+        "copy of his email"
+       ]
+      },
+      {
+       "label": "Asks her not to reply to Brandt or pay yet",
+       "any": [
+        "not respond",
+        "not reply",
+        "don't respond",
+        "don't reply",
+        "hold off",
+        "before responding",
+        "not to pay",
+        "no payment",
+        "not pay"
+       ]
+      }
+     ],
+     "model": "Hi Ingrid, thank you for sending the signed engagement letters, the PO, the invoices and the recall log. I've saved them all to your file. I can't advise on Coastline's offer, but I've flagged it for Atty. Ashford and she will go over it with you on today's 2:00 PM call. Could you please forward Mr. Brandt's email to me, and hold off on replying to him or making any payment until you've spoken with her?"
+    },
+    "minutes": 4,
+    "slideRef": 4
+   },
+   {
+    "at": "9:41 AM",
+    "channel": "phone",
+    "from": "Mitchell Brandt · Brandt & Lowe LLP (counsel for Coastline Can & Closure)",
+    "subject": "Opposing counsel on the line",
+    "body": [
+     "Caller: Morning. Mitchell Brandt for Coastline. I hear Victoria's on the Halvorsen case now?",
+     "Caller: Off the record, is your client really running a defective-cans defense? How many cases did they actually recall?",
+     "Caller: And has Ingrid decided on my 10% offer? It expires Monday. A yes or no is fine.",
+     "Caller: If Victoria wants an extension on the answer, tell her I'll give two weeks, but I need to hear by noon today."
+    ],
+    "q": "Opposing counsel is fishing for case details and wants answers today. What do you do?",
+    "options": [
+     "Take a message only: confirm nothing about the client's case or decisions, write down his offer, the extension and the noon deadline, tell him Atty. Ashford will get back to him, and pass it to her right away",
+     "Tell him the recall was 1,200 cases, since that fact will come out in the case anyway",
+     "Accept the two-week extension for the firm and move the 12/23 deadline on the calendar",
+     "Tell him Ingrid hasn't decided yet but is leaning toward paying"
+    ],
+    "answer": 0,
+    "why": "Client facts, strategy and decisions are confidential, and only Atty. Ashford can speak for the client or agree to an extension. Accepting the extension is tempting because it seems helpful, but nothing changes until she agrees and the extension is confirmed in writing, so the 12/23 deadline stays on the calendar.",
+    "reply": {
+     "prompt": "Write what you say to Mr. Brandt before ending the call.",
+     "keyPoints": [
+      {
+       "label": "Shares no client facts or decisions",
+       "any": [
+        "can't discuss",
+        "cannot discuss",
+        "not able to discuss",
+        "can't share",
+        "cannot share",
+        "unable to"
+       ]
+      },
+      {
+       "label": "Routes everything to Atty. Ashford",
+       "any": [
+        "attorney",
+        "atty",
+        "ashford",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Repeats back the extension offer and the noon deadline",
+       "any": [
+        "noon",
+        "extension",
+        "two weeks",
+        "two-week",
+        "monday"
+       ]
+      },
+      {
+       "label": "Confirms his callback number or follow-up",
+       "any": [
+        "number",
+        "call you back",
+        "get back to you",
+        "return your call",
+        "555-0190",
+        "reach you"
+       ]
+      }
+     ],
+     "model": "Thank you, Mr. Brandt. I'm not able to discuss the client or the case, but I'll pass your message to Atty. Ashford right away. I have that you're offering a two-week extension on the answer and need to hear by noon today, and that the 10% offer expires Monday. Is (310) 555-0190 still the best number for her to reach you?"
+    },
+    "minutes": 4,
+    "slideRef": 54
+   },
+   {
+    "at": "10:22 AM",
+    "channel": "chat",
+    "from": "Atty. Victoria Ashford · Supervising Attorney",
+    "subject": "Halvorsen status",
+    "body": [
+     "Heading into depositions on another matter until 1:30.",
+     "Before my 2:00 with Ingrid, send me a quick Halvorsen status: what came in, what's waiting, what I need to decide. Keep it short."
+    ],
+    "q": "What goes in your status message to Atty. Ashford?",
+    "options": [
+     "'All good on Halvorsen, nothing urgent.' She's busy, and you can explain at 2:00",
+     "Forward her every email and voicemail from this morning without comment so she sees everything",
+     "Wait until after lunch so you can give her a complete written report",
+     "A short list: signed letters and Ingrid's documents received and saved; Brandt's direct contact with Ingrid and his 10% offer (expires Monday); his call offering a two-week extension, needing an answer by noon; the incident timeline still missing; 12/14 draft and 12/23 deadline unchanged"
+    ],
+    "answer": 3,
+    "why": "The training says to flag pending items, meaning what's waiting on the client, the attorney or opposing counsel, and to communicate status consistently. The noon extension question can't wait until 2:00. 'All good' is tempting because she asked for short, but it hides two decisions only she can make.",
+    "reply": {
+     "prompt": "Write your chat message to Atty. Ashford.",
+     "keyPoints": [
+      {
+       "label": "Reports what came in (signed letters, documents)",
+       "any": [
+        "signed",
+        "letters",
+        "invoices",
+        "recall log",
+        "received",
+        "came in"
+       ]
+      },
+      {
+       "label": "Flags Brandt's offer and his direct contact with Ingrid",
+       "any": [
+        "brandt",
+        "10%",
+        "offer",
+        "contacted ingrid",
+        "emailed ingrid"
+       ]
+      },
+      {
+       "label": "Flags the extension decision and the noon deadline",
+       "any": [
+        "noon",
+        "extension",
+        "two weeks",
+        "two-week"
+       ]
+      },
+      {
+       "label": "Notes what's still missing and the deadlines",
+       "any": [
+        "timeline",
+        "missing",
+        "still waiting",
+        "outstanding",
+        "12/14",
+        "12/23"
+       ]
+      }
+     ],
+     "model": "Halvorsen status: Ingrid sent both signed engagement letters plus the PO, invoices and recall log, all saved. Needs you: Brandt emailed Ingrid directly offering 10% off if paid by Monday (I told her you'd cover it at 2:00 and not to reply), and he called offering a two-week extension on the answer and wants to hear by noon. Still missing: Ingrid's incident timeline. Your draft is still due 12/14 and the answer 12/23; nothing has moved on the calendar."
+    },
+    "minutes": 3,
+    "slideRef": 70
+   },
+   {
+    "at": "11:15 AM",
+    "channel": "portal",
+    "from": "Case Anywhere e-service · Brandt & Lowe LLP",
+    "subject": "E-Service: Coastline v. Halvorsen, 26STCV40192 - Form Interrogatories (Set One), Requests for Production (Set One)",
+    "body": [
+     "Documents served electronically on 12/04/2026 by Brandt & Lowe LLP on behalf of Plaintiff Coastline Can & Closure, Inc.:",
+     "1. Form Interrogatories, Set One, to Defendant Halvorsen Craft Brewing Co., LLC",
+     "2. Requests for Production of Documents, Set One, to Defendant Halvorsen Craft Brewing Co., LLC",
+     "Service method: electronic service."
+    ],
+    "q": "Discovery just came in electronically. How do you calendar it?",
+    "options": [
+     "Calendar responses due 01/03/2027 (30 days from today) as final and move on",
+     "Save both sets to the litigation folder under the naming protocol, enter the response deadline as 'pending attorney confirmation' after checking the rules for electronic service, weekends and court holidays, set reminders, and send it to Atty. Ashford to confirm",
+     "Wait until the answer is filed on 12/23, then calendar the discovery",
+     "Email Ingrid the requests and ask her to start answering the interrogatories herself"
+    ],
+    "answer": 1,
+    "why": "Notices are calendared the day they arrive, and the training says to check jurisdiction rules because service method, weekends and holidays can shift a deadline. Thirty days from today is a Sunday and ignores the electronic-service extension. Calendaring a straight 30 days is tempting because it's fast, but the deadline you calculate has to be confirmed by the attorney.",
+    "reply": {
+     "prompt": "Write your message to Atty. Ashford about the new discovery.",
+     "keyPoints": [
+      {
+       "label": "Identifies what was served and when",
+       "any": [
+        "interrogatories",
+        "requests for production",
+        "rfp",
+        "discovery",
+        "served"
+       ]
+      },
+      {
+       "label": "Gives a calculated deadline and asks her to confirm it",
+       "any": [
+        "confirm",
+        "please verify",
+        "please check",
+        "pending"
+       ]
+      },
+      {
+       "label": "Explains the rule check (electronic service, weekend, holiday)",
+       "any": [
+        "electronic",
+        "e-service",
+        "weekend",
+        "sunday",
+        "holiday",
+        "court day"
+       ]
+      },
+      {
+       "label": "Confirms it's saved and on the calendar with reminders",
+       "any": [
+        "calendar",
+        "reminder",
+        "saved",
+        "folder",
+        "case plan"
+       ]
+      }
+     ],
+     "model": "Brandt & Lowe e-served Form Interrogatories, Set One, and Requests for Production, Set One, on Halvorsen today, 12/04. Thirty days lands on Sunday 1/3, so after adding the extension for electronic service I've calculated the responses as due Tuesday 1/5/2027. Could you please confirm that date? Both sets are saved in the litigation folder, and the deadline is on the calendar and in the case plan as pending your confirmation, with reminders and a client-documents task for Ingrid."
+    },
+    "minutes": 4,
+    "slideRef": 64
+   },
+   {
+    "at": "12:18 PM",
+    "channel": "text",
+    "from": "Erik Halvorsen · 25% member, Halvorsen Craft Brewing Co., LLC",
+    "subject": "Text from Erik",
+    "body": [
+     "Hi, it's Erik Halvorsen, Ingrid's brother. I own 25% of the brewery.",
+     "Can you text me the engagement letter and whatever Ingrid's told you about the Coastline thing? She's not keeping me in the loop.",
+     "Also what time is the call with Victoria today? I want to join."
+    ],
+    "q": "Erik wants the file and an invite to the call. What do you do?",
+    "options": [
+     "Text him the engagement letter, since he's an owner of the client",
+     "Give him the call time but send nothing else",
+     "Reply politely that you can't share anything about the matter or the call, that you'll pass his request to Atty. Ashford, and then flag it to her before 2:00",
+     "Ignore the text, since he isn't the firm's contact"
+    ],
+    "answer": 2,
+    "why": "The client is the LLC acting through Ingrid as managing member. Who else gets client information or joins an attorney-client call, and whether that affects privilege, is for Atty. Ashford to decide. Giving him only the call time is tempting because it seems harmless, but it still discloses confidential matter information without her approval.",
+    "reply": {
+     "prompt": "Write your text reply to Erik.",
+     "keyPoints": [
+      {
+       "label": "Polite acknowledgment",
+       "any": [
+        "thanks",
+        "thank you",
+        "hi erik",
+        "appreciate"
+       ]
+      },
+      {
+       "label": "Can't share documents or details of the matter",
+       "any": [
+        "can't share",
+        "cannot share",
+        "not able to share",
+        "unable to share",
+        "can't send",
+        "confidential"
+       ]
+      },
+      {
+       "label": "Routes his request to Atty. Ashford",
+       "any": [
+        "attorney",
+        "atty",
+        "ashford",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Says someone will follow up",
+       "any": [
+        "follow up",
+        "get back",
+        "reach out",
+        "be in touch",
+        "contact you"
+       ]
+      }
+     ],
+     "model": "Hi Erik, thanks for reaching out. I'm not able to share documents or details about the firm's work for the company, or information about the call. I'll pass your request to Atty. Ashford today, and the firm will follow up with you."
+    },
+    "minutes": 3,
+    "slideRef": 16
+   }
+  ]
+ }
 }

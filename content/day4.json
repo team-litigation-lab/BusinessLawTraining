@@ -845,7 +845,7 @@
     "exhibits": [
      {
       "label": "Exhibit 1 - Email from the client",
-      "content": "From: Lucía Valdivia <ingrid.halvorsen@example.com>\nTo: Ashford Business Law Group\nDate: 12/02/2026\nRe: Larkspur - still not paid\n\nLarkspur Hospitality Group, LLC (they run the three 'Larkspur Kitchen' restaurants) buys our sauces under our Wholesale Supply Agreement dated 02/03/2025. Terms are net 30. These invoices are unpaid:\n  HP-2607-114  07/08/2026  $2,980.00\n  HP-2607-131  07/22/2026  $3,215.00\n  HP-2608-102  08/05/2026  $2,640.00\n  HP-2608-127  08/19/2026  $3,410.00\n  HP-2609-109  09/02/2026  $3,105.00\n  HP-2609-122  09/16/2026  $3,100.00\nEvery delivery was signed for. On 09/30 their managing member, Graham Whitcomb, emailed me: 'Cash flow is tight, we'll catch up soon.' Nothing since.\nContact: Graham Whitcomb, Managing Member, 915 Calloway Street, Pasadena, CA 91101, (626) 555-0148, gwhitcomb@example.com\n\nTwo questions: Can we add $5,000 for our time and say we'll report them to the health department if they don't pay? And if we sue, will we win?"
+      "content": "From: Lucía Valdivia <lucia.valdivia@example.com>\nTo: Ashford Business Law Group\nDate: 12/02/2026\nRe: Larkspur - still not paid\n\nLarkspur Hospitality Group, LLC (they run the three 'Larkspur Kitchen' restaurants) buys our sauces under our Wholesale Supply Agreement dated 02/03/2025. Terms are net 30. These invoices are unpaid:\n  HP-2607-114  07/08/2026  $2,980.00\n  HP-2607-131  07/22/2026  $3,215.00\n  HP-2608-102  08/05/2026  $2,640.00\n  HP-2608-127  08/19/2026  $3,410.00\n  HP-2609-109  09/02/2026  $3,105.00\n  HP-2609-122  09/16/2026  $3,100.00\nEvery delivery was signed for. On 09/30 their managing member, Graham Whitcomb, emailed me: 'Cash flow is tight, we'll catch up soon.' Nothing since.\nContact: Graham Whitcomb, Managing Member, 915 Calloway Street, Pasadena, CA 91101, (626) 555-0148, gwhitcomb@example.com\n\nTwo questions: Can we add $5,000 for our time and say we'll report them to the health department if they don't pay? And if we sue, will we win?"
      },
      {
       "label": "Exhibit 2 - Email from Atty. Ashford",
@@ -1536,5 +1536,353 @@
    ],
    "slideRef": 33
   }
- ]
+ ],
+ "liveShift": {
+  "title": "Live Shift: The Valdivia File, Friday",
+  "setting": "It is Friday, December 4, 2026, the morning after you built the Valdivia Provisions file. The Larkspur demand letter is dated today, the Crestline complaint goes to the e-filing service provider on Tuesday 12/08, and Summit Ridge Brands' draft LOI expires at 5:00 p.m. PT on 12/11 with the mutual NDA still unsigned. Atty. Ashford is in the office until noon and then at a lunch meeting.",
+  "rules": [
+   "I make every legal call: log the question and route it to me.",
+   "Nothing leaves this office over my signature until I have reviewed it.",
+   "Count every deadline from its trigger date, docket it with reminders and tell me the date.",
+   "No confidential Valdivia records go to Summit Ridge or anyone else until the NDA is signed and I say so.",
+   "Be warm with the client, but never guess, promise or predict an outcome."
+  ],
+  "events": [
+   {
+    "at": "9:04 AM",
+    "channel": "email",
+    "from": "Atty. Victoria Ashford · Supervising Attorney, Ashford Business Law Group",
+    "subject": "Valdivia / Larkspur demand - signed",
+    "body": [
+     "Signed Larkspur demand letter attached ($18,450.00, dated today, 10 business days to pay).",
+     "Please send it out the way we discussed and docket the response deadline.",
+     "Reply to me with the deadline you calendared so I can check it."
+    ],
+    "q": "What do you do with the signed letter?",
+    "options": [
+     "Email it to Graham Whitcomb now and mail a copy by regular first-class mail next week",
+     "Send it to Lucía first so she can decide whether to add the $5,000 for her time",
+     "Send it by certified mail, return receipt requested, and by email to Graham Whitcomb, save the proof of delivery, log it and docket Friday, December 18, 2026 with reminders",
+     "Send it by certified mail and email, and docket Monday, December 14, 2026 (10 days after today)"
+    ],
+    "answer": 2,
+    "why": "The send-and-log step means sending by the methods the attorney chose, keeping the delivery proof, logging it and docketing the response deadline. Ten business days from Friday 12/04 lands on Friday 12/18; Monday 12/14 counts calendar days, which is the tempting mistake.",
+    "reply": {
+     "prompt": "Write your reply email to Atty. Ashford confirming what you did.",
+     "keyPoints": [
+      {
+       "label": "Certified mail, return receipt",
+       "any": [
+        "certified",
+        "return receipt",
+        "rrr"
+       ]
+      },
+      {
+       "label": "Emailed to Graham Whitcomb",
+       "any": [
+        "email",
+        "graham",
+        "whitcomb"
+       ]
+      },
+      {
+       "label": "Deadline: Friday, December 18",
+       "any": [
+        "12/18",
+        "december 18",
+        "dec 18",
+        "dec. 18",
+        "18th"
+       ]
+      },
+      {
+       "label": "Proof saved and logged",
+       "any": [
+        "log",
+        "receipt",
+        "proof",
+        "saved",
+        "file",
+        "tracking"
+       ]
+      }
+     ],
+     "model": "The signed Larkspur letter went out this morning by certified mail, return receipt requested, and by email to Graham Whitcomb at gwhitcomb@example.com. I saved the mailing receipt and the sent email to the file and logged both. I docketed the response deadline as Friday, December 18, 2026 (10 business days), with reminders on 12/14 and 12/17, and I will tell you as soon as Larkspur responds."
+    },
+    "minutes": 3,
+    "slideRef": 11
+   },
+   {
+    "at": "9:38 AM",
+    "channel": "phone",
+    "from": "Lucía Valdivia · Founder & CEO, Valdivia Provisions, Inc.",
+    "subject": "Lucía calls about Bramble & Oak",
+    "body": [
+     "Caller: Hi, it's Lucía. Bramble & Oak Foods called me again this morning.",
+     "Caller: If I tell them Summit Ridge offered $14.5 million, they'll probably top it. The LOI expires next Friday, so I need to move.",
+     "Caller: Victoria is busy. You've seen the LOI. Can I share the number or not? Just yes or no."
+    ],
+    "q": "Lucía wants a yes or no right now. What do you do?",
+    "options": [
+     "Tell her you can't give legal advice, log her question and the 12/11 timing, route it to Atty. Ashford right away, and tell Lucía Atty. Ashford will call her",
+     "Tell her yes: the LOI is mostly non-binding, so she can share the price",
+     "Tell her no, because the confidentiality clause in Section 7 is binding",
+     "Suggest she share only a rough range, which is less risky than the exact number"
+    ],
+    "answer": 0,
+    "why": "Whether the binding confidentiality and no-shop terms allow her to share the offer is a legal judgment, and Atty. Ashford said she would answer it herself. Even the 'correct-sounding' no is legal advice from the VA; your job is to log it, flag the timing and route it.",
+    "reply": {
+     "prompt": "Write what you say to Lucía on the phone.",
+     "keyPoints": [
+      {
+       "label": "Can't answer, not legal advice",
+       "any": [
+        "can't",
+        "cannot",
+        "not able",
+        "unable",
+        "legal advice"
+       ]
+      },
+      {
+       "label": "Atty. Ashford will answer",
+       "any": [
+        "ashford",
+        "victoria",
+        "attorney",
+        "atty"
+       ]
+      },
+      {
+       "label": "Timing: she'll hear back today / before 12/11",
+       "any": [
+        "today",
+        "this afternoon",
+        "before",
+        "12/11",
+        "right away",
+        "asap"
+       ]
+      },
+      {
+       "label": "Hold off sharing until then",
+       "any": [
+        "hold off",
+        "wait",
+        "don't share",
+        "do not share",
+        "before you share",
+        "until"
+       ]
+      }
+     ],
+     "model": "I understand the timing, Lucía, but I can't answer that because it's a legal question about the LOI. I'm sending it to Atty. Ashford right now, marked urgent with the 12/11 expiration, and she will call you today. Please hold off sharing anything with Bramble & Oak until you've spoken with her."
+    },
+    "minutes": 4,
+    "slideRef": 77
+   },
+   {
+    "at": "10:21 AM",
+    "channel": "portal",
+    "from": "Jenna Corliss · Paralegal, Summit Ridge Brands, Inc.",
+    "subject": "Data room request: payroll register and customer list",
+    "body": [
+     "Hi, our deal team needs Valdivia's full payroll register and wholesale customer list to start modeling.",
+     "Can you upload both to the shared folder by noon today?",
+     "We'll get the NDA back to you next week; it's just sitting with our GC."
+    ],
+    "q": "The mutual NDA is still unsigned. How do you respond?",
+    "options": [
+     "Upload both now, since the LOI already has a binding confidentiality clause",
+     "Upload the customer list only and hold the payroll register because it has employee data",
+     "Email the files directly instead of using the data room so access is easier to control",
+     "Upload nothing, reply that the request has been passed to Atty. Ashford, and send her the request noting the NDA is unsigned"
+    ],
+    "answer": 3,
+    "why": "Confidential employee and customer data stays in-house until the NDA is signed and the attorney approves release; that is the core data room confidentiality rule. Uploading part of it, or emailing it instead, still discloses confidential records without authorization.",
+    "reply": {
+     "prompt": "Write your reply to Jenna in the portal.",
+     "keyPoints": [
+      {
+       "label": "Nothing uploaded yet",
+       "any": [
+        "not able to upload",
+        "unable to upload",
+        "can't upload",
+        "cannot upload",
+        "hold",
+        "not upload",
+        "won't be uploading"
+       ]
+      },
+      {
+       "label": "NDA must be signed first",
+       "any": [
+        "nda",
+        "non-disclosure",
+        "nondisclosure",
+        "confidentiality agreement"
+       ]
+      },
+      {
+       "label": "Routed to Atty. Ashford",
+       "any": [
+        "ashford",
+        "attorney",
+        "atty",
+        "victoria"
+       ]
+      },
+      {
+       "label": "Polite, next step offered",
+       "any": [
+        "thank",
+        "follow up",
+        "let you know",
+        "once",
+        "will be in touch"
+       ]
+      }
+     ],
+     "model": "Thanks, Jenna. We're not able to upload the payroll register or customer list until the mutual NDA is fully signed. I've passed your request to Atty. Ashford, and once the NDA is in place we will let you know what can be posted to the data room."
+    },
+    "minutes": 3,
+    "slideRef": 67
+   },
+   {
+    "at": "11:15 AM",
+    "channel": "text",
+    "from": "Noor Haddad · HR & Operations Manager, Valdivia Provisions, Inc.",
+    "subject": "EEOC position statement",
+    "body": [
+     "Hi! Quick one on Dale Kemper's EEOC charge.",
+     "I only opened the notice on 12/1, so I figure the position statement is due around 12/31.",
+     "I wrote a draft myself. OK if I just submit it to the EEOC portal next week so Victoria doesn't have to bother?"
+    ],
+    "q": "What do you do?",
+    "options": [
+     "Tell Noor 12/31 sounds right and to go ahead, since she knows the facts best",
+     "Tell Noor the deadline runs from receipt of the notice on 11/23, so it is Wednesday 12/23; ask her not to submit anything, get her draft, and alert Atty. Ashford and docket 12/23 with reminders",
+     "Docket 12/31 to be safe and forward her draft to Atty. Ashford next week",
+     "Tell Noor that Dale's charge is weak and a short statement is enough"
+    ],
+    "answer": 1,
+    "why": "Deadlines are counted from the trigger date (the notice received 11/23), not from when someone read it, so 12/23 is the date to docket and communicate. A position statement on a discrimination charge is a legal filing that Atty. Ashford must review; letting Noor file it alone or commenting on the merits is not the VA's call.",
+    "reply": {
+     "prompt": "Write your text back to Noor.",
+     "keyPoints": [
+      {
+       "label": "Correct date: Dec 23 (from 11/23 receipt)",
+       "any": [
+        "12/23",
+        "december 23",
+        "dec 23",
+        "dec. 23",
+        "23rd"
+       ]
+      },
+      {
+       "label": "Don't submit it yourself",
+       "any": [
+        "don't submit",
+        "do not submit",
+        "please hold",
+        "not submit",
+        "hold off",
+        "before anything is submitted"
+       ]
+      },
+      {
+       "label": "Atty. Ashford reviews first",
+       "any": [
+        "ashford",
+        "victoria",
+        "attorney",
+        "atty",
+        "review"
+       ]
+      },
+      {
+       "label": "Send the draft over",
+       "any": [
+        "send me",
+        "send it",
+        "send your draft",
+        "email me",
+        "forward"
+       ]
+      }
+     ],
+     "model": "Thanks, Noor. The 30 days run from when the notice was received on 11/23, so the position statement is due Wednesday, December 23; I've docketed it with reminders. Please don't submit anything to the EEOC yourself. Could you send me your draft today? Atty. Ashford needs to review it before anything is submitted."
+    },
+    "minutes": 3,
+    "slideRef": 33
+   },
+   {
+    "at": "12:10 PM",
+    "channel": "chat",
+    "from": "Atty. Victoria Ashford · Supervising Attorney, Ashford Business Law Group",
+    "subject": "Crestline packet status",
+    "body": [
+     "Heading into lunch. Is the Crestline packet ready for Tuesday's e-filing?",
+     "How did you name the defendant? The invoices all say 'Crestline Distributing.'"
+    ],
+    "q": "How do you answer her chat?",
+    "options": [
+     "Name 'Crestline Distributing' as on the invoices, since that is what the client knows them as",
+     "Name 'Crestline Distribution Partners, LLC, a Nevada limited liability company', as shown on bizfile Online, and confirm the packet and service plan through Pacific Agent Services, Inc.",
+     "Name Rick Abernathy personally as well, since Desmond asked about it",
+     "Leave the defendant blank and let the e-filing service provider look up the name"
+    ],
+    "answer": 1,
+    "why": "The caption must use the defendant's exact legal name confirmed on bizfile Online: Crestline Distribution Partners, LLC, a Nevada LLC, with Pacific Agent Services, Inc. as agent for service. Using the trade name on the invoices is the tempting error, and adding Rick Abernathy is the legal call Atty. Ashford reserved for herself.",
+    "reply": {
+     "prompt": "Write your chat reply to Atty. Ashford.",
+     "keyPoints": [
+      {
+       "label": "Exact legal name from bizfile",
+       "any": [
+        "distribution partners",
+        "bizfile",
+        "nevada"
+       ]
+      },
+      {
+       "label": "Invoices' name flagged",
+       "any": [
+        "crestline distributing",
+        "invoice",
+        "trade name",
+        "dba",
+        "d/b/a"
+       ]
+      },
+      {
+       "label": "Packet status for 12/08",
+       "any": [
+        "ready",
+        "packet",
+        "12/08",
+        "tuesday",
+        "review"
+       ]
+      },
+      {
+       "label": "Service on registered agent",
+       "any": [
+        "pacific agent",
+        "registered agent",
+        "agent for service",
+        "metro legal"
+       ]
+      }
+     ],
+     "model": "Yes, the packet is ready for your review before Tuesday 12/08. I named the defendant Crestline Distribution Partners, LLC, a Nevada limited liability company, per bizfile Online; no entity named 'Crestline Distributing' exists, so I flagged the invoice name for you. After filing, Metro Legal Process will personally serve its registered agent, Pacific Agent Services, Inc."
+    },
+    "minutes": 3,
+    "slideRef": 16
+   }
+  ]
+ }
 }

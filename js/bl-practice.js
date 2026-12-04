@@ -5,6 +5,14 @@ Object.assign(window.CS_PRACTICE, {
  "bl1-sim": {
   "title": "Practice Lab: The Thornquist File",
   "intro": "Maren Thornquist, 34, has poured soy candles in a rented corner of an Atwater Village studio since 2024, selling online and at weekend markets as a sole proprietor under the fictitious business name 'Ember & Tide'. She is going into business with Julien Beaulieu, 41, a former retail buyer and a Canadian citizen who lives in Vancouver, British Columbia, and has no U.S. Social Security number or ITIN. Julien will invest $60,000 and run wholesale sales to boutiques; Maren will contribute her equipment, inventory and the brand. They plan a 60/40 split (Maren 60%), want to protect their personal assets, and must sign a three-year lease on a studio at 2740 Fletcher Drive, Los Angeles, CA 90039 by December 18, 2026. They plan to hire two part-time employees in March 2027 and may approach angel investors in 2028. They found Ashford Business Law Group through a referral from their CPA, Priya Natarajan of Natarajan & Co. The supervising attorney is Atty. Victoria Ashford (she/her). The file opens today, December 3, 2026, and the lab follows it through formation. Your job is to run intake, prepare comparisons, drafts and filings for attorney review, track deadlines and run searches. You do not give the founders legal advice; every legal judgment goes to Atty. Ashford. Your role: Business law legal assistant (VA) at Ashford Business Law Group. Atty. Victoria Ashford supervises the file and makes every legal call.",
+  "desk": {
+   "firm": "Ashford Business Law Group",
+   "atty": "Atty. Victoria Ashford",
+   "client": "Maren Thornquist and Julien Beaulieu, co-founders of a new candle and home fragrance company, Ember & Tide (proposed entity)",
+   "matter": "Choice of entity and formation of a new California business, EIN and tax registration, and due diligence on a planned asset purchase",
+   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+   "day": 1
+  },
   "scenarios": [
    {
     "title": "Opening the Thornquist File",
@@ -38,6 +46,18 @@ Object.assign(window.CS_PRACTICE, {
      "I can do a video consultation Friday 12/4 at 10:00 a.m. or 2:00 p.m., or Tuesday 12/8 at 11:00 a.m. Given the 12/18 lease deadline, earlier is better. Send me an intake summary and the draft lease before the meeting.",
      "Do not answer the S corp question or the question about Julien's ownership. Log both and tell them I will cover them at the consultation."
     ],
+    "task": "Maren reached the firm through the website chat on Monday night, and you returned her call yesterday. Read your intake notes and Atty. Ashford's email, then finish intake and book the consultation. You are gathering information and scheduling, not answering legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Lead log and intake notes",
+      "content": "ASHFORD BUSINESS LAW GROUP - LEAD / INTAKE LOG\nLead source: website chat, 11/30/2026 9:47 p.m.\nReferral: Priya Natarajan, CPA (Natarajan & Co.)\nCall returned: 12/02/2026 by Legal Assistant\n\nPNC: Maren Thornquist, (323) 555-0148, maren.thornquist@example.com\nPreferred channel: text first, then email\nCo-founder: Julien Beaulieu, (604) 555-0192, julien.beaulieu@example.com - lives in Vancouver, BC; Canadian citizen; no SSN or ITIN\n\nBusiness idea / name: hand-poured soy candles and home fragrance; Maren has sold as a sole proprietor since 2024 under FBN 'Ember & Tide' (LA County). Wants the new company called 'Ember & Tide Candle Co.'\nLocation: Los Angeles (Atwater Village), Los Angeles County, CA\nOwnership: Maren 60% / Julien 40%; Julien investing $60,000 cash; Maren contributing equipment, inventory and brand\nEmployees: 2 part-time studio staff from March 2027\nFunding: founders' cash + $25,000 equipment loan applied for at Golden Poppy Credit Union; 'maybe angel investors in 2028'\nAnticipated revenue: about $310,000 in 2027 (online store + about 40 boutique accounts)\nDocuments they have: Maren's FBN statement; draft studio lease from landlord Fletcher Drive Studios LLC (must sign by 12/18/2026)\n\nQuestions from Maren:\n- 'Our CPA friend says an S corp saves taxes. Should we be an LLC or an S corp?'\n- 'Can Julien own part of it if he lives in Canada?'\n\nConflict check: NOT YET RUN"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026 8:12 a.m.\nRe: Thornquist / Beaulieu - new formation\n\nThanks for the notes. Before you book anything, run the conflict check on both founders, Ember & Tide, the landlord (Fletcher Drive Studios LLC) and Golden Poppy Credit Union, and tell me what comes back.\n\nI can do a video consultation Friday 12/4 at 10:00 a.m. or 2:00 p.m., or Tuesday 12/8 at 11:00 a.m. Given the 12/18 lease deadline, earlier is better. Send me an intake summary and the draft lease before the meeting.\n\nDo not answer the S corp question or the question about Julien's ownership. Log both and tell them I will cover them at the consultation."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "order",
@@ -141,6 +161,18 @@ Object.assign(window.CS_PRACTICE, {
      "Please build our standard chart comparing a general partnership, an LLC, an S corp and a C corp on liability protection, tax treatment, formalities and ownership restrictions. Flag any fact in the questionnaire that affects eligibility for any option.",
      "Do not put a recommendation on the chart. I will make the recommendation at the meeting, and the founders will decide."
     ],
+    "task": "The consultation is booked for Friday, December 4 at 10:00 a.m. Atty. Ashford wants a one-page comparison of the options so she can walk the founders through them. Read the founders' goals and her instructions, then answer the questions she expects your chart to cover.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Founders' goals (from the intake questionnaire)",
+      "content": "EMBER & TIDE - FOUNDERS' QUESTIONNAIRE (returned 12/03/2026)\n1. Most important: 'We don't want to lose our savings or Maren's condo if the business gets sued or can't pay a supplier.'\n2. Taxes: 'We'd like profits taxed once, on our own returns, at least for the first few years.'\n3. Ownership: Maren 60% / Julien 40%. Julien is a Canadian citizen living in Vancouver (not a U.S. resident).\n4. Paperwork: 'As little as possible - we're two people making candles.'\n5. Control: Maren runs the studio day to day; Julien handles wholesale accounts remotely.\n6. Future: 'If it takes off, angel investors in 2028 might want preferred shares.'\n7. Right now: since October, Maren and Julien have been splitting the costs and profits of a wholesale pilot with three boutiques. Nothing has been filed for the two of them together."
+     },
+     {
+      "label": "Exhibit 4 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026 1:40 p.m.\nRe: Thornquist - comparison chart\n\nPlease build our standard chart comparing a general partnership, an LLC, an S corp and a C corp on liability protection, tax treatment, formalities and ownership restrictions. Flag any fact in the questionnaire that affects eligibility for any option.\n\nDo not put a recommendation on the chart. I will make the recommendation at the meeting, and the founders will decide."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -256,6 +288,18 @@ Object.assign(window.CS_PRACTICE, {
      "Search term: EMBER & TIDE STUDIO",
      "No records found."
     ],
+    "task": "At the December 4 consultation, Atty. Ashford recommended an LLC and the founders confirmed it; she documented the choice and her reasons in the file. It is now Monday, December 7. Run the name check and prepare the Articles of Organization information for her review. Nothing gets filed until she approves it.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/07/2026 9:05 a.m.\nRe: Thornquist - LLC formation\n\nThe founders have confirmed a California LLC, managed by its members. First-choice name: 'Ember & Tide Candle Co., LLC'. Backup: 'Ember & Tide Studio, LLC'.\n\nPlease (1) run the name on bizfile Online, (2) prepare a Form LLC-1 information sheet for my review, and (3) check in with the founders about the agent for service of process.\n\nJulien emailed me asking whether they should form in Delaware instead because 'everyone says it's better'. If he raises it with you, tell him I will answer it. Do not respond on the substance."
+     },
+     {
+      "label": "Exhibit 6 - bizfile Online name search (12/07/2026)",
+      "content": "CALIFORNIA SECRETARY OF STATE - bizfile Online - Business Search\nSearch term: EMBER & TIDE\n\nResult 1: EMBER & TIDE CANDLE COMPANY LLC   Entity No. 202508813377   Status: Active   Formed: 03/14/2025   Agent: Nolan Pruitt, Sacramento, CA\nResult 2: EMBERTIDE MARINE SUPPLY, INC.   Entity No. 4561920   Status: Dissolved   Formed: 2011\n\nSearch term: EMBER & TIDE STUDIO\nNo records found."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -364,6 +408,18 @@ Object.assign(window.CS_PRACTICE, {
      "They will sell candles online and to boutiques, and they plan to hire two part-time employees in March 2027. List the California registrations they will need and put every deadline on the compliance calendar.",
      "Maren asked me whether they need to make an S election 'right now or lose it'. I'll answer that one. If she asks you, route her to me."
     ],
+    "task": "Atty. Ashford approved the backup name and filed the Articles of Organization on bizfile Online; the Secretary of State approved them on December 10. It is now December 11. Read the filing notice and the attorney's email, then prepare the EIN worksheet and the start-up compliance list for her review.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - bizfile Online filing notice",
+      "content": "CALIFORNIA SECRETARY OF STATE - bizfile Online\nFiling: Articles of Organization (Form LLC-1)\nEntity name: EMBER & TIDE STUDIO, LLC\nEntity No.: 202619340512\nFiled: 12/10/2026   Status: Active\nManagement: all LLC members\nPrincipal address: 2740 Fletcher Drive, Los Angeles, CA 90039\nAgent for service of process: Maren Thornquist, 2740 Fletcher Drive, Los Angeles, CA 90039\n\nReminder: An initial Statement of Information (Form LLC-12) must be filed within 90 days of registration."
+     },
+     {
+      "label": "Exhibit 8 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/11/2026 10:20 a.m.\nRe: Ember & Tide Studio, LLC - next steps\n\nWe're formed. Please prepare the SS-4 worksheet for my review: legal name, structure (two-member LLC), business address, reason for applying (started new business), and the responsible party. Remember Julien has no SSN or ITIN; Maren has an SSN.\n\nThey will sell candles online and to boutiques, and they plan to hire two part-time employees in March 2027. List the California registrations they will need and put every deadline on the compliance calendar.\n\nMaren asked me whether they need to make an S election 'right now or lose it'. I'll answer that one. If she asks you, route her to me."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -465,6 +521,18 @@ Object.assign(window.CS_PRACTICE, {
      "4. PACER, 12/14/2026 11:05 a.m.: no bankruptcy found for 'Lantern Row Home'. Not yet searched: 'Lanternrow Home' or 'Celeste Marrow'.",
      "Message from Maren, 11:20 a.m.: 'Celeste says the equipment loan is paid off and the suspension is just paperwork. Can we go ahead and pay her the deposit today?'"
     ],
+    "task": "The founders want to buy the pouring equipment, molds and wholesale customer list of a closing candle business, Lantern Row Home, Inc., for $38,000. Before she drafts the asset purchase agreement, Atty. Ashford wants a public records search on the seller. It is December 14, 2026. Read her request and your search log.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/14/2026 9:30 a.m.\nRe: Ember & Tide - Lantern Row asset purchase\n\nThe seller is Lantern Row Home, Inc. (owner: Celeste Marrow), 1188 Riverside Drive, Los Angeles. Before I draft the asset purchase agreement, please search: (1) the company's status on bizfile Online, (2) UCC filings against it, (3) Los Angeles Superior Court civil cases, and (4) federal bankruptcy filings. Save everything with sources and send me a short summary. No conclusions to the clients - just get me the facts."
+     },
+     {
+      "label": "Exhibit 10 - Your search log (in progress)",
+      "content": "SEARCH LOG - Lantern Row Home, Inc.\n1. bizfile Online, 12/14/2026 10:02 a.m.: LANTERN ROW HOME, INC., Entity No. 4189022. Status: SUSPENDED - FTB (since 06/02/2026).\n2. bizfile Online UCC search, 12/14/2026 10:15 a.m.: UCC-1 No. U230045512, filed 04/18/2023. Secured party: Copperline Equipment Finance LLC. Collateral: 'all equipment, inventory and accounts.' No termination on file.\n3. LA Superior Court civil index, 12/14/2026 10:40 a.m.: Case No. 25STLC04417, Waxworks Supply Co. v. Lantern Row Home, Inc., breach of contract, filed 07/2025, status: pending.\n4. PACER, 12/14/2026 11:05 a.m.: no bankruptcy found for 'Lantern Row Home'. Not yet searched: 'Lanternrow Home' or 'Celeste Marrow'.\n\nMessage from Maren, 11:20 a.m.: 'Celeste says the equipment loan is paid off and the suspension is just paperwork. Can we go ahead and pay her the deposit today?'"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "order",
@@ -546,6 +614,358 @@ Object.assign(window.CS_PRACTICE, {
         "fb": "Right. Due diligence uncovers legal, financial and regulatory risks before a transaction is completed. The suspended status, the UCC-1 with no termination covering the equipment, and the pending lawsuit are exactly the facts the attorney needs. Whether to proceed is legal advice, so the VA routes Maren to Atty. Ashford. The firm does not contact the other side on its own; the attorney decides how to deal with the seller."
        }
       ]
+     }
+    ]
+   },
+   {
+    "title": "Live Shift: The Thornquist File, Friday",
+    "live": true,
+    "brief": [
+     "It is Friday, December 4, 2026, the morning after the Thornquist file opened. Atty. Ashford cleared the conflict check on the old Fletcher Drive Studios LLC matter, and the founders' video consultation is on her calendar at 10:00 a.m. The studio lease at 2740 Fletcher Drive must still be signed by December 18.",
+     "I make every legal call: log the question and route it to me.",
+     "Nothing from a client's file leaves this firm without my OK, not even to their CPA.",
+     "A deadline goes on the calendar the moment you hear it, with reminders before it.",
+     "Drafts come to me first; nothing goes to a client until I sign off.",
+     "If something is urgent, tell me right away and tell the client when to expect an answer."
+    ],
+    "task": "It is Friday, December 4, 2026, the morning after the Thornquist file opened. Atty. Ashford cleared the conflict check on the old Fletcher Drive Studios LLC matter, and the founders' video consultation is on her calendar at 10:00 a.m. The studio lease at 2740 Fletcher Drive must still be signed by December 18.",
+    "rules": [
+     "I make every legal call: log the question and route it to me.",
+     "Nothing from a client's file leaves this firm without my OK, not even to their CPA.",
+     "A deadline goes on the calendar the moment you hear it, with reminders before it.",
+     "Drafts come to me first; nothing goes to a client until I sign off.",
+     "If something is urgent, tell me right away and tell the client when to expect an answer."
+    ],
+    "exhibits": [],
+    "minutes": 17,
+    "steps": [
+     {
+      "t": "event",
+      "at": "9:04 AM",
+      "channel": "text",
+      "from": "Maren Thornquist · client, Ember & Tide",
+      "subject": "Text from Maren",
+      "body": [
+       "Morning! Priya (our CPA) wants to sit in on the 10:00 call.",
+       "Can you email her your intake notes and Julien's info first so she's up to speed? Her email is priya@natarajanco.example.com. Thanks!!"
+      ],
+      "q": "What do you do?",
+      "options": [
+       "Email Priya the intake notes, since she referred the clients and Maren asked you to",
+       "Send Priya the video link but not the notes, so she can join without seeing anything",
+       "Send nothing to Priya yet: tell Maren you need Atty. Ashford's OK first, and ask Atty. Ashford right away whether Priya may join and what she may receive",
+       "Tell Maren that having the CPA on the call would waive privilege, so Priya cannot join"
+      ],
+      "answer": 2,
+      "why": "The intake notes hold the founders' confidential information, including Julien's tax ID status, and a referral does not make Priya part of the firm's team. Whether a third party joins the consultation or gets client information is Atty. Ashford's call, so you hold everything and ask her now. Telling Maren what the CPA's presence does to privilege would itself be legal advice.",
+      "reply": {
+       "prompt": "Write your text back to Maren.",
+       "keyPoints": [
+        {
+         "label": "Not sending the notes yet / can't share without approval",
+         "any": [
+          "hold",
+          "not able to send",
+          "can't send",
+          "cannot send",
+          "before i send",
+          "not send",
+          "before sharing"
+         ]
+        },
+        {
+         "label": "Checking with Atty. Ashford",
+         "any": [
+          "atty",
+          "attorney",
+          "ashford",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Mentions Priya joining the call",
+         "any": [
+          "priya",
+          "cpa",
+          "join",
+          "sit in"
+         ]
+        },
+        {
+         "label": "Says when she'll hear back (before 10:00)",
+         "any": [
+          "10:00",
+          "before the call",
+          "shortly",
+          "right back",
+          "few minutes",
+          "soon"
+         ]
+        }
+       ],
+       "model": "Good morning, Maren! I'm not able to send file information to anyone outside the firm without Atty. Ashford's approval, so I'm holding the notes for now. I'm checking with her right away about Priya joining the call and what Priya can receive, and I'll text you back well before 10:00."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "9:18 AM",
+      "channel": "email",
+      "from": "Victoria Ashford · Supervising Attorney",
+      "subject": "Re: Thornquist / Beaulieu - 10:00 consult prep",
+      "body": [
+       "I don't see the intake summary or the draft lease in my inbox yet. Please send both by 9:40.",
+       "Include the questions you logged for me and the conflict check result.",
+       "And has Julien confirmed he has the video link? He's dialing in from Vancouver."
+      ],
+      "q": "What do you send her?",
+      "options": [
+       "A one-line reply saying you'll bring everything to the call at 10:00",
+       "The intake summary and draft lease, the two logged questions (S corp, Julien's ownership), the cleared conflict check result, and where the video link stands for both founders",
+       "The intake summary only, with your own note that an LLC looks like the best fit",
+       "The intake summary and lease, copied to Maren and Julien so everyone has the same documents"
+      ],
+      "answer": 1,
+      "why": "Before a consultation the training has you make sure the relevant documents, including leases, are ready and share the intake summary with the attorney in advance. She asked for four things by 9:40, so send all of them. Adding an entity recommendation oversteps your role, and copying the clients on an internal summary sends them firm work product without her sign-off.",
+      "reply": {
+       "prompt": "Write the email to Atty. Ashford.",
+       "keyPoints": [
+        {
+         "label": "Intake summary and draft lease attached",
+         "any": [
+          "attach",
+          "summary",
+          "lease"
+         ]
+        },
+        {
+         "label": "The two logged questions (S corp, Julien's ownership)",
+         "any": [
+          "s corp",
+          "s-corp",
+          "logged",
+          "julien's ownership",
+          "julien owning",
+          "canada"
+         ]
+        },
+        {
+         "label": "Conflict check result (cleared)",
+         "any": [
+          "conflict",
+          "cleared",
+          "clear"
+         ]
+        },
+        {
+         "label": "Video link status for Julien",
+         "any": [
+          "link",
+          "invite",
+          "video",
+          "julien confirmed"
+         ]
+        }
+       ],
+       "model": "Good morning, Atty. Ashford. Attached are the Thornquist/Beaulieu intake summary and the draft lease from Fletcher Drive Studios LLC. The two questions I logged for you are whether they should be an LLC or an S corp, and whether Julien can own part of the company while living in Canada. The conflict check is cleared per your note on the 2025 landlord matter, and both founders confirmed they received the video link this morning."
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "9:43 AM",
+      "channel": "phone",
+      "from": "Julien Beaulieu · co-founder, Ember & Tide",
+      "subject": "Call from Julien (Vancouver)",
+      "body": [
+       "Caller: Hi, it's Julien. I'll be on at ten, but I want to save Victoria some time.",
+       "Caller: Priya says the S corp saves taxes. Just tell me yes, that works for us, and we can file today.",
+       "Caller: And I don't have a Social Security number. That's not a problem for me owning 40%, is it?"
+      ],
+      "q": "How do you handle the call?",
+      "options": [
+       "Tell him the S corp is fine since his CPA recommended it",
+       "Tell him that as a Canadian he probably can't be an S corp shareholder, so an LLC is better",
+       "Promise to start the filing today so they don't lose time on the lease",
+       "Tell him you can't give legal advice, note both questions in the file, and confirm Atty. Ashford will answer them at the 10:00 consultation"
+      ],
+      "answer": 3,
+      "why": "In the entity selection workflow the attorney recommends the entity and the client confirms it. Julien's residency matters to S corporation eligibility, which is exactly why it is the attorney's question to answer. The tempting reply, 'you probably can't be an S corp shareholder', is still legal advice, however accurate it sounds.",
+      "reply": {
+       "prompt": "Write what you say to Julien.",
+       "keyPoints": [
+        {
+         "label": "Can't give legal advice",
+         "any": [
+          "legal advice",
+          "can't advise",
+          "cannot advise",
+          "not able to advise",
+          "can't answer",
+          "not able to answer"
+         ]
+        },
+        {
+         "label": "Atty. Ashford will answer",
+         "any": [
+          "atty",
+          "attorney",
+          "ashford",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Logged / noted both questions",
+         "any": [
+          "noted",
+          "logged",
+          "note",
+          "file"
+         ]
+        },
+        {
+         "label": "At the 10:00 consultation",
+         "any": [
+          "10:00",
+          "ten",
+          "consultation",
+          "call this morning"
+         ]
+        }
+       ],
+       "model": "Thanks for calling, Julien. I'm not able to give legal advice, so I can't answer either question, but both are good ones. I've noted the S corp question and your question about owning 40% without a Social Security number in your file, and Atty. Ashford will go over both with you and Maren at the 10:00 consultation. Nothing gets filed until she has advised you and you've both decided."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "11:12 AM",
+      "channel": "chat",
+      "from": "Victoria Ashford · Supervising Attorney",
+      "subject": "Thornquist - after the consult",
+      "body": [
+       "Consult done. They confirmed a member-managed California LLC; I've documented the choice and my reasons in the file.",
+       "1) Draft the engagement letter today: formation, EIN and state registrations, and lease review, flat fee per my notes. Send it to me, not them.",
+       "2) I need the founders' comments on the lease by Wednesday 12/9 so I can get my markup to the landlord before the 12/18 signing deadline."
+      ],
+      "q": "What do you do?",
+      "options": [
+       "Draft the engagement letter for her review, calendar 12/9 and 12/18 with reminders ahead of each, and confirm both back to her in chat",
+       "Email the engagement letter straight to the founders so they can sign before the weekend",
+       "Calendar only the 12/18 lease deadline, since that is the date the landlord set",
+       "Wait until Monday to start the letter, since the name check isn't done yet"
+      ],
+      "answer": 0,
+      "why": "Once representation is confirmed the firm provides an engagement letter setting out scope, fees and billing terms, and she told you it comes to her first. Both dates are deadlines: the 12/9 internal date protects the 12/18 date, so both go on the calendar with reminders. Sending the letter straight to the clients skips her review, however efficient it feels.",
+      "reply": {
+       "prompt": "Write your chat reply to Atty. Ashford.",
+       "keyPoints": [
+        {
+         "label": "Engagement letter draft coming to her for review",
+         "any": [
+          "engagement",
+          "draft"
+         ]
+        },
+        {
+         "label": "Scope and fee terms included",
+         "any": [
+          "scope",
+          "flat fee",
+          "fee",
+          "formation",
+          "lease review"
+         ]
+        },
+        {
+         "label": "Both deadlines calendared (12/9 and 12/18)",
+         "any": [
+          "12/9",
+          "12/18",
+          "dec 9",
+          "december 9"
+         ]
+        },
+        {
+         "label": "Reminders set",
+         "any": [
+          "reminder",
+          "remind",
+          "alert"
+         ]
+        }
+       ],
+       "model": "Will do. I'll have the draft engagement letter to you by 3:00 today covering formation, the EIN and state registrations, and the lease review, with the flat fee from your notes; nothing goes to the founders until you sign off. I've calendared the founders' lease comments for Wed 12/9 and the lease signing deadline for 12/18, with reminders two days before each."
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "12:16 PM",
+      "channel": "portal",
+      "from": "Maren Thornquist · client, Ember & Tide",
+      "subject": "Lease - can I sign today?",
+      "body": [
+       "The leasing manager at Fletcher Drive Studios just called. If we sign today they'll give us the first month free.",
+       "The catch: since the LLC doesn't exist yet, I'd sign personally, plus a personal guarantee. She says that's totally standard.",
+       "Victoria's in meetings all afternoon. It's fine to sign, right? Just need a yes or no before 2:00."
+      ],
+      "q": "What is the best response?",
+      "options": [
+       "Tell Maren it's standard and fine, since the LLC can take over the lease later",
+       "Tell Maren not to sign because a personal guarantee defeats the LLC's protection",
+       "Tell Maren you can't advise on the lease, ask her to hold off until Atty. Ashford responds, and message Atty. Ashford now as urgent with the offer, the guarantee and the 2:00 deadline",
+       "Call the leasing manager yourself to ask for more time on the offer"
+      ],
+      "answer": 2,
+      "why": "Whether to sign personally and give a guarantee goes straight to liability protection, the founders' top goal, and it is a legal judgment for the attorney. A 2:00 deadline makes it urgent, so you flag it to Atty. Ashford now rather than wait for her to come out of meetings. Saying 'don't sign, it defeats the LLC' is just as much advice as 'yes', and the firm does not deal with the landlord on its own.",
+      "reply": {
+       "prompt": "Write your portal reply to Maren.",
+       "keyPoints": [
+        {
+         "label": "Can't advise on whether to sign",
+         "any": [
+          "can't advise",
+          "cannot advise",
+          "not able to advise",
+          "legal advice",
+          "can't tell you",
+          "not able to tell you"
+         ]
+        },
+        {
+         "label": "Flagging to Atty. Ashford as urgent now",
+         "any": [
+          "atty",
+          "attorney",
+          "ashford",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Asks her to hold off until the attorney responds",
+         "any": [
+          "hold off",
+          "wait",
+          "before you sign",
+          "hold",
+          "don't sign until",
+          "not sign"
+         ]
+        },
+        {
+         "label": "Acknowledges the 2:00 deadline / timing",
+         "any": [
+          "2:00",
+          "deadline",
+          "today",
+          "urgent"
+         ]
+        }
+       ],
+       "model": "Thanks for letting me know right away, Maren. I can't advise you on whether to sign or on the personal guarantee, but I've just sent this to Atty. Ashford marked urgent, including the free-month offer and the 2:00 deadline. Please hold off on signing anything until she gets back to you, and I'll update you here as soon as I hear from her."
+      },
+      "minutes": 3
      }
     ]
    }
@@ -1028,6 +1448,14 @@ Object.assign(window.CS_PRACTICE, {
  "bl2-sim": {
   "title": "Practice Lab: The Lindqvist File",
   "intro": "Fjord & Fern Coffee, Inc. is a specialty coffee roaster at 2216 Riverside Drive, Los Angeles, CA 90039. It was incorporated in California on March 8, 2021, and its articles authorize 1,000,000 shares of common stock. Annika Lindqvist holds 600,000 shares, her brother Erik Lindqvist holds 300,000, and the seed investor Harbor Lane Ventures LLC holds 50,000. The board is Annika, Erik and outside director Dana Whitcombe. On October 2, 2026 the corporation (70%, $140,000) and the beverage entrepreneur Marco Reyes (30%, $60,000) formed Fjord & Fern Cold Brew LLC. Their operating agreement is still a downloaded template that nobody has signed. The company plans to launch a bottled cold brew under the name NORTHFERN and to open a sales subsidiary in Guadalajara, Mexico. The firm was engaged on November 30, 2026. Atty. Victoria Ashford (she/her) is the supervising attorney. Today is December 3, 2026. Your job is to organize the corporate records, flag gaps and inconsistencies, prepare drafts and checklists for attorney review, and track deadlines. You do not give Annika, Erik or Marco legal advice; every legal judgment goes to Atty. Ashford. Your role: Business law legal assistant (VA) at Ashford Business Law Group. Atty. Victoria Ashford supervises the file and makes every legal call.",
+  "desk": {
+   "firm": "Ashford Business Law Group",
+   "atty": "Atty. Victoria Ashford",
+   "client": "Annika Lindqvist, founder, CEO and majority shareholder of Fjord & Fern Coffee, Inc., a California corporation, together with the company and its new joint venture, Fjord & Fern Cold Brew LLC",
+   "matter": "Year-end corporate housekeeping for Fjord & Fern Coffee, Inc. (minute book, minutes, resolutions and stock ledger), review of the Cold Brew LLC operating agreement, a federal trademark application for NORTHFERN, and apostille support for a new Mexican subsidiary",
+   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+   "day": 2
+  },
   "scenarios": [
    {
     "title": "Opening the Lindqvist Corporate File",
@@ -1057,6 +1485,18 @@ Object.assign(window.CS_PRACTICE, {
      "Please set up a minute book for Fjord & Fern (paper binder plus the secure digital folder) using our standard tabs, and send me a gap list: what we have, what is missing, and what is unsigned. Getting a copy of the signed bylaws is the priority - I can't advise on meetings or the stock issues until I've read them.",
      "Annika asked about shareholder meetings. Please don't answer that one. Tell her I will cover it on our call Monday, and log the question."
     ],
+    "task": "Atty. Ashford has asked you to open the housekeeping file and find out what governance documents Fjord & Fern actually has. Read the intake notes and her email, then work through the tasks. You are organizing records, not answering Annika's legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake notes",
+      "content": "ASHFORD BUSINESS LAW GROUP - NEW MATTER INTAKE\nTaken by: Legal Assistant   Date: 11/30/2026\n\nClient: Fjord & Fern Coffee, Inc. (California corporation, incorporated 03/08/2021)\nContact: Annika Lindqvist, CEO, (323) 555-0148, annika@fjordfern.example.com\nPrincipal office: 2216 Riverside Drive, Los Angeles, CA 90039\nDirectors (per Annika): Annika Lindqvist, Erik Lindqvist, Dana Whitcombe\nOfficers (per Annika): Annika - President/CEO; Erik - Secretary and CFO\n\nDocuments Annika has sent so far:\n- Filed Articles of Incorporation (certified copy, 2021)\n- Board minutes for 2022 and 2023 (signed)\n- Spreadsheet 'cap table v7.xlsx'\n\nAnnika's notes:\n- 'Our first lawyer drafted bylaws in 2021 - I think Erik has them somewhere. I couldn't find them on the Secretary of State website.'\n- 'No minutes for 2024 or 2025. We talked about stuff on Zoom.'\n- 'We have never held a shareholder meeting. Is that a problem? Do we have to hold one before the end of the year?'"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/01/2026\nRe: Fjord & Fern - housekeeping\n\nPlease set up a minute book for Fjord & Fern (paper binder plus the secure digital folder) using our standard tabs, and send me a gap list: what we have, what is missing, and what is unsigned. Getting a copy of the signed bylaws is the priority - I can't advise on meetings or the stock issues until I've read them.\n\nAnnika asked about shareholder meetings. Please don't answer that one. Tell her I will cover it on our call Monday, and log the question."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "order",
@@ -1164,6 +1604,18 @@ Object.assign(window.CS_PRACTICE, {
      "Thanks,",
      "Marco"
     ],
+    "task": "Marco Reyes downloaded a free operating agreement template for Fjord & Fern Cold Brew LLC and filled in the blanks. Nobody has signed it. Atty. Ashford wants a clause-by-clause issues list before she redrafts. Compare the draft with the facts and flag problems; do not rewrite the business terms yourself.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Draft operating agreement (excerpts)",
+      "content": "OPERATING AGREEMENT OF FJORD & FERN COLD BREW LLC (template draft, unsigned)\n\n1.1 Name. The name of the Company is Fjord & Fern Cold Brew LLC, a [STATE] limited liability company.\n1.4 Registered Agent. [TO BE COMPLETED]\n3.1 Members and Capital. Fjord & Fern Coffee, Inc. - $140,000. Marco Reyes - $60,000.\n4.1 Profits and Losses. Profits and losses shall be allocated equally (50/50) between the Members.\n5.2 Voting. Major decisions require a majority vote.\n7.1 Transfers. A Member may transfer all or part of its interest to any person.\n9.1 Dissolution. [Section intentionally left blank]\n12.1 Amendment. This Agreement may be amended by a majority vote of the Members.\n12.4 Amendment of Article 4. Article 4 may be amended only by unanimous written consent of the Members."
+     },
+     {
+      "label": "Exhibit 4 - Email from Marco Reyes",
+      "content": "From: Marco Reyes <marco@reyesbev.example.com>\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Cold Brew LLC\n\nHi - the template is fine, let's just sign it so we can open the bank account. Also, my cousin wants to buy 10% of my share in January. Under 7.1 I can just do that, right? Please confirm by email.\n\nThanks,\nMarco"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -1279,6 +1731,18 @@ Object.assign(window.CS_PRACTICE, {
      "Re: F&F 11/20 minutes",
      "Please draft minutes from Erik's notes and separate resolutions for (1) the Priya Raman stock grant and (2) the Banorte account. Mark anything you cannot confirm from the notes in brackets - don't fill in gaps by guessing. Send everything to me before anything goes to Erik for signature."
     ],
+    "task": "The Fjord & Fern board met by video on November 20, 2026. Erik, as Secretary, sent his rough notes on December 2. Atty. Ashford wants draft minutes and two draft resolutions for her review. Use the notes and the training's checklists.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Erik's notes of the November 20 board meeting",
+      "content": "Board call 11/20 (Zoom)\nOn: Annika, Erik. Dana joined late (~20 min in).\n- Talked about Cold Brew LLC launch, Q1 budget OK'd by everyone.\n- Voted: give Priya Raman (head roaster) 75,000 shares - all yes once Dana joined.\n- Voted: open Banorte account for the Mexico subsidiary, Annika signs.\n- Talked about NORTHFERN name - Annika to ask lawyers.\nEnded around 6:40.\n(no time noted for start; no record of who called the meeting)"
+     },
+     {
+      "label": "Exhibit 6 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: F&F 11/20 minutes\n\nPlease draft minutes from Erik's notes and separate resolutions for (1) the Priya Raman stock grant and (2) the Banorte account. Mark anything you cannot confirm from the notes in brackets - don't fill in gaps by guessing. Send everything to me before anything goes to Erik for signature."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "order",
@@ -1377,6 +1841,18 @@ Object.assign(window.CS_PRACTICE, {
      "1) Priya Raman - 75,000 shares approved at the 11/20 board call (see Erik's notes). 'Can you just add her to the ledger today so she has her shares before the holidays?'",
      "2) Erik sold 50,000 of his shares to me under a stock purchase agreement dated 11/24/2026. 'Erik also wants to know if he can give another 25,000 to his girlfriend without asking the board.'"
     ],
+    "task": "Annika's 'cap table v7' needs to become a proper stock ledger, and two new events have to be recorded. Compare the ledger with the articles and the board's actions before you make any entry. Final entries need Atty. Ashford's sign-off.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Stock ledger (prepared from cap table v7)",
+      "content": "FJORD & FERN COFFEE, INC. - STOCK LEDGER (DRAFT)\nAuthorized (Articles, 2021): 1,000,000 shares Common Stock\n\nCert | Shareholder | Shares | Class | Issue date | Transfer date | Status\nC-1 | Annika Lindqvist | 600,000 | Common | 03/15/2021 | - | Active\nC-2 | Erik Lindqvist | 300,000 | Common | 03/15/2021 | - | Active\nC-3 | Harbor Lane Ventures LLC | 50,000 | Common | 06/01/2022 | - | Active\nTotal issued: 950,000"
+     },
+     {
+      "label": "Exhibit 8 - Pending events (from Annika's email, 12/02/2026)",
+      "content": "1) Priya Raman - 75,000 shares approved at the 11/20 board call (see Erik's notes). 'Can you just add her to the ledger today so she has her shares before the holidays?'\n2) Erik sold 50,000 of his shares to me under a stock purchase agreement dated 11/24/2026. 'Erik also wants to know if he can give another 25,000 to his girlfriend without asking the board.'"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -1478,6 +1954,18 @@ Object.assign(window.CS_PRACTICE, {
      "Surcharges per class: insufficient information $100; free-form text ID $200; each extra 1,000 characters $200",
      "Post-registration: Section 8 between years 5 and 6; Section 9 renewal every 10 years; Section 15 optional"
     ],
+    "task": "Atty. Ashford is handling two international and IP tasks: a federal trademark application for NORTHFERN, and authenticated documents for the new Mexican subsidiary. Use her instructions to prepare checklists and calendar entries.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: NORTHFERN / Mexico\n\n1) NORTHFERN: the company has not sold anything under this name yet (launch planned for April 2027). We'll file at the USPTO in two classes: Class 30 (bottled coffee beverages) and Class 43 (cafe services). Please run a preliminary clearance search and prepare the application draft for my review.\n\n2) Mexico: Banorte and Mexican counsel need (a) a power of attorney signed by Annika for Lic. Sofia Herrera, and (b) a Secretary's certificate attaching the Banorte resolution, signed by Erik. Both signed before a California notary, then apostilled. Please put together a checklist.\n\nAnnika also asked whether she can print the (R) symbol on the NORTHFERN bottle labels now. I'll answer her - just log it."
+     },
+     {
+      "label": "Exhibit 10 - USPTO filing notes (from the firm's trademark checklist)",
+      "content": "Filing basis: 1(a) use in commerce / 1(b) intent to use\nBase application fee (filed on or after 01/18/2025): $350 per class\nSurcharges per class: insufficient information $100; free-form text ID $200; each extra 1,000 characters $200\nPost-registration: Section 8 between years 5 and 6; Section 9 renewal every 10 years; Section 15 optional"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -1558,6 +2046,370 @@ Object.assign(window.CS_PRACTICE, {
        "Confirm each document is eligible for an apostille, then submit and track its return",
        "File the final apostilled documents in the client's folder and log them in the document register"
       ]
+     }
+    ]
+   },
+   {
+    "title": "Live Shift: The Lindqvist File, Friday",
+    "live": true,
+    "brief": [
+     "It is Friday, December 4, 2026, the morning after you opened the Fjord & Fern file. Your gap list, the draft November 20 minutes and resolutions, and the operating agreement issues list are with Atty. Ashford, who is in a client meeting until noon and reachable only by chat. Monday's call with Annika is on the calendar, and the Mexico documents still need a notary and apostilles.",
+     "I make every legal call: log the question and route it to me.",
+     "Nothing is signed, recorded in the ledger or sent for signature until I have approved it.",
+     "Client records go only to the client, through the secure portal, never to third parties or by text.",
+     "Minutes record what actually happened. If you cannot confirm it, bracket it; never guess or tidy it up.",
+     "Every deadline goes on the calendar the day you learn it, with a reminder, and I hear about any that is at risk."
+    ],
+    "task": "It is Friday, December 4, 2026, the morning after you opened the Fjord & Fern file. Your gap list, the draft November 20 minutes and resolutions, and the operating agreement issues list are with Atty. Ashford, who is in a client meeting until noon and reachable only by chat. Monday's call with Annika is on the calendar, and the Mexico documents still need a notary and apostilles.",
+    "rules": [
+     "I make every legal call: log the question and route it to me.",
+     "Nothing is signed, recorded in the ledger or sent for signature until I have approved it.",
+     "Client records go only to the client, through the secure portal, never to third parties or by text.",
+     "Minutes record what actually happened. If you cannot confirm it, bracket it; never guess or tidy it up.",
+     "Every deadline goes on the calendar the day you learn it, with a reminder, and I hear about any that is at risk."
+    ],
+    "exhibits": [],
+    "minutes": 17,
+    "steps": [
+     {
+      "t": "event",
+      "at": "9:04 AM",
+      "channel": "phone",
+      "from": "Annika Lindqvist · CEO, Fjord & Fern Coffee, Inc.",
+      "subject": "Annika: Priya's shares",
+      "body": [
+       "Caller: Morning! Quick one. The board voted Priya her 75,000 shares on the 20th, so can you just add her to the ledger today?",
+       "Caller: I promised her she'd have her shares before the holidays and I want to send her a certificate this afternoon.",
+       "Caller: It's just typing a line into a spreadsheet. Victoria doesn't need to sign off on that, does she?"
+      ],
+      "q": "Annika wants Priya on the ledger today. What do you do?",
+      "options": [
+       "Add C-4 for Priya Raman, 75,000 shares, dated 11/20/2026, since the board voted, and send Annika the updated ledger",
+       "Tell Annika the issuance is invalid because it would exceed the authorized shares",
+       "Explain that ledger entries need Atty. Ashford's sign-off, note that you have flagged a reconciliation issue for her (950,000 issued plus 75,000 would pass the 1,000,000 authorized), and log the request for her and for Monday's call",
+       "Record 50,000 shares now, the amount that still fits under the authorized number, and the remaining 25,000 later"
+      ],
+      "answer": 2,
+      "why": "Before recording an issuance the VA reconciles the ledger with the articles: 950,000 issued plus 75,000 is 1,025,000, more than the 1,000,000 authorized, so the entry cannot simply be typed in, and final entries need the attorney's sign-off. Recording it anyway (or splitting it) creates a ledger error, and telling Annika the grant is invalid is a legal conclusion that belongs to Atty. Ashford.",
+      "reply": {
+       "prompt": "Write what you say to Annika.",
+       "keyPoints": [
+        {
+         "label": "Not recording it today without attorney sign-off",
+         "any": [
+          "sign-off",
+          "sign off",
+          "approv",
+          "can't add",
+          "cannot add",
+          "not add",
+          "hold off",
+          "before i record"
+         ]
+        },
+        {
+         "label": "Flags the authorized-share reconciliation issue",
+         "any": [
+          "authorized",
+          "1,000,000",
+          "1,025,000",
+          "exceed",
+          "reconcil"
+         ]
+        },
+        {
+         "label": "Routes it to Atty. Ashford",
+         "any": [
+          "ashford",
+          "victoria",
+          "attorney",
+          "atty"
+         ]
+        },
+        {
+         "label": "Logs it / sets the follow-up (Monday call)",
+         "any": [
+          "log",
+          "monday",
+          "follow up",
+          "follow-up",
+          "note it",
+          "noted"
+         ]
+        }
+       ],
+       "model": "I understand the timing, Annika, but I can't add Priya to the ledger until Atty. Ashford has signed off on the entry. When I reconciled the ledger, 950,000 shares are already issued and adding 75,000 would go past the 1,000,000 authorized in your articles, so I've flagged that for her. I've logged your request, and she'll go over it with you on Monday's call, or sooner if she can."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "9:38 AM",
+      "channel": "email",
+      "from": "Marco Reyes · member, Fjord & Fern Cold Brew LLC",
+      "subject": "Re: Cold Brew LLC - bank today + my cousin",
+      "body": [
+       "Hi,",
+       "I have a meeting at the bank at 2 PM today to open the Cold Brew LLC account. Please send me the operating agreement in Word with the signature pages so I can sign there.",
+       "Also, please cc my cousin Luis Reyes (luis.reyes@example.com) on everything and send him the draft OA and Fjord & Fern's cap table. He's buying 10% of my share in January and wants to see the numbers.",
+       "Thanks, Marco"
+      ],
+      "q": "How do you handle Marco's email?",
+      "options": [
+       "Send Marco the Word draft with signature pages, since the bank needs it, but leave Luis off",
+       "Reply to Marco only: the draft is unsigned and under Atty. Ashford's review, you can't share firm or client documents with a third party, and she will respond about signing and the transfer. Forward it to her and log it",
+       "Send both of them the draft OA and cap table, because Marco is a member and can authorize access",
+       "Reply-all including Luis to explain that the transfer to him needs the other member's consent"
+      ],
+      "answer": 1,
+      "why": "Operating agreements and the corporation's cap table are confidential; access is limited to the members and relevant parties, and Luis is neither, so nothing goes to him. Sending signature pages for a draft the attorney is redrafting lets an unapproved document get signed, and commenting on whether the transfer needs consent is legal advice, which is Atty. Ashford's call, as is how the firm communicates with Marco.",
+      "reply": {
+       "prompt": "Write the email to Marco.",
+       "keyPoints": [
+        {
+         "label": "Draft is not ready to sign / under attorney review",
+         "any": [
+          "review",
+          "not final",
+          "unsigned",
+          "not ready",
+          "redraft",
+          "before anything is signed"
+         ]
+        },
+        {
+         "label": "Will not share documents with Luis (confidentiality)",
+         "any": [
+          "confidential",
+          "luis",
+          "third part",
+          "can't share",
+          "cannot share",
+          "not able to share"
+         ]
+        },
+        {
+         "label": "Atty. Ashford will respond on signing and the transfer",
+         "any": [
+          "ashford",
+          "victoria",
+          "attorney",
+          "atty"
+         ]
+        },
+        {
+         "label": "No advice given; question forwarded and logged",
+         "any": [
+          "forward",
+          "log",
+          "passed",
+          "pass this",
+          "legal advice"
+         ]
+        }
+       ],
+       "model": "Hi Marco, thanks for the update. The operating agreement is still a draft under Atty. Ashford's review, so I'm not able to send signature pages for today's bank meeting. I also can't share the draft or any Fjord & Fern records with Luis, as they are confidential. I've forwarded your email to Atty. Ashford and logged it, and she will get back to you about signing and the proposed transfer."
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "10:12 AM",
+      "channel": "chat",
+      "from": "Atty. Victoria Ashford · supervising attorney",
+      "subject": "Between sessions",
+      "body": [
+       "Five minutes between sessions. Before I review the 11/20 minutes tonight: anything I need to know that isn't obvious from the draft?",
+       "Keep it short."
+      ],
+      "q": "What do you put in your chat reply?",
+      "options": [
+       "Nothing new; the draft is complete and ready for Erik's signature",
+       "A note that you filled in a 6:00 PM start time and recorded Dana as present for the full meeting, since that's what usually happens",
+       "A suggestion that she approve the stock grant by written consent instead, so the minutes don't matter",
+       "The bracketed gaps: no start time or record of who called the meeting, Dana joined about 20 minutes late so attendance and quorum for each vote need confirming, plus the 75,000-share grant exceeds the authorized shares; nothing has gone to Erik"
+      ],
+      "answer": 3,
+      "why": "Minutes must show time, attendees and quorum, votes and resolutions, and the VA marks what the notes do not confirm rather than guessing. Filling in a start time or full attendance invents facts, and proposing written consent is a legal strategy call for the attorney, not the VA.",
+      "reply": {
+       "prompt": "Write your chat reply to Atty. Ashford.",
+       "keyPoints": [
+        {
+         "label": "Bracketed gaps: start time / who called it",
+         "any": [
+          "start time",
+          "bracket",
+          "who called",
+          "time"
+         ]
+        },
+        {
+         "label": "Dana's late arrival: attendance and quorum",
+         "any": [
+          "dana",
+          "quorum",
+          "late",
+          "attend"
+         ]
+        },
+        {
+         "label": "Share grant exceeds authorized shares",
+         "any": [
+          "authorized",
+          "1,000,000",
+          "1,025,000",
+          "exceed",
+          "75,000"
+         ]
+        },
+        {
+         "label": "Nothing sent to Erik yet",
+         "any": [
+          "erik",
+          "not sent",
+          "nothing has gone",
+          "for signature",
+          "holding"
+         ]
+        }
+       ],
+       "model": "Three things: the notes give no start time and no record of who called the meeting, so both are in brackets. Dana joined about 20 minutes late, so attendance and quorum for each vote are bracketed for you to confirm. Also, the 75,000-share grant to Priya would take issued shares to 1,025,000, over the 1,000,000 authorized; nothing has gone to Erik for signature."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "11:06 AM",
+      "channel": "text",
+      "from": "Erik Lindqvist · Secretary and CFO, Fjord & Fern Coffee, Inc.",
+      "subject": "Erik: bylaws + minutes",
+      "body": [
+       "Found the 2021 bylaws in a box in my garage, signed! I'll just text you photos of each page, ok?",
+       "Also, for the 11/20 minutes, just put that Dana was there from the start. She basically was, and it makes the stock vote cleaner.",
+       "Need to sign them today, I'm traveling next week."
+      ],
+      "q": "How do you answer Erik?",
+      "options": [
+       "Thank him, ask him to upload a full scan through the firm's secure client portal (not by text) and keep the signed original safe, and explain the minutes must reflect what actually happened, so that point stays for Atty. Ashford and nothing is signed until she approves",
+       "Accept the photos by text to save time and update the minutes to show Dana present from the start",
+       "Accept the photos by text, but tell him the minutes can't be changed because that would be fraud",
+       "Send him the draft minutes to sign today so he's not held up by his travel"
+      ],
+      "answer": 0,
+      "why": "Signed bylaws are a key confidential record: get a complete scan through the secure portal and keep the original safe, not phone photos over text. Minutes must accurately record attendance, so you never change them to make a vote look cleaner; the question goes to the attorney, and nothing goes out for signature before her review. Calling it 'fraud' is a legal conclusion the VA should not offer.",
+      "reply": {
+       "prompt": "Write the text you send Erik.",
+       "keyPoints": [
+        {
+         "label": "Secure portal upload, not texted photos",
+         "any": [
+          "portal",
+          "secure",
+          "upload",
+          "scan"
+         ]
+        },
+        {
+         "label": "Keep the signed original safe",
+         "any": [
+          "original",
+          "keep",
+          "safe"
+         ]
+        },
+        {
+         "label": "Minutes reflect what actually happened",
+         "any": [
+          "accurate",
+          "actually happened",
+          "as it happened",
+          "notes show",
+          "can't change",
+          "cannot change",
+          "reflect"
+         ]
+        },
+        {
+         "label": "Atty. Ashford reviews before signature",
+         "any": [
+          "ashford",
+          "victoria",
+          "attorney",
+          "atty"
+         ]
+        }
+       ],
+       "model": "Great news, thank you, Erik! Please upload a complete scan through the secure client portal rather than texting photos, and keep the signed original somewhere safe until we collect it. The minutes have to reflect what your notes show, so I can't change Dana's arrival, but I've passed your question to Atty. Ashford. Nothing goes out for signature until she has reviewed it, and I'll let her know about your travel dates."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "11:48 AM",
+      "channel": "calendar",
+      "from": "Firm calendar · automatic reminder",
+      "subject": "F&F Mexico: mobile notary, Annika (POA) and Erik (Secretary's certificate), Tue Dec 8, 10:00 AM",
+      "body": [
+       "Status: TENTATIVE. Notary has not confirmed.",
+       "Note from Lic. Sofia Herrera (12/01): Banorte needs the apostilled originals in Guadalajara by Friday, December 18, 2026.",
+       "Linked documents: Power of attorney (draft); Secretary's certificate attaching Banorte resolution (draft, pending attorney review).",
+       "Erik's text at 11:06 AM: traveling next week."
+      ],
+      "q": "This reminder pops up. What is the right next move?",
+      "options": [
+       "Dismiss it; the appointment is on the calendar and the notary will confirm",
+       "Ask Erik to sign the Secretary's certificate in front of any notary near his hotel next week, and send it straight to the Secretary of State",
+       "Flag the risk to Atty. Ashford now: Erik's travel conflicts with Tuesday, the Banorte resolution and certificate are still drafts awaiting her approval, and the December 18 deadline leaves little time for the California apostille; then confirm the notary and signers' IDs and calendar the apostille steps",
+       "Move the appointment to Monday and book it yourself without telling anyone, so the deadline is safe"
+      ],
+      "answer": 2,
+      "why": "The apostille checklist starts with confirming notarization requirements and signer IDs and scheduling the notary, then submitting and tracking the request, and here every step is under deadline pressure. A document that the attorney has not approved cannot be signed, and a signer conflict is a deadline risk she needs to hear about now. Dismissing the reminder or quietly rescheduling hides the problem.",
+      "reply": {
+       "prompt": "Write the chat message to Atty. Ashford flagging this.",
+       "keyPoints": [
+        {
+         "label": "The December 18 deadline",
+         "any": [
+          "december 18",
+          "dec 18",
+          "dec. 18",
+          "12/18",
+          "deadline"
+         ]
+        },
+        {
+         "label": "Erik's travel conflicts with the Tuesday notary",
+         "any": [
+          "erik",
+          "travel",
+          "conflict",
+          "tuesday"
+         ]
+        },
+        {
+         "label": "Drafts need her approval before signing",
+         "any": [
+          "approv",
+          "draft",
+          "review",
+          "sign-off"
+         ]
+        },
+        {
+         "label": "Next steps: confirm notary, IDs, apostille tracking",
+         "any": [
+          "notary",
+          "apostille",
+          "ids",
+          "identification",
+          "calendar",
+          "confirm"
+         ]
+        }
+       ],
+       "model": "Deadline flag on the Mexico documents: Banorte needs the apostilled originals in Guadalajara by December 18, and the notary for Tuesday, December 8 hasn't confirmed. Erik texted that he's traveling next week, which conflicts with his signing of the Secretary's certificate, and both it and the POA are still drafts awaiting your approval. I'm confirming the notary and the signers' IDs and have calendared the apostille submission and tracking; please let me know how you'd like to handle Erik's signature."
+      },
+      "minutes": 4
      }
     ]
    }
@@ -2040,6 +2892,14 @@ Object.assign(window.CS_PRACTICE, {
  "bl3-sim": {
   "title": "Practice Lab: The Takahara File",
   "intro": "Takahara Cold Brew Co., LLC makes bottled cold brew coffee in a leased plant at 4120 Empire Avenue, Burbank, CA 91505. Midori Takahara is its sole member and managing member; Devin Ruiz is its operations manager. After losing a regional grocery contract in 2026, the company fell behind on its bank loan, equipment lease and rent. On November 17, 2026, Atty. Victoria Ashford (she/her) filed a voluntary Chapter 11 petition for the LLC and elected Subchapter V. The schedules list $2,386,400 in debts, including a $940,000 loan from Pacific Harbor Bank that Midori personally guaranteed, a $312,000 bottling-line lease with Coastline Equipment Finance, $96,500 in back rent owed to Verdugo Industrial Partners and about $610,000 owed to vendors. Andrea Moretti has been appointed Subchapter V trustee. To keep operating and fund a plan, the company is negotiating a co-packing agreement with Arroyo Seco Bottling Co., talking to a possible investor, Redwood Hollow Capital LLC, and trying to collect $38,400 that its customer Brightwater Markets, Inc. owes it. Today is December 3, 2026. You support Atty. Ashford on the bankruptcy and the contracts. You do not give Midori or anyone else legal advice; every legal judgment goes to Atty. Ashford. Your role: Business law legal assistant (VA) at Ashford Business Law Group. Atty. Victoria Ashford supervises the file and makes every legal call.",
+  "desk": {
+   "firm": "Ashford Business Law Group",
+   "atty": "Atty. Victoria Ashford",
+   "client": "Takahara Cold Brew Co., LLC, a California LLC (debtor-in-possession), through its managing member Midori Takahara",
+   "matter": "Chapter 11, Subchapter V case In re Takahara Cold Brew Co., LLC (U.S. Bankruptcy Court, C.D. Cal., Los Angeles Division, Case No. 2:26-bk-19482), plus related contract work: a co-packing agreement, an investor NDA and collection of a customer receivable",
+   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+   "day": 3
+  },
   "scenarios": [
    {
     "title": "The Petition and the Automatic Stay",
@@ -2071,6 +2931,18 @@ Object.assign(window.CS_PRACTICE, {
      "Re: Takahara - creditor calls",
      "Check the creditor matrix for Coastline's address - they may not have received the court's notice. Prepare a notice of bankruptcy and stay for the Pacific Paper case so it is filed before the 12/09 hearing. Draft a stay letter to Coastline for my approval; do not send anything on your own. Anything Midori asks about her personal liability comes to me."
     ],
+    "task": "The petition was filed two weeks ago, and creditors are still calling. Read the file-opening notes and the call log, then sort out what the filing means for each creditor and what goes to Atty. Ashford.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - File-opening notes",
+      "content": "ASHFORD BUSINESS LAW GROUP - MATTER NOTES\nClient: Takahara Cold Brew Co., LLC (California LLC, Secretary of State file no. 202110559873)\nManaging member: Midori Takahara, (818) 555-0142, midori@takaharacoldbrew.example.com\nOperations manager: Devin Ruiz, (818) 555-0167\nCase: In re Takahara Cold Brew Co., LLC, Bankr. C.D. Cal. (Los Angeles), No. 2:26-bk-19482\nFiled: 11/17/2026, voluntary Chapter 11, Subchapter V election checked\nSubchapter V trustee: Andrea Moretti\nTotal scheduled debts: $2,386,400 (noncontingent, liquidated)\nKey creditors:\n- Pacific Harbor Bank - $940,000 term loan; PERSONAL GUARANTY signed by Midori Takahara\n- Coastline Equipment Finance - $312,000, bottling line lease\n- Verdugo Industrial Partners (landlord) - $96,500 back rent\n- Pacific Paper & Packaging - $41,700; lawsuit pending in L.A. Superior Court, hearing set 12/09/2026\n- Other trade vendors - approx. $568,000\nCustomer receivable: Brightwater Markets, Inc. owes the company $38,400"
+     },
+     {
+      "label": "Exhibit 2 - Call log and email from Atty. Ashford",
+      "content": "CALL LOG 12/02/2026\n9:14 a.m. - Rick Dunlap, Coastline Equipment Finance: says the account is 'in default' and they will 'send a truck Friday to pick up the bottling line.' Was told nothing about a bankruptcy.\n11:40 a.m. - Midori Takahara: 'Pacific Harbor emailed ME, not the company, demanding the loan balance. Does the bankruptcy mean I'm off the hook on my personal guaranty?'\n\nFrom: Victoria Ashford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Takahara - creditor calls\nCheck the creditor matrix for Coastline's address - they may not have received the court's notice. Prepare a notice of bankruptcy and stay for the Pacific Paper case so it is filed before the 12/09 hearing. Draft a stay letter to Coastline for my approval; do not send anything on your own. Anything Midori asks about her personal liability comes to me."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -2192,6 +3064,18 @@ Object.assign(window.CS_PRACTICE, {
      "3. Can Devin go instead of me? I'm terrible with numbers.",
      "4. Back in March I sold our old delivery van to my cousin for $1 so it wouldn't get repossessed. Do I have to bring that up?"
     ],
+    "task": "The court's notice has arrived with the meeting of creditors date. Read it and Midori's email, then plan the work before, during and after the meeting.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Notice of Chapter 11 Bankruptcy Case (excerpt)",
+      "content": "UNITED STATES BANKRUPTCY COURT, CENTRAL DISTRICT OF CALIFORNIA, LOS ANGELES DIVISION\nNotice of Chapter 11 Bankruptcy Case (Subchapter V)\nDebtor: Takahara Cold Brew Co., LLC   EIN: 87-xxx4419\nCase number: 2:26-bk-19482   Date filed: 11/17/2026\nSubchapter V trustee: Andrea Moretti\n\nMeeting of creditors (11 U.S.C. 341(a)):\nDecember 16, 2026 at 10:00 a.m., by video conference. Meeting ID and passcode as stated by the Office of the U.S. Trustee.\nThe debtor's representative must attend and answer questions under oath and bring photo identification.\n\nDeadline to file a proof of claim: January 26, 2027 (non-governmental units)\nStatus conference: January 13, 2027 at 9:30 a.m."
+     },
+     {
+      "label": "Exhibit 4 - Email from Midori Takahara",
+      "content": "From: Midori Takahara\nTo: Legal Assistant\nDate: 12/02/2026\nSubject: the meeting on the 16th\n\nHi - a few things.\n1. My bookkeeper says the trustee wants our 2025 tax return and the last few bank statements. Where do I send those?\n2. My dad speaks mostly Japanese and wants to listen in. Is that OK?\n3. Can Devin go instead of me? I'm terrible with numbers.\n4. Back in March I sold our old delivery van to my cousin for $1 so it wouldn't get repossessed. Do I have to bring that up?"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "order",
@@ -2294,6 +3178,18 @@ Object.assign(window.CS_PRACTICE, {
      "10. Termination. Co-Packer may terminate for convenience on 30 days' written notice. Customer may terminate only for Co-Packer's uncured material breach.",
      "12. Governing Law. This Agreement is governed by the laws of the State of Nevada, with exclusive venue in Clark County, Nevada."
     ],
+    "task": "Arroyo Seco Bottling Co. sent its draft co-packing agreement. Atty. Ashford wants a first-pass redline and a one-page summary. Read her instructions and the key clauses, then work through the tasks.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Takahara / Arroyo Seco co-packing draft\n\nAttached is Arroyo Seco's draft (Arroyo_Seco_CoPacking_Agreement_v1.docx). Please (1) prepare a first-pass redline with comments flagging the issues for me - don't rewrite their business terms, just flag; (2) prepare our standard one-page summary. Use our naming convention. Midori asked whether she can 'just sign it so production keeps running' - please tell her I'll review it first and call her."
+     },
+     {
+      "label": "Exhibit 6 - Draft co-packing agreement (key clauses)",
+      "content": "CO-PACKING AGREEMENT between ARROYO SECO BOTTLING CO., a Nevada corporation ('Co-Packer'), and TAKAHARA COLD BREW CO., LLC ('Customer')\n2. Term. Begins January 1, 2027 and continues for three (3) years. It renews automatically for successive one-year terms unless either party gives written notice of non-renewal at least 90 days before the end of the then-current term.\n4. Pricing and Payment. $0.42 per bottle filled. Invoices are due Net 15. Late balances bear a late charge of 1.5% per month.\n7. Formulas. All formulations, recipes and process improvements developed or used in performing this Agreement shall be the sole property of Co-Packer.\n9. Limitation of Liability. Co-Packer's total liability shall not exceed the fees paid in the prior 30 days. Customer's liability is not limited.\n10. Termination. Co-Packer may terminate for convenience on 30 days' written notice. Customer may terminate only for Co-Packer's uncured material breach.\n12. Governing Law. This Agreement is governed by the laws of the State of Nevada, with exclusive venue in Clark County, Nevada."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -2410,6 +3306,18 @@ Object.assign(window.CS_PRACTICE, {
      "Subject: Redwood NDA",
      "Midori is slammed, so I'll sign the NDA for the company in DocuSign today. I already typed today's date into the signature block. Next week we'll send Redwood our P&L, the cold brew recipe and our customer list. Midori also wants to know if signing this while we're in bankruptcy needs the judge's OK."
     ],
+    "task": "Redwood Hollow Capital LLC may invest in the company's plan. Before Midori shares financials and recipes, Redwood wants its NDA signed in DocuSign. Read the NDA excerpt and Devin's email.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Redwood Hollow NDA (excerpt)",
+      "content": "CONFIDENTIALITY AGREEMENT\nParties: Redwood Hollow Capital LLC ('Discloser') and Takahara Cold Brew Co., LLC ('Recipient')\n1. 'Confidential Information' means all non-public information disclosed by Discloser, including its term sheets and investment criteria.\n2. Recipient shall not disclose, copy or use Discloser's Confidential Information except to evaluate the proposed investment.\n3. Exclusions: information that is public or was known to Recipient before disclosure.\n4. Term: Recipient's obligations survive perpetually.\n5. Remedies: Discloser is entitled to injunctive relief and its attorney's fees.\n6. Counterparts; Electronic Signatures. This Agreement may be executed in counterparts and by electronic signature, each of which is deemed an original.\n[Signature block: TAKAHARA COLD BREW CO., LLC  By: ____  Date: 12/03/2026]"
+     },
+     {
+      "label": "Exhibit 8 - Email from Devin Ruiz",
+      "content": "From: Devin Ruiz\nTo: Legal Assistant\nDate: 12/03/2026\nSubject: Redwood NDA\n\nMidori is slammed, so I'll sign the NDA for the company in DocuSign today. I already typed today's date into the signature block. Next week we'll send Redwood our P&L, the cold brew recipe and our customer list. Midori also wants to know if signing this while we're in bankruptcy needs the judge's OK."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -2517,6 +3425,18 @@ Object.assign(window.CS_PRACTICE, {
      "Re: Brightwater",
      "Can the letter say we'll report them to the police for stealing our product if they don't pay? And add 25% interest - they deserve it."
     ],
+    "task": "Brightwater Markets, Inc. has not paid three invoices, and the money matters to the company's plan. Atty. Ashford has asked you to prepare a draft demand letter for her signature. Read the account summary and the emails.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Account summary: Brightwater Markets, Inc.",
+      "content": "Customer: Brightwater Markets, Inc., Attn: Laura Chen, Director of Purchasing, 900 Harbor Way, Long Beach, CA 90802, lchen@brightwatermarkets.example.com\nWholesale Supply Agreement dated 02/01/2026 (Sec. 5: payment Net 30; Sec. 5.3: past-due amounts bear interest at 10% per year; Sec. 14: prevailing party recovers attorney's fees)\nInvoice #4471 - delivered 08/14/2026 - $12,800 - due 09/13/2026 - unpaid\nInvoice #4488 - delivered 09/03/2026 - $14,200 - due 10/03/2026 - unpaid\nInvoice #4502 - delivered 09/22/2026 - $11,400 - due 10/22/2026 - unpaid\nTotal past due: $38,400\nReminders: emails from Devin Ruiz 10/05, 10/26 and 11/09/2026; no response except 10/27 'we're looking into it.'"
+     },
+     {
+      "label": "Exhibit 10 - Emails",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Brightwater\nPlease draft a demand letter for my signature using our unpaid-invoice template. Ten business days to pay. Keep it professional.\n\nFrom: Midori Takahara\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Brightwater\nCan the letter say we'll report them to the police for stealing our product if they don't pay? And add 25% interest - they deserve it."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "order",
@@ -2599,6 +3519,377 @@ Object.assign(window.CS_PRACTICE, {
         "fb": "Not quite. The consequences section states potential actions such as litigation or interest in professional, non-threatening language. The contract allows 10% interest, not 25%, and in California a lawyer may not threaten criminal charges to gain an advantage in a civil dispute (Rule of Professional Conduct 3.10). Decisions on content are the attorney's, so the VA routes the request."
        }
       ]
+     }
+    ]
+   },
+   {
+    "title": "Live Shift: The Takahara File, Friday",
+    "live": true,
+    "brief": [
+     "It is Friday, December 4, 2026, the morning after you drafted the Coastline stay letter, the Pacific Paper notice of bankruptcy, the Arroyo Seco redline and the Brightwater demand letter for Takahara Cold Brew Co., LLC (Case No. 2:26-bk-19482). Coastline said it would send a truck today, the Pacific Paper hearing is Wednesday, December 9, and the Brightwater demand letter went out this morning over Atty. Ashford's signature. Atty. Ashford is in a deposition from 10:00 AM to 12:30 PM on another matter but is reachable by chat.",
+     "I make every legal call: log the question and route it to me.",
+     "Nothing goes out to a creditor, court or opposing party without my approval.",
+     "Court deadlines get calendared and confirmed the day they land, never 'next week.'",
+     "Client financials, recipes and customer lists stay in the file until I say who gets them and under what agreement.",
+     "Be courteous to everyone, threaten no one, and write down every call."
+    ],
+    "task": "It is Friday, December 4, 2026, the morning after you drafted the Coastline stay letter, the Pacific Paper notice of bankruptcy, the Arroyo Seco redline and the Brightwater demand letter for Takahara Cold Brew Co., LLC (Case No. 2:26-bk-19482). Coastline said it would send a truck today, the Pacific Paper hearing is Wednesday, December 9, and the Brightwater demand letter went out this morning over Atty. Ashford's signature. Atty. Ashford is in a deposition from 10:00 AM to 12:30 PM on another matter but is reachable by chat.",
+    "rules": [
+     "I make every legal call: log the question and route it to me.",
+     "Nothing goes out to a creditor, court or opposing party without my approval.",
+     "Court deadlines get calendared and confirmed the day they land, never 'next week.'",
+     "Client financials, recipes and customer lists stay in the file until I say who gets them and under what agreement.",
+     "Be courteous to everyone, threaten no one, and write down every call."
+    ],
+    "exhibits": [],
+    "minutes": 17,
+    "steps": [
+     {
+      "t": "event",
+      "at": "9:04 AM",
+      "channel": "phone",
+      "from": "Rick Dunlap · Coastline Equipment Finance",
+      "subject": "Coastline pickup call",
+      "body": [
+       "Caller: Morning, this is Rick Dunlap at Coastline Equipment Finance. I'm calling about Takahara Cold Brew.",
+       "Caller: They're $312,000 behind on the bottling-line lease. Our truck leaves at eleven to pick up the line at 4120 Empire Avenue in Burbank.",
+       "Caller: Somebody mentioned a bankruptcy, but we never got anything. Is someone going to be there to open the gate, or do I need to bring a locksmith?"
+      ],
+      "q": "Atty. Ashford's stay letter to Coastline is drafted and waiting for her approval. What do you do?",
+      "options": [
+       "Tell Rick the truck can come but that Midori will refuse to open the gate, and hang up",
+       "Tell Rick that if the truck shows up Coastline will be held in contempt and fined, and email him the unapproved draft stay letter so he has it in writing",
+       "Tell Rick, courteously, that the company filed Chapter 11 (Subchapter V) on November 17, 2026, Case No. 2:26-bk-19482, and that Atty. Ashford will contact him right away; confirm his email and mailing address, then alert Atty. Ashford immediately and log the call",
+       "Say you can't discuss the client and end the call, then put the stay letter in Monday's queue"
+      ],
+      "answer": 2,
+      "why": "The automatic stay halts repossessions, but enforcing it is the attorney's call: you give the filing facts and case number, get Coastline's correct contact details (their notice may have gone to a wrong address on the matrix) and get Atty. Ashford on it before 11:00. Threatening contempt or sending an unapproved letter is acting as the lawyer, and saying nothing lets the truck roll.",
+      "reply": {
+       "prompt": "Write what you say to Rick Dunlap.",
+       "keyPoints": [
+        {
+         "label": "States the Chapter 11 filing and case number",
+         "any": [
+          "chapter 11",
+          "subchapter v",
+          "2:26-bk-19482",
+          "19482",
+          "bankruptcy",
+          "filed"
+         ]
+        },
+        {
+         "label": "Atty. Ashford will contact him",
+         "any": [
+          "attorney",
+          "atty",
+          "ashford",
+          "victoria",
+          "counsel"
+         ]
+        },
+        {
+         "label": "Confirms his contact details or address",
+         "any": [
+          "email",
+          "address",
+          "direct line",
+          "phone number",
+          "best number",
+          "reach you",
+          "contact"
+         ]
+        },
+        {
+         "label": "Stays courteous, no threats or legal argument",
+         "any": [
+          "thank",
+          "please",
+          "appreciate",
+          "understand"
+         ]
+        }
+       ],
+       "model": "Thank you for calling, Mr. Dunlap. Takahara Cold Brew Co., LLC filed a Chapter 11 Subchapter V case on November 17, 2026, Case No. 2:26-bk-19482 in the Central District of California. I'm going to have Atty. Victoria Ashford contact you this morning, so may I confirm your direct line, email and the mailing address Coastline uses for notices? I appreciate your patience."
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "9:41 AM",
+      "channel": "chat",
+      "from": "Atty. Victoria Ashford · Ashford Business Law Group",
+      "subject": "Pacific Paper notice + Coastline",
+      "body": [
+       "Talked to Coastline's counsel: no truck today. Send them the stay letter as approved, email and certified mail.",
+       "I signed the notice of bankruptcy and stay for the Pacific Paper case. It's in the Takahara folder.",
+       "I'm in a deposition 10 to 12:30. Tell me how you're handling the notice."
+      ],
+      "q": "The Pacific Paper & Packaging hearing in L.A. Superior Court is Wednesday, December 9. How do you handle the signed notice?",
+      "options": [
+       "File it today in the L.A. Superior Court case, serve Pacific Paper's counsel, save the conformed copy and proof of service to the file, calendar a check before the 12/09 hearing, and confirm back to Atty. Ashford",
+       "File it in the bankruptcy court through CM/ECF, since it is a bankruptcy document",
+       "Email it to Pacific Paper's counsel only; the court will find out at the hearing",
+       "Hold it until Tuesday so it is fresh in everyone's mind before Wednesday"
+      ],
+      "answer": 0,
+      "why": "The notice tells the state court and the creditor that the automatic stay applies, so it belongs in the Superior Court case and must be filed and served well before the December 9 hearing. Waiting until Tuesday risks a missed filing window, and filing it only in the bankruptcy court or only emailing opposing counsel leaves the hearing judge unaware.",
+      "reply": {
+       "prompt": "Write your chat reply to Atty. Ashford.",
+       "keyPoints": [
+        {
+         "label": "Files it in the Superior Court case today",
+         "any": [
+          "superior court",
+          "lasc",
+          "file it today",
+          "filing it today",
+          "e-file",
+          "efile",
+          "filed today"
+         ]
+        },
+        {
+         "label": "Serves Pacific Paper's counsel",
+         "any": [
+          "serve",
+          "service",
+          "proof of service"
+         ]
+        },
+        {
+         "label": "Calendars or confirms before the 12/09 hearing",
+         "any": [
+          "calendar",
+          "12/09",
+          "december 9",
+          "wednesday",
+          "hearing"
+         ]
+        },
+        {
+         "label": "Confirms the Coastline stay letter is going out",
+         "any": [
+          "coastline",
+          "stay letter",
+          "certified"
+         ]
+        }
+       ],
+       "model": "Will do. I'm e-filing the notice in the L.A. Superior Court case this morning, serving Pacific Paper's counsel, and saving the conformed copy and proof of service to the file. I've calendared a Monday check that it's on the docket before the Wednesday 12/09 hearing. The Coastline stay letter goes out by email and certified mail today, and I'll send you the tracking number."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "10:22 AM",
+      "channel": "email",
+      "from": "Devin Ruiz · Operations Manager, Takahara Cold Brew Co., LLC",
+      "subject": "Redwood wants the numbers today",
+      "body": [
+       "Hi - Redwood Hollow's analyst called. They want our P&L, the cold brew recipe and our customer list by end of day or they 'move on to other deals.'",
+       "The NDA still isn't signed because Victoria had comments, but they said that's just a formality.",
+       "You have all of it in the file. Can you just email it to them from your end so we don't lose the investor? Thanks, Devin"
+      ],
+      "q": "What do you do with Devin's request?",
+      "options": [
+       "Send only the P&L, since financials are less sensitive than the recipe",
+       "Send everything, because Devin is the client's operations manager and asked in writing",
+       "Ask Redwood's analyst to promise by email to keep the documents confidential, then send them",
+       "Send nothing; tell Devin the documents stay in the file until Atty. Ashford approves an NDA properly signed for the company, forward his email to her and log it"
+      ],
+      "answer": 3,
+      "why": "The Redwood draft is one-way: it protects only Redwood's information, so the company's recipe, P&L and customer list would have no protection, and confidentiality of client financial information is the assistant's job to protect. An email promise is not the reviewed NDA, and sending part of it is still disclosure without the attorney's approval.",
+      "reply": {
+       "prompt": "Write the email to Devin.",
+       "keyPoints": [
+        {
+         "label": "Won't send the documents yet",
+         "any": [
+          "can't send",
+          "cannot send",
+          "not able to send",
+          "won't send",
+          "hold off",
+          "holding",
+          "not send"
+         ]
+        },
+        {
+         "label": "Needs a signed, approved NDA first",
+         "any": [
+          "nda",
+          "confidentiality agreement",
+          "signed",
+          "nondisclosure",
+          "non-disclosure"
+         ]
+        },
+        {
+         "label": "Routes to Atty. Ashford",
+         "any": [
+          "attorney",
+          "atty",
+          "ashford",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Offers a next step or timing",
+         "any": [
+          "today",
+          "this afternoon",
+          "call you",
+          "get back",
+          "follow up",
+          "update"
+         ]
+        }
+       ],
+       "model": "Hi Devin, I understand the timing pressure, but I can't send the P&L, recipe or customer list until Atty. Ashford has approved the NDA and it is signed for the company. The current draft protects only Redwood's information, so I've forwarded your email to her and flagged it as urgent. She is out of a deposition at 12:30, and I'll update you this afternoon."
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "11:18 AM",
+      "channel": "text",
+      "from": "Midori Takahara · Managing Member, Takahara Cold Brew Co., LLC",
+      "subject": "Arroyo Seco DocuSign",
+      "body": [
+       "Arroyo Seco just sent the co-packing agreement in DocuSign. They say if I don't sign by 5 today they give our Jan 1 slot to someone else.",
+       "Victoria hasn't called me yet. Is the Nevada law part actually a big deal? If not I'll just sign it now.",
+       "Can you just tell me yes or no?"
+      ],
+      "q": "Midori wants a yes or no. How do you respond?",
+      "options": [
+       "Tell her the Nevada clause is standard and fine to sign",
+       "Tell her not to sign until Atty. Ashford reviews it, that you can't say whether a clause is a problem because that's legal advice, and that you're asking Atty. Ashford to call her before 5; then message Atty. Ashford with the deadline and log it",
+       "Tell her the Nevada clause means she will have to go to court in Las Vegas, so she should refuse it",
+       "Say nothing and wait for Atty. Ashford to see the text after her deposition"
+      ],
+      "answer": 1,
+      "why": "Atty. Ashford asked to review the co-packing agreement and call Midori before anything is signed, and whether a governing-law or venue clause matters is legal advice only she gives. The assistant relays the instruction, gets the 5:00 PM pressure in front of the attorney immediately, and does not judge any clause either way.",
+      "reply": {
+       "prompt": "Write your text to Midori.",
+       "keyPoints": [
+        {
+         "label": "Asks her not to sign yet",
+         "any": [
+          "don't sign",
+          "do not sign",
+          "please hold",
+          "hold off",
+          "not sign",
+          "before signing",
+          "before you sign"
+         ]
+        },
+        {
+         "label": "Doesn't answer the legal question; the attorney will",
+         "any": [
+          "legal",
+          "attorney",
+          "atty",
+          "ashford",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Arranges a call before the 5 PM deadline",
+         "any": [
+          "call you",
+          "before 5",
+          "5 pm",
+          "5:00",
+          "this afternoon",
+          "today"
+         ]
+        },
+        {
+         "label": "Flags the deadline to the attorney",
+         "any": [
+          "deadline",
+          "letting her know",
+          "flagged",
+          "flagging",
+          "told her",
+          "messaged her"
+         ]
+        }
+       ],
+       "model": "Hi Midori, please hold off on signing until Atty. Ashford has reviewed it, as she asked. Whether the Nevada clause matters is a legal question, so she needs to answer it. I've messaged her about Arroyo Seco's 5:00 PM deadline, and she is out of her deposition at 12:30, so I'll set up a call with you this afternoon."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "12:06 PM",
+      "channel": "email",
+      "from": "Laura Chen · Director of Purchasing, Brightwater Markets, Inc.",
+      "subject": "RE: Demand for Payment - Invoices #4471, #4488, #4502",
+      "body": [
+       "We received Ms. Ashford's letter this morning.",
+       "We can wire $20,000 today if you confirm in writing that it settles the full $38,400 and that you waive the interest and attorney's fees.",
+       "Please confirm by 2:00 PM so I can get it approved. Laura Chen, lchen@brightwatermarkets.example.com"
+      ],
+      "q": "Atty. Ashford is still in her deposition. How do you respond to Laura Chen?",
+      "options": [
+       "Accept, since $20,000 today helps the company's plan and Midori wants the money",
+       "Counter at $30,000, which is close to what the letter demanded",
+       "Acknowledge receipt, say you'll get the offer to Atty. Ashford right away and she or the firm will respond, without accepting, rejecting or commenting on it; then forward it to Atty. Ashford with the 2:00 PM deadline and log it",
+       "Reply that the demand is non-negotiable and the full $38,400 plus interest is due by December 17"
+      ],
+      "answer": 2,
+      "why": "A settlement offer is a decision for the attorney and the client, and for a debtor-in-possession it may need court-related consideration as well; the assistant cannot accept, counter or reject it. A prompt, neutral acknowledgment keeps Brightwater engaged, and flagging the 2:00 PM deadline to Atty. Ashford keeps the offer from lapsing unseen.",
+      "reply": {
+       "prompt": "Write the email to Laura Chen.",
+       "keyPoints": [
+        {
+         "label": "Acknowledges receipt",
+         "any": [
+          "received",
+          "receipt",
+          "thank you",
+          "thanks"
+         ]
+        },
+        {
+         "label": "Forwards to Atty. Ashford",
+         "any": [
+          "attorney",
+          "atty",
+          "ashford",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Does not accept or reject the offer",
+         "any": [
+          "not able to accept",
+          "cannot accept",
+          "can't accept",
+          "unable to",
+          "will respond",
+          "she will",
+          "not in a position"
+         ]
+        },
+        {
+         "label": "Notes timing or her 2:00 PM request",
+         "any": [
+          "2:00",
+          "2 pm",
+          "today",
+          "this afternoon",
+          "shortly",
+          "promptly"
+         ]
+        }
+       ],
+       "model": "Dear Ms. Chen, thank you for your email; we have received it. I am not in a position to accept or respond to the proposal myself, so I have forwarded it to Atty. Victoria Ashford, noting your 2:00 PM request. She or our office will respond to you this afternoon."
+      },
+      "minutes": 3
      }
     ]
    }
@@ -3081,13 +4372,21 @@ Object.assign(window.CS_PRACTICE, {
  "bl4-sim": {
   "title": "Practice Lab: The Valdivia File",
   "intro": "Valdivia Provisions, Inc. was incorporated in California in 2017 by Lucía Valdivia and Desmond Pike (now CFO). It makes sauces and pantry foods at a leased facility at 1840 Mesquit Street, Los Angeles, CA 90021, employs 42 people, and sells wholesale to restaurants and grocers and online to consumers, including in Germany and France. Two wholesale customers have not paid: Larkspur Hospitality Group, LLC owes $18,450 and Crestline owes $63,200 and ignored the firm's October 13 demand. On December 1, 2026 Summit Ridge Brands, Inc., a Delaware corporation, sent a draft letter of intent to buy all of Valdivia's stock for $14,500,000, with a target closing of February 26, 2027. Valdivia's line of credit with Harborview Commercial Bank is secured by an all-assets UCC-1 and is to be paid off at closing. Atty. Victoria Ashford (she/her) supervises the file. Today is December 3, 2026. Your job is to draft and track the litigation documents, organize compliance and diligence records, keep the calendar and prepare closing drafts. You do not give Lucía or anyone at Valdivia legal advice; every legal judgment goes to Atty. Ashford. Your role: Business law legal assistant (VA) at Ashford Business Law Group. Atty. Victoria Ashford supervises the file and makes every legal call.",
+  "desk": {
+   "firm": "Ashford Business Law Group",
+   "atty": "Atty. Victoria Ashford",
+   "client": "Lucía Valdivia, founder and CEO of Valdivia Provisions, Inc., a California corporation that makes small-batch sauces and pantry foods",
+   "matter": "Business litigation, compliance and sale support for Valdivia Provisions, Inc.: a demand to Larkspur Hospitality Group, a breach-of-contract suit against Crestline, a pre-sale compliance review, and the proposed sale of 100% of the company's stock to Summit Ridge Brands, Inc.",
+   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+   "day": 4
+  },
   "scenarios": [
    {
     "title": "The Larkspur Demand Letter",
     "brief": [
      "Larkspur Hospitality Group owes Valdivia Provisions $18,450 on six unpaid invoices. Atty. Ashford wants a demand letter out tomorrow. Read Lucía's email and the attorney's instructions, then work through the demand letter tasks. You prepare and track the letter; you do not answer Lucía's legal questions.",
      "📎 Exhibit 1 - Email from the client",
-     "From: Lucía Valdivia <ingrid.halvorsen@example.com>",
+     "From: Lucía Valdivia <lucia.valdivia@example.com>",
      "To: Ashford Business Law Group",
      "Date: 12/02/2026",
      "Re: Larkspur - still not paid",
@@ -3110,6 +4409,18 @@ Object.assign(window.CS_PRACTICE, {
      "Once I sign, send it by certified mail, return receipt requested, and by email to Graham. Docket the response deadline.",
      "Do NOT add the $5,000 or anything about the health department. Do not answer Lucía's questions. Tell her I will call her this afternoon, and log both questions in the file."
     ],
+    "task": "Larkspur Hospitality Group owes Valdivia Provisions $18,450 on six unpaid invoices. Atty. Ashford wants a demand letter out tomorrow. Read Lucía's email and the attorney's instructions, then work through the demand letter tasks. You prepare and track the letter; you do not answer Lucía's legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from the client",
+      "content": "From: Lucía Valdivia <lucia.valdivia@example.com>\nTo: Ashford Business Law Group\nDate: 12/02/2026\nRe: Larkspur - still not paid\n\nLarkspur Hospitality Group, LLC (they run the three 'Larkspur Kitchen' restaurants) buys our sauces under our Wholesale Supply Agreement dated 02/03/2025. Terms are net 30. These invoices are unpaid:\n  HP-2607-114  07/08/2026  $2,980.00\n  HP-2607-131  07/22/2026  $3,215.00\n  HP-2608-102  08/05/2026  $2,640.00\n  HP-2608-127  08/19/2026  $3,410.00\n  HP-2609-109  09/02/2026  $3,105.00\n  HP-2609-122  09/16/2026  $3,100.00\nEvery delivery was signed for. On 09/30 their managing member, Graham Whitcomb, emailed me: 'Cash flow is tight, we'll catch up soon.' Nothing since.\nContact: Graham Whitcomb, Managing Member, 915 Calloway Street, Pasadena, CA 91101, (626) 555-0148, gwhitcomb@example.com\n\nTwo questions: Can we add $5,000 for our time and say we'll report them to the health department if they don't pay? And if we sue, will we win?"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Valdivia / Larkspur demand\n\nPlease draft the Larkspur demand letter on our standard collections template. The tone should be firm but professional. Date it Friday 12/04. Demand $18,450.00 within 10 business days of the letter date. Pull the supply agreement, all six invoices, the signed delivery receipts and Graham's 09/30 email for the file. Send me the draft before anything goes out.\n\nOnce I sign, send it by certified mail, return receipt requested, and by email to Graham. Docket the response deadline.\n\nDo NOT add the $5,000 or anything about the health department. Do not answer Lucía's questions. Tell her I will call her this afternoon, and log both questions in the file."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "order",
@@ -3218,6 +4529,18 @@ Object.assign(window.CS_PRACTICE, {
      "Agent for service of process: Pacific Agent Services, Inc. (1505 corporation agent)",
      "Note in file: Every invoice and purchase order is addressed to 'Crestline Distributing'. No entity by that name appears in the search."
     ],
+    "task": "Crestline never answered the firm's October demand for $63,200. Lucía has authorized a lawsuit, and Atty. Ashford plans to file on December 8. Read her instructions and the Secretary of State search, then help prepare the filing packet, the service plan and the first discovery.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Valdivia v. Crestline - filing packet\n\nCrestline ignored our 10/13 demand ($63,200.00 for pallets of product delivered in August; deadline was 10/27). Lucía has authorized suit. Please prepare the packet for Los Angeles Superior Court (Stanley Mosk). It is an unlimited civil case for breach of contract and common counts. Use our complaint template and the intake memo for the caption, and confirm the defendant's exact legal name on bizfile Online. Our e-filing service provider will submit it on Tuesday 12/08.\n\nAfter filing, arrange personal service on Crestline's registered agent through Metro Legal Process (213) 555-0172. Calendar the response date under California rules, not the federal 21 days.\n\nAlso start discovery shells from our templates: special interrogatories, requests for production of their receiving and payment records, and requests for admission that they received each delivery. FleetLine Freight, Inc. trucked the pallets, and I want its delivery logs.\n\nDesmond Pike (Valdivia's CFO) asked whether we can also sue Crestline's owner, Rick Abernathy, personally. That is my call. Tell him I will discuss it with him and Lucía, and log the question."
+     },
+     {
+      "label": "Exhibit 4 - bizfile Online search result (printout)",
+      "content": "CALIFORNIA SECRETARY OF STATE - bizfile Online - Business Search\nSearch term: Crestline\n\nEntity name: CRESTLINE DISTRIBUTION PARTNERS, LLC\nEntity type: Limited Liability Company - Out of State\nFormed in: NEVADA\nStatus: Active\nCA registration date: 06/14/2021\nPrincipal address: 3300 Harbor Gateway Drive, Carson, CA 90746\nAgent for service of process: Pacific Agent Services, Inc. (1505 corporation agent)\n\nNote in file: Every invoice and purchase order is addressed to 'Crestline Distributing'. No entity by that name appears in the search."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -3340,6 +4663,18 @@ Object.assign(window.CS_PRACTICE, {
      "Lucía Valdivia (mobile, (213) 555-0186), 12/03/2026, 9:12 a.m.:",
      "'Summit Ridge's list asks for \"all pending charges and claims.\" Dale's EEOC thing is baseless. Can we leave it out of the data room until after they sign the LOI? Just tell me yes or no.'"
     ],
+    "task": "Summit Ridge Brands' diligence list asks for employment and privacy compliance records. Valdivia's HR and operations manager sent a snapshot. Read it and Lucía's message, then sort out the deadlines and the items Atty. Ashford must see. You organize and flag; she interprets the law.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Compliance snapshot from Valdivia Provisions",
+      "content": "From: Noor Haddad, HR & Operations Manager, Valdivia Provisions, Inc.\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Compliance items for the Summit Ridge diligence list\n\nHeadcount: 42 (38 hourly production and packing staff, 4 salaried)\n\nForm I-9:\n- 3 current employees' I-9s are missing the employer signature in Section 2.\n- Leon Marsh started Monday 11/30/2026; his Section 2 is not done yet.\n- Priya Natarajan's employment authorization document expires 01/31/2027.\n- Former employees: Carl Dunning (hired 03/01/2019, terminated 01/15/2024); Bea Ortiz (hired 06/06/2023, terminated 08/14/2026). Can we shred these?\n\nWage and hour: the timeclock shows no meal-period punches for 11 packing-line shifts in October 2026. The supervisor says 'breaks were taken.'\n\nEEOC: a former packer, Dale Kemper, filed a disability discrimination charge. Notice received Monday 11/23/2026; the EEOC asks for our position statement within 30 days.\n\nPrivacy:\n- The webstore ships to Germany and France (about 6% of online orders).\n- The newsletter pop-up collects emails from all visitors, including in the EU.\n- The site uses analytics cookies on every visitor.\n- CCPA request log: #CR-014 (deletion), received 10/20/2026. We emailed an identity verification link and the requester has not completed it. #CR-015 (access), received 11/18/2026.\n\nFDA food facility registration: biennial renewal due by 12/31/2026, not yet done."
+     },
+     {
+      "label": "Exhibit 6 - Text message from Lucía",
+      "content": "Lucía Valdivia (mobile, (213) 555-0186), 12/03/2026, 9:12 a.m.:\n'Summit Ridge's list asks for \"all pending charges and claims.\" Dale's EEOC thing is baseless. Can we leave it out of the data room until after they sign the LOI? Just tell me yes or no.'"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -3459,6 +4794,18 @@ Object.assign(window.CS_PRACTICE, {
      "3. File No. 25-0937716604 | filed 07/21/2025 | Secured party: Westline Packaging Supply, Inc. | Debtor: 'Halverson Provisions Inc' (found only on the spelling-variation search) | Collateral: inventory supplied by secured party and proceeds | Status: ACTIVE | Lapse: 07/21/2030",
      "4. Trade name 'Valdivia Pantry Co.': no filings found."
     ],
+    "task": "Summit Ridge Brands, Inc. sent a draft letter of intent to buy all of Valdivia's stock. Atty. Ashford is reviewing it. Meanwhile the vendor's UCC lien search came back. Read the LOI terms, her email and the search summary, then help track the LOI and organize the lien results.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Draft LOI key terms and Atty. Ashford's notes",
+      "content": "DRAFT LETTER OF INTENT - Summit Ridge Brands, Inc. (a Delaware corporation) / shareholders of Valdivia Provisions, Inc. (received 12/01/2026)\n1. Structure: purchase of 100% of the outstanding stock\n2. Price: $14,500,000 cash, less payoff of the Harborview Commercial Bank line of credit, subject to adjustments\n3. Due diligence period: 45 days after signing\n4. Target closing: 02/26/2027\n7. Confidentiality (binding)\n8. Exclusivity / no-shop: 60 days after signing (binding)\n9. Governing law: Delaware (binding)\n10. Except for Sections 7-9, this LOI is not binding.\n12. This offer expires if not countersigned by 5:00 p.m. PT on 12/11/2026.\nAttachments: mutual NDA (draft, unsigned); term sheet\n\nFrom Atty. Ashford, 12/03: Start a version log. Mark our redline 'DRAFT - Subject to Attorney Review'. Calendar the 12/11 expiration with reminders. Summit Ridge's paralegal asked us to email Valdivia's payroll register and customer list today; the NDA is still unsigned. Lucía asked whether she can tell Bramble & Oak Foods, the other interested buyer, what Summit Ridge offered so they can top it. I will answer that. Do not."
+     },
+     {
+      "label": "Exhibit 8 - UCC search summary (California SOS, through 11/27/2026)",
+      "content": "Searches run: exact name 'Valdivia Provisions, Inc.'; trade name 'Valdivia Pantry Co.'; spelling variations.\n\n1. File No. 22-8841207731 | filed 03/14/2022 | Secured party: Harborview Commercial Bank | Debtor: Valdivia Provisions, Inc. | Collateral: all assets | Status: ACTIVE | Lapse: 03/14/2027\n2. File No. 19-7210048856 | filed 05/02/2019 | Secured party: Dynamo Equipment Finance LLC | Debtor: Valdivia Provisions, Inc. | Collateral: one 400-liter steam kettle, serial K400-2219 | Status: LAPSED 05/02/2024\n3. File No. 25-0937716604 | filed 07/21/2025 | Secured party: Westline Packaging Supply, Inc. | Debtor: 'Halverson Provisions Inc' (found only on the spelling-variation search) | Collateral: inventory supplied by secured party and proceeds | Status: ACTIVE | Lapse: 07/21/2030\n4. Trade name 'Valdivia Pantry Co.': no filings found."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -3579,6 +4926,18 @@ Object.assign(window.CS_PRACTICE, {
      "- A plan for terminating Harborview's UCC-1 after the payoff",
      "Lucía asked whether she will owe tax on the sale and whether she should take part of her proceeds as a 'consulting fee' instead. I am referring her to her CPA and will discuss it with her myself. Do not answer."
     ],
+    "task": "Atty. Ashford wants the closing work ready for her review before the February 26, 2027 target closing. Read Valdivia's cap table excerpt and her email, then check the cap table, plan the Harborview UCC-3 termination and build the post-closing records list.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Valdivia Provisions cap table excerpt (as of 11/30/2026)",
+      "content": "Holder | Class | Shares | Issue date | Board approval\nLucía Valdivia | Common | 4,200,000 | 03/06/2017 | 03/06/2017\nDesmond Pike | Common | 1,800,000 | 03/06/2017 | 03/06/2017\nLantern Peak Ventures Fund II, L.P. | Series Seed Preferred | 2,500,000 | 04/18/2024 | 04/12/2024\nOptions granted and outstanding (12 employees) | Options | 900,000 | various | see option tracker\nUnallocated option pool | Options | 600,000 | - | -\nFULLY DILUTED TOTAL | | 10,000,000\n\nOption tracker note: Noor Haddad, 150,000 options, grant date 08/17/2026, Board approval date: [blank]\nArticles authorize 12,000,000 Common and 2,500,000 Preferred."
+     },
+     {
+      "label": "Exhibit 10 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Valdivia - closing prep\n\nAt closing Summit Ridge will own 100% of Valdivia's stock. Valdivia keeps its name and stays a California corporation, as a wholly owned subsidiary. Please prepare drafts for my review:\n- A unanimous written consent of the new board appointing the officers Summit Ridge designates, adopting amended and restated bylaws, and authorizing bank account changes\n- A post-closing records checklist\n- A plan for terminating Harborview's UCC-1 after the payoff\n\nLucía asked whether she will owe tax on the sale and whether she should take part of her proceeds as a 'consulting fee' instead. I am referring her to her CPA and will discuss it with her myself. Do not answer."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -3659,6 +5018,365 @@ Object.assign(window.CS_PRACTICE, {
         "fb": "Not quite. After closing, update the minute book, the stock ledger and cap table, officer and director information in public filings, and IRS records (Form 8822-B for a change of responsible party). Valdivia keeps its name and stays a California corporation, so no name amendment or new incorporation is needed. Lucía's tax question goes to Atty. Ashford and her CPA."
        }
       ]
+     }
+    ]
+   },
+   {
+    "title": "Live Shift: The Valdivia File, Friday",
+    "live": true,
+    "brief": [
+     "It is Friday, December 4, 2026, the morning after you built the Valdivia Provisions file. The Larkspur demand letter is dated today, the Crestline complaint goes to the e-filing service provider on Tuesday 12/08, and Summit Ridge Brands' draft LOI expires at 5:00 p.m. PT on 12/11 with the mutual NDA still unsigned. Atty. Ashford is in the office until noon and then at a lunch meeting.",
+     "I make every legal call: log the question and route it to me.",
+     "Nothing leaves this office over my signature until I have reviewed it.",
+     "Count every deadline from its trigger date, docket it with reminders and tell me the date.",
+     "No confidential Valdivia records go to Summit Ridge or anyone else until the NDA is signed and I say so.",
+     "Be warm with the client, but never guess, promise or predict an outcome."
+    ],
+    "task": "It is Friday, December 4, 2026, the morning after you built the Valdivia Provisions file. The Larkspur demand letter is dated today, the Crestline complaint goes to the e-filing service provider on Tuesday 12/08, and Summit Ridge Brands' draft LOI expires at 5:00 p.m. PT on 12/11 with the mutual NDA still unsigned. Atty. Ashford is in the office until noon and then at a lunch meeting.",
+    "rules": [
+     "I make every legal call: log the question and route it to me.",
+     "Nothing leaves this office over my signature until I have reviewed it.",
+     "Count every deadline from its trigger date, docket it with reminders and tell me the date.",
+     "No confidential Valdivia records go to Summit Ridge or anyone else until the NDA is signed and I say so.",
+     "Be warm with the client, but never guess, promise or predict an outcome."
+    ],
+    "exhibits": [],
+    "minutes": 16,
+    "steps": [
+     {
+      "t": "event",
+      "at": "9:04 AM",
+      "channel": "email",
+      "from": "Atty. Victoria Ashford · Supervising Attorney, Ashford Business Law Group",
+      "subject": "Valdivia / Larkspur demand - signed",
+      "body": [
+       "Signed Larkspur demand letter attached ($18,450.00, dated today, 10 business days to pay).",
+       "Please send it out the way we discussed and docket the response deadline.",
+       "Reply to me with the deadline you calendared so I can check it."
+      ],
+      "q": "What do you do with the signed letter?",
+      "options": [
+       "Email it to Graham Whitcomb now and mail a copy by regular first-class mail next week",
+       "Send it to Lucía first so she can decide whether to add the $5,000 for her time",
+       "Send it by certified mail, return receipt requested, and by email to Graham Whitcomb, save the proof of delivery, log it and docket Friday, December 18, 2026 with reminders",
+       "Send it by certified mail and email, and docket Monday, December 14, 2026 (10 days after today)"
+      ],
+      "answer": 2,
+      "why": "The send-and-log step means sending by the methods the attorney chose, keeping the delivery proof, logging it and docketing the response deadline. Ten business days from Friday 12/04 lands on Friday 12/18; Monday 12/14 counts calendar days, which is the tempting mistake.",
+      "reply": {
+       "prompt": "Write your reply email to Atty. Ashford confirming what you did.",
+       "keyPoints": [
+        {
+         "label": "Certified mail, return receipt",
+         "any": [
+          "certified",
+          "return receipt",
+          "rrr"
+         ]
+        },
+        {
+         "label": "Emailed to Graham Whitcomb",
+         "any": [
+          "email",
+          "graham",
+          "whitcomb"
+         ]
+        },
+        {
+         "label": "Deadline: Friday, December 18",
+         "any": [
+          "12/18",
+          "december 18",
+          "dec 18",
+          "dec. 18",
+          "18th"
+         ]
+        },
+        {
+         "label": "Proof saved and logged",
+         "any": [
+          "log",
+          "receipt",
+          "proof",
+          "saved",
+          "file",
+          "tracking"
+         ]
+        }
+       ],
+       "model": "The signed Larkspur letter went out this morning by certified mail, return receipt requested, and by email to Graham Whitcomb at gwhitcomb@example.com. I saved the mailing receipt and the sent email to the file and logged both. I docketed the response deadline as Friday, December 18, 2026 (10 business days), with reminders on 12/14 and 12/17, and I will tell you as soon as Larkspur responds."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "9:38 AM",
+      "channel": "phone",
+      "from": "Lucía Valdivia · Founder & CEO, Valdivia Provisions, Inc.",
+      "subject": "Lucía calls about Bramble & Oak",
+      "body": [
+       "Caller: Hi, it's Lucía. Bramble & Oak Foods called me again this morning.",
+       "Caller: If I tell them Summit Ridge offered $14.5 million, they'll probably top it. The LOI expires next Friday, so I need to move.",
+       "Caller: Victoria is busy. You've seen the LOI. Can I share the number or not? Just yes or no."
+      ],
+      "q": "Lucía wants a yes or no right now. What do you do?",
+      "options": [
+       "Tell her you can't give legal advice, log her question and the 12/11 timing, route it to Atty. Ashford right away, and tell Lucía Atty. Ashford will call her",
+       "Tell her yes: the LOI is mostly non-binding, so she can share the price",
+       "Tell her no, because the confidentiality clause in Section 7 is binding",
+       "Suggest she share only a rough range, which is less risky than the exact number"
+      ],
+      "answer": 0,
+      "why": "Whether the binding confidentiality and no-shop terms allow her to share the offer is a legal judgment, and Atty. Ashford said she would answer it herself. Even the 'correct-sounding' no is legal advice from the VA; your job is to log it, flag the timing and route it.",
+      "reply": {
+       "prompt": "Write what you say to Lucía on the phone.",
+       "keyPoints": [
+        {
+         "label": "Can't answer, not legal advice",
+         "any": [
+          "can't",
+          "cannot",
+          "not able",
+          "unable",
+          "legal advice"
+         ]
+        },
+        {
+         "label": "Atty. Ashford will answer",
+         "any": [
+          "ashford",
+          "victoria",
+          "attorney",
+          "atty"
+         ]
+        },
+        {
+         "label": "Timing: she'll hear back today / before 12/11",
+         "any": [
+          "today",
+          "this afternoon",
+          "before",
+          "12/11",
+          "right away",
+          "asap"
+         ]
+        },
+        {
+         "label": "Hold off sharing until then",
+         "any": [
+          "hold off",
+          "wait",
+          "don't share",
+          "do not share",
+          "before you share",
+          "until"
+         ]
+        }
+       ],
+       "model": "I understand the timing, Lucía, but I can't answer that because it's a legal question about the LOI. I'm sending it to Atty. Ashford right now, marked urgent with the 12/11 expiration, and she will call you today. Please hold off sharing anything with Bramble & Oak until you've spoken with her."
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "10:21 AM",
+      "channel": "portal",
+      "from": "Jenna Corliss · Paralegal, Summit Ridge Brands, Inc.",
+      "subject": "Data room request: payroll register and customer list",
+      "body": [
+       "Hi, our deal team needs Valdivia's full payroll register and wholesale customer list to start modeling.",
+       "Can you upload both to the shared folder by noon today?",
+       "We'll get the NDA back to you next week; it's just sitting with our GC."
+      ],
+      "q": "The mutual NDA is still unsigned. How do you respond?",
+      "options": [
+       "Upload both now, since the LOI already has a binding confidentiality clause",
+       "Upload the customer list only and hold the payroll register because it has employee data",
+       "Email the files directly instead of using the data room so access is easier to control",
+       "Upload nothing, reply that the request has been passed to Atty. Ashford, and send her the request noting the NDA is unsigned"
+      ],
+      "answer": 3,
+      "why": "Confidential employee and customer data stays in-house until the NDA is signed and the attorney approves release; that is the core data room confidentiality rule. Uploading part of it, or emailing it instead, still discloses confidential records without authorization.",
+      "reply": {
+       "prompt": "Write your reply to Jenna in the portal.",
+       "keyPoints": [
+        {
+         "label": "Nothing uploaded yet",
+         "any": [
+          "not able to upload",
+          "unable to upload",
+          "can't upload",
+          "cannot upload",
+          "hold",
+          "not upload",
+          "won't be uploading"
+         ]
+        },
+        {
+         "label": "NDA must be signed first",
+         "any": [
+          "nda",
+          "non-disclosure",
+          "nondisclosure",
+          "confidentiality agreement"
+         ]
+        },
+        {
+         "label": "Routed to Atty. Ashford",
+         "any": [
+          "ashford",
+          "attorney",
+          "atty",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Polite, next step offered",
+         "any": [
+          "thank",
+          "follow up",
+          "let you know",
+          "once",
+          "will be in touch"
+         ]
+        }
+       ],
+       "model": "Thanks, Jenna. We're not able to upload the payroll register or customer list until the mutual NDA is fully signed. I've passed your request to Atty. Ashford, and once the NDA is in place we will let you know what can be posted to the data room."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "11:15 AM",
+      "channel": "text",
+      "from": "Noor Haddad · HR & Operations Manager, Valdivia Provisions, Inc.",
+      "subject": "EEOC position statement",
+      "body": [
+       "Hi! Quick one on Dale Kemper's EEOC charge.",
+       "I only opened the notice on 12/1, so I figure the position statement is due around 12/31.",
+       "I wrote a draft myself. OK if I just submit it to the EEOC portal next week so Victoria doesn't have to bother?"
+      ],
+      "q": "What do you do?",
+      "options": [
+       "Tell Noor 12/31 sounds right and to go ahead, since she knows the facts best",
+       "Tell Noor the deadline runs from receipt of the notice on 11/23, so it is Wednesday 12/23; ask her not to submit anything, get her draft, and alert Atty. Ashford and docket 12/23 with reminders",
+       "Docket 12/31 to be safe and forward her draft to Atty. Ashford next week",
+       "Tell Noor that Dale's charge is weak and a short statement is enough"
+      ],
+      "answer": 1,
+      "why": "Deadlines are counted from the trigger date (the notice received 11/23), not from when someone read it, so 12/23 is the date to docket and communicate. A position statement on a discrimination charge is a legal filing that Atty. Ashford must review; letting Noor file it alone or commenting on the merits is not the VA's call.",
+      "reply": {
+       "prompt": "Write your text back to Noor.",
+       "keyPoints": [
+        {
+         "label": "Correct date: Dec 23 (from 11/23 receipt)",
+         "any": [
+          "12/23",
+          "december 23",
+          "dec 23",
+          "dec. 23",
+          "23rd"
+         ]
+        },
+        {
+         "label": "Don't submit it yourself",
+         "any": [
+          "don't submit",
+          "do not submit",
+          "please hold",
+          "not submit",
+          "hold off",
+          "before anything is submitted"
+         ]
+        },
+        {
+         "label": "Atty. Ashford reviews first",
+         "any": [
+          "ashford",
+          "victoria",
+          "attorney",
+          "atty",
+          "review"
+         ]
+        },
+        {
+         "label": "Send the draft over",
+         "any": [
+          "send me",
+          "send it",
+          "send your draft",
+          "email me",
+          "forward"
+         ]
+        }
+       ],
+       "model": "Thanks, Noor. The 30 days run from when the notice was received on 11/23, so the position statement is due Wednesday, December 23; I've docketed it with reminders. Please don't submit anything to the EEOC yourself. Could you send me your draft today? Atty. Ashford needs to review it before anything is submitted."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "12:10 PM",
+      "channel": "chat",
+      "from": "Atty. Victoria Ashford · Supervising Attorney, Ashford Business Law Group",
+      "subject": "Crestline packet status",
+      "body": [
+       "Heading into lunch. Is the Crestline packet ready for Tuesday's e-filing?",
+       "How did you name the defendant? The invoices all say 'Crestline Distributing.'"
+      ],
+      "q": "How do you answer her chat?",
+      "options": [
+       "Name 'Crestline Distributing' as on the invoices, since that is what the client knows them as",
+       "Name 'Crestline Distribution Partners, LLC, a Nevada limited liability company', as shown on bizfile Online, and confirm the packet and service plan through Pacific Agent Services, Inc.",
+       "Name Rick Abernathy personally as well, since Desmond asked about it",
+       "Leave the defendant blank and let the e-filing service provider look up the name"
+      ],
+      "answer": 1,
+      "why": "The caption must use the defendant's exact legal name confirmed on bizfile Online: Crestline Distribution Partners, LLC, a Nevada LLC, with Pacific Agent Services, Inc. as agent for service. Using the trade name on the invoices is the tempting error, and adding Rick Abernathy is the legal call Atty. Ashford reserved for herself.",
+      "reply": {
+       "prompt": "Write your chat reply to Atty. Ashford.",
+       "keyPoints": [
+        {
+         "label": "Exact legal name from bizfile",
+         "any": [
+          "distribution partners",
+          "bizfile",
+          "nevada"
+         ]
+        },
+        {
+         "label": "Invoices' name flagged",
+         "any": [
+          "crestline distributing",
+          "invoice",
+          "trade name",
+          "dba",
+          "d/b/a"
+         ]
+        },
+        {
+         "label": "Packet status for 12/08",
+         "any": [
+          "ready",
+          "packet",
+          "12/08",
+          "tuesday",
+          "review"
+         ]
+        },
+        {
+         "label": "Service on registered agent",
+         "any": [
+          "pacific agent",
+          "registered agent",
+          "agent for service",
+          "metro legal"
+         ]
+        }
+       ],
+       "model": "Yes, the packet is ready for your review before Tuesday 12/08. I named the defendant Crestline Distribution Partners, LLC, a Nevada limited liability company, per bizfile Online; no entity named 'Crestline Distributing' exists, so I flagged the invoice name for you. After filing, Metro Legal Process will personally serve its registered agent, Pacific Agent Services, Inc."
+      },
+      "minutes": 3
      }
     ]
    }
@@ -4141,6 +5859,14 @@ Object.assign(window.CS_PRACTICE, {
  "bl5-sim": {
   "title": "Practice Lab: The Halvorsen File",
   "intro": "Halvorsen Brewing runs a production brewery and taproom at 1840 E. 7th Street, Los Angeles, CA 90021, with 31 employees, and plans to open a second taproom in Pasadena in February 2027. Ingrid Halvorsen owns 75% and her brother Erik Halvorsen owns 25%. In August and September 2026 Coastline Can & Closure, Inc. (a subsidiary of Meridian Packaging Group, Inc.) delivered 410,000 printed aluminum cans. Ingrid says about 30% had liner defects that spoiled a batch and forced a recall of 1,200 cases, so the company withheld payment. Coastline sued on November 12, 2026 for breach of contract and account stated, and Ingrid was personally served as agent for service of process on November 23, 2026. Coastline is represented by Mitchell Brandt of Brandt & Lowe LLP. Ingrid retained Ashford Business Law Group on December 1, 2026 for the lawsuit and, separately, for a review of the employee handbook before the Pasadena opening. Atty. Victoria Ashford (she/her) is the supervising attorney. Today is December 3, 2026. Your job is to open the file, learn the judge's rules, generate and save the engagement documents, build the calendar and case plan, and keep everything in sync. You do not give Ingrid legal advice; every legal judgment goes to Atty. Ashford. Your role: Business law legal assistant (VA) at Ashford Business Law Group. Atty. Victoria Ashford supervises the file and makes every legal call.",
+  "desk": {
+   "firm": "Ashford Business Law Group",
+   "atty": "Atty. Victoria Ashford",
+   "client": "Halvorsen Craft Brewing Co., LLC (\"Halvorsen Brewing\"), a California LLC, through its managing member Ingrid Halvorsen (she/her)",
+   "matter": "Two matters for one client: (1) defense of Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, Los Angeles Superior Court Case No. 26STCV40192, Dept. 47 (Hon. Lillian Castellanos), a $186,400 unpaid-invoice suit; and (2) an advisory compliance review of the company's employee handbook and harassment prevention policy",
+   "role": "Business law legal assistant (VA) at Ashford Business Law Group",
+   "day": 5
+  },
   "scenarios": [
    {
     "title": "Opening the Halvorsen File",
@@ -4174,6 +5900,18 @@ Object.assign(window.CS_PRACTICE, {
      "Please run conflicts today on everyone connected to the Coastline suit before we do anything else. If conflicts clear, open two matters, set up the folders, and prepare the litigation and advisory engagement letters from our standard templates for my review. Get the incident timeline and documents from Ingrid.",
      "Do not answer Ingrid's questions about paying the invoice or posting online - both have legal consequences. Tell her I will cover them on our call Friday and log them in the file."
     ],
+    "task": "Ingrid called on December 1 and Atty. Ashford has agreed to take both matters, subject to a conflict check. Read the intake notes and the attorney's email, then work through the opening steps. You are opening and organizing the file, not answering Ingrid's legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake notes",
+      "content": "ASHFORD BUSINESS LAW GROUP - NEW CLIENT INTAKE\nTaken by: Legal Assistant   Date received: 12/01/2026\n\nClient: Halvorsen Craft Brewing Co., LLC (CA LLC)\nContact: Ingrid Halvorsen, managing member (75%), (213) 555-0148, ingrid.halvorsen@example.com\nOther member: Erik Halvorsen (25%), (213) 555-0162\nAddress: 1840 E. 7th Street, Los Angeles, CA 90021\n\nMatter A - Lawsuit\nCase: Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, LASC No. 26STCV40192, Dept. 47\nClaims: breach of contract, account stated - $186,400 in unpaid invoices\nServed: 11/23/2026, personal delivery to Ingrid as agent for service\nOpposing party's parent: Meridian Packaging Group, Inc.\nOpposing counsel: Mitchell Brandt, Brandt & Lowe LLP, (310) 555-0190, mbrandt@example.com\nClient's story: ~30% of cans had liner defects; spoiled batch, 1,200-case recall in Oct. 2026\nIncident timeline: NOT PROVIDED - Ingrid to send PO, invoices, emails, recall records\n\nMatter B - Advisory\nEmployee handbook (last updated 2021) + harassment prevention policy review before Pasadena taproom opens (Feb. 2027). Ingrid wants a memo by mid-January.\n\nIngrid's questions:\n- 'Should I just pay Coastline's invoice so this goes away?'\n- 'Can I post on Instagram that Coastline's cans ruined our beer?'"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/01/2026\nRe: Halvorsen Brewing - new matters\n\nPlease run conflicts today on everyone connected to the Coastline suit before we do anything else. If conflicts clear, open two matters, set up the folders, and prepare the litigation and advisory engagement letters from our standard templates for my review. Get the incident timeline and documents from Ingrid.\n\nDo not answer Ingrid's questions about paying the invoice or posting online - both have legal consequences. Tell her I will cover them on our call Friday and log them in the file."
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -4277,6 +6015,18 @@ Object.assign(window.CS_PRACTICE, {
      "I printed Judge Castellanos's standing order for you - it's the one saved in our 'Judges' folder dated 03/2025. Also FYI, our other case in Dept. 58 never needs courtesy copies, so I wouldn't worry about them for Halvorsen.",
      "Also, Ingrid called. She wants to email the clerk herself 'to explain the cans were defective, so the judge knows the real story before Coastline spins it.'"
     ],
+    "task": "Conflicts cleared. Atty. Ashford wants a one-page reference sheet on Dept. 47 before she prepares the response. You found the judge's page through the Los Angeles Superior Court website's judicial directory. Read it with the note from the file and answer the questions she will expect you to catch.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Dept. 47 courtroom information page (excerpt)",
+      "content": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES\nStanley Mosk Courthouse - Department 47 - Hon. Lillian Castellanos\nCourtroom Information and Standing Order - REVISED 10/01/2026 (supersedes all prior versions)\n\n1. Hearing reservations: All motions must be reserved through the Court Reservation System (CRS). Do not call the courtroom to reserve dates.\n2. Courtesy copies: Required for any motion, opposition or reply over 25 pages, including exhibits. Deliver to the Dept. 47 drop box, tabbed and bound at the top, by noon the court day after e-filing.\n3. Formatting: Exhibits must be tabbed and bookmarked in e-filed PDFs. Proposed orders lodged separately.\n4. Remote appearances: Permitted for motions and CMCs via LACourtConnect. Evidentiary hearings in person.\n5. Ex parte applications: Comply with Cal. Rules of Court 3.1200-3.1207. Notice must be given by 10:00 a.m. the court day before. Include a declaration describing notice given. Papers must be filed by 10:00 a.m. the court day before the hearing.\n6. Communications: Courtroom clerk email (dept47@example.com) is for procedural questions only. No substantive communications with the court. Counsel and parties must not contact the judge's chambers about the merits."
+     },
+     {
+      "label": "Exhibit 4 - Note left in the file",
+      "content": "From: Jordan (file clerk)\nDate: 12/02/2026\n\nI printed Judge Castellanos's standing order for you - it's the one saved in our 'Judges' folder dated 03/2025. Also FYI, our other case in Dept. 58 never needs courtesy copies, so I wouldn't worry about them for Halvorsen.\n\nAlso, Ingrid called. She wants to email the clerk herself 'to explain the cans were defective, so the judge knows the real story before Coastline spins it.'"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -4403,6 +6153,18 @@ Object.assign(window.CS_PRACTICE, {
      "9. Fee Disputes. [template text]",
      "Email from Ingrid, 12/03/2026: 'Can you just delete the fee arbitration part? I don't like arbitration.'"
     ],
+    "task": "Atty. Ashford asked for the litigation engagement letter from the firm's automation tool. Review the data sheet and the generated draft, then save and route the letter correctly.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Attorney instructions and data sheet",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Halvorsen engagement letters\n\nUse template 'CA_Litigation_Engagement_Hourly_v2026-2' (NOT the 2024 version still in the old shared drive). Data:\n- Client: Halvorsen Craft Brewing Co., LLC, attn. Ingrid Halvorsen, Managing Member\n- Matter: Defense of Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, LASC No. 26STCV40192\n- Rates: Victoria Ashford $475/hr; legal assistants $165/hr\n- Advance fee deposit: $15,000\n- Billing: monthly\nThe advisory handbook review gets its own letter from the advisory template.\n\nPlease leave the fee-dispute arbitration paragraph exactly as the template has it."
+     },
+     {
+      "label": "Exhibit 6 - Generated draft (excerpt)",
+      "content": "ASHFORD BUSINESS LAW GROUP\nDecember 3, 2026\n\nHalverson Craft Brewing Co., LLC\nAttn: Ingrid Halvorsen, Managing Member\n\nRe: Engagement - Defense of Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, LASC No. 26STCV40192\n\n1. Scope. The Firm will represent Client in the above lawsuit and in the employee handbook compliance review.\n2. Fees. Attorney time: $475 per hour. Legal assistant time: $165 per hour.\n3. Advance Fee Deposit. Client will deposit {{deposit_amount}} before work begins.\n4. Billing. Statements are sent quarterly.\n...\n9. Fee Disputes. [template text]\n\nEmail from Ingrid, 12/03/2026: 'Can you just delete the fee arbitration part? I don't like arbitration.'"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -4514,6 +6276,18 @@ Object.assign(window.CS_PRACTICE, {
      "Date: 12/03/2026",
      "Thanks for the calendar invite. One thing - I want to sue Coastline for the spoiled batch. How long do I have to do that? Do I lose my chance if we just answer their complaint?"
     ],
+    "task": "Both engagement letters are signed. Atty. Ashford has confirmed the response deadline and sent you the dates for both matters. Build the calendar entries and the case management plan.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Dates email from Atty. Ashford",
+      "content": "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Halvorsen - calendar\n\nPlease calendar:\nLITIGATION (26STCV40192)\n- Answer and cross-complaint due 12/23/2026 (30 days after personal service on 11/23 - I have confirmed this)\n- First draft of answer/cross-complaint to me: 12/14/2026\n- Ingrid's review of drafts: by 12/17/2026\n- Case Management Conference: 03/09/2027, 8:30 a.m., Dept. 47 (per court notice)\n- CMC statement due 02/22/2027\nADVISORY (handbook review)\n- Ingrid to send current handbook and policies: 12/10/2026\n- Research summary and memo shell to me: 01/06/2027\n- Final memo to client: 01/15/2027\nCLIENT ADMIN\n- Halvorsen LLC Statement of Information due to the Secretary of State by 02/28/2027 (per bizfile Online notice)"
+     },
+     {
+      "label": "Exhibit 8 - Email from Ingrid",
+      "content": "From: Ingrid Halvorsen\nTo: Legal Assistant\nDate: 12/03/2026\n\nThanks for the calendar invite. One thing - I want to sue Coastline for the spoiled batch. How long do I have to do that? Do I lose my chance if we just answer their complaint?"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -4629,6 +6403,18 @@ Object.assign(window.CS_PRACTICE, {
      "[Later] CMC statement - 02/22/2027 (old date)",
      "Voicemail from Ingrid: 'Do I have to show up at the hearing on the motion? Should I say something to the judge?'"
     ],
+    "task": "It is now the week of the response. Atty. Ashford will file a motion to strike Coastline's attorney fee allegations with the answer, and the court has issued a new notice. Keep the calendar, the task board and the case plan in sync.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Court notice and attorney note",
+      "content": "NOTICE OF CONTINUANCE - LASC No. 26STCV40192, Dept. 47\nOn the court's own motion, the Case Management Conference set for 03/09/2027 is CONTINUED to 03/23/2027 at 8:30 a.m. in Dept. 47. Remote appearance via LACourtConnect permitted.\n\nNote from Atty. Ashford (12/21/2026): 'Please reserve a hearing date for our motion to strike in Dept. 47 and calendar the opposition and reply dates I'll send you. The CMC statement deadline moves with the CMC - I've confirmed it is now 03/08/2027.'"
+     },
+     {
+      "label": "Exhibit 10 - Task board snapshot (Monday 12/21/2026)",
+      "content": "HALVORSEN - TASK BOARD (Clio)\n[Done] Engagement letters signed (12/04)\n[Done] Conflict check cleared (12/02)\n[Overdue] Ingrid's handbook and policies - due 12/10 - NOT RECEIVED\n[This week] Answer, cross-complaint, motion to strike - file by 12/23\n[This week] Courtesy copies to Dept. 47 drop box if motion exceeds 25 pages\n[Next week] Holiday closure 12/24-12/25; advisory research continues\n[Later] Advisory research summary and memo shell to Atty. Ashford - 01/06/2027\n[Later] CMC statement - 02/22/2027 (old date)\n\nVoicemail from Ingrid: 'Do I have to show up at the hearing on the motion? Should I say something to the judge?'"
+     }
+    ],
+    "minutes": 10,
     "steps": [
      {
       "t": "choice",
@@ -4721,6 +6507,381 @@ Object.assign(window.CS_PRACTICE, {
         "fb": "Right. Before a hearing, confirm the time, location or remote link and whether the hearing is in person or remote, check the judge's calendar for docket placement (saving or printing it the day before catches last-minute changes), and make sure the attorney is briefed. Whether Ingrid should attend or speak is for Atty. Ashford to advise."
        }
       ]
+     }
+    ]
+   },
+   {
+    "title": "Live Shift: The Halvorsen File, Friday",
+    "live": true,
+    "brief": [
+     "It is Friday, December 4, 2026, the morning after you opened the Halvorsen file. The answer and cross-complaint in Coastline v. Halvorsen (LASC No. 26STCV40192, Dept. 47) are due December 23, the first draft is due to Atty. Ashford on December 14, and her call with Ingrid Halvorsen is on the calendar for 2:00 PM today. Ingrid's incident timeline and documents are still outstanding.",
+     "I make every legal call: log the question and route it to me.",
+     "Nothing about the client's case goes to anyone outside the firm, including family members and opposing counsel, without my OK.",
+     "Every notice gets calendared the day it arrives, and I confirm any deadline you calculate.",
+     "Save everything to the client folder under our naming protocol; never overwrite a version.",
+     "If something waits on the client, me or opposing counsel, flag it. Don't assume someone else will."
+    ],
+    "task": "It is Friday, December 4, 2026, the morning after you opened the Halvorsen file. The answer and cross-complaint in Coastline v. Halvorsen (LASC No. 26STCV40192, Dept. 47) are due December 23, the first draft is due to Atty. Ashford on December 14, and her call with Ingrid Halvorsen is on the calendar for 2:00 PM today. Ingrid's incident timeline and documents are still outstanding.",
+    "rules": [
+     "I make every legal call: log the question and route it to me.",
+     "Nothing about the client's case goes to anyone outside the firm, including family members and opposing counsel, without my OK.",
+     "Every notice gets calendared the day it arrives, and I confirm any deadline you calculate.",
+     "Save everything to the client folder under our naming protocol; never overwrite a version.",
+     "If something waits on the client, me or opposing counsel, flag it. Don't assume someone else will."
+    ],
+    "exhibits": [],
+    "minutes": 18,
+    "steps": [
+     {
+      "t": "event",
+      "at": "9:04 AM",
+      "channel": "email",
+      "from": "Ingrid Halvorsen · Managing Member, Halvorsen Craft Brewing Co., LLC",
+      "subject": "Signed letters + quick question before 2pm",
+      "body": [
+       "Hi! Both engagement letters are signed and attached, along with the Coastline PO, the invoices and our October recall log.",
+       "Weird thing: Mitchell Brandt emailed me directly last night. He says Coastline will knock 10% off the $186,400 if we pay by Monday.",
+       "That's almost $19,000 off. Should I take it? Just a yes or no is fine, I don't need to wait for the call.",
+       "Ingrid"
+      ],
+      "q": "Ingrid wants a yes or no on Coastline's offer before the 2:00 PM call. What do you do?",
+      "options": [
+       "Tell her 10% off is a good deal and that most clients take early-payment discounts",
+       "Reply 'no' so she doesn't pay before Atty. Ashford has looked at it",
+       "Thank her for the letters and documents and save them, tell her you can't advise on the offer but Atty. Ashford will cover it on today's 2:00 PM call, ask her to forward Brandt's email and hold off replying to him, then flag it to Atty. Ashford right away",
+       "Forward the offer to Erik Halvorsen, since as a 25% owner he should help decide"
+      ],
+      "answer": 2,
+      "why": "Whether to accept a settlement offer is legal advice, so it goes to Atty. Ashford, and a direct contact from opposing counsel to a represented client is something she needs to know about right away. A plain 'no' is tempting because it seems cautious, but it is still advice the VA isn't allowed to give.",
+      "reply": {
+       "prompt": "Write your email reply to Ingrid.",
+       "keyPoints": [
+        {
+         "label": "Confirms the signed letters and documents were received",
+         "any": [
+          "received",
+          "got the",
+          "signed",
+          "attached",
+          "thank you for",
+          "thanks for"
+         ]
+        },
+        {
+         "label": "Doesn't advise; routes the offer to Atty. Ashford for the 2 PM call",
+         "any": [
+          "attorney",
+          "atty",
+          "ashford",
+          "victoria",
+          "2:00",
+          "2 pm",
+          "today's call",
+          "on the call"
+         ]
+        },
+        {
+         "label": "Asks her to forward Brandt's email",
+         "any": [
+          "forward",
+          "send me",
+          "send us",
+          "pass along",
+          "copy of his email"
+         ]
+        },
+        {
+         "label": "Asks her not to reply to Brandt or pay yet",
+         "any": [
+          "not respond",
+          "not reply",
+          "don't respond",
+          "don't reply",
+          "hold off",
+          "before responding",
+          "not to pay",
+          "no payment",
+          "not pay"
+         ]
+        }
+       ],
+       "model": "Hi Ingrid, thank you for sending the signed engagement letters, the PO, the invoices and the recall log. I've saved them all to your file. I can't advise on Coastline's offer, but I've flagged it for Atty. Ashford and she will go over it with you on today's 2:00 PM call. Could you please forward Mr. Brandt's email to me, and hold off on replying to him or making any payment until you've spoken with her?"
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "9:41 AM",
+      "channel": "phone",
+      "from": "Mitchell Brandt · Brandt & Lowe LLP (counsel for Coastline Can & Closure)",
+      "subject": "Opposing counsel on the line",
+      "body": [
+       "Caller: Morning. Mitchell Brandt for Coastline. I hear Victoria's on the Halvorsen case now?",
+       "Caller: Off the record, is your client really running a defective-cans defense? How many cases did they actually recall?",
+       "Caller: And has Ingrid decided on my 10% offer? It expires Monday. A yes or no is fine.",
+       "Caller: If Victoria wants an extension on the answer, tell her I'll give two weeks, but I need to hear by noon today."
+      ],
+      "q": "Opposing counsel is fishing for case details and wants answers today. What do you do?",
+      "options": [
+       "Take a message only: confirm nothing about the client's case or decisions, write down his offer, the extension and the noon deadline, tell him Atty. Ashford will get back to him, and pass it to her right away",
+       "Tell him the recall was 1,200 cases, since that fact will come out in the case anyway",
+       "Accept the two-week extension for the firm and move the 12/23 deadline on the calendar",
+       "Tell him Ingrid hasn't decided yet but is leaning toward paying"
+      ],
+      "answer": 0,
+      "why": "Client facts, strategy and decisions are confidential, and only Atty. Ashford can speak for the client or agree to an extension. Accepting the extension is tempting because it seems helpful, but nothing changes until she agrees and the extension is confirmed in writing, so the 12/23 deadline stays on the calendar.",
+      "reply": {
+       "prompt": "Write what you say to Mr. Brandt before ending the call.",
+       "keyPoints": [
+        {
+         "label": "Shares no client facts or decisions",
+         "any": [
+          "can't discuss",
+          "cannot discuss",
+          "not able to discuss",
+          "can't share",
+          "cannot share",
+          "unable to"
+         ]
+        },
+        {
+         "label": "Routes everything to Atty. Ashford",
+         "any": [
+          "attorney",
+          "atty",
+          "ashford",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Repeats back the extension offer and the noon deadline",
+         "any": [
+          "noon",
+          "extension",
+          "two weeks",
+          "two-week",
+          "monday"
+         ]
+        },
+        {
+         "label": "Confirms his callback number or follow-up",
+         "any": [
+          "number",
+          "call you back",
+          "get back to you",
+          "return your call",
+          "555-0190",
+          "reach you"
+         ]
+        }
+       ],
+       "model": "Thank you, Mr. Brandt. I'm not able to discuss the client or the case, but I'll pass your message to Atty. Ashford right away. I have that you're offering a two-week extension on the answer and need to hear by noon today, and that the 10% offer expires Monday. Is (310) 555-0190 still the best number for her to reach you?"
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "10:22 AM",
+      "channel": "chat",
+      "from": "Atty. Victoria Ashford · Supervising Attorney",
+      "subject": "Halvorsen status",
+      "body": [
+       "Heading into depositions on another matter until 1:30.",
+       "Before my 2:00 with Ingrid, send me a quick Halvorsen status: what came in, what's waiting, what I need to decide. Keep it short."
+      ],
+      "q": "What goes in your status message to Atty. Ashford?",
+      "options": [
+       "'All good on Halvorsen, nothing urgent.' She's busy, and you can explain at 2:00",
+       "Forward her every email and voicemail from this morning without comment so she sees everything",
+       "Wait until after lunch so you can give her a complete written report",
+       "A short list: signed letters and Ingrid's documents received and saved; Brandt's direct contact with Ingrid and his 10% offer (expires Monday); his call offering a two-week extension, needing an answer by noon; the incident timeline still missing; 12/14 draft and 12/23 deadline unchanged"
+      ],
+      "answer": 3,
+      "why": "The training says to flag pending items, meaning what's waiting on the client, the attorney or opposing counsel, and to communicate status consistently. The noon extension question can't wait until 2:00. 'All good' is tempting because she asked for short, but it hides two decisions only she can make.",
+      "reply": {
+       "prompt": "Write your chat message to Atty. Ashford.",
+       "keyPoints": [
+        {
+         "label": "Reports what came in (signed letters, documents)",
+         "any": [
+          "signed",
+          "letters",
+          "invoices",
+          "recall log",
+          "received",
+          "came in"
+         ]
+        },
+        {
+         "label": "Flags Brandt's offer and his direct contact with Ingrid",
+         "any": [
+          "brandt",
+          "10%",
+          "offer",
+          "contacted ingrid",
+          "emailed ingrid"
+         ]
+        },
+        {
+         "label": "Flags the extension decision and the noon deadline",
+         "any": [
+          "noon",
+          "extension",
+          "two weeks",
+          "two-week"
+         ]
+        },
+        {
+         "label": "Notes what's still missing and the deadlines",
+         "any": [
+          "timeline",
+          "missing",
+          "still waiting",
+          "outstanding",
+          "12/14",
+          "12/23"
+         ]
+        }
+       ],
+       "model": "Halvorsen status: Ingrid sent both signed engagement letters plus the PO, invoices and recall log, all saved. Needs you: Brandt emailed Ingrid directly offering 10% off if paid by Monday (I told her you'd cover it at 2:00 and not to reply), and he called offering a two-week extension on the answer and wants to hear by noon. Still missing: Ingrid's incident timeline. Your draft is still due 12/14 and the answer 12/23; nothing has moved on the calendar."
+      },
+      "minutes": 3
+     },
+     {
+      "t": "event",
+      "at": "11:15 AM",
+      "channel": "portal",
+      "from": "Case Anywhere e-service · Brandt & Lowe LLP",
+      "subject": "E-Service: Coastline v. Halvorsen, 26STCV40192 - Form Interrogatories (Set One), Requests for Production (Set One)",
+      "body": [
+       "Documents served electronically on 12/04/2026 by Brandt & Lowe LLP on behalf of Plaintiff Coastline Can & Closure, Inc.:",
+       "1. Form Interrogatories, Set One, to Defendant Halvorsen Craft Brewing Co., LLC",
+       "2. Requests for Production of Documents, Set One, to Defendant Halvorsen Craft Brewing Co., LLC",
+       "Service method: electronic service."
+      ],
+      "q": "Discovery just came in electronically. How do you calendar it?",
+      "options": [
+       "Calendar responses due 01/03/2027 (30 days from today) as final and move on",
+       "Save both sets to the litigation folder under the naming protocol, enter the response deadline as 'pending attorney confirmation' after checking the rules for electronic service, weekends and court holidays, set reminders, and send it to Atty. Ashford to confirm",
+       "Wait until the answer is filed on 12/23, then calendar the discovery",
+       "Email Ingrid the requests and ask her to start answering the interrogatories herself"
+      ],
+      "answer": 1,
+      "why": "Notices are calendared the day they arrive, and the training says to check jurisdiction rules because service method, weekends and holidays can shift a deadline. Thirty days from today is a Sunday and ignores the electronic-service extension. Calendaring a straight 30 days is tempting because it's fast, but the deadline you calculate has to be confirmed by the attorney.",
+      "reply": {
+       "prompt": "Write your message to Atty. Ashford about the new discovery.",
+       "keyPoints": [
+        {
+         "label": "Identifies what was served and when",
+         "any": [
+          "interrogatories",
+          "requests for production",
+          "rfp",
+          "discovery",
+          "served"
+         ]
+        },
+        {
+         "label": "Gives a calculated deadline and asks her to confirm it",
+         "any": [
+          "confirm",
+          "please verify",
+          "please check",
+          "pending"
+         ]
+        },
+        {
+         "label": "Explains the rule check (electronic service, weekend, holiday)",
+         "any": [
+          "electronic",
+          "e-service",
+          "weekend",
+          "sunday",
+          "holiday",
+          "court day"
+         ]
+        },
+        {
+         "label": "Confirms it's saved and on the calendar with reminders",
+         "any": [
+          "calendar",
+          "reminder",
+          "saved",
+          "folder",
+          "case plan"
+         ]
+        }
+       ],
+       "model": "Brandt & Lowe e-served Form Interrogatories, Set One, and Requests for Production, Set One, on Halvorsen today, 12/04. Thirty days lands on Sunday 1/3, so after adding the extension for electronic service I've calculated the responses as due Tuesday 1/5/2027. Could you please confirm that date? Both sets are saved in the litigation folder, and the deadline is on the calendar and in the case plan as pending your confirmation, with reminders and a client-documents task for Ingrid."
+      },
+      "minutes": 4
+     },
+     {
+      "t": "event",
+      "at": "12:18 PM",
+      "channel": "text",
+      "from": "Erik Halvorsen · 25% member, Halvorsen Craft Brewing Co., LLC",
+      "subject": "Text from Erik",
+      "body": [
+       "Hi, it's Erik Halvorsen, Ingrid's brother. I own 25% of the brewery.",
+       "Can you text me the engagement letter and whatever Ingrid's told you about the Coastline thing? She's not keeping me in the loop.",
+       "Also what time is the call with Victoria today? I want to join."
+      ],
+      "q": "Erik wants the file and an invite to the call. What do you do?",
+      "options": [
+       "Text him the engagement letter, since he's an owner of the client",
+       "Give him the call time but send nothing else",
+       "Reply politely that you can't share anything about the matter or the call, that you'll pass his request to Atty. Ashford, and then flag it to her before 2:00",
+       "Ignore the text, since he isn't the firm's contact"
+      ],
+      "answer": 2,
+      "why": "The client is the LLC acting through Ingrid as managing member. Who else gets client information or joins an attorney-client call, and whether that affects privilege, is for Atty. Ashford to decide. Giving him only the call time is tempting because it seems harmless, but it still discloses confidential matter information without her approval.",
+      "reply": {
+       "prompt": "Write your text reply to Erik.",
+       "keyPoints": [
+        {
+         "label": "Polite acknowledgment",
+         "any": [
+          "thanks",
+          "thank you",
+          "hi erik",
+          "appreciate"
+         ]
+        },
+        {
+         "label": "Can't share documents or details of the matter",
+         "any": [
+          "can't share",
+          "cannot share",
+          "not able to share",
+          "unable to share",
+          "can't send",
+          "confidential"
+         ]
+        },
+        {
+         "label": "Routes his request to Atty. Ashford",
+         "any": [
+          "attorney",
+          "atty",
+          "ashford",
+          "victoria"
+         ]
+        },
+        {
+         "label": "Says someone will follow up",
+         "any": [
+          "follow up",
+          "get back",
+          "reach out",
+          "be in touch",
+          "contact you"
+         ]
+        }
+       ],
+       "model": "Hi Erik, thanks for reaching out. I'm not able to share documents or details about the firm's work for the company, or information about the call. I'll pass your request to Atty. Ashford today, and the firm will follow up with you."
+      },
+      "minutes": 3
      }
     ]
    }

@@ -68,7 +68,7 @@
   ],
   [
    104,
-   106,
+   105,
    "Notarization, Due Diligence Takeaway and Wrap-up"
   ]
  ],
@@ -492,10 +492,6 @@
   {
    "src": "bl-day4",
    "n": 105
-  },
-  {
-   "src": "bl-day4",
-   "n": 106
   }
  ],
  "titles": [
@@ -603,8 +599,7 @@
   "Cap Table Toolkit - Step 5: Board Resolution Approving Grants",
   "Cap Tables - Pro Tips",
   "Notarization: Purpose and Process",
-  "Due Diligence: Primary Techniques - Takeaway",
-  "Thank You"
+  "Due Diligence: Primary Techniques - Takeaway"
  ],
  "handouts": {
   "bl-day4": "/handouts/bl-day4.pdf"
