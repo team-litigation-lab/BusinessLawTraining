@@ -39,9 +39,15 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     assert.match(await p.textContent('.topbar .who'), /Ada Lovelace/);
     // The Portal sign-in's "Opening your training…" cover is lifted as soon as the dashboard is drawn (not after its 10 s fallback).
     await p.waitForFunction(() => ![].some.call(document.documentElement.children, (el) => el.style && el.style.zIndex === '2147483000'), null, { timeout: 2000 });
-    // The banner, as in the CM course: the completion ribbon and the title (no Roadmap button).
-    assert.match(await p.textContent('.dash-top h1'), /Business Law Professional Training Workshop/);
-    assert.match(await p.getAttribute('.completion-ribbon', 'aria-label'), /^0% /);
+    // The LSH Academy dashboard's four tiers: the hero, the two utility cards and five KPI tiles, the 4 × 2 module grid
+    // (five Day cards, the Practice Lab and Knowledge Check cards, LSH Atlas), and the Variant A top bar.
+    assert.match(await p.textContent('.ax-hero h1'), /Business Law Professional Training Workshop/);
+    assert.equal(await p.locator('.ax-ucard').count(), 2, 'Setting of Training Expectations and Know Your Tools');
+    assert.equal(await p.locator('.ax-kpi .ax-tile').count(), 5, 'five KPI tiles');
+    assert.match(await p.textContent('.ax-kpi .ax-tile >> nth=0'), /0%\s*Program complete/i);
+    assert.equal(await p.locator('.ax-grid > .ax-card').count(), 8, 'the module grid is 4 × 2');
+    assert.equal(await p.locator('.ax-grid > .ax-card:last-child#ax-atlas').count(), 1, 'LSH Atlas is the last card');
+    assert.deepEqual(await p.$$eval('.topbar .nav > *', (els) => els.map((e) => e.textContent.replace(/^\W+/u, '').trim())), ['Dashboard', 'Knowledge Check', 'Open Lessons', 'LSH Academy Index', 'Sign out'], 'the trainee\'s top bar');
     assert.equal(await p.locator('.dash-roadmap-btn').count(), 0, 'the banner has no Roadmap button');
     assert.deepEqual(await p.$$eval('.day-card .mh-day', (els) => els.map((e) => e.textContent.trim())), ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5'], 'the dashboard is Day cards');
     await noSideScroll(p, `${tag} dashboard`);
@@ -130,7 +136,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     // The Slide Map jumps to a step.
     await p.click('#day-1 .module-start-btn'); await p.waitForSelector('.obj-list li');
     await p.click('.stage-bar .btn-primary'); await p.waitForSelector('.stage');
-    await p.click('text=Slide Map'); await p.click('#overlay .map-list li:nth-child(3) button');
+    await p.click('.player-bar button:has-text("Map")'); await p.click('#overlay .map-list li:nth-child(3) button');
     await p.waitForSelector('.stage-module'); assert.match(await p.textContent('.step-count'), /Step \d+ of/, 'the Slide Map jumps to a step');
     if(await p.locator('.mobile-menu-btn').isVisible()) await p.click('.mobile-menu-btn');
     await p.click('.nav button:has-text("Dashboard")'); await p.waitForSelector('.day-card');
@@ -138,7 +144,8 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     await p.reload();
     await p.waitForSelector('.day-card');
     assert.equal(await p.locator('.day-card.mc-done').count(), 5, `${tag}: every day saved as complete`);
-    assert.match(await p.getAttribute('.completion-ribbon', 'aria-label'), /^100% /, 'the ribbon shows every day done');
+    assert.match(await p.textContent('.ax-kpi .ax-tile >> nth=0'), /^100%/, 'Program complete shows every day done');
+    assert.match(await p.textContent('.ax-kpi .ax-tile >> nth=1'), /^5\/5/, 'Lessons finished: 5/5');
     await p.context().close();
   }
 

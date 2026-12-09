@@ -50,7 +50,7 @@ const _agendaHtml = window.agendaHtml;
 window.agendaHtml = function(d){
   const html = _agendaHtml(without(d)), lab = labOf(d);
   if(!lab) return html;
-  const row = `<button type="button" class="ag-row ag-lab" onclick="BLLab.open(${d.day})"><span class="ag-n">🧪</span><span class="ag-t">${E(lab.title)} · on its own page</span><span class="ag-tag">Simulation</span></button>`;
+  const row = `<button type="button" class="ag-row ag-lab" onclick="BLLab.open(${d.day})"><span class="ag-n">🧪</span><span class="ag-t">${E(lab.title)} · on its own page</span><span class="ag-tag">Skill Activity</span></button>`;
   const at = html.lastIndexOf("</button>");
   return at < 0 ? html + row : html.slice(0, at + 9) + row + html.slice(at + 9);
 };
@@ -105,19 +105,21 @@ function page(d){
   const k = sel[d.day], vm = window.moduleById(lab.id + SEP + k);
   const lp = (prog().practice || {})[lab.id];
   const days = window.LN_COURSE.days.filter(labOf).map((x) => `<button type="button" class="${x.day === d.day ? "on" : ""}" onclick="BLLab.open(${x.day})">Day ${x.day}</button>`).join("");
+  // the LSH Academy activity checklist: ✓ green when done, the activity on the desk a navy pill with a gold number, the rest grey circles
   const list = s.scenarios.map((x, i) => { const r = actRec(lab, i);
-    return `<button type="button" class="lab-act${i === k ? " on" : ""}${r ? " done" : ""}" onclick="BLLab.pick(${d.day},${i})">
-      <span class="lab-n">${x.live ? "▶" : i + 1}</span><span class="lab-t"><b>${E(x.title)}</b><small>${x.live ? `${x.steps.length} live events · on the clock` : `${x.steps.length} tasks · about ${x.minutes || 10} min`}</small></span>
-      <span class="lab-m">${r ? `✓ ${r.best}` : "▶ Start"}</span></button>`; }).join("");
+    return `<button type="button" class="lab-act${i === k ? " on" : ""}${r ? " done" : ""}" onclick="BLLab.pick(${d.day},${i})"${i === k ? ` aria-current="step"` : ""}>
+      <span class="lab-n">${r && i !== k ? "✓" : x.live ? "▶" : i + 1}</span><span class="lab-t"><b>${E(x.title)}</b><small>${x.live ? `${x.steps.length} live events · on the clock` : `${x.steps.length} tasks · about ${x.minutes || 10} min`}</small></span>
+      <span class="lab-m">${r ? `<i class="lab-ok">✓ ${r.best}</i>` : i === k ? "▶ Now" : ""}</span></button>`; }).join("");
+  const cur = s.scenarios[k] || {};
   return `<div class="lab-page">
     <div class="lab-head">
-      <button class="btn btn-ghost btn-sm" type="button" onclick="goto('dashboard')">← Dashboard</button>
-      <div class="lab-title"><span class="lab-kick">🧪 Day ${d.day} · Practice Lab${S.isAdmin ? " · trainer preview (not saved)" : ""}</span><h1>${E(lab.title)}</h1></div>
+      <button class="btn btn-ghost btn-sm lab-back" type="button" onclick="goto('day',${d.day})">← Back to Day ${d.day}</button>
+      <div class="lab-title"><span class="lab-kick">Practice Lab · Day ${d.day} · ${cur.live ? "Live Shift" : `Activity ${k + 1} of ${s.scenarios.filter((x) => !x.live).length}`} · ${E(cur.title || "")}${S.isAdmin ? " · trainer preview (not saved)" : ""}</span><h1>${E(lab.title)}</h1></div>
       <div class="lab-days" role="tablist" aria-label="Days">${days}</div>
       <div class="lab-score" title="The lab's score: the average of every activity's best (one not run counts 0)">${lp ? `<b>${lp.best}</b><small>/100 lab score</small>` : `<b>—</b><small>lab score</small>`}</div>
     </div>
     <div class="lab-body">
-      <nav class="lab-acts" aria-label="Activities"><div class="lab-acts-h">${E(String(s.desk.client || "").split(/[,(]/)[0])} · ${E(s.desk.firm)}</div>${list}
+      <nav class="lab-acts" aria-label="Day ${d.day}'s activities"><div class="lab-acts-h">Day ${d.day}'s Activities<small>${E(String(s.desk.client || "").split(/[,(]/)[0])} · ${E(s.desk.firm)}</small></div>${list}
         <div class="lab-acts-f">Pass mark 80 on each activity. Each one is scored out of 100; run any again to lift its best.</div></nav>
       <div class="lab-main">${vm ? window.CSPractice.html(vm) : ""}</div>
     </div></div>`;
