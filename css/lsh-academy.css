@@ -283,3 +283,13 @@ html:root body:not(#ax-a):not(#ax-b) .stage:has(.px-box[id$="-check"]) .stage-ch
 }
 @media (max-width:700px){ .ax-bhead{flex-wrap:wrap;} html:root body:not(#ax-a):not(#ax-b) .bd-login.ax-brief{padding:14px !important;} .ax-case{flex-direction:column;gap:8px;} }
 @media (max-width:1000px){ html:root body:not(#ax-a):not(#ax-b) .lab-body{grid-template-columns:minmax(0,1fr) !important;} html:root body:not(#ax-a):not(#ax-b) .lab-main{min-width:0;} }
+
+/* short laptop screens (1280×720 and similar): drop the strapline and the card icons so every card stays whole */
+@media (min-width:1001px) and (max-height:740px){
+  .ax-hero p{display:none;} .ax-logo{height:46px;} html:root body:not(#ax-a):not(#ax-b) .ax-hero h1{font-size:28px !important;}
+  .ax-ucard{padding:7px;gap:6px;} .ax-upill{min-height:34px;font-size:13px;} .ax-start{padding:6px;}
+  .ax-cicon{display:none;}
+  html:root body:not(#ax-a):not(#ax-b) main.main-dash .mh-title{font-size:16.5px !important;line-height:1.2 !important;}
+  #ax-atlas .ax-pill{padding:3px 9px;font-size:12px;}
+  .ax-open{padding:7px;margin:0 12px 8px;}
+}
