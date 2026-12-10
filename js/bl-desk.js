@@ -101,14 +101,26 @@ function attyBubble(sim, text, time){
 /* ---------- the three screens ---------- */
 function intro(m, sim, all, prev){
   const d = deskOf(sim);
-  if(d.act != null){   // one activity of the lab (js/bl-lab.js): its brief, then sign in to the desk
-    const sc = sim.scenarios[0];
-    return `<div class="bd-desk bd-intro">${topBar(sim)}<div class="bd-intro-b bd-fit"><div class="bd-login">
-      <div class="bd-login-logo">${d.live ? "▶" : "⚖"}</div><p class="bd-login-sub">${d.live ? "The Live Shift · the next morning on the same file" : `Activity ${d.act + 1} of ${d.acts} · about ${sc.minutes || 10} minutes`}</p><h3>${E(sc.title)}</h3>
-      ${d.live ? `<p>${E(sc.task)}</p><ul class="bd-plan">${(sc.rules || []).map((x) => `<li>📌 ${E(x)}</li>`).join("")}</ul><p class="bd-meta">${sc.steps.length} events arrive one at a time, each on its own clock. For each: make the call, then write the reply. Scored on the call (60), the reply's key points (30) and being in time (10).</p>`
-        : `${attyBubble(sim, sc.task, "8:58 AM")}<p class="bd-meta">${sc.steps.length} tasks · ${(sc.exhibits || []).length} exhibit${(sc.exhibits || []).length === 1 ? "" : "s"} in the desk's apps · scored out of 100</p>`}
+  if(d.act != null){   // one activity of the lab (js/bl-lab.js): the LSH Academy skill-activity brief, then sign in to the desk
+    const sc = sim.scenarios[0], ex = sc.exhibits || [], M = (x) => `<code class="ax-m">${E(x)}</code>`;
+    const todo = sc.live
+      ? [`Read the shift rules: ${(sc.rules || []).length} rules for the morning.`, `${M(sc.steps.length + " events")} arrive one at a time, each on its own clock: make the call, then write the reply.`, `Scored on the call ${M("60")}, the reply's key points ${M("30")} and being in time ${M("10")}; pass mark ${M("80")}.`]
+      : [`Open the exhibits in the desk's apps first: ${ex.map((x) => M(String(x.label || "").replace(/^Exhibit\s*/i, "Ex. "))).join(" · ") || "the attorney's message"}.`, `Work the ${M(sc.steps.length + " tasks")} in order. Each one is graded as you go, out of ${M("100")}.`, `Pass mark ${M("80")}. Your best run counts: run it again to lift it.`];
+    const handout = (window.LN_COURSE.days.find((x) => x.day === d.day) || {}).modules, hf = handout && handout.find((x) => x.kind === "files");
+    const hlink = hf && (hf.items ? (hf.items[0] || {}).link : hf.link);
+    return `<div class="bd-desk bd-intro">${topBar(sim)}<div class="bd-intro-b bd-fit"><div class="bd-login ax-brief">
+      <div class="ax-bhead"><div class="ax-bh-t"><h3>${E(sc.title)}</h3><span class="ax-badge">${sc.live ? "Live Shift" : "Skill Activity"}</span>
+        <p class="ax-btask">📝 Your Task · ${sc.live ? "the next morning on the same file" : `Activity ${d.act + 1} of ${d.acts} · about ${sc.minutes || 10} minutes`}</p></div>
+        <button type="button" class="ax-tips" onclick="BLA.tips(${sc.live ? "true" : "false"})">💡 Tips</button></div>
+      <div class="ax-case"><span class="ax-case-ic" aria-hidden="true">📁</span><div><b>Your Case · ${E(String(d.client || "").split(/[,(]/)[0])}</b><p>${E(sc.task)}</p></div></div>
+      <h4 class="ax-todo-h">What to do</h4>
+      <ol class="ax-todo">${todo.map((t, k) => `<li><i>${k + 1}</i><span>${t}</span></li>`).join("")}</ol>
       ${prev ? `<p class="bd-meta">Your best so far: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"})</p>` : ""}
-      <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">${d.live ? "▶ Start the shift" : "Sign in to the desk →"}</button></div></div></div>`;
+      <div class="ax-bact">
+        <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">${sc.live ? "▶ Start the shift" : "🖥 Sign in to the Legal Desk →"}</button>
+        ${ex.length ? `<button class="btn ax-navy" type="button" onclick="BLA.caseFiles('${m.id}')">📁 Case Files</button>` : ""}
+        ${hlink ? `<a class="btn ax-navy" href="${E(hlink)}" target="_blank" rel="noopener">📄 Day ${d.day} Handouts ↗</a>` : ""}
+      </div></div></div></div>`;
   }
   const acts = sim.scenarios.filter((s) => !s.live).length, live = sim.scenarios.find((s) => s.live);
   return `<div class="bd-desk bd-intro">${topBar(sim)}
