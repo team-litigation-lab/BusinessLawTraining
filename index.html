@@ -651,7 +651,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
 <link rel="stylesheet" href="/css/bl-bold.css?v=2026.12.03b">   <!-- 🔠 big and bold: the LSH type standard -->
 <link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04b">   <!-- 🎨 LSH Nexus: the master design tokens (presentation only) -->
-<link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.09b">   <!-- 🎓 LSH Academy: the locked UI architecture (tokens, the four views) -->
+<link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.10a">   <!-- 🎓 LSH Academy: the locked UI architecture (tokens, the four views) -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.04b"></script>
 <script src="/js/bl-takeaways.js?v=2026.12.09a"></script>   <!-- 💡 each section's key points: the slides' Key Takeaway callout -->
@@ -891,7 +891,7 @@ function topbar(){
   // 👁 Switch View (a trainer's, gold-bordered) · 🛡 Admin (a trainer's) · 🎓 LSH Academy Index, then Sign out. The active pill is amber.
   const nav = [], A = window.BLA, trainer = state.isAdmin && !state.adminPreview;
   if(state.isAdmin || state.traineeId){
-    const onKc = A && A.onKc(), onLesson = !onKc && /^(player|day|lab|orient)$/.test(state.view);
+    const onKc = A && A.onKc(), onLesson = !onKc && /^(player|day|lab)$/.test(state.view);
     nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">📚 Dashboard</button>`);
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
     nav.push(`<button class="${onKc ? "active" : ""}" onclick="BLA.kcPicker()">✍️ Knowledge Check</button>`);
@@ -955,8 +955,8 @@ function openModule(day, id){
   state.dayNum = day; state.step = i + 1; goto("player");
 }
 // The LSH Academy Course Workshop Dashboard, its locked four tiers: ① the hero banner (the LSH logo, the workshop title between
-// gold sparkles, a one-line subtitle); ② the utility and KPI strip, two equal halves (Setting of Training Expectations and
-// Company Policies · Know Your Tools, then five metric tiles); ③ the module grid, 4 × 2: the five Day cards, the Practice Lab
+// gold sparkles, a one-line subtitle); ② the utility and KPI strip, two halves (🧰 Know Your Tools, then five
+// metric tiles; setting of training expectations is taught in the Foundational Track, not here); ③ the module grid, 4 × 2: the five Day cards, the Practice Lab
 // and Knowledge Check cards, and the LSH Atlas card bottom right. A trainer's 👁 Switch View draws it as a new trainee sees it.
 function viewDashboard(){
   const asT = !state.isAdmin || state.adminPreview;
@@ -970,7 +970,6 @@ function viewDashboard(){
   </section>`;
   const kt = (() => { const d = COURSE.days.find((x) => x.modules.some((m) => m.kind === "tools")); const m = d && d.modules.find((x) => x.kind === "tools"); return m ? `openModule(${d.day},'${m.id}')` : ""; })();
   const util = `<div class="ax-util">
-    <div class="ax-ucard"><span class="ax-upill">📌 Setting of Training Expectations and Company Policies</span><button type="button" class="ax-start" onclick="BLA.orient()">Start →</button></div>
     <div class="ax-ucard"><span class="ax-upill">🧰 Know Your Tools</span><button type="button" class="ax-start"${kt ? ` onclick="${kt}"` : " disabled"}>Start →</button></div>
   </div>`;
   const tile = (v, l, sub, click, cls) => `<div class="ax-tile${click ? " ax-link" : ""}${cls ? " " + cls : ""}"${click ? ` role="button" tabindex="0" onclick="${click}" onkeydown="if(event.key==='Enter')${click}"` : ""}><b>${v}</b><span>${l}</span>${sub ? `<small>${sub}</small>` : ""}</div>`;
@@ -1557,7 +1556,7 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
 <script src="/js/lsh-hero-logo.js?v=2"></script>
 <script src="/js/bl-lab.js?v=2026.12.09a"></script>   <!-- 🧪 the Practice Lab on its own page (the CM / EA PA way), not a step of the deck -->
 <script src="/js/bl-onescreen.js?v=2026.12.04a"></script>   <!-- 🖥 one screen, no scrolling: the trainee's Scorecard (Day tabs, scaled to the window) -->
-<script src="/js/bl-academy.js?v=2026.12.09a"></script>   <!-- 🎓 LSH Academy: Knowledge Check / Open Lessons / Switch View, the orientation lesson, the Batch Sheet -->
+<script src="/js/bl-academy.js?v=2026.12.10a"></script>   <!-- 🎓 LSH Academy: Knowledge Check / Open Lessons / Switch View, the Batch Sheet -->
     <!-- 🔄 Refresh everyone's Portal and programs: this page reloads the latest version when an LSH admin presses it in the Portal -->
     <script src="https://cm-training-activity.pages.dev/lsh-refresh.js" defer></script>
 </body>

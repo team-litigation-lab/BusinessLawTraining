@@ -42,7 +42,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     // The LSH Academy dashboard's four tiers: the hero, the two utility cards and five KPI tiles, the 4 × 2 module grid
     // (five Day cards, the Practice Lab and Knowledge Check cards, LSH Atlas), and the Variant A top bar.
     assert.match(await p.textContent('.ax-hero h1'), /Business Law Professional Training Workshop/);
-    assert.equal(await p.locator('.ax-ucard').count(), 2, 'Setting of Training Expectations and Know Your Tools');
+    assert.equal(await p.locator('.ax-ucard').count(), 1, 'Know Your Tools (setting of expectations lives in the Foundational Track)');
     assert.equal(await p.locator('.ax-kpi .ax-tile').count(), 5, 'five KPI tiles');
     assert.match(await p.textContent('.ax-kpi .ax-tile >> nth=0'), /0%\s*Program complete/i);
     assert.equal(await p.locator('.ax-grid > .ax-card').count(), 8, 'the module grid is 4 × 2');

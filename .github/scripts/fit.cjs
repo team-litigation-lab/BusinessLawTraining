@@ -24,17 +24,6 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
     const dash = await p.evaluate(() => ({ doc: document.documentElement.scrollHeight, cut: [...document.querySelectorAll('.ax-card')].filter((c) => c.scrollHeight > c.clientHeight + 1).length }));
     if (dash.doc > vp.height + 1) fail.push(`${vp.width}×${vp.height} Dashboard: the page scrolls (${dash.doc}px)`);
     if (dash.cut) fail.push(`${vp.width}×${vp.height} Dashboard: ${dash.cut} card(s) cut off`);
-    // 📌 Setting of Training Expectations and Company Policies: every slide on one screen
-    await p.click('.ax-ucard >> nth=0 >> .ax-start');
-    await p.waitForSelector('.or-slide');
-    for (let k = 0; ; k++) {
-      const o = await p.evaluate(() => { const b = document.querySelector('.or-body'); return { doc: document.documentElement.scrollHeight, over: b.scrollHeight - b.clientHeight }; });
-      if (o.doc > vp.height + 1 || o.over > 1) fail.push(`${vp.width}×${vp.height} Orientation slide ${k + 1}: it scrolls (${o.doc}px, ${o.over}px over)`);
-      if (!(await p.locator('.next-btn:has-text("Next")').count())) break;
-      await p.click('.next-btn');
-    }
-    await p.click('.nav button:has-text("Dashboard")');
-    await p.waitForSelector('.day-card');
     for (const n of await p.$$eval('.day-card', (els) => els.map((e) => e.id.replace('day-', '')))) {
       await p.click(`#day-${n} .module-start-btn`);
       await p.waitForSelector('.obj-list');

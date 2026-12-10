@@ -45,8 +45,8 @@ html:root body:not(#ax-a):not(#ax-b) .ax-hero h1{margin:0;display:flex;align-ite
 .ax-resume span{font-size:12.5px;font-weight:700;max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 @keyframes ax-twinkle{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(.82) rotate(18deg);opacity:.75}}
 
-.ax-tier2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.ax-util{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.ax-tier2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;}
+.ax-util{display:grid;grid-template-columns:1fr;gap:12px;}
 .ax-ucard{display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:12px;border-radius:12px;background:linear-gradient(160deg,#1E293B,#0F172A);box-shadow:var(--ax-shadow);}
 .ax-upill{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:6px 12px;border:1.5px solid rgba(251,191,36,.7);border-radius:9999px;color:#fff;font:800 14.5px/1.25 'Plus Jakarta Sans',sans-serif;}
 .ax-start{width:100%;border:0;border-radius:9999px;padding:10px 14px;background:var(--ax-grad);color:#0F172A;font:800 16px 'Plus Jakarta Sans',sans-serif;cursor:pointer;box-shadow:0 6px 16px -8px rgba(245,158,11,.9);transition:transform .15s,filter .15s;}
@@ -180,29 +180,6 @@ html:root body:not(#ax-a):not(#ax-b) .ag-obj{font-size:19px !important;font-weig
 .ax-take b{flex:0 0 auto;font:800 12.5px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#FBBF24;}
 html:root body:not(#ax-a):not(#ax-b) .ax-take span{font:700 18px/1.35 'League Spartan','Plus Jakarta Sans',sans-serif !important;color:#fff !important;}
 @media (max-height:800px){ html:root body:not(#ax-a):not(#ax-b) .ax-take span{font-size:16px !important;} .ax-take{padding:6px 16px;margin-top:6px;} }
-
-/* 📌 the orientation lesson: centred big and bold, a visual, the key takeaway */
-.or-body{align-items:center;justify-content:center;overflow:hidden;}
-.or-slide{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;animation:ax-in .4s ease both;}
-html:root body:not(#ax-a):not(#ax-b) .or-h{margin:0;font:800 40px/1.12 'League Spartan','Plus Jakarta Sans',sans-serif !important;color:#fff !important;}
-html:root body:not(#ax-a):not(#ax-b) .or-sub{margin:0;font:600 18px/1.4 'League Spartan','Plus Jakarta Sans',sans-serif !important;color:#FBBF24 !important;}
-.or-visual{width:100%;display:flex;justify-content:center;margin:6px 0;}
-.or-cards,.or-flow{display:flex;align-items:stretch;justify-content:center;gap:14px;flex-wrap:nowrap;width:100%;max-width:1150px;}
-.or-card,.or-step{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border:1px solid #CBD5E1;border-top:5px solid #F59E0B;border-radius:12px;padding:14px 12px;color:#0F172A;box-shadow:var(--ax-shadow);animation:ax-in .45s ease both;}
-html:root body:not(#ax-a):not(#ax-b) :is(.or-card,.or-step) b{font:800 19px/1.2 'League Spartan','Plus Jakarta Sans',sans-serif !important;color:#0F172A !important;}
-html:root body:not(#ax-a):not(#ax-b) :is(.or-card,.or-step) span:not(.or-ic){font:600 16px/1.45 'League Spartan','Plus Jakarta Sans',sans-serif !important;color:#334155 !important;}
-.or-ic{font-size:38px;line-height:1;}
-.or-arrow{align-self:center;color:#F59E0B;font-size:26px;font-weight:800;animation:ax-chev 1.4s ease-in-out infinite;}
-.or-row{display:flex;align-items:center;gap:20px;width:100%;max-width:1150px;}
-.or-row .or-cards{flex:1;}
-.or-svg{width:min(760px,100%);height:auto;}
-.or-svg-s{width:200px;flex:0 0 auto;}
-.or-t{font:800 16px 'Plus Jakarta Sans',sans-serif;fill:#fff;} .or-t-s{font:700 15px 'Plus Jakarta Sans',sans-serif;fill:#FBBF24;}
-.or-t-w{font:700 15px 'Plus Jakarta Sans',sans-serif;fill:#fff;} .or-t-d{font:700 15px 'Plus Jakarta Sans',sans-serif;fill:#0F172A;}
-.or-big{font:800 44px 'JetBrains Mono',monospace;fill:#0F172A;}
-.or-dash{animation:ax-dash 1.2s linear infinite;} @keyframes ax-dash{to{stroke-dashoffset:-24}}
-.or-sweep{animation:ax-sweep 3s ease-in-out infinite alternate;} @keyframes ax-sweep{from{stroke-dashoffset:540}to{stroke-dashoffset:300}}
-@media (max-width:1000px){ .or-cards,.or-flow,.or-row{flex-wrap:wrap;} .or-arrow{display:none;} .or-card,.or-step{flex-basis:45%;} }
 
 /* ============================================================ VIEW 4 · the Practice Lab ============================================================ */
 html:root body:not(#ax-a):not(#ax-b) .lab-head{background:linear-gradient(170deg,#1E293B,#0F172A) !important;border-radius:12px !important;}
