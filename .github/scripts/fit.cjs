@@ -47,7 +47,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
         await p.waitForTimeout(250);
         const o = await p.evaluate(() => {
           const r = [];
-          document.querySelectorAll('.lab-acts,.bd-win-b,.bd-task-b,.bd-intro-b,.bd-feed').forEach((e) => { if (e.scrollHeight > e.clientHeight + 1) r.push(e.className.split(' ')[0]); });
+          document.querySelectorAll('.lab-acts,.bd-move,.bd-intro-b,.lab-col').forEach((e) => { if (e.scrollHeight > e.clientHeight + 1) r.push(e.className.split(' ')[0]); });
           if (document.documentElement.scrollHeight > innerHeight + 1) r.push('the page');
           return r;
         });
@@ -61,6 +61,8 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
         await p.waitForSelector('.bd-q');
         await over(a ? 'Live Shift' : 'activity 1');
       }
+      // (what is open on the desk is a preview, faded at its foot when long: the whole paper is in the Case file)
+      if (n === '1') { await p.click('.lab-all'); await p.waitForSelector('.lab-home'); await over('home (every activity)'); }
       await p.click('.nav button:has-text("Dashboard")');
       await p.waitForSelector('.day-card');
     }

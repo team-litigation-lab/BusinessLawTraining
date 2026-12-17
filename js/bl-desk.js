@@ -6,7 +6,10 @@
      • each exhibit opens in the app it lives in: 📧 Mail (an email), 🗂 Matter File (intake notes, logs, task boards),
        🏛 State Business Portal (a name, entity or UCC search, a filing notice), ⚖ Court Portal (a court notice or page),
        💬 Messages (a client's text) and 📄 Documents (agreements, drafts, ledgers, cap tables);
-     • the questions sit in the task panel beside them, and each answer gets its feedback there.
+     • the screen, as the LSH Settlement and Liens labs lay it out: the activity's title centred over its pills
+       (🎯 Activity a of N, Task k of n, Score so far), then 📁 the Case file on the left (the assignment and every
+       exhibit as papers; a click opens one on the desk) and the Legal Desk on the right, a website in a browser window
+       (its menu of apps, what is open, and 🎯 Your move under it, where each answer gets its feedback).
    The last activity is the ▶ Live Shift (scenario.live): the next morning on the same file. Events arrive one at a time
    (an email, a ringing phone, a chat from the attorney, a text, a calendar or portal alert), each on a clock: the trainee
    makes the call, then writes the reply (js/cs-practice.js grades it: the call, its key points, in time).
@@ -75,27 +78,57 @@ function exhibitBody(ex, app){
   return `<div class="bd-paper"><div class="bd-pre">${E(c)}</div></div>`;
 }
 
-/* ---------- the desk's frame ---------- */
+/* ---------- the desk's frame: the panel head, the 📁 Case file and the Legal Desk's browser window ---------- */
 const deskOf = (sim) => sim.desk || {};
 const attyShort = (d) => String(d.atty || "the attorney");
-function clock(day){ const dd = ["", "Thursday, Dec 3", "Thursday, Dec 3", "Thursday, Dec 3", "Thursday, Dec 3", "Thursday, Dec 3"][day] || "Thursday, Dec 3"; return dd; }
+const clientOf = (d) => String(d.client || "").split(/[,(]/)[0];
+const HOST = { chat: "chat", mail: "mail/inbox", matter: "matter-file", portal: "state-portal/search", court: "court-portal/case", text: "messages", docs: "documents", phone: "phone/line-2", calendar: "calendar" };
+const CHAN = { email: "mail", phone: "phone", chat: "chat", text: "text", calendar: "calendar", portal: "portal" };
+const view = {};   // module id -> { si, ex: the exhibit shown, cs: the case file's scroll }
 
-function topBar(sim, extra){
-  const d = deskOf(sim);
-  return `<div class="bd-top"><span class="bd-brand">🖥 ${E(d.firm || "Legal Desk")} · Legal Desk</span>
-    <span class="bd-matter-pill" title="${E(d.matter)}">📁 ${E(String(d.client || "").split(/[,(]/)[0])}</span>${extra || ""}</div>`;
+// the activity's title, centred, and its pills (🎯 Activity a of N ●●○ Task k of n · Score so far)
+function head(sim, pills){
+  return `<div class="bd-head"><h2>${E(sim.scenarios[0].title || sim.title)}</h2>${pills ? `<div class="bd-pills">${pills}</div>` : ""}</div>`;
 }
-function rail(apps, active, mid){
-  return `<nav class="bd-rail" aria-label="Apps">${Object.keys(APPS).filter((k) => !["phone", "calendar"].includes(k) || apps.includes(k)).map((k) => {
+function dots(n, k){ return `<span class="bd-dots" aria-hidden="true">${Array.from({ length: n }, (x, i) => `<i class="${i < k ? "done" : i === k ? "on" : ""}"></i>`).join("")}</span>`; }
+function actPill(sim, extra){
+  const d = deskOf(sim), sc = sim.scenarios[0];
+  if(d.act == null) return `<span class="bd-pill">🎯 ${E(sim.title)}${extra || ""}</span>`;
+  return `<span class="bd-pill">${sc.live ? "▶ Live Shift" : `🎯 Activity ${d.act + 1} of ${d.acts}`} ${dots(d.of, d.act)}${extra || ""}</span>`;
+}
+// the Legal Desk, as a website in a browser window: the address bar, the training banner, the site's header, its
+// left-hand menu (one entry per app), what is open, and 🎯 Your move under it
+function site(sim, app, nav, title, body, move, full){
+  const d = deskOf(sim);
+  return `<section class="bd-site" aria-label="Legal Desk">
+    <div class="bd-site-bar"><i></i><i></i><i></i><span class="bd-site-url">🔒 https://legaldesk.lsh-training.example/${HOST[app] || "home"}</span></div>
+    <div class="bd-site-sim">🧪 Training simulation · Not a real firm system · Nothing you enter is sent anywhere</div>
+    <div class="bd-site-h"><span class="bd-site-logo">LSH</span><div class="bd-site-n"><b>Legal Desk</b><small>${E(d.firm || "")} · ${E(clientOf(d))}</small></div><span class="bd-site-user">👤 Legal Assistant · training account</span></div>
+    <div class="bd-site-b">${nav}<div class="bd-site-main">
+      <div class="bd-site-view bd-fit" data-full="${E(full || "Read it in full in the 📁 Case file")}"><div><h4 class="bd-view-h">${APPS[app].icon} ${E(title)}</h4>${body}</div></div>
+      <div class="bd-move bd-fit"><div class="bd-q">${move}</div></div>
+    </div></div></section>`;
+}
+function siteNav(apps, active, mid){
+  return `<nav class="bd-snav" aria-label="Apps">${Object.keys(APPS).filter((k) => apps.includes(k) || !["phone", "calendar"].includes(k)).map((k) => {
     const a = APPS[k], has = apps.includes(k);
-    return `<button type="button" class="bd-app${k === active ? " on" : ""}${has ? " has" : ""}" ${has ? `onclick="CSDesk.openApp('${mid}','${k}')"` : "disabled"} title="${E(a.name)}"><span>${a.icon}</span><small>${E(a.name)}</small></button>`;
+    return `<button type="button" class="${k === active ? "on" : ""}${has ? " has" : ""}" ${has && mid ? `onclick="CSDesk.openApp('${mid}','${k}')"` : "disabled"}>${a.icon} ${E(a.name)}</button>`;
   }).join("")}</nav>`;
 }
-const view = {};   // module id -> { ex: exhibit index shown, page }
-
 function attyBubble(sim, text, time){
   const d = deskOf(sim);
   return `<div class="bd-chat"><div class="bd-av">VA</div><div><div class="bd-chat-h"><b>${E(attyShort(d))}</b> <span>${E(time || "8:58 AM")}</span></div><div class="bd-chat-b">${E(text)}</div></div></div>`;
+}
+// 📁 the Case file: the attorney's assignment and every exhibit, as papers on the desk; a click opens one in its app
+function caseFile(sim, sc, exs, shown, id, appOfX){
+  const v = view[id] || {};
+  const chips = exs.map((x, i) => `<button type="button" class="${i === shown ? "on" : ""}" onclick="CSDesk.show('${id}',${i})">${APPS[appOfX(x)].icon} ${x.chat ? "Assignment" : E((exNum(x.label) ? "Ex. " + exNum(x.label) + " · " : "") + shortLabel(x.label))}</button>`).join("");
+  const docs = exs.map((x, i) => `<article class="bd-doc${i === shown ? " on" : ""}" data-i="${i}">
+      <button type="button" class="bd-doc-h" onclick="CSDesk.show('${id}',${i})"><span>${x.chat ? "From " + E(attyShort(deskOf(sim))) : "Exhibit"}</span><b>${x.chat ? "The assignment" : E(shortLabel(x.label))}</b><i>${i === shown ? "open on the desk" : "open ↗"}</i></button>
+      <div class="bd-doc-b">${x.chat ? `<p class="bd-pre">${E(sc.task)}</p>` : exhibitBody(x, appOfX(x))}</div></article>`).join("");
+  return `<section class="bd-case" aria-label="Case file"><div class="bd-case-h">📁 Case file <span>${E(clientOf(deskOf(sim)))} · ${E(sc.title)}</span></div>
+    <div class="bd-case-tabs">${chips}</div>
+    <div class="bd-case-b" data-id="${id}" data-cs="${v.cs || 0}" onscroll="CSDesk.cs('${id}',this.scrollTop)">${docs}</div></section>`;
 }
 
 /* ---------- the three screens ---------- */
@@ -105,14 +138,15 @@ function intro(m, sim, all, prev){
     const sc = sim.scenarios[0], ex = sc.exhibits || [], M = (x) => `<code class="ax-m">${E(x)}</code>`;
     const todo = sc.live
       ? [`Read the shift rules: ${(sc.rules || []).length} rules for the morning.`, `${M(sc.steps.length + " events")} arrive one at a time, each on its own clock: make the call, then write the reply.`, `Scored on the call ${M("60")}, the reply's key points ${M("30")} and being in time ${M("10")}; pass mark ${M("80")}.`]
-      : [`Open the exhibits in the desk's apps first: ${ex.map((x) => M(String(x.label || "").replace(/^Exhibit\s*/i, "Ex. "))).join(" · ") || "the attorney's message"}.`, `Work the ${M(sc.steps.length + " tasks")} in order. Each one is graded as you go, out of ${M("100")}.`, `Pass mark ${M("80")}. Your best run counts: run it again to lift it.`];
+      : [`Read the 📁 Case file first: ${ex.map((x) => M(String(x.label || "").replace(/^Exhibit\s*/i, "Ex. "))).join(" · ") || "the attorney's message"}.`, `Work the ${M(sc.steps.length + " tasks")} in order on the Legal Desk. Each one is graded as you go, out of ${M("100")}.`, `Pass mark ${M("80")}. Your best run counts: run it again to lift it.`];
     const handout = (window.LN_COURSE.days.find((x) => x.day === d.day) || {}).modules, hf = handout && handout.find((x) => x.kind === "files");
     const hlink = hf && (hf.items ? (hf.items[0] || {}).link : hf.link);
-    return `<div class="bd-desk bd-intro">${topBar(sim)}<div class="bd-intro-b bd-fit"><div class="bd-login ax-brief">
-      <div class="ax-bhead"><div class="ax-bh-t"><h3>${E(sc.title)}</h3><span class="ax-badge">${sc.live ? "Live Shift" : "Skill Activity"}</span>
+    const pills = actPill(sim, ` <b>${sc.live ? `${sc.steps.length} events` : `${sc.steps.length} tasks`}</b>`) + `<span class="bd-pill">${prev ? `Your best: ${prev.best}` : "Not started"}</span>`;
+    return `<div class="bd-desk bd-intro">${head(sim, pills)}<div class="bd-intro-b bd-fit"><div class="bd-login ax-brief">
+      <div class="ax-bhead"><div class="ax-bh-t"><span class="ax-badge">${sc.live ? "Live Shift" : "Skill Activity"}</span>
         <p class="ax-btask">📝 Your Task · ${sc.live ? "the next morning on the same file" : `Activity ${d.act + 1} of ${d.acts} · about ${sc.minutes || 10} minutes`}</p></div>
         <button type="button" class="ax-tips" onclick="BLA.tips(${sc.live ? "true" : "false"})">💡 Tips</button></div>
-      <div class="ax-case"><span class="ax-case-ic" aria-hidden="true">📁</span><div><b>Your Case · ${E(String(d.client || "").split(/[,(]/)[0])}</b><p>${E(sc.task)}</p></div></div>
+      <div class="ax-case"><span class="ax-case-ic" aria-hidden="true">📁</span><div><b>Your Case · ${E(clientOf(d))}</b><p>${E(sc.task)}</p></div></div>
       <h4 class="ax-todo-h">What to do</h4>
       <ol class="ax-todo">${todo.map((t, k) => `<li><i>${k + 1}</i><span>${t}</span></li>`).join("")}</ol>
       ${prev ? `<p class="bd-meta">Your best so far: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"})</p>` : ""}
@@ -123,7 +157,7 @@ function intro(m, sim, all, prev){
       </div></div></div></div>`;
   }
   const acts = sim.scenarios.filter((s) => !s.live).length, live = sim.scenarios.find((s) => s.live);
-  return `<div class="bd-desk bd-intro">${topBar(sim)}
+  return `<div class="bd-desk bd-intro">${head(sim, "")}
     <div class="bd-intro-b bd-fit">
       <div class="bd-login"><div class="bd-login-logo">⚖</div><h3>${E(d.firm)}</h3><p class="bd-login-sub">Legal Desk · sign-in for the ${E(d.role || "legal assistant")}</p>
         <p>${E(sim.intro)}</p>
@@ -134,32 +168,27 @@ function intro(m, sim, all, prev){
 }
 
 function step(m, sim, r, all, cur, sc, st, inner, score){
-  const id = m.id, d = deskOf(sim), nInSc = sc.steps.length, k = cur.k;
-  const actN = d.act != null ? d.act : cur.si, actOf = d.acts != null ? d.acts : sim.scenarios.filter((s) => !s.live).length;
-  const head = `<span class="bd-prog">${sc.live ? "▶ Live Shift" : `Activity ${actN + 1} of ${actOf}`} · ${sc.live ? "Event" : "Task"} ${k + 1} of ${nInSc}</span><span class="bd-score">Score ${score}</span>`;
-  if(st.t === "event") return eventStep(m, sim, r, sc, st, inner, head);
-  // the attorney's assignment is the activity's first window (💬 Chat), then each exhibit in its own app
+  const id = m.id, d = deskOf(sim), k = cur.k;
+  const pills = (timer) => actPill(sim, ` ${sc.live ? "Event" : "Task"} ${k + 1} of ${sc.steps.length}`) + `<span class="bd-pill bd-pill-s">Score so far: <b>${score}</b></span>${timer || ""}`;
+  if(st.t === "event") return eventStep(m, sim, r, sc, st, inner, pills);
+  // the attorney's assignment comes first (💬 Chat), then each exhibit, in the app it lives in
   const exs = [{ label: "Assignment from " + attyShort(d), chat: true }].concat(sc.exhibits || []), v = view[id] || (view[id] = { si: -1 });
-  if(v.si !== cur.si){ v.si = cur.si; v.ex = 0; }
+  if(v.si !== cur.si){ v.si = cur.si; v.ex = 0; v.cs = 0; }
   const appOfX = (x) => x.chat ? "chat" : appOf(x);
   const apps = [...new Set(exs.map(appOfX))];
   const ex = exs[v.ex] || exs[0], app = appOfX(ex);
-  const tabs = `<div class="bd-tabs" role="tablist">${exs.map((x, i) => `<button type="button" role="tab" class="${i === v.ex ? "on" : ""}" onclick="CSDesk.show('${id}',${i})">${APPS[appOfX(x)].icon} ${x.chat ? "Atty. Ashford" : E((exNum(x.label) ? "Ex. " + exNum(x.label) + " " : "") + shortLabel(x.label))}</button>`).join("")}</div>`;
-  return `<div class="bd-desk">${topBar(sim, head)}
-    <div class="bd-body">${rail(apps, app, id)}
-      <section class="bd-win" aria-label="${E(APPS[app].title)}"><div class="bd-win-bar"><i></i><i></i><i></i><b>${APPS[app].icon} ${E(APPS[app].title)}</b><span>${E(sc.title)}</span></div>
-        ${tabs}<div class="bd-win-b bd-fit">${ex.chat ? `<div class="bd-chatwin">${attyBubble(sim, sc.task, "8:58 AM")}<p class="bd-meta">${exs.length > 1 ? `📎 ${exs.length - 1} exhibit${exs.length > 2 ? "s" : ""} attached: open ${exs.length > 2 ? "each" : "it"} in its tab above.` : ""}</p></div>` : exhibitBody(ex, app)}</div></section>
-      <aside class="bd-task"><div class="bd-task-b bd-fit">
-        <button type="button" class="bd-from" onclick="CSDesk.show('${id}',0)">💬 <b>${E(attyShort(d))}</b>: ${E(String(sc.task).slice(0, 90))}${String(sc.task).length > 90 ? "…" : ""}</button>
-        <div class="bd-q"><div class="bd-q-h">📝 Your task</div>${st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}<p class="px-q">${E(st.q)}</p>${inner}</div>
-      </div></aside>
+  const body = ex.chat ? `<div class="bd-chatwin">${attyBubble(sim, sc.task, "8:58 AM")}${exs.length > 1 ? `<p class="bd-meta">📎 ${exs.length - 1} exhibit${exs.length > 2 ? "s" : ""} in the 📁 Case file: open ${exs.length > 2 ? "each" : "it"} on the desk from there or from the menu.</p>` : ""}</div>` : exhibitBody(ex, app);
+  const move = `<div class="bd-q-h">🎯 Your move</div>${st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}<p class="px-q">${E(st.q)}</p>${inner}`;
+  return `<div class="bd-desk">${head(sim, pills())}
+    <div class="bd-body">${caseFile(sim, sc, exs, v.ex, id, appOfX)}
+      ${site(sim, app, siteNav(apps, app, id), ex.chat ? "Chat · " + attyShort(d) : shortLabel(ex.label), body, move)}
     </div></div>`;
 }
 
-function eventStep(m, sim, r, sc, st, inner, head){
+function eventStep(m, sim, r, sc, st, inner, pills){
   const id = m.id;
   if(!r.t0) r.t0 = Date.now();
-  const app = { email: "mail", phone: "phone", chat: "chat", text: "text", calendar: "calendar", portal: "portal" }[st.channel] || "mail";
+  const app = CHAN[st.channel] || "mail";
   const timer = r.answered ? "" : `<span class="bd-timer" id="bd-timer-${id}" data-end="${r.t0 + (st.minutes || 3) * 60000}">⏱ --:--</span>`;
   let body;
   if(app === "phone") body = `<div class="bd-call"><div class="bd-call-h"><span class="bd-ring">📞</span><div><b>${E(st.from)}</b><small>Incoming call · ${E(st.at)} · ${E(st.subject)}</small></div></div>
@@ -167,27 +196,25 @@ function eventStep(m, sim, r, sc, st, inner, head){
   else if(app === "chat") body = `<div class="bd-texts">${st.body.map((x) => `<div class="bd-bubble in"><b>${E(String(st.from).split("·")[0])}</b> ${E(x)}</div>`).join("")}</div>`;
   else if(app === "text") body = `<div class="bd-texts"><div class="bd-bubble meta">${E(st.from)} · ${E(st.at)}</div>${st.body.map((x) => `<div class="bd-bubble in">${E(x)}</div>`).join("")}</div>`;
   else if(app === "calendar") body = `<div class="bd-alert"><div class="bd-alert-h">📅 ${E(st.subject)}</div><div class="bd-mail-h"><div><b>When:</b> ${E(st.at)}</div><div><b>From:</b> ${E(st.from)}</div></div>${st.body.map((x) => `<p>${E(x)}</p>`).join("")}</div>`;
-  else if(app === "portal") body = `<div class="bd-browser"><div class="bd-url">🔒 https://business-portal.state.example/notices</div><div class="bd-page"><div class="bd-mail-subj">${E(st.subject)}</div><p class="bd-meta">${E(st.from)} · ${E(st.at)}</p>${st.body.map((x) => `<p>${E(x)}</p>`).join("")}</div></div>`;
+  else if(app === "portal") body = `<div class="bd-page"><div class="bd-mail-subj">${E(st.subject)}</div><p class="bd-meta">${E(st.from)} · ${E(st.at)}</p>${st.body.map((x) => `<p>${E(x)}</p>`).join("")}</div>`;
   else body = `<div class="bd-mail"><div class="bd-mail-h"><div class="bd-mail-subj">${E(st.subject)}</div><div><b>From:</b> ${E(st.from)}</div><div><b>To:</b> Legal Assistant</div><div><b>Received:</b> ${E(st.at)}</div></div><div class="bd-pre">${E(st.body.join("\n"))}</div></div>`;
-  const feed = sc.steps.map((e, i) => { const k = (r.at - (window.CSPractice.steps(sim).findIndex((x) => x.st === sc.steps[0]))); const state = i < k ? "done" : i === k ? "now" : "next";
-    return `<li class="${state}">${state === "next" ? "🔒" : APPS[{ email: "mail", phone: "phone", chat: "chat", text: "text", calendar: "calendar", portal: "portal" }[e.channel] || "mail"].icon} <b>${E(e.at)}</b> ${state === "next" ? "…" : E(e.subject)}</li>`; }).join("");
-  return `<div class="bd-desk bd-live">${topBar(sim, head + timer)}
-    <div class="bd-body">
-      <aside class="bd-feed"><div class="bd-feed-h">📥 Incoming</div><ol>${feed}</ol>
-        <details class="bd-rules"><summary>Desk rules</summary><ul>${(sc.rules || []).map((x) => `<li>${E(x)}</li>`).join("")}</ul></details></aside>
-      <section class="bd-win bd-win-${app}"><div class="bd-win-bar"><i></i><i></i><i></i><b>${APPS[app].icon} ${E(APPS[app].title)}</b><span>${E(st.at)}</span></div>
-        <div class="bd-win-b bd-fit">${body}</div></section>
-      <aside class="bd-task"><div class="bd-task-b bd-fit"><div class="bd-q"><div class="bd-q-h">⚡ ${E(st.q)}</div>${inner}</div></div></aside>
-    </div></div>`;
+  const first = window.CSPractice.steps(sim).findIndex((x) => x.st === sc.steps[0]), at = r.at - first;
+  const feed = sc.steps.map((e, i) => { const s = i < at ? "done" : i === at ? "now" : "next";
+    return `<li class="${s}">${s === "next" ? "🔒" : APPS[CHAN[e.channel] || "mail"].icon} <b>${E(e.at)}</b> ${s === "next" ? "…" : E(e.subject)}${s === "now" ? `<div class="bd-ev">${body}</div>` : ""}</li>`; }).join("");
+  const left = `<section class="bd-case bd-feed" aria-label="Incoming"><div class="bd-case-h">📥 Incoming <span>${E(clientOf(deskOf(sim)))} · the next morning</span></div>
+    <div class="bd-case-b bd-feed-b"><ol>${feed}</ol><div class="bd-rules"><b>📋 Desk rules</b><ul>${(sc.rules || []).map((x) => `<li>${E(x)}</li>`).join("")}</ul></div></div></section>`;
+  const move = `<div class="bd-q-h">⚡ Your move</div><p class="px-q">${E(st.q)}</p>${inner}`;
+  return `<div class="bd-desk bd-live">${head(sim, pills(timer))}
+    <div class="bd-body">${left}${site(sim, app, siteNav([app], app, ""), `${APPS[app].name} · ${st.at}`, body, move, "Read it in full in 📥 Incoming")}</div></div>`;
 }
 
 function done(m, sim, r, s, prev){
   const pass = s >= 80, d = deskOf(sim);
   if(window.BLLab) window.BLLab.rollUp(m.id);
   const nextBtn = d.act != null && d.act < d.of - 1 ? `<button class="btn btn-primary" type="button" onclick="BLLab.next(${d.day})">Next: ${d.act + 1 >= d.acts ? "▶ the Live Shift" : `Activity ${d.act + 2}`} →</button>` : "";
-  return `<div class="bd-desk bd-intro">${topBar(sim)}<div class="bd-intro-b bd-fit"><div class="bd-login">
+  return `<div class="bd-desk bd-intro">${head(sim, actPill(sim) + `<span class="bd-pill bd-pill-s">Score: <b>${s}</b>/100</span>`)}<div class="bd-intro-b bd-fit"><div class="bd-login">
     <div class="bd-login-logo">${pass ? "🏆" : "📋"}</div><h3>${E(sim.title)}: ${s}/100</h3>
-    <p>${pass ? `Shift complete. ${E(attyShort(deskOf(sim)))} would trust you with this file.` : "Go back over the feedback on each task, then run the desk again: aim for 80 or more."}${prev ? ` Your best: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"}).` : ""}</p>
+    <p>${pass ? `Shift complete. ${E(attyShort(d))} would trust you with this file.` : "Go back over the feedback on each task, then run the desk again: aim for 80 or more."}${prev ? ` Your best: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"}).` : ""}</p>
     <div class="bd-done-btns"><button class="btn btn-ghost" type="button" onclick="CSPractice.reset('${m.id}')">↻ Run it again</button>${nextBtn}</div></div></div></div>`;
 }
 
@@ -196,22 +223,29 @@ function fitAll(){
   const room = ROOM();
   document.querySelectorAll(".stage-module .px-box, .lab-main .px-box").forEach((box) => {
     const desk = box.querySelector(".bd-desk");
-    if(desk){ desk.querySelectorAll(".bd-fit").forEach((f) => fit(f, room)); return; }
+    if(desk){ desk.querySelectorAll(".bd-fit:not(.bd-site-view)").forEach((f) => fit(f, room));
+      // what is open on the desk is a preview: scaled to 80% at the least, then faded at the foot (it is whole in 📁 the Case file)
+      desk.querySelectorAll(".bd-site-view").forEach((f) => { fit(f, room, null, 0.8); f.classList.toggle("bd-clip", room && f.scrollHeight > f.clientHeight + 1); });
+      // 📁 the Case file scrolls (a stack of papers); it keeps its place across redraws, or brings the open paper into view
+      desk.querySelectorAll(".bd-case-b[data-id]").forEach((c) => { const v = view[c.dataset.id] || {};
+        if(v.jump){ v.jump = false; const on = c.querySelector(".bd-doc.on"); c.scrollTop = on ? on.offsetTop - c.offsetTop - 4 : 0; v.cs = c.scrollTop; }
+        else if(Math.abs(c.scrollTop - (v.cs || 0)) > 1) c.scrollTop = v.cs || 0; });
+      return; }
     const body = box.closest(".stage-body"); if(body) fit(body, room, [box]);   // the Knowledge Check
   });
-  document.querySelectorAll(".lab-acts").forEach((f) => fit(f, room));
+  document.querySelectorAll(".lab-acts, .lab-col").forEach((f) => fit(f, room));
   document.querySelectorAll(".stage .ag-list, .stage .ag-focus").forEach((f) => fit(f, room));   // the Training Agenda's two panes
   document.querySelectorAll(".stage-module .stage-body:has(> .tools-grid), .stage-module .stage-body:has(> .tools-wrap)").forEach((b) => fit(b, room));
 }
 // A pane keeps its size; what is in it scales down (CSS zoom on its contents) until nothing overflows. Never below 55%.
-function fit(pane, room, kids){
-  kids = kids || [...pane.children];
+function fit(pane, room, kids, floor){
+  kids = kids || [...pane.children]; floor = floor || 0.55;
   kids.forEach((k) => (k.style.zoom = ""));
   pane.scrollTop = 0;
   if(!room) return;
   const over = () => pane.scrollHeight > pane.clientHeight + 1;
   let z = 1;
-  while(over() && z > 0.55){ z = Math.round((z - 0.03) * 100) / 100; kids.forEach((k) => (k.style.zoom = z)); }
+  while(over() && z > floor){ z = Math.round((z - 0.03) * 100) / 100; kids.forEach((k) => (k.style.zoom = z)); }
   pane.scrollTop = 0;   // a pane never scrolls: redraw's scrollIntoView must not leave it scrolled
 }
 let queued = false;
@@ -229,98 +263,123 @@ setInterval(() => document.querySelectorAll(".bd-timer").forEach((t) => {
 const css = document.createElement("style"); css.id = "bl-desk-css"; css.textContent = `
 .stage-module:has(.bd-desk) .stage-body{overflow:hidden !important;display:flex;flex-direction:column;}
 .stage-module:has(.bd-desk) .stage-chiprow{display:none !important;}
-.stage-module:has(.bd-desk) .stage-title{font-size:11px !important;margin:0 !important;}
-.stage-module:has(.bd-desk) .stage-banner{font-size:clamp(17px,1.2vw + 4px,22px) !important;margin:0 0 6px !important;padding:0 !important;}
-.stage-module:has(.bd-desk) .stage-banner::after{display:none !important;}
-.bd-desk .px-q{font-size:15.5px !important;font-weight:800 !important;line-height:1.35 !important;}
-.bd-desk .px-opt{font-size:14.5px !important;font-weight:700 !important;line-height:1.3 !important;}
+.stage-module .px-box:has(.bd-desk){flex:1 1 auto;min-height:0;display:flex;flex-direction:column;}
+.bd-desk .px-q{font-size:16px !important;font-weight:800 !important;line-height:1.35 !important;color:#0F172A !important;text-align:center;}
+.bd-desk .px-opt{font-size:14.5px !important;font-weight:700 !important;line-height:1.3 !important;text-align:center !important;}
 .bd-desk .px-fb,.bd-desk .px-order,.bd-desk .px-order li,.bd-desk .px-meta,.bd-desk .px-kp,.bd-desk .px-sent p,.bd-desk .px-model p{font-size:14px !important;line-height:1.35 !important;font-weight:600 !important;}
 .bd-desk .px-should{font-size:12.5px !important;}
-.bd-from{all:unset;cursor:pointer;display:block;font-size:13px;color:#3A4058;background:#F3F5FA;border-radius:8px;padding:6px 10px;line-height:1.35;}
-.bd-from:hover{background:#E9EEF8;}
-.bd-chatwin{display:flex;flex-direction:column;gap:10px;}
-.bd-chatwin .bd-chat-b{font-size:15.5px;}
-.stage-module .px-box:has(.bd-desk){flex:1 1 auto;min-height:0;display:flex;flex-direction:column;}
 .bd-done-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
-.bd-desk{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;background:#EEF1F7;border-radius:12px;overflow:hidden;border:1px solid #C9D0E0;box-shadow:0 10px 30px -18px rgba(22,24,41,.6);color:#1B1E2E;}
-.bd-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:7px 12px;background:linear-gradient(180deg,#1E2340,#161829);color:#E8EBF5;font-size:13.5px;font-weight:800;}
-.bd-brand{letter-spacing:.02em;}
-.bd-matter-pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2px 10px;font-weight:700;max-width:34ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-.bd-prog{margin-left:auto;color:#F5C451;} .bd-score{background:#F5C451;color:#1E2340;border-radius:999px;padding:2px 10px;}
-.bd-timer{background:#2F6B4A;color:#fff;border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums;}
-.bd-timer.soon{background:#B5651F;} .bd-timer.late{background:#9B1C1C;}
-.bd-body{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:76px minmax(0,1.15fr) minmax(0,1fr);gap:10px;padding:10px;}
-.bd-live .bd-body{grid-template-columns:200px minmax(0,1.1fr) minmax(0,1fr);}
-.bd-rail{display:flex;flex-direction:column;gap:6px;}
-.bd-app{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 2px;border-radius:10px;border:1px solid transparent;background:transparent;font:inherit;color:#7A8199;cursor:default;opacity:.55;}
-.bd-app span{font-size:20px;line-height:1.1;} .bd-app small{font-size:10.5px;font-weight:800;}
-.bd-app.has{opacity:1;color:#1E2340;cursor:pointer;background:#fff;border-color:#D6DCEA;}
-.bd-app.on{background:#1E2340;color:#fff;border-color:#1E2340;}
-.bd-win{min-height:0;display:flex;flex-direction:column;background:#fff;border:1px solid #CBD2E1;border-radius:10px;overflow:hidden;}
-.bd-win-bar{display:flex;align-items:center;gap:6px;padding:6px 10px;background:#E4E8F1;border-bottom:1px solid #CBD2E1;font-size:13px;}
-.bd-win-bar i{width:10px;height:10px;border-radius:50%;background:#E5534B;display:inline-block;} .bd-win-bar i:nth-child(2){background:#E0A43A;} .bd-win-bar i:nth-child(3){background:#3FA34D;}
-.bd-win-bar b{margin-left:6px;} .bd-win-bar span{margin-left:auto;color:#4A5160;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-.bd-tabs{display:flex;gap:4px;padding:6px 8px 0;background:#F4F6FA;border-bottom:1px solid #DCE0EA;flex-wrap:wrap;}
-.bd-tabs button{font:inherit;font-size:12.5px;font-weight:800;padding:5px 10px;border:1px solid #DCE0EA;border-bottom:none;border-radius:8px 8px 0 0;background:#E9EDF5;color:#3A4058;cursor:pointer;max-width:30ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-.bd-tabs button.on{background:#fff;color:#1E2340;box-shadow:inset 0 3px 0 #DB8437;}
-.bd-win-b{flex:1 1 auto;min-height:0;overflow:hidden;padding:12px 14px;}
-.bd-pre{white-space:pre-wrap;font-size:14.5px;line-height:1.5;font-weight:600;}
-.bd-mail-h{border-bottom:1px solid #E3E6EE;padding-bottom:8px;margin-bottom:10px;font-size:13.5px;color:#3A4058;font-weight:600;}
-.bd-mail-subj{font-size:17px;font-weight:900;color:#1E2340;margin-bottom:4px;}
-.bd-browser{border:1px solid #DCE0EA;border-radius:8px;overflow:hidden;}
-.bd-url{background:#F1F3F8;padding:5px 10px;font-size:12.5px;color:#3A4058;font-family:ui-monospace,Menlo,monospace;border-bottom:1px solid #DCE0EA;}
-.bd-page{padding:10px 12px;}
-.bd-matter{background:#FBFAF6;border-left:4px solid #DB8437;padding:8px 12px;border-radius:6px;}
-.bd-paper{background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);padding:14px 18px;border-radius:4px;font-family:Georgia,"Times New Roman",serif;}
+/* the panel: title and pills, then the two cards */
+.bd-desk{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:8px;color:#0F172A;}
+.bd-head{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;}
+html:root body .bd-head h2{margin:0;font:800 clamp(19px,1.1vw + 8px,26px)/1.15 'League Spartan','Plus Jakarta Sans',sans-serif !important;color:#0F172A !important;}
+.bd-pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;}
+.bd-pill{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #CBD5E1;border-radius:9999px;padding:3px 12px;font:800 12.5px 'JetBrains Mono',ui-monospace,monospace;color:#0F172A;box-shadow:0 2px 6px -3px rgba(15,23,42,.25);}
+.bd-pill b{color:#B45309;} .bd-pill-s b{color:#0F172A;}
+.bd-dots{display:inline-flex;gap:3px;} .bd-dots i{width:8px;height:8px;border-radius:50%;background:#CBD5E1;} .bd-dots i.done{background:#10B981;} .bd-dots i.on{background:#EF4444;box-shadow:0 0 0 2px rgba(239,68,68,.25);}
+.bd-timer{display:inline-flex;align-items:center;background:#10B981;color:#fff;border-radius:9999px;padding:3px 12px;font:800 12.5px 'JetBrains Mono',ui-monospace,monospace;}
+.bd-timer.soon{background:#D97706;} .bd-timer.late{background:#B91C1C;}
+.bd-body{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:10px;}
+/* 📁 the Case file */
+.bd-case{min-height:0;display:flex;flex-direction:column;background:#fff;border:1px solid #CBD5E1;border-radius:12px;overflow:hidden;box-shadow:0 8px 22px -14px rgba(15,23,42,.45);}
+.bd-case-h{flex:0 0 auto;background:#0F172A;color:#fff;font-weight:800;font-size:13px;padding:7px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.bd-case-h span{color:#FBBF24;font-weight:700;margin-left:6px;}
+.bd-case-tabs{flex:0 0 auto;display:flex;gap:5px;flex-wrap:wrap;padding:7px 8px;border-bottom:1px solid #E2E8F0;background:#F8FAFC;}
+.bd-case-tabs button{font:inherit;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:9999px;border:1px solid #CBD5E1;background:#fff;color:#1E293B;cursor:pointer;max-width:26ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.bd-case-tabs button.on{background:#0F172A;color:#FBBF24;border-color:#0F172A;}
+.bd-case-b{flex:1 1 auto;min-height:0;overflow-y:auto;padding:8px;display:flex;flex-direction:column;gap:8px;background:#F1F5F9;scrollbar-width:thin;}
+.bd-doc{background:#fff;border:1px solid #CBD5E1;border-radius:8px;overflow:hidden;flex:0 0 auto;}
+.bd-doc.on{border:2px solid #2563EB;box-shadow:0 0 0 3px rgba(37,99,235,.12);}
+.bd-doc-h{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;align-items:baseline;gap:6px;padding:5px 9px;background:#F8FAFC;border-bottom:1px solid #E2E8F0;font-size:12px;}
+.bd-doc-h span{font-weight:800;color:#64748B;text-transform:uppercase;letter-spacing:.06em;font-size:10.5px;} .bd-doc-h b{color:#0F172A;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.bd-doc-h i{font-style:normal;font-weight:800;color:#2563EB;font-size:11px;white-space:nowrap;} .bd-doc.on .bd-doc-h{background:#EFF6FF;}
+.bd-doc-b{padding:8px 10px;font-size:12.5px;}
+.bd-doc-b .bd-pre{font-size:12.5px;line-height:1.45;} .bd-doc-b .bd-mail-subj{font-size:14px;} .bd-doc-b .bd-mail-h{font-size:12px;}
+.bd-doc-b .bd-paper{box-shadow:none;padding:4px 6px;} .bd-doc-b .bd-bubble{font-size:12.5px;}
+/* the Legal Desk, a website in a browser window */
+.bd-site{min-height:0;display:flex;flex-direction:column;background:#fff;border:1px solid #CBD5E1;border-radius:12px;overflow:hidden;box-shadow:0 8px 22px -14px rgba(15,23,42,.45);}
+.bd-site-bar{flex:0 0 auto;display:flex;align-items:center;gap:6px;padding:6px 10px;background:#F1F5F9;border-bottom:1px solid #E2E8F0;}
+.bd-site-bar i{width:10px;height:10px;border-radius:50%;background:#EF4444;} .bd-site-bar i:nth-child(2){background:#F59E0B;} .bd-site-bar i:nth-child(3){background:#10B981;}
+.bd-site-url{margin-left:6px;flex:1;min-width:0;background:#fff;border:1px solid #E2E8F0;border-radius:9999px;padding:2px 12px;font:600 11.5px 'JetBrains Mono',ui-monospace,monospace;color:#334155;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.bd-site-sim{flex:0 0 auto;background:#FEF3C7;color:#78350F;font-size:11.5px;font-weight:800;padding:3px 12px;border-bottom:1px solid #FDE68A;}
+.bd-site-h{flex:0 0 auto;display:flex;align-items:center;gap:10px;padding:7px 12px;background:linear-gradient(90deg,#0F172A,#1E3A8A);color:#fff;}
+.bd-site-logo{background:#fff;color:#0F172A;font-weight:900;font-size:13px;border-radius:6px;padding:4px 7px;letter-spacing:.04em;}
+.bd-site-n{display:flex;flex-direction:column;line-height:1.15;min-width:0;} .bd-site-n b{font-size:14px;letter-spacing:.06em;text-transform:uppercase;} .bd-site-n small{font-size:11px;color:#CBD5E1;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.bd-site-user{margin-left:auto;font-size:11.5px;font-weight:700;color:#E2E8F0;white-space:nowrap;}
+.bd-site-b{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:118px minmax(0,1fr);}
+.bd-snav{display:flex;flex-direction:column;gap:3px;padding:8px 6px;background:#F8FAFC;border-right:1px solid #E2E8F0;overflow:hidden;}
+.bd-snav button{font:inherit;text-align:left;font-size:12px;font-weight:700;padding:5px 8px;border-radius:6px;border:none;background:transparent;color:#94A3B8;cursor:default;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.bd-snav button.has{color:#1E293B;cursor:pointer;} .bd-snav button.has:hover{background:#E2E8F0;}
+.bd-snav button.on{background:#1E3A8A;color:#fff;}
+.bd-site-main{min-height:0;display:flex;flex-direction:column;padding:8px 12px;gap:6px;}
+.bd-site-view{flex:1 1 0;min-height:48px;overflow:hidden;position:relative;}
+.bd-site-view.bd-clip::after{content:attr(data-full);position:absolute;left:0;right:0;bottom:0;padding:22px 0 2px;text-align:center;font-size:11.5px;font-weight:800;color:#1E3A8A;background:linear-gradient(rgba(255,255,255,0),#fff 70%);}
+.bd-view-h{margin:0 0 6px;padding-bottom:4px;border-bottom:2px solid #0F172A;font-size:14px;font-weight:800;color:#1E3A8A;}
+.bd-move{flex:0 1 auto;max-height:calc(100% - 54px);min-height:0;overflow:hidden;}
+.bd-q{border:1px solid #E2E8F0;border-radius:10px;padding:8px 10px;background:#F8FAFC;}
+.bd-q-h{font-size:11.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#DC2626;margin-bottom:3px;}
+.bd-q .px-q{margin:0 0 7px;}
+.bd-q .px-opts{gap:6px !important;}
+.bd-q .px-opt{padding:6px 12px;min-height:34px;background:#fff;border:1px solid #CBD5E1;border-radius:8px;}
+.bd-pre{white-space:pre-wrap;font-size:14px;line-height:1.5;font-weight:600;}
+.bd-mail-h{border-bottom:1px solid #E2E8F0;padding-bottom:6px;margin-bottom:8px;font-size:13px;color:#334155;font-weight:600;}
+.bd-mail-subj{font-size:16px;font-weight:900;color:#0F172A;margin-bottom:4px;}
+.bd-browser{border:1px solid #E2E8F0;border-radius:8px;overflow:hidden;}
+.bd-url{background:#F1F5F9;padding:4px 10px;font-size:11.5px;color:#334155;font-family:'JetBrains Mono',ui-monospace,monospace;border-bottom:1px solid #E2E8F0;}
+.bd-page{padding:8px 10px;}
+.bd-matter{background:#FFFBEB;border-left:4px solid #F59E0B;padding:8px 12px;border-radius:6px;}
+.bd-paper{background:#fff;padding:10px 14px;border-radius:4px;font-family:Georgia,"Times New Roman",serif;}
 .bd-paper .bd-pre{font-weight:500;}
-.bd-texts{display:flex;flex-direction:column;gap:8px;}
-.bd-bubble{align-self:flex-start;max-width:90%;background:#E9EEF8;border-radius:14px 14px 14px 4px;padding:8px 12px;font-size:14.5px;font-weight:600;}
-.bd-bubble.meta{align-self:center;background:none;color:#5A6076;font-size:12.5px;padding:0;}
-.bd-task{min-height:0;display:flex;flex-direction:column;background:#fff;border:1px solid #CBD2E1;border-radius:10px;overflow:hidden;}
-.bd-task-b{flex:1 1 auto;min-height:0;overflow:hidden;padding:10px 12px;display:flex;flex-direction:column;gap:10px;}
+.bd-texts{display:flex;flex-direction:column;gap:6px;}
+.bd-bubble{align-self:flex-start;max-width:90%;background:#E0E7FF;border-radius:14px 14px 14px 4px;padding:7px 11px;font-size:14px;font-weight:600;}
+.bd-bubble.meta{align-self:center;background:none;color:#64748B;font-size:12px;padding:0;}
+.bd-chatwin{display:flex;flex-direction:column;gap:8px;}
 .bd-chat{display:flex;gap:8px;align-items:flex-start;}
-.bd-av{flex:0 0 34px;height:34px;border-radius:50%;background:#1E2340;color:#F5C451;font-weight:900;font-size:13px;display:grid;place-items:center;}
-.bd-chat-h{font-size:13px;color:#4A5160;} .bd-chat-h b{color:#1E2340;}
-.bd-chat-b{background:#F3F5FA;border-radius:4px 14px 14px 14px;padding:8px 12px;font-size:14.5px;font-weight:600;line-height:1.45;}
-.bd-q{border-top:2px solid #EEF0F6;padding-top:8px;}
-.bd-q-h{font-size:12.5px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#B5651F;margin-bottom:4px;}
-.bd-q .px-q{margin:0 0 8px;}
-.bd-q .px-opt{padding:8px 12px;min-height:38px;}
-.bd-feed{min-height:0;display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid #CBD2E1;border-radius:10px;padding:10px;overflow:hidden;}
-.bd-feed-h{font-weight:900;font-size:13px;}
-.bd-feed ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:12.5px;}
-.bd-feed li{padding:6px 8px;border-radius:8px;background:#F3F5FA;line-height:1.3;}
-.bd-feed li.now{background:#FFF1DE;box-shadow:inset 3px 0 0 #DB8437;font-weight:800;} .bd-feed li.done{opacity:.6;} .bd-feed li.next{color:#8A90A6;}
-.bd-rules{font-size:12.5px;margin-top:auto;} .bd-rules summary{cursor:pointer;font-weight:900;} .bd-rules ul{margin:6px 0 0;padding-left:16px;}
-.bd-call-h{display:flex;gap:10px;align-items:center;background:#16324A;color:#fff;border-radius:10px;padding:10px 12px;margin-bottom:10px;}
-.bd-call-h small{display:block;color:#BFD3E6;font-weight:600;} .bd-ring{font-size:24px;animation:bdring 1s ease-in-out infinite;}
+.bd-av{flex:0 0 32px;height:32px;border-radius:50%;background:#0F172A;color:#FBBF24;font-weight:900;font-size:12px;display:grid;place-items:center;}
+.bd-chat-h{font-size:12.5px;color:#475569;} .bd-chat-h b{color:#0F172A;}
+.bd-chat-b{background:#F1F5F9;border-radius:4px 14px 14px 14px;padding:7px 11px;font-size:14.5px;font-weight:600;line-height:1.45;}
+.bd-feed-b ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px;font-size:12.5px;}
+.bd-feed-b ol > li{padding:6px 8px;border-radius:8px;background:#fff;border:1px solid #E2E8F0;line-height:1.3;}
+.bd-feed-b ol > li.now{background:#FFFBEB;border-color:#F59E0B;box-shadow:inset 3px 0 0 #F59E0B;font-weight:800;} .bd-feed-b ol > li.done{opacity:.6;} .bd-feed-b ol > li.next{color:#94A3B8;}
+.bd-ev{margin-top:6px;font-weight:600;background:#fff;border-radius:8px;padding:6px 8px;border:1px solid #FDE68A;} .bd-ev .bd-pre,.bd-ev p,.bd-ev .bd-bubble,.bd-ev .bd-transcript p{font-size:13px !important;}
+.bd-rules{font-size:12.5px;background:#fff;border:1px solid #E2E8F0;border-radius:8px;padding:7px 9px;} .bd-rules ul{margin:4px 0 0;padding-left:16px;}
+.bd-call-h{display:flex;gap:10px;align-items:center;background:#0F172A;color:#fff;border-radius:10px;padding:8px 12px;margin-bottom:8px;}
+.bd-call-h small{display:block;color:#CBD5E1;font-weight:600;} .bd-ring{font-size:22px;animation:bdring 1s ease-in-out infinite;}
 @keyframes bdring{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
-.bd-transcript p{margin:0 0 6px;font-size:14.5px;font-weight:600;}
-.bd-alert{border:2px solid #DB8437;border-radius:10px;padding:10px 12px;background:#FFF8EE;} .bd-alert-h{font-weight:900;font-size:16px;margin-bottom:6px;}
-.px-reply textarea{width:100%;font:inherit;font-size:14.5px;border:1.5px solid #CFC9BF;border-radius:10px;padding:8px 10px;resize:none;}
-.px-sent{background:#EEF6FF;border-radius:10px;padding:8px 12px;margin-top:8px;} .px-sent p{margin:4px 0 0;font-size:14px;}
-.px-kp{list-style:none;margin:8px 0 0;padding:0;font-size:14px;display:flex;flex-direction:column;gap:3px;} .px-kp li.ok{color:#0E5A3A;} .px-kp li.bad{color:#8A1C12;}
-.px-model{margin-top:6px;font-size:14px;} .px-model summary{cursor:pointer;font-weight:800;color:#1E2340;}
-.bd-intro-b{flex:1 1 auto;min-height:0;overflow:hidden;display:grid;place-items:center;padding:14px;background:radial-gradient(circle at 30% 20%,#2A3157,#161829 70%);}
-.bd-login{width:min(860px,100%);background:#fff;border-radius:14px;padding:18px 24px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);text-align:center;}
-.bd-login-logo{font-size:34px;} .bd-login h3{margin:4px 0;font-size:24px;color:#1E2340;} .bd-login-sub{color:#B5651F;font-weight:800;margin:0 0 8px;}
+.bd-transcript p{margin:0 0 5px;font-size:14px;font-weight:600;}
+.bd-alert{border:2px solid #F59E0B;border-radius:10px;padding:8px 12px;background:#FFFBEB;} .bd-alert-h{font-weight:900;font-size:15px;margin-bottom:6px;}
+.px-reply textarea{width:100%;font:inherit;font-size:14px;border:1.5px solid #CBD5E1;border-radius:10px;padding:7px 10px;resize:none;}
+.px-sent{background:#EFF6FF;border-radius:10px;padding:8px 12px;margin-top:8px;} .px-sent p{margin:4px 0 0;font-size:14px;}
+.px-kp{list-style:none;margin:8px 0 0;padding:0;font-size:14px;display:flex;flex-direction:column;gap:3px;} .px-kp li.ok{color:#065F46;} .px-kp li.bad{color:#991B1B;}
+.px-model{margin-top:6px;font-size:14px;} .px-model summary{cursor:pointer;font-weight:800;color:#0F172A;}
+/* the brief and the end of a run, on the panel */
+.bd-intro-b{flex:1 1 auto;min-height:0;overflow:hidden;display:grid;place-items:center;padding:4px;}
+.bd-login{width:min(900px,100%);background:#fff;border:1px solid #CBD5E1;border-radius:12px;padding:16px 22px;box-shadow:0 16px 40px -22px rgba(15,23,42,.55);text-align:center;}
+.bd-login-logo{font-size:32px;} .bd-login h3{margin:4px 0;font-size:22px;color:#0F172A;} .bd-login-sub{color:#B45309;font-weight:800;margin:0 0 8px;}
 .bd-login p{font-size:14.5px;line-height:1.5;text-align:left;}
 .bd-plan{list-style:none;margin:8px 0;padding:0;display:flex;flex-direction:column;gap:4px;text-align:left;font-size:14.5px;font-weight:700;}
-.bd-plan li{display:flex;gap:8px;align-items:center;background:#F3F5FA;border-radius:8px;padding:5px 10px;} .bd-plan li b{background:#1E2340;color:#F5C451;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:12px;flex:0 0 22px;}
-.bd-plan li span{margin-left:auto;color:#5A6076;font-size:12.5px;white-space:nowrap;}
-.bd-meta{color:#4A5160;font-size:13px !important;text-align:center !important;}
-.bd-empty{color:#5A6076;font-style:italic;}
+.bd-plan li{display:flex;gap:8px;align-items:center;background:#F1F5F9;border-radius:8px;padding:5px 10px;} .bd-plan li b{background:#0F172A;color:#FBBF24;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:12px;flex:0 0 auto;}
+.bd-plan li span{margin-left:auto;color:#475569;font-size:12.5px;white-space:nowrap;}
+.bd-meta{color:#475569;font-size:13px !important;text-align:center !important;}
+.bd-empty{color:#64748B;font-style:italic;}
+@media (min-width:1001px) and (max-height:800px){
+  .bd-site-sim{font-size:10.5px;padding:2px 10px;} .bd-site-h{padding:5px 10px;} .bd-site-logo{font-size:11.5px;padding:3px 6px;} .bd-site-n small{display:none;}
+  .bd-site-bar{padding:4px 10px;} .bd-case-h{padding:5px 12px;} .bd-case-tabs{padding:5px 8px;} .bd-snav button{padding:4px 7px;}
+  html:root body .bd-head h2{font-size:20px !important;} .bd-pill{padding:2px 10px;}
+}
 @media (max-width:1000px), (max-height:479px){
+  .bd-site-view.bd-clip::after{display:none;}
   .stage-module:has(.bd-desk) .stage-body{overflow-y:auto !important;}
-  .bd-body,.bd-live .bd-body{grid-template-columns:1fr;} .bd-rail{flex-direction:row;flex-wrap:wrap;}
-  .bd-win-b,.bd-task-b,.bd-intro-b{overflow:visible;}
+  .bd-body{grid-template-columns:minmax(0,1fr);} .bd-site-b{grid-template-columns:minmax(0,1fr);} .bd-snav{flex-direction:row;flex-wrap:wrap;border-right:none;border-bottom:1px solid #E2E8F0;}
+  .bd-case-b{max-height:420px;} .bd-site-view,.bd-move,.bd-intro-b{overflow:visible;max-height:none;} .bd-site-user{display:none;}
 }`;
 document.head.appendChild(css);
 
 window.CSDesk = {
   wants: (m, sim) => !!(sim && sim.desk),
   intro, step, done,
-  show(id, i){ const v = view[id] || (view[id] = {}); v.ex = i; window.CSPractice && redrawBox(id); },
+  show(id, i){ const v = view[id] || (view[id] = {}); v.ex = i; v.jump = true; window.CSPractice && redrawBox(id); },
+  cs(id, top){ const v = view[id] || (view[id] = {}); v.cs = top; },
   openApp(id, app){
     const m = window.moduleById(id), sim = window.CSPractice.sims()[m.sim], r = window.CSPractice.run(id);
     const cur = window.CSPractice.steps(sim)[r.at], exs = sim.scenarios[cur.si].exhibits || [];

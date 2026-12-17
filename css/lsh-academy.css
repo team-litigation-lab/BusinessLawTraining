@@ -182,10 +182,6 @@ html:root body:not(#ax-a):not(#ax-b) .ax-take span{font:700 18px/1.35 'League Sp
 @media (max-height:800px){ html:root body:not(#ax-a):not(#ax-b) .ax-take span{font-size:16px !important;} .ax-take{padding:6px 16px;margin-top:6px;} }
 
 /* ============================================================ VIEW 4 · the Practice Lab ============================================================ */
-html:root body:not(#ax-a):not(#ax-b) .lab-head{background:linear-gradient(170deg,#1E293B,#0F172A) !important;border-radius:12px !important;}
-html:root body:not(#ax-a):not(#ax-b) .lab-head .lab-back{border-radius:9999px !important;font-weight:800 !important;}
-html:root body:not(#ax-a):not(#ax-b) .lab-kick{color:#FBBF24 !important;font-size:12px !important;letter-spacing:.08em !important;}
-html:root body:not(#ax-a):not(#ax-b) .lab-days button.on{background:#F59E0B !important;color:#0F172A !important;}
 @media (min-width:1001px){ html:root body:not(#ax-a):not(#ax-b) .lab-body{grid-template-columns:minmax(0,25fr) minmax(0,75fr) !important;} }
 html:root body:not(#ax-a):not(#ax-b) .lab-acts{border:1px solid #CBD5E1 !important;border-radius:12px !important;}
 html:root body:not(#ax-a):not(#ax-b) .lab-acts-h{color:#0F172A !important;font-size:14px !important;letter-spacing:.1em !important;}
@@ -196,8 +192,6 @@ html:root body:not(#ax-a):not(#ax-b) .lab-act.done .lab-n{background:#10B981 !im
 html:root body:not(#ax-a):not(#ax-b) .lab-act.on{background:#0F172A !important;border-color:#0F172A !important;color:#fff !important;}
 html:root body:not(#ax-a):not(#ax-b) .lab-act.on .lab-n{background:#F59E0B !important;color:#0F172A !important;}
 html:root body:not(#ax-a):not(#ax-b) .lab-ok{font-style:normal;color:#047857;} html:root body:not(#ax-a):not(#ax-b) .lab-act.on .lab-ok{color:#34D399;}
-html:root body:not(#ax-a):not(#ax-b) .lab-main .bd-desk{border:2px solid #F59E0B !important;border-radius:12px !important;}
-html:root body:not(#ax-a):not(#ax-b) .lab-main .bd-top{background:#0F172A !important;}
 /* the activity's brief: title + SKILL ACTIVITY + Your Task + 💡 Tips, the navy Your Case, WHAT TO DO, the tool buttons */
 html:root body:not(#ax-a):not(#ax-b) .bd-login.ax-brief{text-align:left !important;width:min(980px,100%) !important;padding:18px 24px !important;border:1px solid #CBD5E1;border-radius:12px !important;}
 .ax-bhead{display:flex;align-items:flex-start;gap:12px;padding-bottom:10px;border-bottom:1px solid #E2E8F0;margin-bottom:12px;}
