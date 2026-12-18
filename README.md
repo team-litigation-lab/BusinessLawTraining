@@ -67,7 +67,7 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.
 
 ## Checks
-`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build, the browser smoke, fit and contrast tests, and the Claude grading test (`ai-grade.cjs`, against a stand-in for the Claude API). To run them locally, start a fresh server for each run (it keeps trainee records in memory):
+`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build, the browser smoke, fit, load-fail (a failed read never saves over a trainee's record) and contrast tests, and the Claude grading test (`ai-grade.cjs`, against a stand-in for the Claude API). To run them locally, start a fresh server for each run (it keeps trainee records in memory):
 
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/
