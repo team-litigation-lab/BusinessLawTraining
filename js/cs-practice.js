@@ -372,7 +372,9 @@ window.CS_PRACTICE = {
   // The shuffled order of an order step's items, kept for the run (indices into items).
   function shuffled(r, n){ if(!r.perm || r.perm.length !== n){ const p = [...Array(n).keys()]; for(let i = n - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [p[i], p[j]] = [p[j], p[i]]; } if(p.every((x, i) => x === i) && n > 1) [p[0], p[1]] = [p[1], p[0]]; r.perm = p; } return r.perm; }
 
-  function scoreOf(r){ const e = r.got.reduce((a, g) => a + g[0], 0), w = r.got.reduce((a, g) => a + g[1], 0); return w ? Math.round(100 * e / w) : 0; }
+  // a gate step (st.gate: a Filing Desk decision) answered wrong caps the run at 79, below a pass, whatever else scores
+  const gateMissed = (r) => r.got.some((g) => g && g[2]);
+  function scoreOf(r){ const e = r.got.reduce((a, g) => a + g[0], 0), w = r.got.reduce((a, g) => a + g[1], 0), s = w ? Math.round(100 * e / w) : 0; return gateMissed(r) ? Math.min(s, 79) : s; }
 
   function html(m){
     const sim = simOf(m);
@@ -468,7 +470,7 @@ window.CS_PRACTICE = {
       else if(f.kind === "radio" || f.kind === "checks") ctl = `<div class="pf-opts" role="${f.kind === "radio" ? "radiogroup" : "group"}" aria-label="${E(f.label)}">${f.options.map((o) =>
           `<label><input type="${f.kind === "radio" ? "radio" : "checkbox"}" name="${nm}" value="${E(o)}"${(f.kind === "radio" ? v === o : [].concat(v || []).includes(o)) ? " checked" : ""}${dis} onchange="${on}"> <span>${E(o)}</span></label>`).join("")}</div>`;
       else ctl = `<input id="${nm}" value="${E(v || "")}"${dis} oninput="${on}" spellcheck="false" autocomplete="off"${f.hint ? ` placeholder="${E(f.hint)}"` : ""}>`;
-      const fb = done && !ok ? `<div class="px-fb bad">✗ Expected: <b>${E(shown(f))}</b>.${f.why ? " " + E(f.why) : ""}</div>` : "";   // a right field just turns green
+      const fb = done && !ok ? `<div class="px-fb bad">✗ Expected: <b>${E(shown(f))}</b>${/\.$/.test(shown(f)) ? "" : "."}${f.why ? " " + E(f.why) : ""}</div>` : "";   // a right field just turns green
       const wide = f.kind === "radio" || f.kind === "checks" || f.wide;
       return `${f.sec ? `<div class="pf-sec">${E(f.sec)}</div>` : ""}<div class="pf-row${wide ? " pf-wide" : ""}${done ? (ok ? " ok" : " bad") : ""}"><label class="pf-l"${wide ? "" : ` for="${nm}"`}>${done ? (ok ? "✅ " : "✗ ") : ""}${E(f.label)} <i aria-hidden="true">*</i></label><div class="pf-c">${ctl}${fb}</div></div>`;
     }).join("");
@@ -477,7 +479,24 @@ window.CS_PRACTICE = {
       ${done ? `<p class="pf-sum">${right} of ${st.fields.length} fields right.${st.after ? " " + E(st.after) : ""}</p>${nextBtn(id)}`
         : `<div class="pf-submit"><span>* Required</span><button class="btn btn-primary" type="button" onclick="CSPractice.checkForm('${id}')">${E(st.submit || "Save draft for attorney review")}</button></div>`}`;
   }
-  function fieldOk(f, v){ try{ return new RegExp(f.re, "i").test(tidy(v).replace(/\s*-\s*/g, " - ")); }catch(e){ return false; } }
+  // A date field (its answer is MM/DD/YYYY) also takes the same date written any usual way:
+  // 3/10/27, 03-10-2027, 2027-03-10, Mar. 10, 2027, March 10th, 2027, Wednesday, March 10, 2027, 10 March 2027.
+  const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+  function dateOf(v){
+    let t = String(v || "").toLowerCase().replace(/^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+/, "").replace(/(\d)(st|nd|rd|th)\b/g, "$1").replace(/[–—]/g, "-").trim(), m;
+    const yy = (y) => +y < 100 ? 2000 + +y : +y, ok = (y, mo, d) => mo >= 1 && mo <= 12 && d >= 1 && d <= 31 ? `${y}-${mo}-${d}` : null;
+    if((m = t.match(/^(\d{1,2})\s*[\/.-]\s*(\d{1,2})\s*[\/.-]\s*(\d{2}|\d{4})$/))) return ok(yy(m[3]), +m[1], +m[2]);
+    if((m = t.match(/^(\d{4})\s*[\/.-]\s*(\d{1,2})\s*[\/.-]\s*(\d{1,2})$/))) return ok(+m[1], +m[2], +m[3]);
+    const mon = (w) => MONTHS.indexOf(w.slice(0, 3)) + 1, word = "([a-z]{3,9})\\.?";
+    if((m = t.match(new RegExp(`^${word}\\s+(\\d{1,2}),?\\s+(\\d{4})$`))) && mon(m[1]) && MONTHS[mon(m[1]) - 1] === m[1].slice(0, 3) && ("january february march april may june july august september sept october november december".split(" ").some((n) => n.startsWith(m[1])))) return ok(+m[3], mon(m[1]), +m[2]);
+    if((m = t.match(new RegExp(`^(\\d{1,2})\\s+${word},?\\s+(\\d{4})$`))) && mon(m[2]) && "january february march april may june july august september sept october november december".split(" ").some((n) => n.startsWith(m[2]))) return ok(+m[3], mon(m[2]), +m[1]);
+    return null;
+  }
+  function fieldOk(f, v){
+    try{ if(new RegExp(f.re, "i").test(tidy(v).replace(/\s*-\s*/g, " - "))) return true; }catch(e){}
+    const key = typeof f.answer === "string" && /^\d{2}\/\d{2}\/\d{4}$/.test(f.answer.trim()) ? dateOf(f.answer) : null;
+    return !!key && dateOf(v) === key;
+  }
   function nextBtn(id){ return `<div class="px-next"><button class="btn btn-primary" type="button" onclick="CSPractice.next('${id}')">Next question →</button></div>`; }
 
   function doneHtml(m, sim, r){
@@ -496,7 +515,7 @@ window.CS_PRACTICE = {
     else if(f) f.focus({ preventScroll: false });
     else { const st = el.querySelector(".px-step"); if(st && st.scrollIntoView) st.scrollIntoView({ block: "nearest" }); }
   }
-  function record(id, st, earned){ const r = run(id); r.got[r.at] = [earned, worth(st)]; r.answered = true; }
+  function record(id, st, earned){ const r = run(id), w = worth(st); r.got[r.at] = [earned, w, st.gate && earned < w ? 1 : 0]; r.answered = true; }
   function current(id){ const m = window.moduleById(id), sim = simOf(m); return steps(sim)[run(id).at].st; }
   function finish(id){
     const m = window.moduleById(id), r = run(id), s = scoreOf(r), st = window.state;

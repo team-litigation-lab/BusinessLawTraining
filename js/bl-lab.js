@@ -30,6 +30,8 @@ Object.keys(sims()).forEach((id) => {
   if(!s.desk || id.includes(SEP)) return;
   const core = s.scenarios.filter((x) => !x.filing), fil = s.scenarios.filter((x) => x.filing);
   const acts = core.filter((x) => !x.live).length;
+  // on the Filing Desk every decision (a choice) is a gate: one wrong call caps the run below a pass (cs-practice.js scoreOf)
+  fil.forEach((sc) => sc.steps.forEach((st) => { if(st.t === "choice") st.gate = true; }));
   s.scenarios.forEach((sc, k) => {
     const f = fil.indexOf(sc);
     sims()[id + SEP + k] = { title: sc.title, intro: sc.task, scenarios: [sc],

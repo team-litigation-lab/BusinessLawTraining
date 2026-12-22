@@ -22,7 +22,7 @@ if(!lab || lab.scenarios.some((s) => s.filing)) return;
 const CORP = { re: "^fjord\\s*(&|and)\\s*fern\\s+coffee,?\\s+(inc\\.?|incorporated)$", answer: "Fjord & Fern Coffee, Inc." };
 const OFFICE = { re: "^2216\\s+riverside\\s+(dr|dr\\.|drive)\\b", answer: "2216 Riverside Drive", hint: "Street address" };
 const D = (m, d, y) => `^(0?${m}/0?${d}/${y}|${["", "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"][m]} ${d},? ${y}|${y}\\s*-\\s*0?${m}\\s*-\\s*0?${d})$`;
-const NUM = (n) => "^" + String(n).replace(/(\d)(?=(\d{3})+$)/g, "$1,?") + "$";
+const NUM = (n) => "^" + String(n).replace(/(\d)(?=(\d{3})+$)/g, "$1,?") + "(\\s*shares)?$";
 const LEDGER = "Corporate Records Ledger · training mock-up";
 const STATE_PORTAL = "State Business Portal · training mock-up";
 
@@ -85,7 +85,7 @@ lab.scenarios.push(
 /* ---------------- F2: Statement of Information ---------------- */
 {
   filing: true,
-  title: "File the Statement of Information",
+  title: "Prepare the Statement of Information",
   minutes: 12,
   brief: ["Prepare the corporation's Statement of Information (Form SI-550) for Atty. Ashford's review, and calendar it."],
   task: "It is Tuesday, December 15, 2026. Fjord & Fern's yearly Statement of Information is due, and its filing window is open. Atty. Ashford wants the Statement of Information (Form SI-550) prepared on the state business portal as a draft, from the 📁 Case file, and the deadline calendared. She reviews and submits it: you do not file it.",
@@ -100,7 +100,7 @@ lab.scenarios.push(
       submit: "Save page 1 →",
       fields: [
         { sec: "1. The corporation", label: "Entity number", re: "^4712385$", answer: "4712385", hint: "7 digits", why: "From the last statement on file: the number the state gave the corporation." },
-        Object.assign({ label: "Principal executive office" }, OFFICE, { why: "The office on the intake notes and the last statement. It must be a street address, not a P.O. box." }),
+        Object.assign({ label: "Principal executive office" }, OFFICE, { why: "The office on the last statement on file. It must be a street address, not a P.O. box." }),
         { label: "Type of business", re: "coffee", answer: "Specialty coffee roasting and sales", hint: "A short description", why: "Atty. Ashford's email gives the type of business." },
         { sec: "2. Officers", label: "Chief executive officer", kind: "select", options: ["Annika Lindqvist", "Erik Lindqvist", "Dana Whitcombe", "Priya Raman"], answer: "Annika Lindqvist" },
         { label: "Secretary", kind: "select", options: ["Annika Lindqvist", "Erik Lindqvist", "Dana Whitcombe", "Priya Raman"], answer: "Erik Lindqvist" },
@@ -141,7 +141,7 @@ lab.scenarios.push(
   brief: ["Prepare the federal trademark application for NORTHFERN, intent to use, Classes 30 and 43, for Atty. Ashford to review, sign and file."],
   task: "It is Wednesday, December 16, 2026. Atty. Ashford has reviewed the clearance search and wants the NORTHFERN application drafted in the federal trademark filing system. Prepare it from the 📁 Case file and save it as a draft. Atty. Ashford signs the declaration and files it: you do not.",
   exhibits: [
-    { label: "Email from Atty. Ashford (9:20 a.m.)", content: "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/16/2026 9:20 a.m.\nRe: NORTHFERN - application draft\n\nI've reviewed the clearance search; we're going ahead. Please draft the application:\n- Applicant: the corporation, Fjord & Fern Coffee, Inc., a California corporation, at its office address. Not the Cold Brew LLC: I'll deal with a license separately.\n- Mark: NORTHFERN, the word alone, in standard characters. No logo yet.\n- Two classes, as planned: Class 30 (bottled coffee beverages) and Class 43 (cafe services). Nothing has been sold under the name, so no specimens.\n- Pick the identifications from the ID Manual. I don't want surcharges.\n\nSave it as a draft and send me the fee total. I'll sign the declaration and file." },
+    { label: "Email from Atty. Ashford (9:20 a.m.)", content: "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/16/2026 9:20 a.m.\nRe: NORTHFERN - application draft\n\nI've reviewed the clearance search; we're going ahead. Please draft the application:\n- Applicant: the corporation, Fjord & Fern Coffee, Inc., a California corporation, at its office, 2216 Riverside Drive, Los Angeles, CA 90039. Not the Cold Brew LLC: I'll deal with a license separately.\n- Mark: NORTHFERN, the word alone, in standard characters. No logo yet.\n- Two classes, as planned: Class 30 (bottled coffee beverages) and Class 43 (cafe services). Nothing has been sold under the name, so no specimens.\n- Pick the identifications from the ID Manual. I don't want surcharges.\n\nSave it as a draft and send me the fee total. I'll sign the declaration and file." },
     { label: "Email from Annika Lindqvist", content: "From: Annika Lindqvist\nTo: Legal Assistant\nDate: 12/16/2026 10:05 a.m.\nRe: NORTHFERN\n\nTwo things! The bottle printer needs the label art by Friday, so can I put the (R) after NORTHFERN now that we're filing? And Marco wants to do a NORTHFERN energy drink next year. Can you add the energy drink class while you're at it? Thanks!" },
     { label: "USPTO filing notes (firm checklist)", content: "Filing basis: 1(a) use in commerce / 1(b) intent to use\nBase application fee (filed on or after 01/18/2025): $350 per class\nSurcharges per class: insufficient information $100; free-form text ID $200; each extra 1,000 characters $200\n1(b) after allowance: Statement of Use $150 per class, or a six-month extension $125 per class\nPost-registration: Section 8 between years 5 and 6; Section 9 renewal every 10 years; Section 15 optional" }
   ],
@@ -169,9 +169,9 @@ lab.scenarios.push(
       ] },
     { t: "choice", q: "Annika asks whether she can print the (R) on the labels now, and to add an energy-drink class. What do you do?",
       options: [
-        { a: "Leave the draft as Atty. Ashford instructed, tell Annika she will answer both questions, and send them to her right away, noting the printer's Friday deadline", ok: true, fb: "Right. When a mark may carry the registration symbol, and whether to claim another class, are legal calls. Atty. Ashford already said she'd answer the (R) question; you log both and flag the deadline." },
+        { a: "Leave the draft as Atty. Ashford instructed, tell Annika she will answer both questions, and send them to her right away, noting the printer's Friday deadline", ok: true, fb: "Right. When a mark may carry the registration symbol, and whether to claim another class, are legal calls. The (R) question is Atty. Ashford's to answer; you log both and flag the deadline." },
         { a: "Add Class 32 to the draft and tell Annika the (R) is fine once it's filed", ok: false, fb: "Both are legal calls for the attorney. Changing the classes changes the fee and the claim, and the advice about the (R) is not yours to give." },
-        { a: "Tell Annika she can't use the (R) until the mark is registered, and leave the class out", ok: false, fb: "Even if that's the usual rule, it's legal advice. Atty. Ashford said she'd answer the (R) question herself." },
+        { a: "Tell Annika she can't use the (R) until the mark is registered, and leave the class out", ok: false, fb: "Even if that's the usual rule, it's legal advice. The (R) question is Atty. Ashford's to answer." },
         { a: "Ignore the email until the application is filed", ok: false, fb: "The printer's deadline is Friday. Route the questions to the attorney now." }
       ] },
     { t: "order", q: "For the compliance calendar: put the life of an intent-to-use application in order, after Atty. Ashford files it.",
@@ -207,7 +207,7 @@ lab.scenarios.push(
     { t: "form", portal: "State Apostille Office · Request cover sheet (training mock-up)", host: "apostille.state.example/cover-sheet/los-angeles", form: "Apostille Request Cover Sheet · In person · Los Angeles office",
       q: "Prepare the cover sheet and the fee for tomorrow's counter visit.",
       fields: [
-        { sec: "1. The request", label: "Country where the documents will be used", re: "^mexico$", answer: "Mexico", why: "Banorte and Mexican counsel are in Guadalajara. Mexico is a Hague Apostille Convention country, so the apostille route applies." },
+        { sec: "1. The request", label: "Country where the documents will be used", re: "^(m[eé]xico|united mexican states)$", answer: "Mexico", why: "Banorte and Mexican counsel are in Guadalajara. Mexico is a Hague Apostille Convention country, so the apostille route applies." },
         { label: "Number of apostilles", re: "^(2|two)$", answer: "2", hint: "A number", why: "One apostille for each document: the power of attorney and the Secretary's certificate." },
         { label: "Before you go, confirm", kind: "checks", options: ["Each document is the signed original", "Each notarial certificate is in English", "The Mexican consulate has legalized each document", "A photocopy of each is attached for the apostille"], answer: ["Each document is the signed original", "Each notarial certificate is in English"], why: "The office apostilles original notarized documents whose notarization is in English. Consular legalization is only for countries outside the Convention, and photocopies aren't accepted." },
         { sec: "2. Fee", label: "Total fee", kind: "select", options: ["$20", "$40", "$46", "$52"], answer: "$46", why: "$20 per apostille ($40 for two), plus the $6 in-person special handling fee for each different official's signature. One notary signed both: one $6. Total $46." },
