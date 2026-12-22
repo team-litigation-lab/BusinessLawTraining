@@ -266,7 +266,7 @@ const css = document.createElement("style"); css.id = "bl-desk-css"; css.textCon
 .stage-module .px-box:has(.bd-desk){flex:1 1 auto;min-height:0;display:flex;flex-direction:column;}
 .bd-desk .px-q{font-size:16px !important;font-weight:800 !important;line-height:1.35 !important;color:#0F172A !important;text-align:center;}
 .bd-desk .px-opt{font-size:14.5px !important;font-weight:700 !important;line-height:1.3 !important;text-align:center !important;}
-.bd-desk .px-fb,.bd-desk .px-order,.bd-desk .px-order li,.bd-desk .px-meta,.bd-desk .px-kp,.bd-desk .px-sent p,.bd-desk .px-model p{font-size:14px !important;line-height:1.35 !important;font-weight:600 !important;}
+.bd-desk .px-fb,.bd-desk .px-order,.bd-desk .px-order li,.bd-desk .px-meta,.bd-desk .px-kp,.bd-desk .px-sent p,.bd-desk .px-back p,.bd-desk .px-model p{font-size:14px !important;line-height:1.35 !important;font-weight:600 !important;}
 .bd-desk .px-should{font-size:12.5px !important;}
 .bd-done-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
 /* the panel: title and pills, then the two cards */
@@ -350,6 +350,9 @@ html:root body .bd-head h2{margin:0;font:800 clamp(19px,1.1vw + 8px,26px)/1.15 '
 .bd-alert{border:2px solid #F59E0B;border-radius:10px;padding:8px 12px;background:#FFFBEB;} .bd-alert-h{font-weight:900;font-size:15px;margin-bottom:6px;}
 .px-reply textarea{width:100%;font:inherit;font-size:14px;border:1.5px solid #CBD5E1;border-radius:10px;padding:7px 10px;resize:none;}
 .px-sent{background:#EFF6FF;border-radius:10px;padding:8px 12px;margin-top:8px;} .px-sent p{margin:4px 0 0;font-size:14px;}
+.px-back{background:#F1F5F9;border-left:4px solid #0F172A;border-radius:10px;padding:8px 12px;margin-top:8px;} .px-back p{margin:4px 0 0;font-size:14px;color:#0F172A;}
+.px-ai{background:#FFFBEB !important;color:#78350F !important;border:1px solid #F59E0B !important;}
+.px-reading{color:#1E293B;font-weight:700;} .px-via{color:#475569;font-size:12.5px !important;margin:6px 0 0;}
 .px-kp{list-style:none;margin:8px 0 0;padding:0;font-size:14px;display:flex;flex-direction:column;gap:3px;} .px-kp li.ok{color:#065F46;} .px-kp li.bad{color:#991B1B;}
 .px-model{margin-top:6px;font-size:14px;} .px-model summary{cursor:pointer;font-weight:800;color:#0F172A;}
 /* the brief and the end of a run, on the panel */

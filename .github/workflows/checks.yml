@@ -40,3 +40,8 @@ jobs:
           node .github/scripts/smoke.cjs http://localhost:8787/
           node .github/scripts/fit.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/
+          # 🤖 Claude grading of the Live Shift replies, against a stand-in for the Claude API (no real key, no real call)
+          MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal ANTHROPIC_API_KEY=ci-key CLAUDE_API_URL=http://localhost:8799 node .github/scripts/server.mjs 8788 &
+          PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8789 &
+          for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8788/ && curl -sf -o /dev/null http://localhost:8789/ && break; sleep 1; done
+          node .github/scripts/ai-grade.cjs http://localhost:8788/ http://localhost:8789/ 8799

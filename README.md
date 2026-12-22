@@ -29,6 +29,7 @@ Every page fits one screen with no scrolling at 1280×720 and up (`.github/scrip
 - **Practice Lab:** each day has 5 activities on one client file at the fictional Ashford Business Law Group in Los Angeles, supervised by Atty. Victoria Ashford, plus a ▶ **Live Shift**. Each activity takes about 10 minutes and mixes single-choice, select-all and ordering tasks.
   - **Legal Desk** (`js/bl-desk.js`): every activity runs on the firm's workstation. Atty. Ashford's assignment comes as a chat, and each exhibit opens in its own app (Mail, Matter File, State Portal, Court, Messages, Documents), with the task beside it.
   - **Live Shift** (`liveShift` in `content/dayN.json`): 5 timed events arrive through the day (a call, a text, an email, a portal notice, a calendar alert). For each, the trainee makes the call and writes the reply. Scoring per event: 60 for the right call, 30 for the reply's key points and 10 for answering in time. A model reply is shown afterwards.
+    - 🤖 **Claude reads the reply** when the Worker has `ANTHROPIC_API_KEY`. It decides which key points the reply makes by meaning (not by matching words), adds a line of feedback, and answers back as the person written to. The scoring above does not change. When Claude can't answer (no key, an error or a refusal), the keyword check grades the reply as before. The code is `claudeGrade` in `worker.js` (`POST /api/ai/grade`) and `sendReply` in `js/cs-practice.js`.
   - The page (`js/bl-lab.js`) lists the activities with each one's best. Each activity is started, graded and run again on its own. The lab's score (out of 100) is the average of the activities' bests, with one not yet run counting 0; it is what the Scorecard reads.
 - **Knowledge Check:** each day has 20 questions, with feedback on every answer, scored out of 100. The pass mark is 80 on every graded piece.
 - **Legal review:** the slides have been corrected (December 2026). 26 corrections across the five days (Day 1: 6, Day 2: 4, Day 3: 8, Day 4: 7, Day 5: 1) are drawn onto the slide images; each day's `updates` lists what changed, on which slides, with official sources, and the deck marks those slides "Updated". The untouched originals are kept in `assets/slides/original/`. To correct another slide, use the slide-correction steps below.
@@ -59,10 +60,11 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **Storage:** the shared `LSH_KV` namespace, under the `bl:` prefix.
 - **Portal tickets:** only tickets for the Portal topic `BUSINESS LAW` are accepted.
 - **Secrets on the Worker:** `MASTER_ADMIN_PASSWORD`, and `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
+  - Optional: `ANTHROPIC_API_KEY`, for Claude grading of the Live Shift replies. The default model is `claude-opus-5-6`, which needs the Anthropic organization's 30-day data retention; set a `CLAUDE_MODEL` variable to use another model. `/api/version` shows whether the key is set.
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.
 
 ## Checks
-`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit and contrast tests. To run them locally, start a fresh server for each run (it keeps trainee records in memory):
+`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build, the browser smoke, fit and contrast tests, and the Claude grading test (`ai-grade.cjs`, against a stand-in for the Claude API). To run them locally, start a fresh server for each run (it keeps trainee records in memory):
 
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/
