@@ -244,7 +244,8 @@ async function listAll(env, prefix) {
 /* ---------- 🚫 trainees whose access the LSH Training Portal closed (COURSE-PROGRAMS.md on the Portal) ----------
    access:blocked = {ids: {"<trainee id>": {why: "offboarded", name, batch, at, by: "portal", reason, portalUser}}}, written by the
    Portal (functions/_ft-block.js programBlock / programUnblock). A trainee on it leaves every list here (listAll drops every key of
-   theirs) and isn't signed in from a Portal ticket. */
+   theirs), isn't signed in from a Portal ticket, and a session they already hold is refused (401, code access-offboarded) within a
+   minute (blockedIds caches the list for 60 seconds), so the page signs them out. */
 const BLOCK_KEY = "access:blocked";
 const BLOCK_MSG = "Your access to this program has been revoked. Contact your trainer if you believe this is a mistake.";
 let BLOCKED = { at: 0, ids: {} };
@@ -472,6 +473,8 @@ export default {
 
       const tok = secure ? await readToken(env, request) : { role: "a", id: "open-mode" };
       if (!tok) return json({ error: "Sign-in required" }, 401);
+      // 🚫 a trainee whose access the Portal closed is signed out at once: their session is neither renewed nor used again
+      if (tok.role === "t" && (await blockedIds(env))[tok.id]) return json({ error: BLOCK_MSG, code: "access-offboarded" }, 401);
 
       /* ---------- a session that is still in use is renewed before it runs out ----------
          An open page asks for a fresh token every few minutes (each lasts SESSION_IDLE_HOURS, 8 hours), so a session
@@ -495,7 +498,6 @@ export default {
         // and at most AI_DAILY_LIMIT (default 150) replies per trainee per day; past it the keyword check grades.
         if (!secure) return json({ ok: false, reason: "not-configured" });
         if (tok.role === "t") {
-          if ((await blockedIds(env))[tok.id]) return json({ ok: false, reason: "blocked" }, 403);
           const cap = Number(env.AI_DAILY_LIMIT) > 0 ? Number(env.AI_DAILY_LIMIT) : 150, ck = `ai-count:${tok.id}:${new Date().toISOString().slice(0, 10)}`;
           const used = Number(await kv.get(ck)) || 0;
           if (used >= cap) return json({ ok: false, reason: "daily-limit" });

@@ -37,6 +37,8 @@
      (optional) dimsOf: piece => ["pc", …]         a piece's dimensions (default: piece.dims, else read from its name)
      (optional) show: v => "4.5", unit: "1–5", passText: "3.5 / 5"   how a 0–100 score is shown, its column label and the
                                                   pass mark as shown (default: a percentage, "%" and "<pass>%")
+     (optional) dayKey: "…"                        how the day's score is made, for the sheet's key (default: every activity
+                                                  of the day, one not done counting as 0)
    })
    A day may also carry `progress` (a line such as "📚 Slides 12 / 30") and a piece `dims`. And, as Case Management's Scorecard has them (the standard every course follows):
    💬 TRAINER FEEDBACK on each graded piece: a trainer writes it under the piece on the trainee's card (Save); it is kept
@@ -152,7 +154,7 @@ function scoresHtml(rows, mine){
   return `<section class="lsc-sec" id="lsc-scores"><h3>🏅 Scores <span>${rows.length} trainee${rows.length === 1 ? "" : "s"}</span></h3>
     ${mine ? "" : `<p class="lsc-note">Click a trainee for their card. Hover a day for its result and what's left. ${E(passTxt())} passes.</p>`}
     <div class="lsc-wrap"><table class="lsc-t lsc-sheet"><thead>${head}</thead><tbody>${body || `<tr><td colspan="${nCols}" class="lsc-none">No approved trainee in this batch yet.</td></tr>`}</tbody></table></div>
-    <p class="lsc-key">What each column measures: ${D.length ? `Day 1–${E(D[D.length - 1].n)} = the day's score, every activity of the day (one not done counts as 0); its graded pieces are in the trainee's card, 📅 Day scores; ` : ""}Overall = the average of the days; Result = a pass at ${E(passTxt())}.</p></section>`;
+    <p class="lsc-key">What each column measures: ${D.length ? `Day 1–${E(D[D.length - 1].n)} = the day's score, ${E((C && C.dayKey) || "every activity of the day (one not done counts as 0)")}; its graded pieces are in the trainee's card, 📅 Day scores; ` : ""}Overall = the average of the days; Result = a pass at ${E(passTxt())}.</p></section>`;
 }
 /* 📐 the rubric: the Case Management rubric's four dimensions unless the course gives its own */
 const DIMS = () => (C && C.dims) || [

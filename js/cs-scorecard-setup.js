@@ -52,6 +52,8 @@ window.CSScoreSetup = { compute };
 LSHScorecard.setup({
   course: COURSE().title,
   pass: CSScore.PASS,
+  // CSScore's day score is the average of the pieces graded so far; a piece not done yet waits, and the day isn't Passed until every one is
+  dayKey: `the average of the activities graded so far (one not done yet isn't averaged in, and the day can't be Passed until it is done at ${CSScore.PASS} or more)`,
   days: () => COURSE().days.map((d) => ({ n: d.day, title: d.title })),
   keys: (id) => ["progress:" + id],
   compute,

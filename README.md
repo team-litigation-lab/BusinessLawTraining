@@ -59,6 +59,8 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **Worker:** the Cloudflare Worker is `businesslawtraining` (`wrangler.json`). Workers Builds deploys every push to `main`.
 - **Storage:** the shared `LSH_KV` namespace, under the `bl:` prefix.
 - **Portal tickets:** only tickets for the Portal topic `BUSINESS LAW` are accepted.
+- **Addresses and the Back button:** each page opened has an address (`#/dashboard`, `#/day/2`, `#/player/2`, `#/lab/3`, `#/scorecard`…), so the browser's Back and Forward move through the course and an address opens its page once signed in. A lesson's steps are one entry: Forward returns to the step you left (`remember` / `applyRoute` in `index.html`).
+- **Access closed on the Portal** (`access:blocked`): the trainee can't sign in again, leaves every list, and a session they already hold is refused (401, `access-offboarded`) at their next save or session renewal, so the page signs them out with the reason.
 - **Secrets on the Worker:** `MASTER_ADMIN_PASSWORD`, and `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
   - Optional: `ANTHROPIC_API_KEY`, for Claude grading of the Live Shift replies. The default model is `claude-opus-5-6`, which needs the Anthropic organization's 30-day data retention; set a `CLAUDE_MODEL` variable to use another model. `/api/version` shows whether the key is set. Claude grades only in secure mode, never for a blocked trainee, and at most `AI_DAILY_LIMIT` (a variable, default 150) replies per trainee per day; beyond that the keyword check grades.
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.

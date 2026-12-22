@@ -174,6 +174,14 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
       if (!s || s.type !== 'module' || s.module.id !== m.id || (s.slide != null && s.slide !== 0)) bad.push(`Day ${d.day} ${m.id} opened step ${state.step}`); }
     return bad; });
   assert.deepEqual(wrongStep, [], 'every module shortcut opens its module');
+  // ⬅ the browser's Back and Forward move through the course's pages (not out of the course), and an address opens its page
+  await a.evaluate(() => goto('dashboard')); await a.evaluate(() => goto('day', 2)); await a.evaluate(() => { state.step = 3; goto('player'); });
+  await a.goBack(); await a.waitForTimeout(200);
+  assert.equal(await a.evaluate(() => state.view + location.hash), 'day#/day/2', 'Back from a lesson returns to its day');
+  await a.goBack(); await a.waitForTimeout(200);
+  assert.equal(await a.evaluate(() => state.view), 'dashboard', 'Back again returns to the Dashboard');
+  await a.goForward(); await a.goForward(); await a.waitForTimeout(200);
+  assert.equal(await a.evaluate(() => state.view + ' ' + state.step), 'player 3', 'Forward returns to the lesson at its step');
   await a.click('.nav button:has-text("Dashboard")'); await a.waitForSelector('.day-card'); await a.click('#day-1 .module-start-btn'); await a.waitForSelector('.obj-list');
   await a.click('.stage-bar .btn-primary'); await a.waitForSelector('.stage-agenda');
   // 🖥 Presenter view: the trainer's notes and the speaker's notes, in a second window that follows the lesson.

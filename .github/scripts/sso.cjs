@@ -50,7 +50,7 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   // The Portal's contract (COURSE-PROGRAMS.md): a trainee ticket works once, a ticket made for another program is refused,
   // and a trainee on access:blocked is signed in no more and leaves every list.
   const tT = ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'BUSINESS LAW', exp: exp() });
-  r = await call(base, '/api/auth/portal', { ticket: tT }); assert.equal(r.status, 200, JSON.stringify(r.j));
+  r = await call(base, '/api/auth/portal', { ticket: tT }); assert.equal(r.status, 200, JSON.stringify(r.j)); const samTok = r.j.token;
   r = await call(base, '/api/auth/portal', { ticket: tT }); assert.equal(r.j.code, 'used', 'a trainee ticket works once');
   r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'HEALTH SUBRO', exp: exp() }) });
   assert.equal(r.status, 401); assert.equal(r.j.code, 'audience', 'a ticket for another program is refused');
@@ -61,6 +61,11 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   assert.equal(r.status, 403); assert.equal(r.j.code, 'access-offboarded', 'a blocked trainee is refused');
   r = await call(base, '/api/storage/list', { prefix: 'trainee:' }, aTok);
   assert.ok(!JSON.stringify(r.j).includes('sam-lee--b100926'), 'a blocked trainee leaves the lists');
+  // ...and the session they already hold ends: not renewed, not used
+  r = await call(base, '/api/auth/refresh', {}, samTok);
+  assert.equal(r.status, 401); assert.equal(r.j.code, 'access-offboarded', "a blocked trainee's session isn't renewed");
+  r = await call(base, '/api/storage/get', { key: 'progress:sam-lee--b100926' }, samTok);
+  assert.equal(r.status, 401, "a blocked trainee's session reads nothing more");
   store.delete('bl:access:blocked');
 
   r = await call(base, '/api/auth/trainee', { name: 'Jane Doe', batch: 'B100926' });

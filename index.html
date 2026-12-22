@@ -652,7 +652,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/bl-bold.css?v=2026.12.03b">   <!-- 🔠 big and bold: the LSH type standard -->
 <link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04b">   <!-- 🎨 LSH Nexus: the master design tokens (presentation only) -->
 <link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.22a">   <!-- 🎓 LSH Academy: the locked UI architecture (tokens, the four views) -->
-<script src="/js/portal-gate.js?v=2026.12.22a"></script>
+<script src="/js/portal-gate.js?v=2026.12.22b"></script>
 <script src="/js/cs-decks.js?v=2026.12.04b"></script>
 <script src="/js/bl-takeaways.js?v=2026.12.09a"></script>   <!-- 💡 each section's key points: the slides' Key Takeaway callout -->
 <script src="/js/cs-practice.js?v=2026.12.22b"></script>
@@ -662,9 +662,9 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
 <script src="/js/cs-course.js?v=2026.12.04b"></script>
-<script src="/js/lsh-scorecard.js?v=2026.12.03-blue"></script>   <!-- 🏅 the standard LSH Scorecard (EA / PA) -->
+<script src="/js/lsh-scorecard.js?v=2026.12.22a"></script>   <!-- 🏅 the standard LSH Scorecard (EA / PA) -->
 <script src="/js/lsh-admin-shell.js?v=2026.12.03a"></script>   <!-- 🛡 Admin in the EA / PA sections -->
-<script src="/js/cs-scorecard-setup.js?v=2026.12.03-cmfeat"></script>
+<script src="/js/cs-scorecard-setup.js?v=2026.12.22a"></script>
 <script src="/js/ln-desk-cases.js?v=2026.11.12"></script>
 <style>html.lsh-booting #app{visibility:hidden;}</style>
 <script>document.documentElement.classList.add("lsh-booting");setTimeout(function(){document.documentElement.classList.remove("lsh-booting");},4000);</script>
@@ -679,7 +679,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
    repo) expects of an engine: state, render(), goto(), authStatus(), logout(), setAdminToken(),
    setTraineeToken(), submitLogin() and resumeWhereLeftOff().
    ============================================================ */
-const APP_BUILD = "2026.12.22-1";
+const APP_BUILD = "2026.12.22-2";
 const PORTAL_HOME = "https://cm-training-activity.pages.dev/";
 const LOGO_FULL_SRC = "/js/lsh-logo-dark.png";
 const COURSE = window.LN_COURSE;
@@ -714,6 +714,7 @@ async function api(path, body){
   if(tok) h.Authorization = "Bearer " + tok;
   const r = await fetch(path, {method:"POST", headers:h, body:JSON.stringify(body || {})});
   const j = await r.json().catch(() => ({}));
+  if(r.status === 401 && j.code === "access-offboarded"){ offboarded(j.error); throw new Error(j.error || "Access revoked"); }
   if(r.status === 401 && path.startsWith("/api/storage")){ await logout(); throw new Error("Sign-in required"); }
   if(!r.ok) throw new Error(j.error || ("Request failed (" + r.status + ")"));
   return j;
@@ -735,7 +736,7 @@ async function renewSession(){
       if(left <= 0){ await logout(); return; }                                       // 8 hours with no activity: signed out
       if(left < SESSION_IDLE_MS - SESSION_RENEW_MS || left > SESSION_IDLE_MS){          // not renewed in the last few minutes
         const r = await fetch("/api/auth/refresh", {method:"POST", headers:{"Content-Type":"application/json", Authorization:"Bearer " + tok}, body:"{}"});
-        if(r.status === 401){ await logout(); return; }                              // run out, or the secret changed: sign in again
+        if(r.status === 401){ const j = await r.json().catch(() => ({})); if(j.code === "access-offboarded"){ offboarded(j.error); return; } await logout(); return; }   // run out, blocked, or the secret changed: sign in again
         const j = await r.json().catch(() => ({}));
         if(j.token && (state.adminToken === tok || state.authToken === tok)) set(j.token);
       }
@@ -759,6 +760,15 @@ async function authStatus(){
 function tokenSubject(tok){ const p = String(tok || "").split("."); return p.length === 4 ? decodeURIComponent(p[1]) : ""; }
 function setAdminToken(tok){ state.adminToken = tok || ""; state.isAdmin = !!tok; store(TOKEN_KEYS.admin, state.adminToken); }
 function setTraineeToken(tok){ state.authToken = tok || ""; state.traineeId = tokenSubject(tok); store(TOKEN_KEYS.trainee, state.authToken); }
+// 🚫 the Portal closed this trainee's access: signed out, with the reason on the sign-in screen
+let offboarding = false;
+async function offboarded(msg){
+  if(offboarding) return; offboarding = true;
+  try{ if(window.portalGate && portalGate.say) portalGate.say(msg || "Your access to this program has been revoked. Contact your trainer if you believe this is a mistake.");
+    clearTimeout(saveTimer); saveTimer = null; setAdminToken(""); setTraineeToken("");
+    state.trainee = null; state.traineeId = ""; state.isAdmin = false; state.view = "login"; render(); }
+  finally{ offboarding = false; }
+}
 async function logout(){
   // a step saved in the last moment is sent now, while the token still holds (saveTrainee waits 300ms)
   if(saveTimer && state.traineeId && state.trainee){ clearTimeout(saveTimer); saveTimer = null; try{ await kvSet("trainee:" + state.traineeId, state.trainee); }catch(e){} }
@@ -774,16 +784,62 @@ function toggleMobileNav(){
   const btn = document.querySelector(".mobile-menu-btn");
   if(btn){ btn.setAttribute("aria-expanded", state.mobileNavOpen ? "true" : "false"); btn.firstChild.textContent = state.mobileNavOpen ? "✕" : "☰"; }
 }
-function goto(view, arg){
+function goto(view, arg, fromHistory){
   closeOverlay();
   state.mobileNavOpen = false;
   state.view = view;
   if(view === "day") state.dayNum = Number(arg) || state.dayNum;
   if((view === "day" || view === "player") && !dayByNum(state.dayNum)) state.view = "dashboard";
   if(state.traineeId) store(TOKEN_KEYS.last, JSON.stringify({view: state.view, dayNum: state.dayNum, step: state.step}));
+  if(!fromHistory) remember();
+  if(state.view === "player"){ lastPlayer.dayNum = state.dayNum; lastPlayer.step = state.step; }
   render();
   window.scrollTo(0, 0);
 }
+/* ---------- ⬅ the browser's Back and Forward move through the course ----------
+   Each page opened (the Dashboard, a day's Objectives, its lesson, the Practice Lab, the Scorecard…) is a history entry with an
+   address of its own (#/dashboard, #/day/2, #/player/2, #/lab/3), so Back returns to the page before instead of leaving the
+   course. Steps within a lesson are one entry: the history isn't written per step (browsers limit how often it may be), only as the
+   page changes. Back from a lesson goes to the page you opened it from, and Forward returns to the step you left. */
+const ROUTED = (v) => !["boot", "login", "pendingApproval"].includes(v);
+function routeOf(){
+  const v = state.view, d = state.dayNum;
+  return v === "day" || v === "player" ? `#/${v}/${d}` : v === "lab" ? `#/lab/${state.labDay || 0}` : `#/${v}`;
+}
+const lastPlayer = { dayNum: 0, step: 0 };   // where the lesson on screen is (kept by render, read when its entry is left)
+function remember(){
+  if(!ROUTED(state.view) || !(state.traineeId || state.isAdmin) || !window.history || !history.pushState) return;
+  const entry = { lsh: 1, view: state.view, dayNum: state.dayNum, step: state.step, labDay: state.labDay }, hash = routeOf();
+  try{
+    const cur = history.state && history.state.lsh ? history.state : null;
+    if(!cur) history.replaceState(entry, "", hash);   // the first page of the visit
+    else if(location.hash !== hash){
+      // leaving a lesson: its entry keeps the step reached, so Forward returns to it (one write as the page changes, none per step)
+      if(cur.view === "player" && cur.dayNum === lastPlayer.dayNum) history.replaceState(Object.assign({}, cur, { step: lastPlayer.step }), "", location.hash);
+      history.pushState(entry, "", hash);
+    }
+  }catch(e){}
+}
+// an address typed or followed (#/day/3) opens that page once signed in
+function routeFromHash(){
+  const m = String(location.hash || "").match(/^#\/([A-Za-z]+)(?:\/(\d+))?/); if(!m || !ROUTED(m[1])) return null;
+  const n = m[2] != null ? Number(m[2]) : null;
+  return { view: m[1], dayNum: n, labDay: m[1] === "lab" ? n : undefined };
+}
+function applyRoute(r){
+  if(!r || !(state.traineeId || state.isAdmin) || !ROUTED(r.view)) return false;
+  if(r.view === "admin" && !state.isAdmin) return false;
+  if(r.view === "lab"){ state.labDay = r.labDay != null ? r.labDay : state.labDay; }
+  else if((r.view === "day" || r.view === "player") && r.dayNum){ if(r.dayNum !== state.dayNum && r.step == null) state.step = 0; state.dayNum = r.dayNum; }
+  if(r.view === "player"){   // back to a lesson: the step last reached in it (this visit), else the one its entry kept
+    if(lastPlayer.dayNum === state.dayNum && lastPlayer.dayNum) state.step = lastPlayer.step; else if(r.step != null) state.step = r.step; }
+  goto(r.view, r.view === "day" ? r.dayNum : undefined, true);
+  return true;
+}
+addEventListener("popstate", (e) => {
+  const r = e.state && e.state.lsh ? e.state : routeFromHash();
+  if(r && ROUTED(state.view)) applyRoute(r);
+});
 // The Portal's ticket has already been checked and the Worker has written the trainee's record (approved);
 // this reads it in and opens the dashboard.
 async function submitLogin(){
@@ -795,6 +851,9 @@ async function submitLogin(){
 function resumeWhereLeftOff(){
   state.resumePending = false;
   let last = null; try{ last = JSON.parse(stored(TOKEN_KEYS.last) || "null"); }catch(e){}
+  const r = routeFromHash();
+  if(r && r.view === "player" && last && last.view === "player" && Number(last.dayNum) === r.dayNum) r.step = Number(last.step) || 0;   // a reload keeps the lesson's step
+  if(r && r.view !== "dashboard" && applyRoute(r)) return;
   if(last && last.view === "player" && dayByNum(last.dayNum)){ state.dayNum = last.dayNum; state.step = Math.max(0, Math.min(stepsOf(dayByNum(last.dayNum)).length - 1, Number(last.step) || 0)); goto("player"); }
   else if(last && last.view === "day" && dayByNum(last.dayNum)) goto("day", last.dayNum);
   else goto("dashboard");
@@ -825,7 +884,7 @@ let saveTimer = null;
 function saveTrainee(){
   if(!state.traineeId || !state.trainee) return;
   clearTimeout(saveTimer);
-  saveTimer = setTimeout(() => { saveTimer = null; if(!state.traineeId || !state.trainee) return; kvSet("trainee:" + state.traineeId, state.trainee).catch(() => toast("Couldn't save your progress. Check your connection.")); }, 300);
+  saveTimer = setTimeout(() => { saveTimer = null; if(!state.traineeId || !state.trainee) return; kvSet("trainee:" + state.traineeId, state.trainee).catch(() => { if(state.traineeId) toast("Couldn't save your progress. Check your connection."); }); }, 300);
 }
 function traineeBlocked(){ const t = state.trainee; return !!(t && (t.rejected || t.archived || t.approved === false)); }
 async function loadCourseLinks(){ if(state.secure && !state.adminToken && !state.authToken){ state.courseLinks = {}; return; } try{ state.courseLinks = (await kvGet("settings:course")) || {}; }catch(e){ state.courseLinks = {}; } }
@@ -1151,8 +1210,12 @@ function viewPlayer(){
     body = `<div class="done-box">
       <div class="done-icon">${state.isAdmin || all ? "🎉" : "🧭"}</div>
       <h2>${state.isAdmin ? "End of the day's steps" : all ? `Day ${d.day} is complete` : "Almost there"}</h2>
-      <p>${state.isAdmin ? "Trainees reach this step after every module; their day is recorded as complete here." : all ? `Every module is done and your progress is saved to your account.${window.BLLab ? `</p><p><button class="btn btn-primary" onclick="BLLab.open(${d.day})">🧪 Open the Practice Lab →</button>` : ""}` : "Go through every module first: a module counts as done once you move on from it with Next."}</p>
-      ${d.modules.length > 4 ? `<p class="done-count">${state.isAdmin ? d.modules.length + " modules" : `${dayCount(d)} of ${d.modules.length} modules done`}</p>` : `<ul class="outline">${d.modules.map((m, j) => `<li>${!state.isAdmin && moduleDone(Object.assign({ day: d.day }, m)) ? "✅" : KIND[m.kind].icon} <b>Module ${j + 1}: ${esc(modLabel(m))}</b></li>`).join("")}</ul>`}
+      <p>${state.isAdmin ? "Trainees reach this step after every module; their day is recorded as complete here." : all ? `Every lesson module is done and your progress is saved to your account.${window.BLLab ? `</p><p><button class="btn btn-primary" onclick="BLLab.open(${d.day})">🧪 Open the Practice Lab →</button>` : ""}` : "Go through every module first: a module counts as done once you move on from it with Next."}</p>
+      ${d.modules.length > 4 ? `<p class="done-count">${(() => {   // the lesson modules this page counts, and the Practice Lab on its own line (its own page and track)
+        const isLab = (m) => !!(window.BLLab && BLLab.isLab(m)), les = d.modules.filter((m) => !isLab(m)), lab = d.modules.find(isLab);
+        if(state.isAdmin) return `${les.length} lesson modules${lab ? " and the Practice Lab" : ""}`;
+        const n = les.filter((m) => moduleDone(Object.assign({ day: d.day }, m))).length;
+        return `${n} of ${les.length} lesson modules done${lab ? ` · 🧪 Practice Lab: ${moduleDone(Object.assign({ day: d.day }, lab)) ? "✅ done" : "not finished yet"}` : ""}`; })()}</p>` : `<ul class="outline">${d.modules.map((m, j) => `<li>${!state.isAdmin && moduleDone(Object.assign({ day: d.day }, m)) ? "✅" : KIND[m.kind].icon} <b>Module ${j + 1}: ${esc(modLabel(m))}</b></li>`).join("")}</ul>`}
       ${d.wrapUp ? `<div class="wrap-box"><h3>${esc(d.wrapUp.h)}</h3><p>${esc(d.wrapUp.p)}</p><ol>${d.wrapUp.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>${d.wrapUp.note ? `<p class="wrap-note">📅 ${esc(d.wrapUp.note)}</p>` : ""}</div>` : ""}
       <div class="done-actions"><button class="btn btn-ghost" onclick="goto('dashboard')">Back to the Dashboard</button>${next ? `<button class="btn btn-primary" onclick="goto('day',${next.day})">Day ${next.day} →</button>` : ""}</div>
     </div>`;
@@ -1286,7 +1349,7 @@ let progressTimer = null;
 function saveProgress(){
   if(state.isAdmin || !state.traineeId || !state.progress) return;
   clearTimeout(progressTimer);
-  progressTimer = setTimeout(() => { kvSet("progress:" + state.traineeId, state.progress).catch(() => toast("Couldn't save your work. Check your connection.")); }, 600);
+  progressTimer = setTimeout(() => { if(!state.traineeId) return; kvSet("progress:" + state.traineeId, state.progress).catch(() => { if(state.traineeId) toast("Couldn't save your work. Check your connection."); }); }, 600);
 }
 function saveAnswer(id, j, v){
   if(state.isAdmin || !state.traineeId) return;
@@ -1541,11 +1604,12 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
     if(traineeBlocked()) state.view = "pendingApproval";
   }
   if(state.view === "boot"){
-    if(state.isAdmin) state.view = "dashboard";
+    if(state.isAdmin){ state.view = "dashboard"; applyRoute(routeFromHash()); }   // an address in the bar (#/day/3) opens that page
     else if(state.traineeId){ state.view = "dashboard"; if(state.resumePending && typeof window.resumeWhereLeftOff === "function"){ window.resumeWhereLeftOff(); } }
     else state.view = "login";
   }
   render();
+  remember();   // the first page of the visit is a history entry too, so Back from the next page returns to it
   document.documentElement.classList.remove("lsh-booting");
   // js/portal-gate.js covers the page while a Portal sign-in settles and lifts the cover from the engine's sign-in
   // card. This page goes straight to the dashboard instead, so it lifts the cover itself once the page is drawn.
