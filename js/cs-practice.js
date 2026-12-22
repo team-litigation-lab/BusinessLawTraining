@@ -475,7 +475,7 @@ window.CS_PRACTICE = {
       return `${f.sec ? `<div class="pf-sec">${E(f.sec)}</div>` : ""}<div class="pf-row${wide ? " pf-wide" : ""}${done ? (ok ? " ok" : " bad") : ""}"><label class="pf-l"${wide ? "" : ` for="${nm}"`}>${done ? (ok ? "✅ " : "✗ ") : ""}${E(f.label)} <i aria-hidden="true">*</i></label><div class="pf-c">${ctl}${fb}</div></div>`;
     }).join("");
     const right = done ? st.fields.filter((f, i) => formOk(f, r.input[i])).length : 0;
-    return `<div class="pf">${st.form ? `<div class="pf-head"><b>${E(st.form)}</b>${st.portal ? `<small>${E(st.portal)}</small>` : ""}</div>` : ""}<div class="pf-grid">${rows}</div></div>
+    return `<div class="pf">${st.form ? `<div class="pf-head"><b>${E(st.form)}</b></div>` : ""}<div class="pf-grid">${rows}</div></div>
       ${done ? `<p class="pf-sum">${right} of ${st.fields.length} fields right.${st.after ? " " + E(st.after) : ""}</p>${nextBtn(id)}`
         : `<div class="pf-submit"><span>* Required</span><button class="btn btn-primary" type="button" onclick="CSPractice.checkForm('${id}')">${E(st.submit || "Save draft for attorney review")}</button></div>`}`;
   }
