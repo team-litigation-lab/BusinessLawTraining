@@ -657,7 +657,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <script src="/js/bl-takeaways.js?v=2026.12.09a"></script>   <!-- 💡 each section's key points: the slides' Key Takeaway callout -->
 <script src="/js/cs-practice.js?v=2026.12.22b"></script>
 <script src="/js/bl-practice.js?v=2026.12.04a"></script>
-<script src="/js/bl-desk.js?v=2026.12.22b"></script>   <!-- 🖥 the Legal Desk: the Practice Lab on the firm's workstation, and the ▶ Live Shift -->
+<script src="/js/bl-desk.js?v=2026.12.22c"></script>   <!-- 🖥 the Legal Desk: the Practice Lab on the firm's workstation, and the ▶ Live Shift -->
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
@@ -679,7 +679,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
    repo) expects of an engine: state, render(), goto(), authStatus(), logout(), setAdminToken(),
    setTraineeToken(), submitLogin() and resumeWhereLeftOff().
    ============================================================ */
-const APP_BUILD = "2026.12.22-2";
+const APP_BUILD = "2026.12.22-3";
 const PORTAL_HOME = "https://cm-training-activity.pages.dev/";
 const LOGO_FULL_SRC = "/js/lsh-logo-dark.png";
 const COURSE = window.LN_COURSE;
@@ -829,6 +829,8 @@ function routeFromHash(){
 function applyRoute(r){
   if(!r || !(state.traineeId || state.isAdmin) || !ROUTED(r.view)) return false;
   if(r.view === "admin" && !state.isAdmin) return false;
+  if((r.view === "day" || r.view === "player") && !dayByNum(r.dayNum)) return false;   // #/day/99: no such day
+  if(r.view === "lab" && r.labDay && !dayByNum(r.labDay)) return false;
   if(r.view === "lab"){ state.labDay = r.labDay != null ? r.labDay : state.labDay; }
   else if((r.view === "day" || r.view === "player") && r.dayNum){ if(r.dayNum !== state.dayNum && r.step == null) state.step = 0; state.dayNum = r.dayNum; }
   if(r.view === "player"){   // back to a lesson: the step last reached in it (this visit), else the one its entry kept
@@ -837,8 +839,13 @@ function applyRoute(r){
   return true;
 }
 addEventListener("popstate", (e) => {
-  const r = e.state && e.state.lsh ? e.state : routeFromHash();
+  const typed = !(e.state && e.state.lsh), r = typed ? routeFromHash() : e.state;
   if(r && ROUTED(state.view)) applyRoute(r);
+  // an address typed in the bar: this entry is stamped as the page now open, so the next page is added after it (not
+  // written over it), and an address that opens nothing (#/nonsense) gives way to the page still on screen
+  if(typed && ROUTED(state.view) && (state.traineeId || state.isAdmin)){
+    try{ history.replaceState({ lsh: 1, view: state.view, dayNum: state.dayNum, step: state.step, labDay: state.labDay }, "", routeOf()); }catch(err){}
+  }
 });
 // The Portal's ticket has already been checked and the Worker has written the trainee's record (approved);
 // this reads it in and opens the dashboard.
@@ -1211,11 +1218,11 @@ function viewPlayer(){
       <div class="done-icon">${state.isAdmin || all ? "🎉" : "🧭"}</div>
       <h2>${state.isAdmin ? "End of the day's steps" : all ? `Day ${d.day} is complete` : "Almost there"}</h2>
       <p>${state.isAdmin ? "Trainees reach this step after every module; their day is recorded as complete here." : all ? `Every lesson module is done and your progress is saved to your account.${window.BLLab ? `</p><p><button class="btn btn-primary" onclick="BLLab.open(${d.day})">🧪 Open the Practice Lab →</button>` : ""}` : "Go through every module first: a module counts as done once you move on from it with Next."}</p>
-      ${d.modules.length > 4 ? `<p class="done-count">${(() => {   // the lesson modules this page counts, and the Practice Lab on its own line (its own page and track)
+      ${`<p class="done-count">${(() => {   // the lesson modules this page counts, and the Practice Lab on its own line (its own page and track)
         const isLab = (m) => !!(window.BLLab && BLLab.isLab(m)), les = d.modules.filter((m) => !isLab(m)), lab = d.modules.find(isLab);
         if(state.isAdmin) return `${les.length} lesson modules${lab ? " and the Practice Lab" : ""}`;
         const n = les.filter((m) => moduleDone(Object.assign({ day: d.day }, m))).length;
-        return `${n} of ${les.length} lesson modules done${lab ? ` · 🧪 Practice Lab: ${moduleDone(Object.assign({ day: d.day }, lab)) ? "✅ done" : "not finished yet"}` : ""}`; })()}</p>` : `<ul class="outline">${d.modules.map((m, j) => `<li>${!state.isAdmin && moduleDone(Object.assign({ day: d.day }, m)) ? "✅" : KIND[m.kind].icon} <b>Module ${j + 1}: ${esc(modLabel(m))}</b></li>`).join("")}</ul>`}
+        return `${n} of ${les.length} lesson modules done${lab ? ` · 🧪 Practice Lab: ${moduleDone(Object.assign({ day: d.day }, lab)) ? "✅ done" : "not finished yet"}` : ""}`; })()}</p>`}
       ${d.wrapUp ? `<div class="wrap-box"><h3>${esc(d.wrapUp.h)}</h3><p>${esc(d.wrapUp.p)}</p><ol>${d.wrapUp.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>${d.wrapUp.note ? `<p class="wrap-note">📅 ${esc(d.wrapUp.note)}</p>` : ""}</div>` : ""}
       <div class="done-actions"><button class="btn btn-ghost" onclick="goto('dashboard')">Back to the Dashboard</button>${next ? `<button class="btn btn-primary" onclick="goto('day',${next.day})">Day ${next.day} →</button>` : ""}</div>
     </div>`;
