@@ -68,6 +68,8 @@ var secretMissing = false;   // single sign-on is on but this Worker has no PORT
 function esc(t){ return String(t==null?"":t).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 
 window.portalGate = {
+  // a message for the sign-in screen, shown once (a trainee whose access the Portal closed is signed out with it)
+  say: function(m){ notice = String(m || ""); },
   active: function(){ return true; },
   // Headers for the trainee sign-in call: a signed-in trainee's own token lets the Worker renew their session.
   headers: function(){
