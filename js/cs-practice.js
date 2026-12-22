@@ -419,10 +419,14 @@ window.CS_PRACTICE = {
         return `<button class="px-opt${cls}" type="button" ${decided ? "disabled" : `onclick="CSPractice.decide('${id}', ${i})"`}>${E(o)}</button>`; }).join("")}</div>`;
       if(!decided) return opts;
       const call = `<div class="px-fb ${r.input === st.answer ? "ok" : "bad"}">${r.input === st.answer ? "✅ Right call. " : "✗ Not the best call. "}${E(st.why)}</div>`;
+      if(r.sending) return `${call}<div class="px-sent"><span class="px-who">You sent</span><p>${E(r.reply)}</p></div><p class="px-meta px-reading">🤖 Claude is reading your reply…</p>`;
       if(!done) return `${call}<label class="field px-reply"><span>${E(st.reply.prompt)}</span><textarea id="px-${id}-reply" rows="4" spellcheck="true" placeholder="Write it as you would send it."></textarea></label>
         <div class="px-next"><button class="btn btn-primary" type="button" onclick="CSPractice.sendReply('${id}')">Send ➤</button></div>`;
       const hits = r.hits || [];
       return `${call}<div class="px-sent"><span class="px-who">You sent</span><p>${E(r.reply)}</p></div>
+        ${r.back ? `<div class="px-back"><span class="px-who">${E(String(st.from || "").split("·")[0].trim() || "Reply")}</span><p>${E(r.back)}</p></div>` : ""}
+        ${r.fb ? `<div class="px-fb px-ai">🤖 ${E(r.fb)}</div>` : ""}
+        <p class="px-meta px-via">${r.via === "claude" ? "Key points read by Claude" : "Key points checked by keyword (Claude wasn't available)"}</p>
         <ul class="px-kp">${st.reply.keyPoints.map((k, i) => `<li class="${hits[i] ? "ok" : "bad"}">${hits[i] ? "✅" : "✗"} ${E(k.label)}</li>`).join("")}${r.late ? `<li class="bad">⏱ Sent after the ${st.minutes}-minute window</li>` : `<li class="ok">⏱ In time</li>`}</ul>
         <details class="px-model"><summary>A model reply</summary><p>${E(st.reply.model)}</p></details>${nextBtn(id)}`;
     }
@@ -465,6 +469,19 @@ window.CS_PRACTICE = {
     window.saveProgress();
   }
 
+  // 🤖 Claude reads a Live Shift reply: the event, the right call, what to write, its key points and the model reply go
+  // with it. null when Claude can't answer, and the keyword check grades instead.
+  async function claudeReads(st, text){
+    if(typeof window.api !== "function") return null;
+    const call = st.options && st.options[st.answer];
+    const situation = `${st.channel || "message"} from ${st.from || "someone"} at ${st.at || ""}, "${st.subject || ""}":\n${(st.body || []).join("\n")}\n\nThe right call: ${call || ""}\nWhy: ${st.why || ""}`;
+    try{
+      const j = await window.api("/api/ai/grade", { kind: "reply", situation, prompt: st.reply.prompt, points: st.reply.keyPoints.map((k) => k.label), model: st.reply.model, to: st.from, text });
+      const x = j && j.ok && j.results && j.results[0];
+      return x && Array.isArray(x.made) && x.made.length === st.reply.keyPoints.length ? x : null;
+    }catch(e){ return null; }
+  }
+
   window.CSPractice = {
     sims: () => sims(), steps: (sim) => steps(sim), fieldOk, keyHits, run: (id) => run(id),
     html: (m) => `<div class="px-box" id="px-${m.id}">${html(m)}</div>`,
@@ -480,13 +497,21 @@ window.CS_PRACTICE = {
       if(r.pick.length === st.items.length){ r.input = r.pick; record(id, st, r.pick.filter((x, j) => x === j).length); }
       redraw(id); },
     decide(id, i){ const r = run(id); if(r.input !== null && r.input !== undefined) return; r.input = i; redraw(id); },
-    sendReply(id){ const st = current(id), r = run(id), v = ((document.getElementById(`px-${id}-reply`) || {}).value || "").trim();
+    // ➤ Send: the reply goes to Claude (worker.js /api/ai/grade), who says which key points it makes, by meaning, and
+    // answers back as the person written to. Without Claude (no key, offline, an error) the keyword check grades it.
+    async sendReply(id){ const st = current(id), r = run(id), box = document.getElementById(`px-${id}-reply`), v = ((box || {}).value || "").trim();
+      if(r.sending || r.answered) return;
       if(v.length < 12){ window.toast("Write the reply first."); return; }
-      r.reply = v; r.hits = keyHits(st, v); r.late = !!(r.t0 && Date.now() - r.t0 > (st.minutes || 3) * 60000);
+      r.reply = v; r.late = !!(r.t0 && Date.now() - r.t0 > (st.minutes || 3) * 60000); r.sending = true; redraw(id);
+      const ai = await claudeReads(st, v);
+      if(run(id) !== r || current(id) !== st) return;   // the run was reset or moved on while Claude read
+      r.sending = false;
+      if(ai){ r.hits = ai.made; r.fb = ai.feedback; r.back = ai.answer; r.via = "claude"; }
+      else { r.hits = keyHits(st, v); r.fb = ""; r.back = ""; r.via = "keywords"; }
       record(id, st, eventScore(st, r)); redraw(id); },
     unpick(id){ const r = run(id); r.pick = (r.pick || []).slice(0, -1); redraw(id); },
     next(id){ const r = run(id), m = window.moduleById(id), n = steps(simOf(m)).length;
-      r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null; r.reply = null; r.hits = null; r.late = false; r.t0 = 0;
+      r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null; r.reply = null; r.hits = null; r.late = false; r.t0 = 0; r.sending = false; r.fb = ""; r.back = ""; r.via = "";
       if(r.at >= n) finish(id); redraw(id); },
     reset(id){ runs[id] = { at: 0, got: [], answered: false, input: null, started: true }; redraw(id); },
     score: (id) => scoreOf(run(id)),
