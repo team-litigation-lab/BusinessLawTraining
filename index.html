@@ -792,25 +792,32 @@ function goto(view, arg, fromHistory){
   if((view === "day" || view === "player") && !dayByNum(state.dayNum)) state.view = "dashboard";
   if(state.traineeId) store(TOKEN_KEYS.last, JSON.stringify({view: state.view, dayNum: state.dayNum, step: state.step}));
   if(!fromHistory) remember();
+  if(state.view === "player"){ lastPlayer.dayNum = state.dayNum; lastPlayer.step = state.step; }
   render();
   window.scrollTo(0, 0);
 }
 /* ---------- ⬅ the browser's Back and Forward move through the course ----------
    Each page opened (the Dashboard, a day's Objectives, its lesson, the Practice Lab, the Scorecard…) is a history entry with an
    address of its own (#/dashboard, #/day/2, #/player/2, #/lab/3), so Back returns to the page before instead of leaving the
-   course. Steps within a lesson are one entry (stepTo goes through goto, which updates it): Back from a lesson goes to the page you
-   opened it from, and Forward returns to the step you left. */
+   course. Steps within a lesson are one entry: the history isn't written per step (browsers limit how often it may be), only as the
+   page changes. Back from a lesson goes to the page you opened it from, and Forward returns to the step you left. */
 const ROUTED = (v) => !["boot", "login", "pendingApproval"].includes(v);
 function routeOf(){
   const v = state.view, d = state.dayNum;
   return v === "day" || v === "player" ? `#/${v}/${d}` : v === "lab" ? `#/lab/${state.labDay || 0}` : `#/${v}`;
 }
+const lastPlayer = { dayNum: 0, step: 0 };   // where the lesson on screen is (kept by render, read when its entry is left)
 function remember(){
   if(!ROUTED(state.view) || !(state.traineeId || state.isAdmin) || !window.history || !history.pushState) return;
   const entry = { lsh: 1, view: state.view, dayNum: state.dayNum, step: state.step, labDay: state.labDay }, hash = routeOf();
   try{
-    if(history.state && history.state.lsh){ if(location.hash !== hash) history.pushState(entry, "", hash); else history.replaceState(entry, "", hash); }
-    else history.replaceState(entry, "", hash);   // the first page of the visit
+    const cur = history.state && history.state.lsh ? history.state : null;
+    if(!cur) history.replaceState(entry, "", hash);   // the first page of the visit
+    else if(location.hash !== hash){
+      // leaving a lesson: its entry keeps the step reached, so Forward returns to it (one write as the page changes, none per step)
+      if(cur.view === "player" && cur.dayNum === lastPlayer.dayNum) history.replaceState(Object.assign({}, cur, { step: lastPlayer.step }), "", location.hash);
+      history.pushState(entry, "", hash);
+    }
   }catch(e){}
 }
 // an address typed or followed (#/day/3) opens that page once signed in
@@ -824,7 +831,8 @@ function applyRoute(r){
   if(r.view === "admin" && !state.isAdmin) return false;
   if(r.view === "lab"){ state.labDay = r.labDay != null ? r.labDay : state.labDay; }
   else if((r.view === "day" || r.view === "player") && r.dayNum){ if(r.dayNum !== state.dayNum && r.step == null) state.step = 0; state.dayNum = r.dayNum; }
-  if(r.step != null && r.view === "player") state.step = r.step;
+  if(r.view === "player"){   // back to a lesson: the step last reached in it (this visit), else the one its entry kept
+    if(lastPlayer.dayNum === state.dayNum && lastPlayer.dayNum) state.step = lastPlayer.step; else if(r.step != null) state.step = r.step; }
   goto(r.view, r.view === "day" ? r.dayNum : undefined, true);
   return true;
 }
@@ -842,8 +850,10 @@ async function submitLogin(){
 }
 function resumeWhereLeftOff(){
   state.resumePending = false;
-  const r = routeFromHash(); if(r && r.view !== "dashboard" && applyRoute(r)) return;
   let last = null; try{ last = JSON.parse(stored(TOKEN_KEYS.last) || "null"); }catch(e){}
+  const r = routeFromHash();
+  if(r && r.view === "player" && last && last.view === "player" && Number(last.dayNum) === r.dayNum) r.step = Number(last.step) || 0;   // a reload keeps the lesson's step
+  if(r && r.view !== "dashboard" && applyRoute(r)) return;
   if(last && last.view === "player" && dayByNum(last.dayNum)){ state.dayNum = last.dayNum; state.step = Math.max(0, Math.min(stepsOf(dayByNum(last.dayNum)).length - 1, Number(last.step) || 0)); goto("player"); }
   else if(last && last.view === "day" && dayByNum(last.dayNum)) goto("day", last.dayNum);
   else goto("dashboard");
