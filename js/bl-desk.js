@@ -195,7 +195,9 @@ function formStep(m, sim, r, cur, sc, st, inner, pills){
   const id = m.id, d = deskOf(sim), exs = [{ label: "Assignment from " + attyShort(d), chat: true }].concat(sc.exhibits || []), v = view[id] || (view[id] = { si: -1 });
   if(v.si !== cur.si){ v.si = cur.si; v.ex = 0; v.cs = 0; }
   const appOfX = (x) => x.chat ? "chat" : appOf(x);
-  const move = `<div class="bd-q-h">🏛 ${E(st.portal || "Filing portal")}</div><p class="px-q">${E(st.q)}</p>${inner}`;
+  const ICONS = [[/calendar/, "📅"], [/court|e-?fil/, "⚖️"], [/e-?signature/, "✍️"], [/conflict/, "🔎"], [/ledger|stock|share/, "📒"], [/checklist|tracker/, "✅"], [/document|letter|dms|matter/, "📄"], [/legal desk/, "🗂"]];
+  const pn = String(st.portal || "").toLowerCase(), hit = ICONS.find(([re]) => re.test(pn)), icon = hit ? hit[1] : "🏛";   // the portal's kind: a state office keeps 🏛
+  const move = `<div class="bd-q-h">${icon} ${E(st.portal || "Filing portal")}</div><p class="px-q">${E(st.q)}</p>${inner}`;
   return `<div class="bd-desk">${head(sim, pills())}
     <div class="bd-body">${caseFile(sim, sc, exs, v.ex, id, appOfX)}
       ${site(sim, "portal", siteNav(["portal"], "portal", ""), st.portal || "Filing portal", "", move, "", st.host || "filing-portal.training.example/forms")}
