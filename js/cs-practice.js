@@ -418,7 +418,7 @@ window.CS_PRACTICE = {
         const cls = !decided ? "" : i === st.answer ? " ok" : r.input === i ? " bad" : "";
         return `<button class="px-opt${cls}" type="button" ${decided ? "disabled" : `onclick="CSPractice.decide('${id}', ${i})"`}>${E(o)}</button>`; }).join("")}</div>`;
       if(!decided) return opts;
-      const call = `<div class="px-fb ${r.input === st.answer ? "ok" : "bad"}">${r.input === st.answer ? "✅ Right call. " : "✗ Not the best call. "}${E(st.why)}</div>`;
+      const call = `<div class="px-fb ${r.input === st.answer ? "ok" : "bad"}">${r.input === st.answer ? "✅ Right call. " : `✗ Not the best call. The best call: <b>${E(st.options[st.answer])}</b>. `}${E(st.why)}</div>`;
       if(r.sending) return `${call}<div class="px-sent"><span class="px-who">You sent</span><p>${E(r.reply)}</p></div><p class="px-meta px-reading">🤖 Claude is reading your reply…</p>`;
       if(!done) return `${call}<label class="field px-reply"><span>${E(st.reply.prompt)}</span><textarea id="px-${id}-reply" rows="4" spellcheck="true" placeholder="Write it as you would send it."></textarea></label>
         <div class="px-next"><button class="btn btn-primary" type="button" onclick="CSPractice.sendReply('${id}')">Send ➤</button></div>`;

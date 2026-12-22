@@ -60,7 +60,7 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **Storage:** the shared `LSH_KV` namespace, under the `bl:` prefix.
 - **Portal tickets:** only tickets for the Portal topic `BUSINESS LAW` are accepted.
 - **Secrets on the Worker:** `MASTER_ADMIN_PASSWORD`, and `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
-  - Optional: `ANTHROPIC_API_KEY`, for Claude grading of the Live Shift replies. The default model is `claude-opus-5-6`, which needs the Anthropic organization's 30-day data retention; set a `CLAUDE_MODEL` variable to use another model. `/api/version` shows whether the key is set.
+  - Optional: `ANTHROPIC_API_KEY`, for Claude grading of the Live Shift replies. The default model is `claude-opus-5-6`, which needs the Anthropic organization's 30-day data retention; set a `CLAUDE_MODEL` variable to use another model. `/api/version` shows whether the key is set. Claude grades only in secure mode, never for a blocked trainee, and at most `AI_DAILY_LIMIT` (a variable, default 150) replies per trainee per day; beyond that the keyword check grades.
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.
 
 ## Checks

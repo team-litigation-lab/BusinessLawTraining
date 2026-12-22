@@ -131,7 +131,7 @@ window.portalGate = {
       var res = await fetch("/api/auth/admin", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({passphrase:i.value})});
       if(!res.ok){ say("Incorrect password."); return; }
       var j = await res.json();
-      setAdminToken(j.token); state.isAdmin = true; goto("dashboard");
+      setAdminToken(j.token); state.isAdmin = true; loadCourseLinks().then(function(){ goto("dashboard"); });
     }catch(err){ say("Couldn't reach the server. Please try again."); }
   },
   // What the sign-in screen shows. With a Portal ticket it registers the trainee (the engine's own steps) on their way in.

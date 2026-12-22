@@ -167,6 +167,13 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   await a.locator('.lsc-sheet tbody tr', { hasText: 'Ada Lovelace1366' }).click();
   await a.waitForSelector('#lsc-card-ada-lovelace1366--b100926');
   // (no recorded videos in this course yet: the 🎬 unlock list and video links come back when a day gets a video module)
+  // every shortcut to a module (✍️ Knowledge Check, 🔓 Open Lessons) opens that module, though a lesson deck before it takes a step per slide
+  const wrongStep = await a.evaluate(() => { const bad = [];
+    for (const d of LN_COURSE.days) for (const m of d.modules) { if (window.BLLab && BLLab.isLab(m)) continue;
+      openModule(d.day, m.id); const s = stepsOf(dayByNum(d.day))[state.step];
+      if (!s || s.type !== 'module' || s.module.id !== m.id || (s.slide != null && s.slide !== 0)) bad.push(`Day ${d.day} ${m.id} opened step ${state.step}`); }
+    return bad; });
+  assert.deepEqual(wrongStep, [], 'every module shortcut opens its module');
   await a.click('.nav button:has-text("Dashboard")'); await a.waitForSelector('.day-card'); await a.click('#day-1 .module-start-btn'); await a.waitForSelector('.obj-list');
   await a.click('.stage-bar .btn-primary'); await a.waitForSelector('.stage-agenda');
   // 🖥 Presenter view: the trainer's notes and the speaker's notes, in a second window that follows the lesson.

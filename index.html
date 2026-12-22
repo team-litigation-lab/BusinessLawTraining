@@ -651,13 +651,13 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
 <link rel="stylesheet" href="/css/bl-bold.css?v=2026.12.03b">   <!-- 🔠 big and bold: the LSH type standard -->
 <link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04b">   <!-- 🎨 LSH Nexus: the master design tokens (presentation only) -->
-<link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.11a">   <!-- 🎓 LSH Academy: the locked UI architecture (tokens, the four views) -->
-<script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
+<link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.22a">   <!-- 🎓 LSH Academy: the locked UI architecture (tokens, the four views) -->
+<script src="/js/portal-gate.js?v=2026.12.22a"></script>
 <script src="/js/cs-decks.js?v=2026.12.04b"></script>
 <script src="/js/bl-takeaways.js?v=2026.12.09a"></script>   <!-- 💡 each section's key points: the slides' Key Takeaway callout -->
-<script src="/js/cs-practice.js?v=2026.12.22a"></script>
+<script src="/js/cs-practice.js?v=2026.12.22b"></script>
 <script src="/js/bl-practice.js?v=2026.12.04a"></script>
-<script src="/js/bl-desk.js?v=2026.12.22a"></script>   <!-- 🖥 the Legal Desk: the Practice Lab on the firm's workstation, and the ▶ Live Shift -->
+<script src="/js/bl-desk.js?v=2026.12.22b"></script>   <!-- 🖥 the Legal Desk: the Practice Lab on the firm's workstation, and the ▶ Live Shift -->
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
@@ -679,7 +679,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
    repo) expects of an engine: state, render(), goto(), authStatus(), logout(), setAdminToken(),
    setTraineeToken(), submitLogin() and resumeWhereLeftOff().
    ============================================================ */
-const APP_BUILD = "2026.11.27-17";
+const APP_BUILD = "2026.12.22-1";
 const PORTAL_HOME = "https://cm-training-activity.pages.dev/";
 const LOGO_FULL_SRC = "/js/lsh-logo-dark.png";
 const COURSE = window.LN_COURSE;
@@ -760,6 +760,8 @@ function tokenSubject(tok){ const p = String(tok || "").split("."); return p.len
 function setAdminToken(tok){ state.adminToken = tok || ""; state.isAdmin = !!tok; store(TOKEN_KEYS.admin, state.adminToken); }
 function setTraineeToken(tok){ state.authToken = tok || ""; state.traineeId = tokenSubject(tok); store(TOKEN_KEYS.trainee, state.authToken); }
 async function logout(){
+  // a step saved in the last moment is sent now, while the token still holds (saveTrainee waits 300ms)
+  if(saveTimer && state.traineeId && state.trainee){ clearTimeout(saveTimer); saveTimer = null; try{ await kvSet("trainee:" + state.traineeId, state.trainee); }catch(e){} }
   setAdminToken(""); setTraineeToken("");
   state.trainee = null; state.traineeId = ""; state.isAdmin = false; state.admin.rows = null;
   state.view = "login"; render();
@@ -823,10 +825,10 @@ let saveTimer = null;
 function saveTrainee(){
   if(!state.traineeId || !state.trainee) return;
   clearTimeout(saveTimer);
-  saveTimer = setTimeout(() => { kvSet("trainee:" + state.traineeId, state.trainee).catch(() => toast("Couldn't save your progress. Check your connection.")); }, 300);
+  saveTimer = setTimeout(() => { saveTimer = null; if(!state.traineeId || !state.trainee) return; kvSet("trainee:" + state.traineeId, state.trainee).catch(() => toast("Couldn't save your progress. Check your connection.")); }, 300);
 }
 function traineeBlocked(){ const t = state.trainee; return !!(t && (t.rejected || t.archived || t.approved === false)); }
-async function loadCourseLinks(){ try{ state.courseLinks = (await kvGet("settings:course")) || {}; }catch(e){ state.courseLinks = {}; } }
+async function loadCourseLinks(){ if(state.secure && !state.adminToken && !state.authToken){ state.courseLinks = {}; return; } try{ state.courseLinks = (await kvGet("settings:course")) || {}; }catch(e){ state.courseLinks = {}; } }
 
 /* ---------- the course: days, and each day's steps ---------- */
 const ALL_MODULES = COURSE.days.flatMap((d) => d.modules.map((m) => Object.assign({ day: d.day }, m)));
@@ -951,8 +953,9 @@ function resumeDay(){ const r = resumeTarget(); if(r){ state.dayNum = r.day; sta
 // Opens a module's first step in the day's player.
 function openModule(day, id){
   const d = dayByNum(day); if(!d) return;
-  const i = d.modules.findIndex((m) => m.id === id); if(i < 0) return;
-  state.dayNum = day; state.step = i + 1; goto("player");
+  // the module's first step: a lesson deck takes one step per slide, so a module's step is not its place in the list
+  const i = stepsOf(d).findIndex((s) => s.type === "module" && s.module.id === id); if(i < 0) return;
+  state.dayNum = day; state.step = i; goto("player");
 }
 // The LSH Academy Course Workshop Dashboard, its locked four tiers: ① the hero banner (the LSH logo, the workshop title between
 // gold sparkles, a one-line subtitle); ② the utility and KPI strip, two halves (🧰 Know Your Tools, then five
@@ -1554,7 +1557,7 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
 <script src="/js/ln-deck.js?v=2026.11.26"></script>
 <script src="/js/ln-desk.js?v=2026.11.26-gold"></script>
 <script src="/js/lsh-hero-logo.js?v=2"></script>
-<script src="/js/bl-lab.js?v=2026.12.11b"></script>   <!-- 🧪 the Practice Lab on its own page (the CM / EA PA way), not a step of the deck -->
+<script src="/js/bl-lab.js?v=2026.12.22a"></script>   <!-- 🧪 the Practice Lab on its own page (the CM / EA PA way), not a step of the deck -->
 <script src="/js/bl-onescreen.js?v=2026.12.04a"></script>   <!-- 🖥 one screen, no scrolling: the trainee's Scorecard (Day tabs, scaled to the window) -->
 <script src="/js/bl-academy.js?v=2026.12.10a"></script>   <!-- 🎓 LSH Academy: Knowledge Check / Open Lessons / Switch View, the Batch Sheet -->
     <!-- 🔄 Refresh everyone's Portal and programs: this page reloads the latest version when an LSH admin presses it in the Portal -->
