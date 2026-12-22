@@ -360,7 +360,7 @@ window.CS_PRACTICE = {
   const runs = {};   // module id -> { si, k, got: [[earned, worth] per step], answered, input }
   function simOf(m){ return sims()[m.sim]; }
   function steps(sim){ return sim.scenarios.flatMap((s, si) => s.steps.map((st, k) => ({ si, k, st }))); }
-  function worth(st){ return st.t === "fields" ? st.fields.length : st.t === "order" ? st.items.length : 1; }
+  function worth(st){ return st.t === "fields" || st.t === "form" ? st.fields.length : st.t === "order" ? st.items.length : 1; }
   // A Live Shift reply's key points: which of them the text covers.
   function keyHits(st, text){ const s = " " + tidy(text).toLowerCase() + " "; return st.reply.keyPoints.map((k) => k.any.some((w) => s.includes(String(w).toLowerCase()))); }
   function eventScore(st, r){ const hits = r.hits || [], kp = hits.length ? hits.filter(Boolean).length / hits.length : 0;
@@ -407,6 +407,7 @@ window.CS_PRACTICE = {
           ${done ? `<div class="px-fb ${ok ? "ok" : "bad"}">${ok ? "✅ Right." : "✗ Expected: <span class=\"mono\">" + E(f.answer) + "</span>"}</div>` : ""}`; }).join("")}</div>
         ${done ? nextBtn(id) : `<button class="btn btn-primary" type="button" onclick="CSPractice.checkFields('${id}')">Check</button>`}`;
     }
+    if(st.t === "form") return formHtml(id, r, st);
     if(st.t === "number"){
       const ok = done && Math.abs(r.input - st.answer) <= st.tol;
       return `<label class="field px-num"><span>${st.unit === "$" ? "Amount ($)" : st.unit === "%" ? "Percent (%)" : "Answer"}</span><input id="px-${id}-n" inputmode="decimal" ${done ? `value="${E(r.input)}" disabled` : ""} autocomplete="off"></label>
@@ -438,6 +439,43 @@ window.CS_PRACTICE = {
         <div class="px-opts">${perm.filter((i) => !picked.includes(i)).map((i) => `<button class="px-opt" type="button" onclick="CSPractice.pick('${id}', ${i})">${E(st.items[i])}</button>`).join("")}</div>`;
     }
     return "";
+  }
+  /* 🏛 form: a filing screen, field by field (the Filing Desk, js/bl-filing.js). A field is a text box (re, answer), a
+     drop-down (kind "select") or radio buttons (kind "radio") with options and the answer, or checkboxes (kind "checks")
+     whose answer is every box that should be ticked. Each field counts one point; "why" explains a wrong one. What is
+     typed is kept as a draft, so opening an exhibit in the Case file (which draws the desk again) loses nothing. */
+  const same = (a, b) => tidy(a).toLowerCase() === tidy(b).toLowerCase();
+  function formOk(f, v){
+    if(f.kind === "checks"){ const want = [].concat(f.answer), got = [].concat(v || []); return got.length === want.length && want.every((w) => got.some((g) => same(g, w))); }
+    if(f.kind === "select" || f.kind === "radio") return [].concat(f.answer).some((a) => same(a, v));
+    return fieldOk(f, v || "");
+  }
+  const shown = (f) => [].concat(f.kind === "checks" ? [f.answer.join(" · ")] : f.answer)[0];
+  function readForm(id, st){
+    return st.fields.map((f, i) => {
+      const nm = `px-${id}-f${i}`;
+      if(f.kind === "checks") return [...document.querySelectorAll(`input[name="${nm}"]:checked`)].map((x) => x.value);
+      if(f.kind === "radio"){ const x = document.querySelector(`input[name="${nm}"]:checked`); return x ? x.value : ""; }
+      return (document.getElementById(nm) || {}).value || "";
+    });
+  }
+  function formHtml(id, r, st){
+    const done = r.answered, vals = done ? r.input : (r.draft || []), dis = done ? " disabled" : "", on = `CSPractice.draft('${id}')`;
+    const rows = st.fields.map((f, i) => {
+      const nm = `px-${id}-f${i}`, v = vals[i], ok = done && formOk(f, v);
+      let ctl;
+      if(f.kind === "select") ctl = `<select id="${nm}"${dis} onchange="${on}"><option value="">Choose…</option>${f.options.map((o) => `<option${o === v ? " selected" : ""}>${E(o)}</option>`).join("")}</select>`;
+      else if(f.kind === "radio" || f.kind === "checks") ctl = `<div class="pf-opts" role="${f.kind === "radio" ? "radiogroup" : "group"}" aria-label="${E(f.label)}">${f.options.map((o) =>
+          `<label><input type="${f.kind === "radio" ? "radio" : "checkbox"}" name="${nm}" value="${E(o)}"${(f.kind === "radio" ? v === o : [].concat(v || []).includes(o)) ? " checked" : ""}${dis} onchange="${on}"> <span>${E(o)}</span></label>`).join("")}</div>`;
+      else ctl = `<input id="${nm}" value="${E(v || "")}"${dis} oninput="${on}" spellcheck="false" autocomplete="off"${f.hint ? ` placeholder="${E(f.hint)}"` : ""}>`;
+      const fb = done && !ok ? `<div class="px-fb bad">✗ Expected: <b>${E(shown(f))}</b>.${f.why ? " " + E(f.why) : ""}</div>` : "";   // a right field just turns green
+      const wide = f.kind === "radio" || f.kind === "checks" || f.wide;
+      return `${f.sec ? `<div class="pf-sec">${E(f.sec)}</div>` : ""}<div class="pf-row${wide ? " pf-wide" : ""}${done ? (ok ? " ok" : " bad") : ""}"><label class="pf-l"${wide ? "" : ` for="${nm}"`}>${done ? (ok ? "✅ " : "✗ ") : ""}${E(f.label)} <i aria-hidden="true">*</i></label><div class="pf-c">${ctl}${fb}</div></div>`;
+    }).join("");
+    const right = done ? st.fields.filter((f, i) => formOk(f, r.input[i])).length : 0;
+    return `<div class="pf">${st.form ? `<div class="pf-head"><b>${E(st.form)}</b>${st.portal ? `<small>${E(st.portal)}</small>` : ""}</div>` : ""}<div class="pf-grid">${rows}</div></div>
+      ${done ? `<p class="pf-sum">${right} of ${st.fields.length} fields right.${st.after ? " " + E(st.after) : ""}</p>${nextBtn(id)}`
+        : `<div class="pf-submit"><span>* Required</span><button class="btn btn-primary" type="button" onclick="CSPractice.checkForm('${id}')">${E(st.submit || "Save draft for attorney review")}</button></div>`}`;
   }
   function fieldOk(f, v){ try{ return new RegExp(f.re, "i").test(tidy(v).replace(/\s*-\s*/g, " - ")); }catch(e){ return false; } }
   function nextBtn(id){ return `<div class="px-next"><button class="btn btn-primary" type="button" onclick="CSPractice.next('${id}')">Next question →</button></div>`; }
@@ -483,13 +521,17 @@ window.CS_PRACTICE = {
   }
 
   window.CSPractice = {
-    sims: () => sims(), steps: (sim) => steps(sim), fieldOk, keyHits, run: (id) => run(id),
+    sims: () => sims(), steps: (sim) => steps(sim), fieldOk, formOk, keyHits, run: (id) => run(id),
     html: (m) => `<div class="px-box" id="px-${m.id}">${html(m)}</div>`,
     start(id){ const r = run(id); r.started = true; redraw(id); },
     choose(id, i){ const st = current(id), r = run(id); if(r.answered) return; r.input = i; record(id, st, st.options[i].ok ? 1 : 0); redraw(id); },
     checkFields(id){ const st = current(id), r = run(id); const v = st.fields.map((f, i) => (document.getElementById(`px-${id}-f${i}`) || {}).value || "");
       if(v.some((x) => !x.trim())){ window.toast("Fill in every box first."); return; }
       r.input = v; record(id, st, st.fields.filter((f, i) => fieldOk(f, v[i])).length); redraw(id); },
+    draft(id){ const r = run(id), st = current(id); if(st && st.t === "form" && !r.answered) r.draft = readForm(id, st); },
+    checkForm(id){ const st = current(id), r = run(id); if(r.answered) return; const v = readForm(id, st);
+      if(v.some((x, i) => st.fields[i].kind === "checks" ? !x.length : !String(x).trim())){ window.toast("Fill in every field marked *."); return; }
+      r.input = v; record(id, st, st.fields.filter((f, i) => formOk(f, v[i])).length); redraw(id); },
     checkNumber(id){ const st = current(id), r = run(id), raw = ((document.getElementById(`px-${id}-n`) || {}).value || "").replace(/[$,%\s]/g, "");
       if(raw === "" || isNaN(Number(raw))){ window.toast("Enter a number."); return; }
       r.input = Number(raw); record(id, st, Math.abs(r.input - st.answer) <= st.tol ? 1 : 0); redraw(id); },
@@ -511,7 +553,7 @@ window.CS_PRACTICE = {
       record(id, st, eventScore(st, r)); redraw(id); },
     unpick(id){ const r = run(id); r.pick = (r.pick || []).slice(0, -1); redraw(id); },
     next(id){ const r = run(id), m = window.moduleById(id), n = steps(simOf(m)).length;
-      r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null; r.reply = null; r.hits = null; r.late = false; r.t0 = 0; r.sending = false; r.fb = ""; r.back = ""; r.via = "";
+      r.at++; r.answered = false; r.input = null; r.draft = null; r.pick = null; r.perm = null; r.reply = null; r.hits = null; r.late = false; r.t0 = 0; r.sending = false; r.fb = ""; r.back = ""; r.via = "";
       if(r.at >= n) finish(id); redraw(id); },
     reset(id){ runs[id] = { at: 0, got: [], answered: false, input: null, started: true }; redraw(id); },
     score: (id) => scoreOf(run(id)),

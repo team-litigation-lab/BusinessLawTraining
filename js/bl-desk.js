@@ -10,6 +10,8 @@
        (🎯 Activity a of N, Task k of n, Score so far), then 📁 the Case file on the left (the assignment and every
        exhibit as papers; a click opens one on the desk) and the Legal Desk on the right, a website in a browser window
        (its menu of apps, what is open, and 🎯 Your move under it, where each answer gets its feedback).
+   🗂 The Filing Desk (js/bl-filing.js) puts a filing on the desk: its "form" steps open a mock filing portal in the
+   Legal Desk's window, field by field, with the 📁 Case file beside it to work from.
    The last activity is the ▶ Live Shift (scenario.live): the next morning on the same file. Events arrive one at a time
    (an email, a ringing phone, a chat from the attorney, a text, a calendar or portal alert), each on a clock: the trainee
    makes the call, then writes the reply (js/cs-practice.js grades it: the call, its key points, in time).
@@ -94,14 +96,14 @@ function dots(n, k){ return `<span class="bd-dots" aria-hidden="true">${Array.fr
 function actPill(sim, extra){
   const d = deskOf(sim), sc = sim.scenarios[0];
   if(d.act == null) return `<span class="bd-pill">🎯 ${E(sim.title)}${extra || ""}</span>`;
-  return `<span class="bd-pill">${sc.live ? "▶ Live Shift" : `🎯 Activity ${d.act + 1} of ${d.acts}`} ${dots(d.of, d.act)}${extra || ""}</span>`;
+  return `<span class="bd-pill">${sc.live ? "▶ Live Shift" : d.filing ? `🗂 Filing ${d.act + 1} of ${d.acts}` : `🎯 Activity ${d.act + 1} of ${d.acts}`} ${dots(d.of, d.act)}${extra || ""}</span>`;
 }
 // the Legal Desk, as a website in a browser window: the address bar, the training banner, the site's header, its
 // left-hand menu (one entry per app), what is open, and 🎯 Your move under it
-function site(sim, app, nav, title, body, move, full){
+function site(sim, app, nav, title, body, move, full, form){
   const d = deskOf(sim);
-  return `<section class="bd-site" aria-label="Legal Desk">
-    <div class="bd-site-bar"><i></i><i></i><i></i><span class="bd-site-url">🔒 https://legaldesk.lsh-training.example/${HOST[app] || "home"}</span></div>
+  return `<section class="bd-site${form ? " bd-site-form" : ""}" aria-label="Legal Desk">
+    <div class="bd-site-bar"><i></i><i></i><i></i><span class="bd-site-url">🔒 https://${form ? E(form) : "legaldesk.lsh-training.example/" + (HOST[app] || "home")}</span></div>
     <div class="bd-site-sim">🧪 Training simulation · Not a real firm system · Nothing you enter is sent anywhere</div>
     <div class="bd-site-h"><span class="bd-site-logo">LSH</span><div class="bd-site-n"><b>Legal Desk</b><small>${E(d.firm || "")} · ${E(clientOf(d))}</small></div><span class="bd-site-user">👤 Legal Assistant · training account</span></div>
     <div class="bd-site-b">${nav}<div class="bd-site-main">
@@ -136,22 +138,24 @@ function intro(m, sim, all, prev){
   const d = deskOf(sim);
   if(d.act != null){   // one activity of the lab (js/bl-lab.js): the LSH Academy skill-activity brief, then sign in to the desk
     const sc = sim.scenarios[0], ex = sc.exhibits || [], M = (x) => `<code class="ax-m">${E(x)}</code>`;
-    const todo = sc.live
+    const todo = d.filing
+      ? [`Read the 📁 Case file first: ${ex.map((x) => M(shortLabel(x.label))).join(" · ") || "the attorney's message"}. Every answer comes from it.`, `Fill in each filing screen field by field (${M(sc.steps.length + " tasks")}). Each field is graded when you save the draft, with the reason for any miss.`, `Nothing is filed: the draft goes to ${E(attyShort(d))} for review. Pass mark ${M("80")}; your best run counts.`]
+      : sc.live
       ? [`Read the shift rules: ${(sc.rules || []).length} rules for the morning.`, `${M(sc.steps.length + " events")} arrive one at a time, each on its own clock: make the call, then write the reply.`, `Scored on the call ${M("60")}, the reply's key points ${M("30")} and being in time ${M("10")}; pass mark ${M("80")}.`]
       : [`Read the 📁 Case file first: ${ex.map((x) => M(String(x.label || "").replace(/^Exhibit\s*/i, "Ex. "))).join(" · ") || "the attorney's message"}.`, `Work the ${M(sc.steps.length + " tasks")} in order on the Legal Desk. Each one is graded as you go, out of ${M("100")}.`, `Pass mark ${M("80")}. Your best run counts: run it again to lift it.`];
     const handout = (window.LN_COURSE.days.find((x) => x.day === d.day) || {}).modules, hf = handout && handout.find((x) => x.kind === "files");
     const hlink = hf && (hf.items ? (hf.items[0] || {}).link : hf.link);
     const pills = actPill(sim, ` <b>${sc.live ? `${sc.steps.length} events` : `${sc.steps.length} tasks`}</b>`) + `<span class="bd-pill">${prev ? `Your best: ${prev.best}` : "Not started"}</span>`;
     return `<div class="bd-desk bd-intro">${head(sim, pills)}<div class="bd-intro-b bd-fit"><div class="bd-login ax-brief">
-      <div class="ax-bhead"><div class="ax-bh-t"><span class="ax-badge">${sc.live ? "Live Shift" : "Skill Activity"}</span>
-        <p class="ax-btask">📝 Your Task · ${sc.live ? "the next morning on the same file" : `Activity ${d.act + 1} of ${d.acts} · about ${sc.minutes || 10} minutes`}</p></div>
+      <div class="ax-bhead"><div class="ax-bh-t"><span class="ax-badge">${sc.live ? "Live Shift" : d.filing ? "Filing Desk" : "Skill Activity"}</span>
+        <p class="ax-btask">📝 Your Task · ${sc.live ? "the next morning on the same file" : `${d.filing ? "Filing" : "Activity"} ${d.act + 1} of ${d.acts} · about ${sc.minutes || 10} minutes`}</p></div>
         <button type="button" class="ax-tips" onclick="BLA.tips(${sc.live ? "true" : "false"})">💡 Tips</button></div>
       <div class="ax-case"><span class="ax-case-ic" aria-hidden="true">📁</span><div><b>Your Case · ${E(clientOf(d))}</b><p>${E(sc.task)}</p></div></div>
       <h4 class="ax-todo-h">What to do</h4>
       <ol class="ax-todo">${todo.map((t, k) => `<li><i>${k + 1}</i><span>${t}</span></li>`).join("")}</ol>
       ${prev ? `<p class="bd-meta">Your best so far: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"})</p>` : ""}
       <div class="ax-bact">
-        <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">${sc.live ? "▶ Start the shift" : "🖥 Sign in to the Legal Desk →"}</button>
+        <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">${sc.live ? "▶ Start the shift" : d.filing ? "🏛 Open the filing portal →" : "🖥 Sign in to the Legal Desk →"}</button>
         ${ex.length ? `<button class="btn ax-navy" type="button" onclick="BLA.caseFiles('${m.id}')">📁 Case Files</button>` : ""}
         ${hlink ? `<a class="btn ax-navy" href="${E(hlink)}" target="_blank" rel="noopener">📄 Day ${d.day} Handouts ↗</a>` : ""}
       </div></div></div></div>`;
@@ -171,6 +175,7 @@ function step(m, sim, r, all, cur, sc, st, inner, score){
   const id = m.id, d = deskOf(sim), k = cur.k;
   const pills = (timer) => actPill(sim, ` ${sc.live ? "Event" : "Task"} ${k + 1} of ${sc.steps.length}`) + `<span class="bd-pill bd-pill-s">Score so far: <b>${score}</b></span>${timer || ""}`;
   if(st.t === "event") return eventStep(m, sim, r, sc, st, inner, pills);
+  if(st.t === "form") return formStep(m, sim, r, cur, sc, st, inner, pills);
   // the attorney's assignment comes first (💬 Chat), then each exhibit, in the app it lives in
   const exs = [{ label: "Assignment from " + attyShort(d), chat: true }].concat(sc.exhibits || []), v = view[id] || (view[id] = { si: -1 });
   if(v.si !== cur.si){ v.si = cur.si; v.ex = 0; v.cs = 0; }
@@ -185,6 +190,17 @@ function step(m, sim, r, all, cur, sc, st, inner, score){
     </div></div>`;
 }
 
+// 🏛 a filing screen: the portal takes the whole window (the form, then the Save button); the 📁 Case file stays beside it
+function formStep(m, sim, r, cur, sc, st, inner, pills){
+  const id = m.id, d = deskOf(sim), exs = [{ label: "Assignment from " + attyShort(d), chat: true }].concat(sc.exhibits || []), v = view[id] || (view[id] = { si: -1 });
+  if(v.si !== cur.si){ v.si = cur.si; v.ex = 0; v.cs = 0; }
+  const appOfX = (x) => x.chat ? "chat" : appOf(x);
+  const move = `<div class="bd-q-h">🏛 ${E(st.portal || "Filing portal")}</div><p class="px-q">${E(st.q)}</p>${inner}`;
+  return `<div class="bd-desk">${head(sim, pills())}
+    <div class="bd-body">${caseFile(sim, sc, exs, v.ex, id, appOfX)}
+      ${site(sim, "portal", siteNav(["portal"], "portal", ""), st.portal || "Filing portal", "", move, "", st.host || "filing-portal.training.example/forms")}
+    </div></div>`;
+}
 function eventStep(m, sim, r, sc, st, inner, pills){
   const id = m.id;
   if(!r.t0) r.t0 = Date.now();
@@ -211,10 +227,10 @@ function eventStep(m, sim, r, sc, st, inner, pills){
 function done(m, sim, r, s, prev){
   const pass = s >= 80, d = deskOf(sim);
   if(window.BLLab) window.BLLab.rollUp(m.id);
-  const nextBtn = d.act != null && d.act < d.of - 1 ? `<button class="btn btn-primary" type="button" onclick="BLLab.next(${d.day})">Next: ${d.act + 1 >= d.acts ? "▶ the Live Shift" : `Activity ${d.act + 2}`} →</button>` : "";
+  const nextBtn = d.act != null && d.act < d.of - 1 ? `<button class="btn btn-primary" type="button" onclick="BLLab.next(${d.day})">Next: ${d.filing ? `Filing ${d.act + 2}` : d.act + 1 >= d.acts ? "▶ the Live Shift" : `Activity ${d.act + 2}`} →</button>` : "";
   return `<div class="bd-desk bd-intro">${head(sim, actPill(sim) + `<span class="bd-pill bd-pill-s">Score: <b>${s}</b>/100</span>`)}<div class="bd-intro-b bd-fit"><div class="bd-login">
     <div class="bd-login-logo">${pass ? "🏆" : "📋"}</div><h3>${E(sim.title)}: ${s}/100</h3>
-    <p>${pass ? `Shift complete. ${E(attyShort(d))} would trust you with this file.` : "Go back over the feedback on each task, then run the desk again: aim for 80 or more."}${prev ? ` Your best: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"}).` : ""}</p>
+    <p>${pass && d.filing ? `Draft ready: ${E(attyShort(d))} can review and sign it as it stands.` : pass ? `Shift complete. ${E(attyShort(d))} would trust you with this file.` : "Go back over the feedback on each task, then run the desk again: aim for 80 or more."}${prev ? ` Your best: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"}).` : ""}</p>
     <div class="bd-done-btns"><button class="btn btn-ghost" type="button" onclick="CSPractice.reset('${m.id}')">↻ Run it again</button>${nextBtn}</div></div></div></div>`;
 }
 
@@ -319,6 +335,26 @@ html:root body .bd-head h2{margin:0;font:800 clamp(19px,1.1vw + 8px,26px)/1.15 '
 .bd-view-h{margin:0 0 6px;padding-bottom:4px;border-bottom:2px solid #0F172A;font-size:14px;font-weight:800;color:#1E3A8A;}
 .bd-move{flex:0 1 auto;max-height:calc(100% - 54px);min-height:0;overflow:hidden;}
 /* once a task is answered on a short screen, the move takes the whole pane: the preview above it steps aside for the feedback and Next */
+.bd-site-form .bd-site-view{display:none;} .bd-site-form .bd-move{flex:1 1 auto;max-height:100%;}
+.bd-site-form .bd-snav,.bd-site-form .bd-site-h{display:none;} .bd-site-form .bd-site-b{grid-template-columns:minmax(0,1fr) !important;} @media (min-width:1001px) and (min-height:480px){ .bd-body:has(.bd-site-form){grid-template-columns:minmax(0,.72fr) minmax(0,1.5fr);} }
+.pf{display:flex;flex-direction:column;gap:4px;border:1px solid #CBD5E1;border-radius:10px;background:#fff;padding:8px 12px;margin:2px 0 6px;}
+.pf-head{display:flex;flex-direction:column;border-bottom:2px solid #1E3A8A;padding-bottom:4px;} .pf-head b{font-size:15px;color:#0F172A;} .pf-head small{font-size:12px;color:#475569;font-weight:700;}
+.pf-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 14px;align-items:start;}
+.pf-sec{grid-column:1 / -1;font-size:11.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#1E3A8A;margin-top:4px;}
+.pf-row{display:flex;flex-direction:column;gap:3px;min-width:0;} .pf-row.pf-wide{grid-column:1 / -1;}
+.pf-l{font-size:13px;font-weight:700;color:#0F172A;} .pf-l i{color:#B91C1C;font-style:normal;}
+.pf-c{display:flex;flex-direction:column;gap:4px;min-width:0;}
+.pf-c input:not([type]),.pf-c select{font:inherit;font-size:14px;padding:5px 9px;border:1.5px solid #94A3B8;border-radius:7px;background:#fff;color:#0F172A;width:100%;}
+.pf-c input:not([type]):focus,.pf-c select:focus{outline:none;border-color:#1E3A8A;box-shadow:0 0 0 3px rgba(30,58,138,.18);}
+.pf-c input:disabled,.pf-c select:disabled{background:#F1F5F9;color:#0F172A;opacity:1;}
+.pf-opts{display:flex;flex-wrap:wrap;gap:3px 16px;} .pf-opts label{display:flex;align-items:flex-start;gap:6px;font-size:13.5px;color:#0F172A;cursor:pointer;}
+.pf-opts input{margin-top:3px;accent-color:#1E3A8A;}
+.pf-row.ok .pf-c input:not([type]),.pf-row.ok .pf-c select{border-color:#10B981;background:#ECFDF5;} .pf-row.bad .pf-c input:not([type]),.pf-row.bad .pf-c select{border-color:#DC2626;}
+.pf-row.ok .pf-l{color:#047857;} .pf-row.bad .pf-l{color:#B91C1C;}
+.pf-c .px-fb{margin:0;font-size:12.5px;padding:4px 8px;}
+.pf-submit{display:flex;align-items:center;justify-content:space-between;gap:10px;} .pf-submit span{font-size:12px;color:#64748B;font-weight:700;}
+@media (max-width:700px){ .pf-grid{grid-template-columns:minmax(0,1fr);} }
+.pf-sum{font-weight:800;color:#0F172A;margin:2px 0 6px;}
 @media (max-height:800px){ .bd-site-main:has(.bd-move .px-next) .bd-site-view{display:none;} .bd-site-main:has(.bd-move .px-next) .bd-move{max-height:100%;flex:1 1 auto;}
   /* ...and of the answered options only yours and the right one stay (the others are settled) */
   .bd-move .px-opts:has(.px-opt[disabled]) .px-opt:not(.ok):not(.bad){display:none;} }
@@ -380,7 +416,8 @@ html:root body .bd-head h2{margin:0;font:800 clamp(19px,1.1vw + 8px,26px)/1.15 '
 @media (max-width:1000px), (max-height:479px){
   .bd-site-view.bd-clip::after{display:none;}
   .stage-module:has(.bd-desk) .stage-body{overflow-y:auto !important;}
-  .bd-body{grid-template-columns:minmax(0,1fr);} .bd-site-b{grid-template-columns:minmax(0,1fr);} .bd-snav{flex-direction:row;flex-wrap:wrap;border-right:none;border-bottom:1px solid #E2E8F0;}
+  .bd-body{grid-template-columns:minmax(0,1fr);} .bd-site-b{grid-template-columns:minmax(0,1fr);} .bd-site-view{flex:0 0 auto !important;}   /* a phone scrolls: what is open takes its own height, above 🎯 Your move (never over it) */
+  .bd-snav{flex-direction:row;flex-wrap:wrap;border-right:none;border-bottom:1px solid #E2E8F0;}
   .bd-case-b{max-height:420px;} .bd-site-view,.bd-move,.bd-intro-b{overflow:visible;max-height:none;} .bd-site-user{display:none;}
 }`;
 document.head.appendChild(css);

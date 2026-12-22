@@ -11,6 +11,9 @@
    record the Scorecard reads (js/cs-scorecard.js), with acts {k: best}. Once every activity is graded, the lab module
    is marked done in dayProgress (the Portal's progress and the Steps line read it).
    A day completes on its steps; the Practice Lab is its own track on the Scorecard.
+   🗂 The Filing Desk (scenario.filing, js/bl-filing.js): hands-on filings listed under the day's activities, each
+   graded and saved like one (practice["<lab>--a<k>"]), but not part of the lab's score or its completion, so a lab
+   already finished stays finished. They come after the Live Shift, so the activities keep their numbers.
    Loaded after the page's own script, which it extends: stepsOf, recordStep, agendaHtml, moduleById, moduleDone,
    openModule and render.
    ============================================================ */
@@ -25,10 +28,13 @@ const sims = () => window.CS_PRACTICE || {};
 Object.keys(sims()).forEach((id) => {
   const s = sims()[id];
   if(!s.desk || id.includes(SEP)) return;
-  const acts = s.scenarios.filter((x) => !x.live).length;
+  const core = s.scenarios.filter((x) => !x.filing), fil = s.scenarios.filter((x) => x.filing);
+  const acts = core.filter((x) => !x.live).length;
   s.scenarios.forEach((sc, k) => {
+    const f = fil.indexOf(sc);
     sims()[id + SEP + k] = { title: sc.title, intro: sc.task, scenarios: [sc],
-      desk: Object.assign({}, s.desk, { act: k, acts, of: s.scenarios.length, live: !!sc.live, lab: s.title }) };
+      desk: Object.assign({}, s.desk, f < 0 ? { act: k, acts, of: core.length, live: !!sc.live, lab: s.title }
+        : { act: f, acts: fil.length, of: fil.length, live: false, filing: true, at: k, lab: s.title }) };
   });
 });
 
@@ -74,23 +80,25 @@ window.render = function(){
 /* ---------- the lab's marks ---------- */
 const prog = () => ((window.state || {}).progress || {});
 const actRec = (lab, k) => ((prog().practice || {})[lab.id + SEP + k]) || null;
+const coreKs = (s) => s.scenarios.map((x, k) => k).filter((k) => !s.scenarios[k].filing);   // what the lab's score counts
+const filKs = (s) => s.scenarios.map((x, k) => k).filter((k) => s.scenarios[k].filing);
 function labDone(m, rec){
   if(rec){ const p = window.dayProg(window.dayByNum(m.day), rec); return !!(p.modules && p.modules[m.id]); }
-  const s = sims()[m.sim]; return !!s && s.scenarios.every((x, k) => actRec(m, k));
+  const s = sims()[m.sim]; return !!s && coreKs(s).every((k) => actRec(m, k));
 }
 // the lab's score, from its activities' bests; saved where the Scorecard reads it
 function rollUp(lab){
   const S = window.state; if(!S || S.isAdmin || !S.progress) return;
-  const s = sims()[lab.sim], acts = {}; let runs = 0, at = "";
-  s.scenarios.forEach((x, k) => { const r = actRec(lab, k); if(r){ acts[k] = r.best; runs += r.runs || 0; if((r.at || "") > at) at = r.at; } });
+  const s = sims()[lab.sim], ks = coreKs(s), acts = {}; let runs = 0, at = "";
+  ks.forEach((k) => { const r = actRec(lab, k); if(r){ acts[k] = r.best; runs += r.runs || 0; if((r.at || "") > at) at = r.at; } });
   if(!runs) return;
-  const best = Math.round(s.scenarios.reduce((a, x, k) => a + (acts[k] || 0), 0) / s.scenarios.length);
+  const best = Math.round(ks.reduce((a, k) => a + (acts[k] || 0), 0) / ks.length);
   const px = S.progress.practice = S.progress.practice || {}, was = px[lab.id] || {};
   if(was.best === best && was.runs === runs) return;
   px[lab.id] = { best, last: best, runs, at, sim: lab.sim, acts };
   window.saveProgress();
   const day = window.dayByNum(lab.day);
-  if(s.scenarios.every((x, k) => acts[k] != null) && S.trainee){
+  if(ks.every((k) => acts[k] != null) && S.trainee){
     const dp = S.trainee.dayProgress = S.trainee.dayProgress || {}, p = Object.assign({}, dp[day.day] || {});
     p.modules = Object.assign({}, p.modules || {}, { [lab.id]: true }); dp[day.day] = p; window.saveTrainee();
   }
@@ -108,9 +116,11 @@ function crumb(back, parts, right){
 // the day's activities down the left, with each one's status and the lab score (drawn again when a run finishes)
 function acts(d, lab, k){
   const s = sims()[lab.sim], lp = (prog().practice || {})[lab.id];
-  const list = s.scenarios.map((x, i) => { const r = actRec(lab, i);
-    return `<button type="button" class="lab-act${i === k ? " on" : ""}${r ? " done" : ""}" onclick="BLLab.pick(${d.day},${i})"${i === k ? ` aria-current="step"` : ""}>
-      <span class="lab-n">${r && i !== k ? "✓" : x.live ? "▶" : i + 1}</span><span class="lab-t"><b>${E(x.title)}</b><small class="${r ? (r.best >= 80 ? "lab-ok" : "lab-low") : ""}">${x.live ? "Live Shift · " : ""}${statusOf(r)}</small></span></button>`; }).join("");
+  const row = (i, n) => { const x = s.scenarios[i], r = actRec(lab, i);
+    return `<button type="button" class="lab-act${i === k ? " on" : ""}${r ? " done" : ""}${x.filing ? " lab-fil" : ""}" onclick="BLLab.pick(${d.day},${i})"${i === k ? ` aria-current="step"` : ""}>
+      <span class="lab-n">${r && i !== k ? "✓" : x.live ? "▶" : n}</span><span class="lab-t"><b>${E(x.title)}</b><small class="${r ? (r.best >= 80 ? "lab-ok" : "lab-low") : ""}">${x.live ? "Live Shift · " : ""}${statusOf(r)}</small></span></button>`; };
+  const fk = filKs(s), list = coreKs(s).map((i) => row(i, i + 1)).join("")
+    + (fk.length ? `<div class="lab-fil-h">🗂 Filing Desk <small>hands-on filings · not in the lab score</small></div>` + fk.map((i, j) => row(i, "F" + (j + 1))).join("") : "");
   return `<nav class="lab-acts" aria-label="Day ${d.day}'s activities"><div class="lab-acts-h">Day ${d.day}'s Activities</div>${list}
         <div class="lab-acts-f"><span class="lab-score">Lab score <b>${lp ? lp.best : "—"}</b>${lp ? "/100" : ""} · pass 80</span>
           <button type="button" class="lab-all" onclick="BLLab.home()">🧪 Every activity</button></div></nav>`;
@@ -127,13 +137,13 @@ function page(d){
   const lab = labOf(d);
   if(!lab) return `<div class="empty">Day ${d.day} has no Practice Lab.</div>`;
   const s = sims()[lab.sim], S = window.state;
-  if(sel[d.day] == null){ const k = s.scenarios.findIndex((x, i) => !actRec(lab, i)); sel[d.day] = k < 0 ? 0 : k; }
+  if(sel[d.day] == null){ const k = coreKs(s).find((i) => !actRec(lab, i)); sel[d.day] = k == null ? 0 : k; }
   const k = sel[d.day], vm = window.moduleById(lab.id + SEP + k);
-  const nActs = s.scenarios.filter((x) => !x.live).length;
+  const nActs = s.scenarios.filter((x) => !x.live && !x.filing).length, fk = filKs(s);
   const cur = s.scenarios[k] || {};
   return `<div class="lab-page">
     ${crumb(`<button class="lab-back" type="button" onclick="BLLab.home()">← Back to the Practice Lab</button>`,
-      `Practice Lab · Day ${d.day} · ${cur.live ? "Live Shift" : `Activity ${k + 1} of ${nActs}`} · <b>${E(cur.title || "")}</b>${S.isAdmin ? " · trainer preview (not saved)" : ""}`,
+      `Practice Lab · Day ${d.day} · ${cur.live ? "Live Shift" : cur.filing ? `Filing Desk ${fk.indexOf(k) + 1} of ${fk.length}` : `Activity ${k + 1} of ${nActs}`} · <b>${E(cur.title || "")}</b>${S.isAdmin ? " · trainer preview (not saved)" : ""}`,
       `<button class="lab-ret" type="button" onclick="goto('day',${d.day})">Return to Day ${d.day}</button>`)}
     <div class="lab-body">
       ${acts(d, lab, k)}
@@ -145,8 +155,11 @@ function home(){
   const S = window.state;
   const cols = window.LN_COURSE.days.filter(labOf).map((d) => {
     const lab = labOf(d), s = sims()[lab.sim], lp = (prog().practice || {})[lab.id];
-    const rows = s.scenarios.map((x, i) => { const r = actRec(lab, i);
-      return `<button type="button" class="lab-act${r ? " done" : ""}" onclick="BLLab.go(${d.day},${i})"><span class="lab-n">${r ? "✓" : x.live ? "▶" : i + 1}</span><span class="lab-t"><b>${E(x.title)}</b><small class="${r ? (r.best >= 80 ? "lab-ok" : "lab-low") : ""}">${statusOf(r)}</small></span></button>`; }).join("");
+    const row = (i, n) => { const x = s.scenarios[i], r = actRec(lab, i);
+      return `<button type="button" class="lab-act${r ? " done" : ""}${x.filing ? " lab-fil" : ""}" onclick="BLLab.go(${d.day},${i})"><span class="lab-n">${r ? "✓" : x.live ? "▶" : n}</span><span class="lab-t"><b>${E(x.title)}</b><small class="${r ? (r.best >= 80 ? "lab-ok" : "lab-low") : ""}">${statusOf(r)}</small></span></button>`; };
+    const fk = filKs(s), rows = coreKs(s).map((i) => row(i, i + 1)).join("") + (fk.length ? (() => {   // the Filing Desk as one row here (its filings are listed on the day's lab page)
+      const n = fk.filter((i) => actRec(lab, i)).length, go = fk.find((i) => !actRec(lab, i)), low = fk.some((i) => { const r = actRec(lab, i); return r && r.best < 80; });
+      return `<button type="button" class="lab-act lab-fil${n ? " done" : ""}" onclick="BLLab.go(${d.day},${go == null ? fk[0] : go})"><span class="lab-n">🗂</span><span class="lab-t"><b>Filing Desk · ${fk.length} hands-on filings</b><small class="${n ? (low ? "lab-low" : "lab-ok") : ""}">${n ? `${n} of ${fk.length} done` : "Not started"} · not in the lab score</small></span></button>`; })() : "");
     return `<section class="lab-col"><div class="lab-col-h"><span>Day ${d.day}</span><b>${E(String(s.desk.client || lab.title).split(/[,(]/)[0])}</b><small>Lab score ${lp ? lp.best + "/100" : "—"}</small></div>${rows}</section>`;
   }).join("");
   return `<div class="lab-page lab-home">
@@ -169,7 +182,9 @@ window.BLLab = {
   home(){ window.state.labDay = 0; window.goto("lab"); },
   go(day, k){ sel[day] = k; this.open(day); },
   pick(day, k){ sel[day] = k; window.render(); },
-  next(day){ const d = window.dayByNum(day), lab = labOf(d), n = sims()[lab.sim].scenarios.length; sel[day] = Math.min(n - 1, (sel[day] || 0) + 1); window.render(); },
+  next(day){ const d = window.dayByNum(day), lab = labOf(d), s = sims()[lab.sim], k = sel[day] || 0;
+    const grp = s.scenarios[k] && s.scenarios[k].filing ? filKs(s) : coreKs(s), j = grp.indexOf(k);   // the next one in its own group
+    sel[day] = grp[Math.min(grp.length - 1, j + 1)]; window.render(); },
   rollUp: (id) => { const m = window.moduleById(id); if(m && m.base) rollUp(window.moduleById(m.base)); setTimeout(refreshActs, 0); },
   isLab
 };
@@ -192,6 +207,9 @@ main.main-lab{padding-top:8px !important;padding-bottom:0 !important;max-width:n
 .lab-act.done .lab-n{background:#10B981;color:#fff;} .lab-act.on .lab-n{background:#F59E0B;color:#0F172A;}
 .lab-t{display:flex;flex-direction:column;min-width:0;} .lab-t b{font-size:14px;line-height:1.25;} .lab-t small{font-size:12px;font-weight:700;color:#64748B;}
 .lab-act.on .lab-t small{color:#CBD5E1;} .lab-t small.lab-ok{color:#047857;} .lab-act.on .lab-t small.lab-ok{color:#34D399;} .lab-t small.lab-low{color:#B45309;} .lab-act.on .lab-t small.lab-low{color:#FBBF24;}
+.lab-fil-h{flex:0 0 auto;margin:6px 2px 0;padding-top:6px;border-top:2px solid #F59E0B;font-size:12.5px;font-weight:900;color:#0F172A;letter-spacing:.04em;display:flex;flex-direction:column;}
+.lab-fil-h small{font-size:11px;font-weight:700;color:#64748B;letter-spacing:0;}
+.lab-act.lab-fil .lab-n{font-size:11px;border-radius:7px;}
 .lab-acts-f{margin-top:auto;display:flex;flex-direction:column;gap:6px;padding-top:4px;}
 .lab-score{font-size:12px;color:#475569;font-weight:700;text-align:center;} .lab-score b{font-family:'JetBrains Mono',ui-monospace,monospace;color:#0F172A;font-size:14px;}
 .lab-all{font:inherit;font-size:13px;font-weight:800;color:#1E3A8A;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:9999px;padding:6px;cursor:pointer;} .lab-all:hover{border-color:#F59E0B;}

@@ -30,7 +30,7 @@ async function shift(base, who){
   await p.goto(base + '?ticket=' + encodeURIComponent(ticket({ first: 'Ai', last: who, b: 'B100926', exp: Date.now() + 300000 })));
   await p.waitForSelector('.day-card');
   await p.click('#day-1 .dc-foot'); await p.waitForSelector('.lab-page');
-  await p.click('.lab-act >> nth=-1'); await p.waitForSelector('.bd-login .btn-primary');
+  await p.click('.lab-act:not(.lab-fil):has-text("Live Shift")'); await p.waitForSelector('.bd-login .btn-primary');
   await p.click('.bd-login .btn-primary'); await p.waitForSelector('.bd-q');
   await p.click('.px-opt >> nth=0');
   await p.waitForSelector('textarea[id$="-reply"]');

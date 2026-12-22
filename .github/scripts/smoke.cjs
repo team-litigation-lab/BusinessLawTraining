@@ -52,6 +52,29 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     assert.deepEqual(await p.$$eval('.day-card .mh-day', (els) => els.map((e) => e.textContent.trim())), ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5'], 'the dashboard is Day cards');
     await noSideScroll(p, `${tag} dashboard`);
 
+    // 🗂 the Filing Desk (Day 1): four hands-on filings under the lab's activities; a filing is graded field by field and
+    // saved, and the lab's own score doesn't count it
+    await p.evaluate(() => BLLab.open(1)); await p.waitForSelector('.lab-acts');
+    assert.equal(await p.locator('.lab-act.lab-fil').count(), 4, 'the Filing Desk lists four filings');
+    await p.click('.lab-act.lab-fil >> nth=0'); await p.click('.bd-login .btn-primary'); await p.waitForSelector('.pf');
+    const filing = await p.evaluate(async () => {
+      const id = document.querySelector('.lab-main .px-box').id.slice(3), wait = () => new Promise((r) => setTimeout(r, 50));
+      for (let g = 0; g < 10 && CSPractice.where(id).at < CSPractice.where(id).n; g++) {
+        const st = CSPractice.where(id).step;
+        if (st.t === 'form') { st.fields.forEach((f, i) => { const nm = `px-${id}-f${i}`;
+            if (f.kind === 'radio' || f.kind === 'checks') document.querySelectorAll(`input[name="${nm}"]`).forEach((x) => { x.checked = [].concat(f.answer).includes(x.value); });
+            else document.getElementById(nm).value = i === 0 ? 'wrong' : f.answer; });   // the first text box on page 1 wrong (page 2 opens with radio buttons)
+          CSPractice.checkForm(id); }
+        else if (st.t === 'choice') CSPractice.choose(id, st.options.findIndex((o) => o.ok));
+        await wait(); CSPractice.next(id); await wait();
+      }
+      const px = state.progress.practice || {}, lab = Object.keys(px).find((k) => /-sim$|lab$/.test(k) && !k.includes('--'));
+      return { rec: px[id], lab: lab ? px[lab] : null };
+    });
+    assert.equal(filing.rec && filing.rec.best, 92, 'a filing scores field by field (11 of 12)');
+    assert.equal(filing.lab, null, "a filing doesn't count in the lab's score");
+    await p.evaluate(() => goto('dashboard')); await p.waitForSelector('.day-card');
+
     // ☰ Topics opens the day's outline.
     await p.click('#day-1 .module-topics-btn');
     assert.ok(await p.locator('#overlay .topic-list li').count() > 3, 'Topics lists the day\'s outline');
