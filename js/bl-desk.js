@@ -223,7 +223,7 @@ function fitAll(){
   const room = ROOM();
   document.querySelectorAll(".stage-module .px-box, .lab-main .px-box").forEach((box) => {
     const desk = box.querySelector(".bd-desk");
-    if(desk){ desk.querySelectorAll(".bd-fit:not(.bd-site-view)").forEach((f) => fit(f, room));
+    if(desk){ desk.querySelectorAll(".bd-fit:not(.bd-site-view)").forEach((f) => fit(f, room, null, f.classList.contains("bd-move") ? 0.5 : 0.55));   // 🎯 the move may go a step smaller, so a long answer's last lines stay whole
       // what is open on the desk is a preview: scaled to 80% at the least, then faded at the foot (it is whole in 📁 the Case file)
       desk.querySelectorAll(".bd-site-view").forEach((f) => { fit(f, room, null, 0.8); f.classList.toggle("bd-clip", room && f.scrollHeight > f.clientHeight + 1); });
       // 📁 the Case file scrolls (a stack of papers); it keeps its place across redraws, or brings the open paper into view

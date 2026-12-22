@@ -182,6 +182,14 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   assert.equal(await a.evaluate(() => state.view), 'dashboard', 'Back again returns to the Dashboard');
   await a.goForward(); await a.goForward(); await a.waitForTimeout(200);
   assert.equal(await a.evaluate(() => state.view + ' ' + state.step), 'player 3', 'Forward returns to the lesson at its step');
+  // an address typed in the bar keeps its own entry: the next page goes after it, so Back returns to it
+  await a.evaluate(() => { location.hash = '#/day/3'; }); await a.waitForTimeout(300);
+  assert.equal(await a.evaluate(() => state.view + ' ' + state.dayNum), 'day 3', 'a typed address opens its page');
+  await a.evaluate(() => goto('player')); await a.waitForTimeout(200);
+  await a.goBack(); await a.waitForTimeout(300);
+  assert.equal(await a.evaluate(() => location.hash), '#/day/3', 'Back returns to the typed address');
+  await a.evaluate(() => { location.hash = '#/day/99'; }); await a.waitForTimeout(300);
+  assert.equal(await a.evaluate(() => state.view !== 'boot' && !/99/.test(location.hash)), true, 'an address for no page gives way to the page on screen');
   await a.click('.nav button:has-text("Dashboard")'); await a.waitForSelector('.day-card'); await a.click('#day-1 .module-start-btn'); await a.waitForSelector('.obj-list');
   await a.click('.stage-bar .btn-primary'); await a.waitForSelector('.stage-agenda');
   // 🖥 Presenter view: the trainer's notes and the speaker's notes, in a second window that follows the lesson.
