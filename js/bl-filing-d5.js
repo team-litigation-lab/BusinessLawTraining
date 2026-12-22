@@ -28,7 +28,7 @@ const pad = (n) => String(n).padStart(2, "0");
 /* A date field: accepts 1/21/2027, 01/21/27, 2027-01-21 or January 21, 2027 (dashes reach the regex as " - "). */
 const DATE = (m, d, y) => ({ re: `^(0?${m}/0?${d}/(20)?${y % 100}|${y}\\s*-\\s*0?${m}\\s*-\\s*0?${d}|${MON[m]}\\.?\\s+${d},?\\s+${y})$`, answer: `${pad(m)}/${pad(d)}/${y}`, hint: "MM/DD/YYYY" });
 const CLIENT = { re: "^halvorsen\\s+craft\\s+brewing\\s+co(\\.|mpany)?,?\\s+(llc|l\\.\\s?l\\.\\s?c\\.?)$", answer: "Halvorsen Craft Brewing Co., LLC" };
-const CASE_NO = { re: "^(lasc\\s*(no\\.?)?\\s*)?26\\s*stcv\\s*40192$", answer: "26STCV40192", hint: "Case number" };
+const CASE_NO = { re: "^(lasc\\s*)?(case\\s*)?(no\\.?\\s*)?26\\s*(-\\s*)?stcv\\s*(-\\s*)?40192$", answer: "26STCV40192", hint: "Case number" };
 const FIRM = "Ashford Business Law Group";
 const MATTERS = "Firm matter system · training mock-up";
 const CAL = "Firm calendar · Halvorsen Craft Brewing Co., LLC";
@@ -43,8 +43,8 @@ lab.scenarios.push(
   task: "It is Tuesday, December 1, 2026, 3:00 p.m. Ingrid Halvorsen called this morning and Atty. Ashford will take both matters if conflicts clear. Enter the conflict search in the firm's matter system from the 📁 Case file, handle what it finds, and then open the litigation matter. Atty. Ashford decides whether a conflict clears: you don't.",
   exhibits: [
     { label: "Intake notes (12/01/2026)", content: "ASHFORD BUSINESS LAW GROUP - NEW CLIENT INTAKE\nClient: Halvorsen Craft Brewing Co., LLC (CA LLC)\nContact: Ingrid Halvorsen, managing member (75%)\nOther member: Erik Halvorsen (25%)\nAddress: 1840 E. 7th Street, Los Angeles, CA 90021\n\nMatter A - Lawsuit\nCase: Coastline Can & Closure, Inc. v. Halvorsen Craft Brewing Co., LLC, LASC No. 26STCV40192, Dept. 47 (Stanley Mosk Courthouse)\nServed: 11/23/2026, personal delivery to Ingrid as agent for service\nOpposing party's parent: Meridian Packaging Group, Inc.\nOpposing counsel: Mitchell Brandt, Brandt & Lowe LLP\n\nMatter B - Advisory\nEmployee handbook and harassment prevention policy review before the Pasadena taproom opens (Feb. 2027).\n\nOther names mentioned: the brewery's taproom customers; the City of Pasadena (taproom permits)." },
-    { label: "Email from Atty. Ashford (12/01, 10:40 a.m.)", content: "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/01/2026\nRe: Halvorsen Brewing - new matters\n\nPlease run conflicts today on everyone connected to the Coastline suit before we do anything else. If conflicts clear, open two matters: the Coastline defense (I am responsible attorney) and the handbook review, each with its own engagement letter. Nothing is opened until I have cleared the conflict report." },
-    { label: "Email from Atty. Ashford (12/02, 9:05 a.m.)", content: "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Halvorsen conflicts - cleared\n\nI reviewed the Meridian hit with our general counsel. The 2024 lease review is unrelated and the matter is closed; conflicts are cleared. Please open the Coastline defense matter now, and the handbook review as its own advisory matter." }
+    { label: "Ashford email 12/01", content: "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/01/2026\nRe: Halvorsen Brewing - new matters\n\nPlease run conflicts today on everyone connected to the Coastline suit before we do anything else. If conflicts clear, open two matters: the Coastline defense (I am responsible attorney) and the handbook review, each with its own engagement letter. Nothing is opened until I have cleared the conflict report." },
+    { label: "Ashford email 12/02 (conflicts cleared)", content: "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Halvorsen conflicts - cleared\n\nI reviewed the Meridian hit with our general counsel. The 2024 lease review is unrelated and the matter is closed; conflicts are cleared. Please open the Coastline defense matter now, and the handbook review as its own advisory matter." }
   ],
   steps: [
     { t: "form", portal: MATTERS, host: "matters.firm.example/conflicts/new", form: "New conflict search · Prospective matter: Coastline v. Halvorsen",
@@ -52,10 +52,10 @@ lab.scenarios.push(
       submit: "Run conflict search →",
       fields: [
         Object.assign({ sec: "Client side", label: "Prospective client (legal name)" }, CLIENT, { hint: "Exact legal name", why: "The client is the LLC, by its exact legal name from the intake notes." }),
-        { label: "Client's owners and principals", kind: "checks", options: ["Ingrid Halvorsen", "Erik Halvorsen", "The taproom's customers", "City of Pasadena"], answer: ["Ingrid Halvorsen", "Erik Halvorsen"], why: "The client and its members are searched: Ingrid (75%) and Erik (25%). Customers and a city department are not connected to the suit." },
+        { label: "Client's owners and principals", kind: "checks", options: ["Ingrid Halvorsen", "Erik Halvorsen", "The taproom's customers", "City of Pasadena"], answer: ["Ingrid Halvorsen", "Erik Halvorsen"], why: "The client and its members are searched: Ingrid (75%) and Erik (25%). Customers and the City of Pasadena are not connected to the suit." },
         { sec: "Adverse side", label: "Adverse party", re: "^coastline\\s+can\\s*(&|and)\\s*closure,?\\s+inc\\.?$", answer: "Coastline Can & Closure, Inc.", hint: "Exact legal name", why: "The plaintiff, by its exact name from the case caption." },
         { label: "Adverse party's parent or affiliate", re: "^meridian\\s+packaging\\s+group,?\\s+inc\\.?$", answer: "Meridian Packaging Group, Inc.", why: "Affiliates of the opposing party are searched too: Coastline's parent is Meridian Packaging Group, Inc." },
-        { label: "Opposing counsel (attorney)", re: "^mitchell\\s+brandt$", answer: "Mitchell Brandt" },
+        { label: "Opposing counsel (attorney)", re: "^mitchell\\s+brandt(,?\\s*esq\\.?)?$", answer: "Mitchell Brandt" },
         { label: "Opposing counsel's firm", re: "^brandt\\s*(&|and)\\s*lowe,?\\s+(llp|l\\.l\\.p\\.)$", answer: "Brandt & Lowe LLP" }
       ] },
     { t: "choice", q: "The search returns one hit: a closed 2024 matter, 'Meridian Packaging Group - Warehouse Lease Review', handled by another Ashford attorney. The system offers a 'Mark as cleared' button. What do you do?",
@@ -123,7 +123,7 @@ lab.scenarios.push(
       submit: "Save and route",
       after: "Saved. The draft waits in the Working folder for Atty. Ashford's review and signature.",
       fields: [
-        { label: "File name", re: "^halvorsen(brewing|craftbrewing)?_(lit(igation)?)?engagementletter_draft\\s*0?1_2026\\s*-\\s*12\\s*-\\s*0?3\\.docx$", answer: "HalvorsenBrewing_LitEngagementLetter_Draft1_2026-12-03.docx", hint: "Client_DocType_Version_YYYY-MM-DD.docx", why: "Client, document type, version and the YYYY-MM-DD date, with underscores and no spaces: HalvorsenBrewing_LitEngagementLetter_Draft1_2026-12-03.docx." },
+        { label: "File name", re: "^halvorsen\\w*?_[a-z_]*engagement_?(letter|ltr)[a-z_]*_(draft_?0?1|v0?1)_2026\\s*-\\s*12\\s*-\\s*0?3\\.docx$", answer: "HalvorsenBrewing_LitEngagementLetter_Draft1_2026-12-03.docx", hint: "Client_DocType_Version_YYYY-MM-DD.docx", why: "Client, document type, version and the YYYY-MM-DD date, with underscores and no spaces: HalvorsenBrewing_LitEngagementLetter_Draft1_2026-12-03.docx." },
         { label: "Folder", kind: "select", options: ["Working", "Finalized", "Signed"], answer: "Working", why: "An unreviewed draft goes in Working; Finalized and Signed come after Atty. Ashford's review and the client's signature." },
         { label: "Route to", kind: "select", options: ["Atty. Ashford, for review", "Ingrid Halvorsen, for signature", "Mitchell Brandt, for information"], answer: "Atty. Ashford, for review", why: "The attorney reviews and signs before anything goes to the client." }
       ] }
@@ -158,8 +158,8 @@ lab.scenarios.push(
       submit: "Save to the calendar",
       after: "Saved as 'pending attorney confirmation' and sent to Atty. Ashford.",
       fields: [
-        { label: "Entry title", re: "^halvorsen\\s*-\\s*(hearing\\s*(on|re:?)?\\s*)?(the\\s+)?motion to strike(\\s+hearing)?\\s*-\\s*0?2/18/(20)?27$", answer: "Halvorsen - Motion to Strike Hearing - 02/18/27", hint: "Client - Event - MM/DD/YY", why: "The firm's convention: client, what it is, the date, e.g. 'Halvorsen - Motion to Strike Hearing - 02/18/27'." },
-        Object.assign({ label: "Last day to file and e-serve our papers (check)" }, DATE(1, 21, 2027), { why: "16 court days plus 2 for electronic service = 18 court days before February 18. Counting back and skipping Feb. 15 (Presidents' Day), Feb. 12 (Lincoln Day) and the weekends lands on Thursday, January 21. Our December 23 service is in time." }),
+        { label: "Entry title", re: "^halvorsen\\s*-\\s*(hearing\\s*(on|re:?)?\\s*)?(the\\s+)?(motion to strike|mts)(\\s+(hearing|hrg))?\\s*-\\s*0?2/18/(20)?27(,.*)?$", answer: "Halvorsen - Motion to Strike Hearing - 02/18/27", hint: "Client - Event - MM/DD/YY", why: "The firm's convention: client, what it is, the date, e.g. 'Halvorsen - Motion to Strike Hearing - 02/18/27'." },
+        Object.assign({ label: "Last day to e-serve (and file) our papers (check)" }, DATE(1, 21, 2027), { why: "16 court days plus 2 for electronic service = 18 court days before February 18. Counting back and skipping Feb. 15 (Presidents' Day), Feb. 12 (Lincoln Day) and the weekends lands on Thursday, January 21. Our December 23 service is in time." }),
         Object.assign({ label: "Coastline's opposition due" }, DATE(2, 3, 2027), { why: "9 court days before February 18: Feb. 17, 16, 11, 10, 9, 8, 5, 4, 3 (Feb. 15 and 12 are court holidays). Wednesday, February 3." }),
         Object.assign({ label: "Our reply due" }, DATE(2, 9, 2027), { why: "5 court days before February 18: Feb. 17, 16, 11, 10, 9 (skipping Feb. 15 and 12). Tuesday, February 9." })
       ] },
@@ -197,10 +197,10 @@ lab.scenarios.push(
       q: "Update the CMC entry from the notice of continuance.",
       submit: "Save changes",
       fields: [
-        { label: "Entry title", re: "^halvorsen\\s*-\\s*(cmc|case management conference)\\s*-\\s*0?3/23/(20)?27$", answer: "Halvorsen - CMC - 03/23/27", hint: "Client - Event - MM/DD/YY", why: "Same convention, with the new date: 'Halvorsen - CMC - 03/23/27'." },
+        { label: "Entry title", re: "^halvorsen\\s*-\\s*(continued\\s+)?(cmc|case management conference)\\s*-\\s*0?3/23/(20)?27(,.*)?$", answer: "Halvorsen - CMC - 03/23/27", hint: "Client - Event - MM/DD/YY", why: "Same convention, with the new date: 'Halvorsen - CMC - 03/23/27'." },
         Object.assign({ label: "Date" }, DATE(3, 23, 2027)),
         { label: "Time", kind: "select", options: ["8:30 a.m.", "9:00 a.m.", "1:30 p.m."], answer: "8:30 a.m." },
-        { label: "Where", kind: "radio", options: ["Dept. 47; remote appearance via LACourtConnect permitted", "Dept. 47, in person only", "Dept. 58"], answer: "Dept. 47; remote appearance via LACourtConnect permitted", why: "The notice permits a remote appearance; the standing order allows it for CMCs." },
+        { label: "Where", kind: "radio", options: ["Dept. 47; remote appearance via LACourtConnect permitted", "Dept. 47, in person only", "Dept. 58"], answer: "Dept. 47; remote appearance via LACourtConnect permitted", why: "The notice permits a remote appearance." },
         { label: "The 03/09 entry", kind: "radio", options: ["Moved to the new date (this entry)", "Kept as a backup"], answer: "Moved to the new date (this entry)", why: "One CMC, one entry. A stale 03/09 entry left on the calendar is how someone shows up on the wrong day." }
       ] },
     { t: "form", portal: CAL, host: "legaldesk.lsh-training.example/calendar/edit", form: "Edit entry · Halvorsen - CMC Statement Due - 02/22/27",

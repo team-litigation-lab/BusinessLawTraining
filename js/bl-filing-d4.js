@@ -33,13 +33,13 @@ const CAL = "Firm calendar · Valdivia Provisions, Inc.";
 const UCC = "State UCC Portal · training mock-up";
 const STATE_PORTAL = "State Business Portal · training mock-up";
 const UCC_NO = "22-8841207731";
-const UCC_RE = "^(file\\s*(no\\.?|number)?\\s*)?22\\s*-\\s*8841207731$";
+const UCC_RE = "^(file\\s*(no\\.?|number)?\\s*)?22\\s*-?\\s*8841207731$";
 
 lab.scenarios.push(
 /* ---------------- F1: E-filing the Crestline complaint ---------------- */
 {
   filing: true,
-  title: "E-file the Crestline Complaint",
+  title: "Prepare the Crestline E-Filing",
   minutes: 12,
   brief: ["Set up the e-filing submission for Valdivia Provisions, Inc. v. Crestline Distribution Partners, LLC, for Atty. Ashford to approve."],
   task: "It is Monday, December 7, 2026, 10:00 a.m. The Crestline complaint is final and Atty. Ashford signs it this afternoon. Set up the submission in the firm's e-filing service provider's portal from the 📁 Case file and save it as a draft. Atty. Ashford approves it and the provider submits it on Tuesday, December 8: you do not file it.",
@@ -62,9 +62,9 @@ lab.scenarios.push(
       ] },
     { t: "choice", q: "Desmond Pike texts: add Rick Abernathy personally and 'Crestline Distributing' as defendants, and file today instead of tomorrow. What do you do?",
       options: [
-        { a: "Keep the parties exactly as in the complaint Atty. Ashford signs, tell Desmond she will discuss both with him, and send her his requests (the owner, the trade name and the timing) before she approves the draft", ok: true, fb: "Right. Who is sued is a legal decision Atty. Ashford has already said is hers (her email on suing Rick Abernathy), and the e-filing parties must match the signed complaint. You log the requests and route them." },
+        { a: "Keep the parties exactly as in the complaint Atty. Ashford signs, tell Desmond she will discuss both with him, and send her his requests (the owner, the trade name and the timing) before she approves the draft", ok: true, fb: "Right. Who is sued is Atty. Ashford's decision, and the e-filing parties must match the complaint she signs. You log the requests and route them." },
         { a: "Add Rick Abernathy and 'Crestline Distributing' in the portal: the client asked, and more defendants means more chances to collect", ok: false, fb: "That changes the lawsuit. Whom to sue is the attorney's decision, and the portal's parties must match the complaint she signs." },
-        { a: "Add only 'Crestline Distributing', since it is on the invoices", ok: false, fb: "Even the trade name is Atty. Ashford's call (the course's caption step flags it for her). Don't change the parties on your own." },
+        { a: "Add only 'Crestline Distributing', since it is on the invoices", ok: false, fb: "Even the trade name is Atty. Ashford's call. Don't change the parties on your own." },
         { a: "Submit it today to please the client and tell Atty. Ashford afterwards", ok: false, fb: "Nothing is filed without the attorney's approval. She decides when it goes in; you pass on Desmond's request." }
       ] },
     { t: "form", portal: EFILE, host: "efile.court.example/new-case/2", form: "New case · Step 2 of 2 · Documents and fees",
@@ -136,7 +136,7 @@ lab.scenarios.push(
 /* ---------------- F3: UCC-3 termination ---------------- */
 {
   filing: true,
-  title: "Terminate Harborview's UCC-1",
+  title: "Prepare the UCC-1 Termination",
   minutes: 10,
   brief: ["Confirm Harborview's financing statement on the state UCC portal and prepare the UCC-3 termination after the closing payoff."],
   task: "It is Monday, March 1, 2027. The sale closed on Friday, February 26, and the Harborview line of credit was paid off from the closing funds. Atty. Ashford wants the UCC-3 termination of Harborview's UCC-1 prepared online for her review. Look up the record, then prepare the amendment from the 📁 Case file. You do not submit it.",
@@ -213,7 +213,7 @@ lab.scenarios.push(
         { sec: "Minute book", label: "Insert in the minute book", kind: "checks", options: ["The executed stock purchase agreement", "The 02/26 board consent and resignations", "The amended and restated bylaws", "Lucía's personal tax questions"], answer: ["The executed stock purchase agreement", "The 02/26 board consent and resignations", "The amended and restated bylaws"], why: "The company's closing records go in. Lucía's tax questions are hers, not the company's." },
         { sec: "Stock ledger and cap table", label: "After closing they show", kind: "radio", options: ["Summit Ridge Brands, Inc. owning 100% of the shares", "The same holders until the next board meeting", "Lucía Valdivia owning 42%"], answer: "Summit Ridge Brands, Inc. owning 100% of the shares", why: "Summit Ridge bought all of the stock at closing: it is now the sole shareholder." },
         Object.assign({ sec: "IRS", label: "Form 8822-B (change of responsible party) due by" }, date(4, 27, 2027, "april"), { why: "Within 60 days of the change: February 26 plus 60 is Tuesday, April 27, 2027 (2 days left in February, 31 in March, 27 in April)." }),
-        { sec: "Liens", label: "Harborview UCC-3 termination", kind: "select", options: ["Drafted: once accepted, add it to the binder and the UCC tracker", "Not needed: the UCC-1 lapses on March 14 anyway", "Left to Summit Ridge's counsel"], answer: "Drafted: once accepted, add it to the binder and the UCC tracker", why: "Atty. Ashford asked for the termination; once accepted it goes in the binder and the tracker." }
+        { sec: "Liens", label: "Harborview UCC-3 termination", kind: "select", options: ["Drafted: add to binder and UCC tracker once accepted", "Not needed: the UCC-1 lapses on March 14 anyway", "Left to Summit Ridge's counsel"], answer: "Drafted: add to binder and UCC tracker once accepted", why: "Atty. Ashford asked for the termination; once accepted it goes in the binder and the tracker." }
       ] },
     { t: "choice", q: "Lucía asks you to email her the minute book and the closing binder for her records. What do you do?",
       options: [

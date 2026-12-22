@@ -139,7 +139,7 @@ function intro(m, sim, all, prev){
   if(d.act != null){   // one activity of the lab (js/bl-lab.js): the LSH Academy skill-activity brief, then sign in to the desk
     const sc = sim.scenarios[0], ex = sc.exhibits || [], M = (x) => `<code class="ax-m">${E(x)}</code>`;
     const todo = d.filing
-      ? [`Read the 📁 Case file first: ${ex.map((x) => M(shortLabel(x.label))).join(" · ") || "the attorney's message"}. Every answer comes from it.`, `Fill in each filing screen field by field (${M(sc.steps.length + " tasks")}). Each field is graded when you save the draft, with the reason for any miss.`, `Nothing is filed: the draft goes to ${E(attyShort(d))} for review. Pass mark ${M("80")}; your best run counts.`]
+      ? [`Read the 📁 Case file first: ${ex.map((x) => M(shortLabel(x.label))).join(" · ") || "the attorney's message"}. Every answer comes from it.`, `Fill in each screen field by field (${M(sc.steps.length + " tasks")}). Each field is graded when you save it, with the reason for any miss.`, `Nothing is filed or sent: your work goes to ${E(attyShort(d))} for review. Each decision is a gate: one wrong call keeps the filing below the pass mark of ${M("80")}. Your best run counts.`]
       : sc.live
       ? [`Read the shift rules: ${(sc.rules || []).length} rules for the morning.`, `${M(sc.steps.length + " events")} arrive one at a time, each on its own clock: make the call, then write the reply.`, `Scored on the call ${M("60")}, the reply's key points ${M("30")} and being in time ${M("10")}; pass mark ${M("80")}.`]
       : [`Read the 📁 Case file first: ${ex.map((x) => M(String(x.label || "").replace(/^Exhibit\s*/i, "Ex. "))).join(" · ") || "the attorney's message"}.`, `Work the ${M(sc.steps.length + " tasks")} in order on the Legal Desk. Each one is graded as you go, out of ${M("100")}.`, `Pass mark ${M("80")}. Your best run counts: run it again to lift it.`];
@@ -230,7 +230,7 @@ function done(m, sim, r, s, prev){
   const nextBtn = d.act != null && d.act < d.of - 1 ? `<button class="btn btn-primary" type="button" onclick="BLLab.next(${d.day})">Next: ${d.filing ? `Filing ${d.act + 2}` : d.act + 1 >= d.acts ? "▶ the Live Shift" : `Activity ${d.act + 2}`} →</button>` : "";
   return `<div class="bd-desk bd-intro">${head(sim, actPill(sim) + `<span class="bd-pill bd-pill-s">Score: <b>${s}</b>/100</span>`)}<div class="bd-intro-b bd-fit"><div class="bd-login">
     <div class="bd-login-logo">${pass ? "🏆" : "📋"}</div><h3>${E(sim.title)}: ${s}/100</h3>
-    <p>${pass && d.filing ? `Draft ready: ${E(attyShort(d))} can review and sign it as it stands.` : pass ? `Shift complete. ${E(attyShort(d))} would trust you with this file.` : "Go back over the feedback on each task, then run the desk again: aim for 80 or more."}${prev ? ` Your best: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"}).` : ""}</p>
+    <p>${pass && d.filing ? `Ready for ${E(attyShort(d))}'s review.` : pass ? `Shift complete. ${E(attyShort(d))} would trust you with this file.` : d.filing && r.got.some((g) => g && g[2]) ? `Not ready: a decision on this filing went the wrong way. That stops a draft, however well the fields are filled in, so the score stops at 79. Go back over the feedback, then run it again.` : "Go back over the feedback on each task, then run the desk again: aim for 80 or more."}${prev ? ` Your best: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"}).` : ""}</p>
     <div class="bd-done-btns"><button class="btn btn-ghost" type="button" onclick="CSPractice.reset('${m.id}')">↻ Run it again</button>${nextBtn}</div></div></div></div>`;
 }
 
@@ -239,7 +239,7 @@ function fitAll(){
   const room = ROOM();
   document.querySelectorAll(".stage-module .px-box, .lab-main .px-box").forEach((box) => {
     const desk = box.querySelector(".bd-desk");
-    if(desk){ desk.querySelectorAll(".bd-fit:not(.bd-site-view)").forEach((f) => fit(f, room, null, f.classList.contains("bd-move") ? 0.5 : 0.55));   // 🎯 the move may go a step smaller, so a long answer's last lines stay whole
+    if(desk){ desk.querySelectorAll(".bd-fit:not(.bd-site-view)").forEach((f) => fit(f, room, null, f.classList.contains("bd-move") ? (f.closest(".bd-site-form") ? 0.7 : 0.5) : 0.55));   // a filing form stays readable (70%) and scrolls past that   // 🎯 the move may go a step smaller, so a long answer's last lines stay whole
       // what is open on the desk is a preview: scaled to 80% at the least, then faded at the foot (it is whole in 📁 the Case file)
       desk.querySelectorAll(".bd-site-view").forEach((f) => { fit(f, room, null, 0.8); f.classList.toggle("bd-clip", room && f.scrollHeight > f.clientHeight + 1); });
       // 📁 the Case file scrolls (a stack of papers); it keeps its place across redraws, or brings the open paper into view
@@ -355,10 +355,20 @@ html:root body .bd-head h2{margin:0;font:800 clamp(19px,1.1vw + 8px,26px)/1.15 '
 .pf-submit{display:flex;align-items:center;justify-content:space-between;gap:10px;} .pf-submit span{font-size:12px;color:#64748B;font-weight:700;}
 @media (max-width:700px){ .pf-grid{grid-template-columns:minmax(0,1fr);} }
 .pf-sum{font-weight:800;color:#0F172A;margin:2px 0 6px;}
+/* a short laptop screen (720-800px high): the same form, tighter, so it scales down less and stays readable */
+@media (min-width:701px) and (max-height:800px){
+  .bd-site-form .bd-site-sim{padding-top:2px;padding-bottom:2px;font-size:11.5px;}
+  .bd-site-form .pf{gap:2px;padding:6px 10px;} .bd-site-form .pf-head{padding-bottom:2px;}
+  .bd-site-form .pf-grid{gap:2px 12px;} .bd-site-form .pf-row{gap:1px;} .bd-site-form .pf-sec{margin-top:2px;}
+  .bd-site-form .pf-c input:not([type]),.bd-site-form .pf-c select{padding:3px 8px;}
+  .bd-site-form .pf-opts{gap:1px 14px;} .bd-site-form .pf-c .px-fb{padding:2px 7px;line-height:1.3;}
+}
 @media (max-height:800px){ .bd-site-main:has(.bd-move .px-next) .bd-site-view{display:none;} .bd-site-main:has(.bd-move .px-next) .bd-move{max-height:100%;flex:1 1 auto;}
   /* ...and of the answered options only yours and the right one stay (the others are settled) */
   .bd-move .px-opts:has(.px-opt[disabled]) .px-opt:not(.ok):not(.bad){display:none;} }
 .bd-fit.bd-scroll,.lab-acts.bd-scroll,.lab-col.bd-scroll,.stage-body.bd-scroll{overflow-y:auto !important;}
+.bd-login .ax-m{white-space:normal;overflow-wrap:anywhere;}   /* a long exhibit name wraps (a phone never scrolls sideways) */
+@media (max-width:1000px){ .pf-opts label{min-height:28px;align-items:center;} .pf-opts input{margin-top:0;} }   /* tap targets on a phone or tablet */
 .bd-q{border:1px solid #E2E8F0;border-radius:10px;padding:8px 10px;background:#F8FAFC;}
 .bd-q-h{font-size:11.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#DC2626;margin-bottom:3px;}
 .bd-q .px-q{margin:0 0 7px;}

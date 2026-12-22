@@ -60,7 +60,7 @@ lab.scenarios.push(
         { sec: "3. Reason for the stay", label: "Reason", kind: "select", options: ["Automatic stay caused by a filing in another court", "Order of a federal court or of a higher California court", "Contractual arbitration", "Other"], answer: "Automatic stay caused by a filing in another court", why: "Item 3a: the stay comes from the bankruptcy filing (11 U.S.C. 362), not a court order." }
       ] },
     { t: "form", portal: COURT, host: "efile.court.example/civil/26STCV31842/new/exhibit-a", form: "Exhibit A and service · Draft",
-      q: "Item 3a: the attachment must show the court, the case number and the debtor. Check Exhibit A against the form, then choose who is served.",
+      q: "Item 3a: the attachment must show the court, the case number, the debtor and the petitioners. Check Exhibit A against the form, then choose who is served.",
       after: "The draft waits for Atty. Ashford to sign, file and serve it.",
       fields: [
         { sec: "Exhibit A: Notice of Chapter 11 Bankruptcy Case", label: "Court", kind: "select", options: ["U.S. Bankruptcy Court, Central District of California", "U.S. District Court, Central District of California", "Superior Court of California, County of Los Angeles"], answer: "U.S. Bankruptcy Court, Central District of California" },
@@ -139,7 +139,7 @@ lab.scenarios.push(
     { label: "Email from Atty. Ashford", content: "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Brightwater\n\nPlease draft a demand letter for my signature using our unpaid-invoice template, dated today. Ten business days to pay. Keep it professional.\n\nDemand only the past-due invoices. For consequences, I approve: a lawsuit to recover the debt, interest at the contract rate, and attorney's fees under the agreement. Nothing else.\n\nOnce I've signed, it goes by email and by certified mail, return receipt requested." },
     { label: "Account summary: Brightwater Markets, Inc.", content: "Customer: Brightwater Markets, Inc., Attn: Laura Chen, Director of Purchasing, 900 Harbor Way, Long Beach, CA 90802, lchen@brightwatermarkets.example.com\nWholesale Supply Agreement dated 02/01/2026 (Sec. 5: payment Net 30; Sec. 5.3: past-due amounts bear interest at 10% per year; Sec. 14: prevailing party recovers attorney's fees)\nInvoice #4471 - delivered 08/14/2026 - $12,800 - due 09/13/2026 - unpaid\nInvoice #4488 - delivered 09/03/2026 - $14,200 - due 10/03/2026 - unpaid\nInvoice #4502 - delivered 09/22/2026 - $11,400 - due 10/22/2026 - unpaid\nInvoice #4519 - delivered 11/20/2026 - $9,600 - due 12/20/2026 - not yet due\nTotal past due: $38,400" },
     { label: "Email from Midori Takahara", content: "From: Midori Takahara\nTo: Legal Assistant\nDate: 12/03/2026\nRe: Brightwater\n\nCan the letter say we'll report them to the police for stealing our product if they don't pay? And add 25% interest - they deserve it." },
-    { label: "December 2026 calendar", content: "December 2026\nSu Mo Tu We Th Fr Sa\n       1  2  3  4  5\n 6  7  8  9 10 11 12\n13 14 15 16 17 18 19\n20 21 22 23 24 25 26\n27 28 29 30 31\nNo court or federal holidays between December 4 and December 18." }
+    { label: "December 2026 calendar", content: "December 2026: business days\nThu 3 · Fri 4\nMon 7 · Tue 8 · Wed 9 · Thu 10 · Fri 11\nMon 14 · Tue 15 · Wed 16 · Thu 17 · Fri 18\nNo state or federal holidays between December 4 and December 18." }
   ],
   steps: [
     { t: "form", portal: "Letter generator · training mock-up", host: "legaldesk.lsh-training.example/letters/unpaid-invoice/1", form: "Unpaid-invoice demand · Page 1 of 2 · Recipient and delivery",
@@ -149,7 +149,7 @@ lab.scenarios.push(
         { sec: "Recipient", label: "Name", re: "^(ms\\.?\\s+)?laura\\s+chen$", answer: "Laura Chen" },
         { label: "Title", re: "^director\\s+of\\s+purchasing$", answer: "Director of Purchasing" },
         { label: "Company", re: "^brightwater\\s+markets,?\\s+inc\\.?$", answer: "Brightwater Markets, Inc.", why: "The customer's full legal name, with 'Inc.'." },
-        { label: "Street address", re: "^900\\s+harbor\\s+(way|wy\\.?)$", answer: "900 Harbor Way" },
+        { label: "Street address", re: "^900\\s+harbor\\s+(way|wy)\\.?$", answer: "900 Harbor Way" },
         { label: "City, state, ZIP", re: "^long\\s+beach,?\\s+(ca|california)\\s+90802(\\s*-\\s*\\d{4})?$", answer: "Long Beach, CA 90802" },
         { sec: "Delivery (after Atty. Ashford signs)", label: "Send by", kind: "checks", options: ["Email", "Certified mail, return receipt requested", "Text message to Laura Chen", "Hand delivery by Midori"], answer: ["Email", "Certified mail, return receipt requested"], why: "Atty. Ashford's email: by email and by certified mail, return receipt requested." }
       ] },

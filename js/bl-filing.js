@@ -23,7 +23,7 @@ const lab = (window.CS_PRACTICE || {})["bl1-sim"];
 if(!lab || lab.scenarios.some((s) => s.filing)) return;
 
 const ADDR = "2740 Fletcher Drive";
-const LLC = { re: "^ember\\s*(&|and)\\s*tide\\s+studio,?\\s+(llc|l\\.\\s?l\\.\\s?c\\.?)$", answer: "Ember & Tide Studio, LLC" };
+const LLC = { re: "^ember\\s*&\\s*tide\\s+studio,\\s+(llc\\.?|l\\.\\s?l\\.\\s?c\\.?)$", answer: "Ember & Tide Studio, LLC" };
 const STREET = { re: "^2740\\s+fletcher\\s+(dr|dr\\.|drive)\\b", answer: ADDR, hint: "Street address" };
 const STATE_PORTAL = "State Business Portal · training mock-up";
 
@@ -31,7 +31,7 @@ lab.scenarios.push(
 /* ---------------- F1: Articles of Organization ---------------- */
 {
   filing: true,
-  title: "File the Articles of Organization",
+  title: "Prepare the Articles of Organization",
   minutes: 12,
   brief: ["Prepare Form LLC-1 for Ember & Tide Studio, LLC on the state business portal, for Atty. Ashford to review and sign."],
   task: "It is Monday, December 7, 2026, 2:30 p.m. The first-choice name is taken, and Atty. Ashford has approved the backup name. Prepare the Articles of Organization (Form LLC-1) on the state business portal as a draft, from the 📁 Case file. Atty. Ashford reviews it, signs as organizer and submits it: you do not file it.",
@@ -47,7 +47,7 @@ lab.scenarios.push(
       fields: [
         Object.assign({ sec: "1. Limited liability company name", label: "LLC name (with its ending)" }, LLC, { hint: "Name, as approved", why: "Use the backup name Atty. Ashford approved, spelled exactly as in her email, with an LLC ending (LLC or L.L.C.). The first choice belongs to an active company." }),
         Object.assign({ sec: "2. Initial street address of the designated office in California", label: "Street address" }, STREET, { why: "The designated office is the new studio (Maren's text and the attorney's email). It must be a street address in California, not a P.O. box." }),
-        { label: "City", re: "^los angeles$", answer: "Los Angeles", why: "Fletcher Drive in Atwater Village is in the City of Los Angeles." },
+        { label: "City", re: "^los angeles(,?\\s*(ca|california))?$", answer: "Los Angeles", why: "Fletcher Drive in Atwater Village is in the City of Los Angeles." },
         { label: "ZIP code", re: "^90039(\\s*-\\s*\\d{4})?$", answer: "90039" },
         { sec: "3. Mailing address of the LLC", label: "Mailing address", kind: "radio", options: ["Same as the street address", "A different mailing address"], answer: "Same as the street address", why: "Maren says mail can go to the studio." }
       ] },
@@ -80,7 +80,7 @@ lab.scenarios.push(
 /* ---------------- F2: Statement of Information ---------------- */
 {
   filing: true,
-  title: "File the Statement of Information",
+  title: "Prepare the Statement of Information",
   minutes: 10,
   brief: ["Prepare the LLC's initial Statement of Information (Form LLC-12) and calendar it."],
   task: "It is Monday, December 14, 2026. The state approved the Articles of Organization on December 10. Atty. Ashford wants the initial Statement of Information (Form LLC-12) prepared now, well before it is due, and calendared. Prepare the draft from the 📁 Case file.",
@@ -120,7 +120,7 @@ lab.scenarios.push(
 /* ---------------- F3: Fictitious Business Name ---------------- */
 {
   filing: true,
-  title: "File the Fictitious Business Name",
+  title: "Prepare the Fictitious Business Name Statement",
   minutes: 12,
   brief: ["Prepare the county Fictitious Business Name Statement for the LLC, doing business as 'Ember & Tide'."],
   task: "It is Tuesday, December 15, 2026. The founders will keep selling as 'Ember & Tide' (the labels, the online shop and the market stall), not as 'Ember & Tide Studio, LLC'. Atty. Ashford wants the Los Angeles County Fictitious Business Name Statement prepared for her review, and the steps after it planned.",
@@ -140,13 +140,13 @@ lab.scenarios.push(
     { t: "form", portal: "County Clerk · Fictitious Business Name filing (training mock-up)", host: "countyclerk.county.example/fbn/new", form: "Fictitious Business Name Statement · New filing",
       q: "Fill in the statement for the LLC, from Atty. Ashford's email and the 📁 Case file.",
       fields: [
-        { sec: "1. The name", label: "Fictitious business name", re: "^ember\\s*(&|and)\\s*tide$", answer: "Ember & Tide", hint: "The name you'll trade under", why: "The name the LLC trades under, without 'Studio, LLC'." },
+        { sec: "1. The name", label: "Fictitious business name", re: "^ember\\s*&\\s*tide$", answer: "Ember & Tide", hint: "The name you'll trade under", why: "The name the LLC trades under, without 'Studio, LLC'." },
         Object.assign({ sec: "2. Principal place of business", label: "Street address" }, STREET, { why: "The LLC's place of business is the new studio, not Maren's former studio on the 2024 record." }),
         { label: "County", kind: "select", options: ["Los Angeles", "Orange", "Sacramento"], answer: "Los Angeles", why: "The statement is filed in the county of the principal place of business." },
         Object.assign({ sec: "3. Registrant", label: "Registrant's name" }, LLC, { hint: "Who is doing business under the name", why: "The registrant is the LLC, by its exact legal name. Maren is the registrant only on her own 2024 statement." }),
         { label: "The business is conducted by", kind: "select", options: ["An individual", "A general partnership", "A corporation", "A limited liability company"], answer: "A limited liability company" },
         { label: "State of organization", kind: "select", options: ["California", "Delaware", "British Columbia"], answer: "California", why: "Ember & Tide Studio, LLC is a California LLC." },
-        { sec: "4. Signature", label: "Signed by (name and title)", re: "^maren\\s+thornquist,?\\s*(-|,)?\\s*(member|managing member|manager)$", answer: "Maren Thornquist, Member", hint: "Name, Title", why: "For an LLC, a manager or officer signs, with their title. Here the LLC is run by its members, and Maren signs as a member, per Atty. Ashford." }
+        { sec: "4. Signature", label: "Signed by (name and title)", re: "^maren\\s+thornquist\\s*(,|-|/|\\()?\\s*(llc\\s+)?(managing\\s+)?member\\)?(\\s*(,|of)\\s*ember.*)?$", answer: "Maren Thornquist, Member", hint: "Name, Title", why: "For an LLC, a manager or officer signs, with their title. Here the LLC is run by its members, and Maren signs as a member, per Atty. Ashford." }
       ] },
     { t: "form", portal: "County Clerk · Fictitious Business Name filing (training mock-up)", host: "countyclerk.county.example/fbn/new/fee", form: "Fee and documents",
       q: "One name, one registrant. Choose the fee and what goes with the statement.",
@@ -166,13 +166,13 @@ lab.scenarios.push(
 /* ---------------- F4: Seller's permit and city business tax ---------------- */
 {
   filing: true,
-  title: "Register for the Seller's Permit and City Tax",
+  title: "Prepare the Seller's Permit and City Tax Registrations",
   minutes: 12,
   brief: ["Prepare the LLC's seller's permit registration and its City of Los Angeles business tax registration, and the start-up license list."],
   task: "It is Wednesday, December 16, 2026. The EIN has come in. Atty. Ashford wants the LLC's seller's permit registration and its City of Los Angeles business tax registration prepared for her review, and the start-up license list checked. Work from the 📁 Case file.",
   exhibits: [
     { label: "Email from Atty. Ashford (9:30 a.m.)", content: "From: Victoria Ashford\nTo: Legal Assistant\nDate: 12/16/2026 9:30 a.m.\nRe: Ember & Tide Studio, LLC - permits and registrations\n\nThe EIN confirmation is in the file. Please prepare, for my review:\n1) The state seller's permit registration for the LLC. They sell candles from the studio, online and to boutiques, all year. The weekend markets are extra sales events, not their place of business.\n2) The City of Los Angeles business tax registration. The studio is inside the City. The CPA projects 2027 gross receipts of about $85,000.\n\nThen check the start-up license list against the facts. Anything you're unsure applies, list it as a question for me rather than leaving it off." },
-    { label: "IRS EIN confirmation (summary)", content: "EIN ASSIGNED (summary, training mock-up)\nName: EMBER & TIDE STUDIO, LLC\nEIN: 93-1847260\nDate assigned: 12/15/2026\nAddress: 2740 Fletcher Drive, Los Angeles, CA 90039" },
+    { label: "IRS EIN confirmation (summary)", content: "EIN ASSIGNED (summary, training mock-up)\nName: EMBER & TIDE STUDIO, LLC\nEntity No. (Secretary of State): 202619340512\nEIN: 93-1847260\nDate assigned: 12/15/2026\nAddress: 2740 Fletcher Drive, Los Angeles, CA 90039" },
     { label: "Intake notes: operations", content: "Ember & Tide - operations (from intake, 12/03/2026)\n- Product: soy candles, room sprays and reed diffusers, made at the studio (wax melted on electric melters).\n- Sales: online shop, wholesale to about 12 boutiques, and a booth at 2-3 weekend markets a month.\n- No food, drink or alcohol is sold. No cannabis products.\n- Two part-time employees planned for March 2027.\n- Maren holds a seller's permit as a sole proprietor (since 2024), which she uses for her current sales." }
   ],
   steps: [
@@ -188,7 +188,7 @@ lab.scenarios.push(
       fields: [
         { sec: "1. The owner", label: "Ownership type", kind: "select", options: ["Sole proprietorship", "General partnership", "Limited liability company", "Corporation"], answer: "Limited liability company" },
         Object.assign({ label: "Legal name" }, LLC, { why: "The owner's legal name, exactly." }),
-        { label: "Doing business as (DBA)", re: "^ember\\s*(&|and)\\s*tide$", answer: "Ember & Tide", why: "The trade name on the fictitious business name statement." },
+        { label: "Doing business as (DBA)", re: "^ember\\s*&\\s*tide$", answer: "Ember & Tide", why: "The trade name on the fictitious business name statement." },
         { label: "Secretary of State entity number", re: "^202619340512$", answer: "202619340512" },
         { label: "Federal EIN", re: "^93\\s*-?\\s*1847260$", answer: "93-1847260", why: "From the EIN confirmation." },
         { sec: "2. The permit", label: "Permit type", kind: "radio", options: ["Seller's permit (a permanent place of business)", "Temporary seller's permit (one location, 90 days or less)"], answer: "Seller's permit (a permanent place of business)", why: "They sell all year from the studio. A temporary permit is for selling at one place for 90 days or less; the markets are extra events, not their place of business." },
