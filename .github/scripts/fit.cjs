@@ -59,8 +59,8 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
         if (o.length) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab ${tag}: ${o.join(', ')} scrolls`);
       };
       await over('activity list');
-      for (const a of [0, (await p.$$('.lab-act')).length - 1]) {
-        await p.click(`.lab-act >> nth=${a}`);
+      for (const a of [0, (await p.$$('.lab-act:not(.lab-fil)')).length - 1]) {
+        await p.click(`.lab-act:not(.lab-fil) >> nth=${a}`);
         await p.waitForSelector('.bd-login .btn-primary');
         await p.click('.bd-login .btn-primary');
         await p.waitForSelector('.bd-q');
@@ -68,6 +68,23 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
         if (!a) {   // answered: the feedback and Next fit too
           for (let g = 0; g < 12 && !(await p.$('.bd-q .px-next')); g++) { await p.click('.bd-q .px-opt:not([disabled]) >> nth=0'); await p.waitForTimeout(120); }
           await over('activity 1, task 1 answered');
+        }
+      }
+      // 🗂 the Filing Desk (Day 1): every filing screen, filled in from its answer key and saved, fits with its Next
+      for (let f = 0; f < (await p.$$('.lab-act.lab-fil')).length; f++) {
+        await p.click(`.lab-act.lab-fil >> nth=${f}`);
+        await p.waitForSelector('.bd-login .btn-primary'); await p.click('.bd-login .btn-primary'); await p.waitForSelector('.bd-q');
+        for (let g = 0; g < 8 && !(await p.$('.bd-done-btns')); g++) {
+          const t = await p.evaluate(() => { const id = document.querySelector('.lab-main .px-box').id.slice(3), st = CSPractice.where(id).step;
+            if (st.t !== 'form') return st.t;
+            st.fields.forEach((f, i) => { const nm = `px-${id}-f${i}`;
+              if (f.kind === 'radio' || f.kind === 'checks') document.querySelectorAll(`input[name="${nm}"]`).forEach((x) => { x.checked = [].concat(f.answer).includes(x.value); });
+              else document.getElementById(nm).value = f.answer; });
+            CSPractice.checkForm(id); return 'form'; });
+          if (t === 'form') await over(`Filing ${f + 1}, a form answered`);
+          else if (t === 'order') { while (!(await p.$('.bd-q .px-next'))) await p.click('.bd-q .px-opt >> nth=0'); }
+          else await p.click('.bd-q .px-opt:not([disabled]) >> nth=0');
+          await p.click('.bd-q .px-next button');
         }
       }
       // (what is open on the desk is a preview, faded at its foot when long: the whole paper is in the Case file)
