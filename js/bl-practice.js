@@ -3136,7 +3136,7 @@ Object.assign(window.CS_PRACTICE, {
      },
      {
       "t": "choice",
-      "q": "At the meeting, the trustee asks for six months of bank statements by December 30 and continues the meeting to January 6, 2027. Which follow-up matches the training?",
+      "q": "At the meeting, the Subchapter V trustee asks for six months of bank statements by December 30, and the U.S. Trustee, who presides, continues the meeting to January 6, 2027. Which follow-up matches the training?",
       "options": [
        {
         "a": "Calendar December 30 and January 6, request the statements from Midori, send them to the attorney for review before they go to the trustee, and update the file with a meeting summary",
@@ -4572,19 +4572,19 @@ Object.assign(window.CS_PRACTICE, {
        {
         "a": "The complaint, with caption, parties, facts, causes of action, prayer for relief and attorney signature + The Civil Case Cover Sheet + The summons, for the clerk to issue + Payment of the filing fee",
         "ok": true,
-        "fb": "Right. State court complaints go in with a civil case cover sheet and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF."
+        "fb": "Right. State court complaints go in with a civil case cover sheet (in Los Angeles, with its addendum, LACIV 109) and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF."
        },
        {
         "a": "The Civil Case Cover Sheet + The summons, for the clerk to issue + Payment of the filing fee",
-        "fb": "Not quite. State court complaints go in with a civil case cover sheet and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF."
+        "fb": "Not quite. State court complaints go in with a civil case cover sheet (in Los Angeles, with its addendum, LACIV 109) and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF."
        },
        {
         "a": "The complaint, with caption, parties, facts, causes of action, prayer for relief and attorney signature + The summons, for the clerk to issue + Payment of the filing fee",
-        "fb": "Not quite. State court complaints go in with a civil case cover sheet and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF."
+        "fb": "Not quite. State court complaints go in with a civil case cover sheet (in Los Angeles, with its addendum, LACIV 109) and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF."
        },
        {
         "a": "The complaint, with caption, parties, facts, causes of action, prayer for relief and attorney signature + The Civil Case Cover Sheet + Payment of the filing fee",
-        "fb": "Not quite. State court complaints go in with a civil case cover sheet and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF."
+        "fb": "Not quite. State court complaints go in with a civil case cover sheet (in Los Angeles, with its addendum, LACIV 109) and summons, and the fee is paid (or waived only if a waiver applies, which it does not here). The proof of service is filed after the registered agent is actually served. The filing goes through the state court's e-filing system, not federal CM/ECF."
        }
       ]
      },

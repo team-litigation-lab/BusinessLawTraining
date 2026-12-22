@@ -1157,7 +1157,7 @@
      },
      {
       "type": "mc",
-      "prompt": "At the meeting, the trustee asks for six months of bank statements by December 30 and continues the meeting to January 6, 2027. Which follow-up matches the training?",
+      "prompt": "At the meeting, the Subchapter V trustee asks for six months of bank statements by December 30, and the U.S. Trustee, who presides, continues the meeting to January 6, 2027. Which follow-up matches the training?",
       "options": [
        "Calendar December 30 and January 6, request the statements from Midori, send them to the attorney for review before they go to the trustee, and update the file with a meeting summary",
        "Nothing; the meeting is over, so the trustee will call if anything else is needed",
