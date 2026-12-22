@@ -264,3 +264,9 @@ html:root body:not(#ax-a):not(#ax-b) .stage:has(.px-box[id$="-check"]) .stage-ch
   #ax-atlas .ax-pill{padding:3px 9px;font-size:12px;}
   .ax-open{padding:7px;margin:0 12px 8px;}
 }
+/* the top bar's logo sits above the nav strip, which spans the bar: the whole logo opens the Dashboard */
+html:root body:not(#ax-a):not(#ax-b) .topbar .brand{position:relative;z-index:3;}
+/* 🧰 Know Your Tools on a short wide screen: the seven tools in one row, so the last card isn't cut off */
+@media (min-width:1001px) and (max-height:800px){
+  html:root body:not(#ax-a):not(#ax-b) .stage-module .tools-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr)) !important;}
+}

@@ -37,6 +37,11 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
         const gap = vp.height - (await bottom(p, '.player-bar'));
         if (fillW < 0.7) fail.push(`${vp.width}×${vp.height} Day ${n} step ${i}: the stage is only ${Math.round(fillW * 100)}% of the window's width`);
         if (gap > 70) fail.push(`${vp.width}×${vp.height} Day ${n} step ${i}: ${Math.round(gap)}px left empty under the player (it should fill the window)`);
+        // a step that isn't a slide (🧰 Know Your Tools, the Knowledge Check, Day Complete) shows whole in its box, once it has been fitted
+        const slide = await p.evaluate(() => !!document.querySelector('.stage-body > .frame-box'));
+        if (!slide) await p.waitForTimeout(250);
+        const cut = slide ? 0 : await p.evaluate(() => { const b = document.querySelector('.stage-body'); return b ? b.scrollHeight - b.clientHeight : 0; });
+        if (cut > 1) fail.push(`${vp.width}×${vp.height} Day ${n} step ${i}: ${cut}px of the step is below its box (${(await p.textContent('.step-count')).trim()})`);
         if (i < total) await p.click('.next-btn');
       }
       await p.click('.nav button:has-text("Dashboard")');
@@ -60,6 +65,10 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
         await p.click('.bd-login .btn-primary');
         await p.waitForSelector('.bd-q');
         await over(a ? 'Live Shift' : 'activity 1');
+        if (!a) {   // answered: the feedback and Next fit too
+          for (let g = 0; g < 12 && !(await p.$('.bd-q .px-next')); g++) { await p.click('.bd-q .px-opt:not([disabled]) >> nth=0'); await p.waitForTimeout(120); }
+          await over('activity 1, task 1 answered');
+        }
       }
       // (what is open on the desk is a preview, faded at its foot when long: the whole paper is in the Case file)
       if (n === '1') { await p.click('.lab-all'); await p.waitForSelector('.lab-home'); await over('home (every activity)'); }

@@ -105,25 +105,38 @@ const statusOf = (r) => !r ? "Not started" : r.best >= 80 ? `✓ Best ${r.best}`
 function crumb(back, parts, right){
   return `<div class="lab-crumb">${back}<span class="lab-kick">${parts}</span>${right || ""}</div>`;
 }
+// the day's activities down the left, with each one's status and the lab score (drawn again when a run finishes)
+function acts(d, lab, k){
+  const s = sims()[lab.sim], lp = (prog().practice || {})[lab.id];
+  const list = s.scenarios.map((x, i) => { const r = actRec(lab, i);
+    return `<button type="button" class="lab-act${i === k ? " on" : ""}${r ? " done" : ""}" onclick="BLLab.pick(${d.day},${i})"${i === k ? ` aria-current="step"` : ""}>
+      <span class="lab-n">${r && i !== k ? "✓" : x.live ? "▶" : i + 1}</span><span class="lab-t"><b>${E(x.title)}</b><small class="${r ? (r.best >= 80 ? "lab-ok" : "lab-low") : ""}">${x.live ? "Live Shift · " : ""}${statusOf(r)}</small></span></button>`; }).join("");
+  return `<nav class="lab-acts" aria-label="Day ${d.day}'s activities"><div class="lab-acts-h">Day ${d.day}'s Activities</div>${list}
+        <div class="lab-acts-f"><span class="lab-score">Lab score <b>${lp ? lp.best : "—"}</b>${lp ? "/100" : ""} · pass 80</span>
+          <button type="button" class="lab-all" onclick="BLLab.home()">🧪 Every activity</button></div></nav>`;
+}
+// a run just finished: its status and the lab score show at once (CSPractice draws only the run's own screen)
+function refreshActs(){
+  const S = window.state; if(!S || S.view !== "lab" || !S.labDay) return;
+  const d = window.dayByNum(S.labDay), lab = d && labOf(d), el = document.querySelector(".lab-acts");
+  if(!lab || !el || sel[d.day] == null) return;
+  const t = document.createElement("div"); t.innerHTML = acts(d, lab, sel[d.day]);
+  if(t.firstElementChild.outerHTML !== el.outerHTML){ el.replaceWith(t.firstElementChild); sizeLab(); }
+}
 function page(d){
   const lab = labOf(d);
   if(!lab) return `<div class="empty">Day ${d.day} has no Practice Lab.</div>`;
   const s = sims()[lab.sim], S = window.state;
   if(sel[d.day] == null){ const k = s.scenarios.findIndex((x, i) => !actRec(lab, i)); sel[d.day] = k < 0 ? 0 : k; }
   const k = sel[d.day], vm = window.moduleById(lab.id + SEP + k);
-  const lp = (prog().practice || {})[lab.id], nActs = s.scenarios.filter((x) => !x.live).length;
-  const list = s.scenarios.map((x, i) => { const r = actRec(lab, i);
-    return `<button type="button" class="lab-act${i === k ? " on" : ""}${r ? " done" : ""}" onclick="BLLab.pick(${d.day},${i})"${i === k ? ` aria-current="step"` : ""}>
-      <span class="lab-n">${r && i !== k ? "✓" : x.live ? "▶" : i + 1}</span><span class="lab-t"><b>${E(x.title)}</b><small class="${r ? (r.best >= 80 ? "lab-ok" : "lab-low") : ""}">${x.live ? "Live Shift · " : ""}${statusOf(r)}</small></span></button>`; }).join("");
+  const nActs = s.scenarios.filter((x) => !x.live).length;
   const cur = s.scenarios[k] || {};
   return `<div class="lab-page">
     ${crumb(`<button class="lab-back" type="button" onclick="BLLab.home()">← Back to the Practice Lab</button>`,
       `Practice Lab · Day ${d.day} · ${cur.live ? "Live Shift" : `Activity ${k + 1} of ${nActs}`} · <b>${E(cur.title || "")}</b>${S.isAdmin ? " · trainer preview (not saved)" : ""}`,
       `<button class="lab-ret" type="button" onclick="goto('day',${d.day})">Return to Day ${d.day}</button>`)}
     <div class="lab-body">
-      <nav class="lab-acts" aria-label="Day ${d.day}'s activities"><div class="lab-acts-h">Day ${d.day}'s Activities</div>${list}
-        <div class="lab-acts-f"><span class="lab-score">Lab score <b>${lp ? lp.best : "—"}</b>${lp ? "/100" : ""} · pass 80</span>
-          <button type="button" class="lab-all" onclick="BLLab.home()">🧪 Every activity</button></div></nav>
+      ${acts(d, lab, k)}
       <div class="lab-main">${vm ? window.CSPractice.html(vm) : ""}</div>
     </div></div>`;
 }
@@ -157,7 +170,7 @@ window.BLLab = {
   go(day, k){ sel[day] = k; this.open(day); },
   pick(day, k){ sel[day] = k; window.render(); },
   next(day){ const d = window.dayByNum(day), lab = labOf(d), n = sims()[lab.sim].scenarios.length; sel[day] = Math.min(n - 1, (sel[day] || 0) + 1); window.render(); },
-  rollUp: (id) => { const m = window.moduleById(id); if(m && m.base) rollUp(window.moduleById(m.base)); },
+  rollUp: (id) => { const m = window.moduleById(id); if(m && m.base) rollUp(window.moduleById(m.base)); setTimeout(refreshActs, 0); },
   isLab
 };
 

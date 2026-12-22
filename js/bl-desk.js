@@ -235,7 +235,7 @@ function fitAll(){
   });
   document.querySelectorAll(".lab-acts, .lab-col").forEach((f) => fit(f, room));
   document.querySelectorAll(".stage .ag-list, .stage .ag-focus").forEach((f) => fit(f, room));   // the Training Agenda's two panes
-  document.querySelectorAll(".stage-module .stage-body:has(> .tools-grid), .stage-module .stage-body:has(> .tools-wrap)").forEach((b) => fit(b, room));
+  document.querySelectorAll(".stage-module .stage-body:has(> .tools-grid), .stage-module .stage-body:has(> .tools-wrap), .stage .stage-body:has(> .done-box)").forEach((b) => fit(b, room));   // and the Day Complete wrap-up
 }
 // A pane keeps its size; what is in it scales down (CSS zoom on its contents) until nothing overflows. Never below 55%.
 function fit(pane, room, kids, floor){
@@ -247,6 +247,8 @@ function fit(pane, room, kids, floor){
   let z = 1;
   while(over() && z > floor){ z = Math.round((z - 0.03) * 100) / 100; kids.forEach((k) => (k.style.zoom = z)); }
   pane.scrollTop = 0;   // a pane never scrolls: redraw's scrollIntoView must not leave it scrolled
+  // ...unless it still overflows at the smallest size: then it scrolls, so nothing (a Next button) is out of reach
+  pane.classList.toggle("bd-scroll", over());
 }
 let queued = false;
 const fitSoon = () => { if(queued) return; queued = true; requestAnimationFrame(() => { queued = false; fitAll(); }); };
@@ -316,6 +318,11 @@ html:root body .bd-head h2{margin:0;font:800 clamp(19px,1.1vw + 8px,26px)/1.15 '
 .bd-site-view.bd-clip::after{content:attr(data-full);position:absolute;left:0;right:0;bottom:0;padding:22px 0 2px;text-align:center;font-size:11.5px;font-weight:800;color:#1E3A8A;background:linear-gradient(rgba(255,255,255,0),#fff 70%);}
 .bd-view-h{margin:0 0 6px;padding-bottom:4px;border-bottom:2px solid #0F172A;font-size:14px;font-weight:800;color:#1E3A8A;}
 .bd-move{flex:0 1 auto;max-height:calc(100% - 54px);min-height:0;overflow:hidden;}
+/* once a task is answered on a short screen, the move takes the whole pane: the preview above it steps aside for the feedback and Next */
+@media (max-height:800px){ .bd-site-main:has(.bd-move .px-next) .bd-site-view{display:none;} .bd-site-main:has(.bd-move .px-next) .bd-move{max-height:100%;flex:1 1 auto;}
+  /* ...and of the answered options only yours and the right one stay (the others are settled) */
+  .bd-move .px-opts:has(.px-opt[disabled]) .px-opt:not(.ok):not(.bad){display:none;} }
+.bd-fit.bd-scroll,.lab-acts.bd-scroll,.lab-col.bd-scroll,.stage-body.bd-scroll{overflow-y:auto !important;}
 .bd-q{border:1px solid #E2E8F0;border-radius:10px;padding:8px 10px;background:#F8FAFC;}
 .bd-q-h{font-size:11.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#DC2626;margin-bottom:3px;}
 .bd-q .px-q{margin:0 0 7px;}
