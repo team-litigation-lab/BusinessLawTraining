@@ -72,7 +72,6 @@ window.render = function(){
     const app = document.getElementById("app"); if(!app) return;
     const d = S.labDay === 0 ? null : window.dayByNum(S.labDay) || window.LN_COURSE.days[0];
     app.innerHTML = window.topbar() + `<main class="main-player main-lab">${d ? page(d) : home()}</main>` + window.footer();
-    if(window.CSPresenter) window.CSPresenter.refresh();
     sizeLab();
     return;
   }
@@ -145,7 +144,7 @@ function page(d){
   const cur = s.scenarios[k] || {};
   return `<div class="lab-page">
     ${crumb(`<button class="lab-back" type="button" onclick="BLLab.home()">← Back to the Practice Lab</button>`,
-      `Practice Lab · Day ${d.day} · ${cur.live ? "Live Shift" : cur.filing ? `Filing Desk ${fk.indexOf(k) + 1} of ${fk.length}` : `Activity ${k + 1} of ${nActs}`} · <b>${E(cur.title || "")}</b>${S.isAdmin ? " · trainer preview (not saved)" : ""}`,
+      `Practice Lab · Day ${d.day} · ${cur.live ? "Live Shift" : cur.filing ? `Filing Desk ${fk.indexOf(k) + 1} of ${fk.length}` : `Activity ${k + 1} of ${nActs}`} · <b>${E(cur.title || "")}</b>${S.isAdmin ? " · admin preview (not saved)" : ""}`,
       `<button class="lab-ret" type="button" onclick="goto('day',${d.day})">Return to Day ${d.day}</button>`)}
     <div class="lab-body">
       ${acts(d, lab, k)}
@@ -165,7 +164,7 @@ function home(){
     return `<section class="lab-col"><div class="lab-col-h"><span>Day ${d.day}</span><b>${E(String(s.desk.client || lab.title).split(/[,(]/)[0])}</b><small>Lab score ${lp ? lp.best + "/100" : "—"}</small></div>${rows}</section>`;
   }).join("");
   return `<div class="lab-page lab-home">
-    ${crumb(`<button class="lab-back" type="button" onclick="goto('dashboard')">← Dashboard</button>`, `Practice Lab · <b>Every activity</b>${S.isAdmin ? " · trainer preview (not saved)" : ""}`, "")}
+    ${crumb(`<button class="lab-back" type="button" onclick="goto('dashboard')">← Dashboard</button>`, `Practice Lab · <b>Every activity</b>${S.isAdmin ? " · admin preview (not saved)" : ""}`, "")}
     <div class="lab-main lab-home-b"><div class="bd-head"><h2>🧪 Practice Lab</h2><div class="bd-pills"><span class="bd-pill">Each activity is scored out of 100 · pass mark 80 · your best run counts</span></div></div>
       <div class="lab-cols">${cols}</div></div></div>`;
 }

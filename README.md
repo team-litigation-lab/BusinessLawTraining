@@ -1,3 +1,19 @@
+# LSH Business Law: staff edition
+
+A self-paced copy of the Business Law Track for Legal Support Help staff, copied from the trainee course with everything a trainer runs removed.
+
+- **5 days, all open from the start.** Slides, handouts, Knowledge Checks, Practice Lab, Live Shift and Filing Desk are the same as the trainee course and grade themselves. The pass mark is 80; anything can be taken again and the best score stands.
+- **Removed:** rankings, the Batch Sheet, Presenter view, trainer feedback on scores, trainer-unlocked videos, automatic attendance, and trainer / classroom wording.
+- **Its own records.** The shared course KV under the prefix `blstaff:`, never the trainee course's `bl:`.
+- **Sign-in is through the LSH Training Portal only,** with a ticket for the topic `STAFF BUSINESS LAW`.
+- **Where it lives:** the `staff-edition` branch of this repository. Never merge it into the trainee course's branch; corrections go the other way (merge the course's branch into this one).
+- **Worker:** `staffcle-business-law`, deployed from `staff-edition`. No Durable Object (the Cloudflare account is at its limit).
+- `.github/scripts/staff-walk.cjs` opens every page as staff and as an admin, and fails if anything trainer-run comes back.
+
+The rest of this file is the original course's README. Where it describes trainer features, or gives the names `businesslawtraining`, `bl:` and `BUSINESS LAW`, the list above is what holds here.
+
+---
+
 # LSH Business Law Track
 
 Business Law Training (5 days) runs on the standard LSH course engine, in the same format as the Real Estate Law, Family Law, CM and EA / PA courses:

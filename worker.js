@@ -6,7 +6,7 @@
  * the Portal's single sign-on, the admin password, the trainee's progress,
  * the automatic Time In, and admin-only lists.
  *
- * All storage lives in the shared LSH_KV namespace under a "bl:" key prefix,
+ * All storage lives in the shared LSH_KV namespace under a "blstaff:" key prefix,
  * so Business Law trainees, progress and settings never mix with the CM or
  * EA/PA records in the same namespace.
  *
@@ -24,8 +24,8 @@
  *
  * Without MASTER_ADMIN_PASSWORD the Worker runs in open mode so nothing breaks before it is configured.
  */
-/* ---------- KV with the "bl:" namespace prefix ---------- */
-const KV_PREFIX = "bl:";
+/* ---------- KV with the "blstaff:" namespace prefix ---------- */
+const KV_PREFIX = "blstaff:";
 function kvOf(env) {
   const raw = env.LSH_KV;
   if (!raw) return null;
@@ -134,7 +134,7 @@ async function useTicketOnce(kv, ticket) {
   return true;
 }
 // This program's topic key on the LSH Training Portal (functions/_programs.js there).
-const PROGRAM_TOPIC = "BUSINESS LAW";
+const PROGRAM_TOPIC = "STAFF BUSINESS LAW";
 async function readPortalTicket(env, ticket, why = {}) {
   if (!portalSecret(env)) { why.r = "format"; return null; }
   const parts = String(ticket || "").split(".");
@@ -198,16 +198,14 @@ function candidateIds(name, batch) {
 
 /* ---------- what a trainee may touch ---------- */
 // settings:course holds the admin's overrides of a module's deck or video address (Admin → Course links).
-// settings:openvideos holds which recorded videos a trainer has unlocked (Admin → 🎬 Unlock videos), for all batches or one.
-const PUBLIC_READ = [/^settings:course$/, /^settings:openvideos$/];
+const PUBLIC_READ = [/^settings:course$/];
 const OWN = (id) => [`trainee:${id}`, `progress:${id}`];
 const PROTECTED_TRAINEE_FIELDS = ["approved", "rejected", "archived", "registeredAt"];
 function canRead(tok, key) {
   if (tok.role === "a") return true;
   // assign:<id> (the Lien Desk case a trainer assigned) and release:<id> (a fully executed release a trainer uploaded):
-  // a trainee reads their own, and only a trainer writes them. So does scfb:<id>, a trainer's 💬 feedback on each graded
-  // piece of their Scorecard (js/lsh-scorecard.js).
-  return OWN(tok.id).includes(key) || key === `scfb:${tok.id}` || key === `assign:${tok.id}` || key === `release:${tok.id}` || PUBLIC_READ.some((re) => re.test(key));
+  // a trainee reads their own, and only a trainer writes them.
+  return OWN(tok.id).includes(key) || key === `assign:${tok.id}` || key === `release:${tok.id}` || PUBLIC_READ.some((re) => re.test(key));
 }
 async function traineeWrite(env, tok, key, value) {
   const kv = kvOf(env);
@@ -247,7 +245,7 @@ async function listAll(env, prefix) {
    theirs), isn't signed in from a Portal ticket, and a session they already hold is refused (401, code access-offboarded) within a
    minute (blockedIds caches the list for 60 seconds), so the page signs them out. */
 const BLOCK_KEY = "access:blocked";
-const BLOCK_MSG = "Your access to this program has been revoked. Contact your trainer if you believe this is a mistake.";
+const BLOCK_MSG = "Your access to this program has been revoked. Contact a training administrator if you believe this is a mistake.";
 let BLOCKED = { at: 0, ids: {} };
 async function blockedIds(env, fresh) {
   const kv = kvOf(env);
@@ -264,24 +262,6 @@ async function withoutBlocked(env, keys) {
   return Object.keys(b).length ? keys.filter((k) => k === BLOCK_KEY || !b[keyTrainee(k)]) : keys;
 }
 
-/* ---------- 🕘 automatic Time In: a trainee's first visit today ----------
-   The same record as the CM course (checkin:<date>:<trainee>), under this course's prefix. */
-function etNow(d) {
-  const p = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(d);
-  const g = (t) => (p.find((x) => x.type === t) || {}).value;
-  return { date: `${g("year")}-${g("month")}-${g("day")}`, time: `${g("hour")}:${g("minute")}` };
-}
-async function checkIn(kv, id, training) {
-  const now = new Date(), et = etNow(now), key = `checkin:${et.date}:${id}`;
-  const had = JSON.parse((await kv.get(key)) || "null");
-  if (had) return { ok: true, date: et.date, timeIn: had.timeIn, already: true };
-  const rec = JSON.parse((await kv.get(`trainee:${id}`)) || "null");
-  if (!rec || rec.approved !== true || rec.archived) return { ok: false, error: "Not an approved trainee" };
-  const v = { timeIn: et.time, at: now.toISOString(), name: String(rec.name || id).slice(0, 80), batch: String(rec.batch || "").slice(0, 24), training: String(training || "").slice(0, 160) };
-  await kv.put(key, JSON.stringify(v), { expirationTtl: 40 * 86400, metadata: { t: v.timeIn, at: v.at, n: v.name, b: v.batch, tr: v.training } });
-  return { ok: true, date: et.date, timeIn: v.timeIn };
-}
-
 /* ---------- 🤖 Claude grades the Live Shift's written replies (POST /api/ai/grade, kind "reply") ----------
    With ANTHROPIC_API_KEY set (a Secret on this Worker), each reply a trainee writes in a Live Shift is read by Claude, who
    decides which of its key points the reply really makes (by meaning, not by matching words), writes a line of feedback,
@@ -295,7 +275,7 @@ const claudeModel = (env) => String(env.CLAUDE_MODEL || "").trim() || CLAUDE_DEF
 const clip = (s, n) => String(s == null ? "" : s).slice(0, n);
 // what goes inside the prompt's tags can't close a tag or open one: < and > become look-alike brackets
 const inTag = (s, n) => (typeof s === "string" ? s : typeof s === "number" ? String(s) : "").slice(0, n).replace(/</g, "‹").replace(/>/g, "›");   // anything but text or a number is left out
-const GRADER_SYSTEM = `You grade written replies from trainee legal assistants in a business-law training course (US law firms). You are given one situation from a simulated shift at the firm and the reply the trainee wrote.
+const GRADER_SYSTEM = `You grade written replies from legal assistants taking a business-law course (US law firms). You are given one situation from a simulated shift at the firm and the reply the trainee wrote.
 
 Decide, for each listed point, whether the trainee's text clearly makes that point. Judge meaning, not wording: a point is made when a supervising attorney reading the text would agree it is there, in the trainee's own words or a close paraphrase. A point is not made when it is only hinted at, contradicted elsewhere in the text, or buried under wrong information. Do not give credit for points that are not listed, and do not take credit away for style.
 
@@ -482,14 +462,6 @@ export default {
       if (path === "/api/auth/refresh") {
         if (!secure) return json({ token: "" });
         return json({ token: await makeToken(env, tok.role, tok.id, SESSION_IDLE_HOURS) });
-      }
-
-      /* ---------- 🕘 automatic Time In: a trainee's first visit today (see checkIn) ---------- */
-      if (path === "/api/checkin") {
-        const b = await request.json().catch(() => ({}));
-        const id = tok.role === "t" ? tok.id : (!secure && typeof b.id === "string" ? b.id.slice(0, 100) : "");
-        if (!id) return json({ ok: false, error: "Trainees only" }, 403);
-        return json(await checkIn(kv, id, b.training));
       }
 
       /* ---------- 🤖 Claude grades the written work (see claudeGrade) ---------- */

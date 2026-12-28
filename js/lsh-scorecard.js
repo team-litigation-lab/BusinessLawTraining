@@ -41,9 +41,6 @@
                                                   of the day, one not done counting as 0)
    })
    A day may also carry `progress` (a line such as "📚 Slides 12 / 30") and a piece `dims`. And, as Case Management's Scorecard has them (the standard every course follows):
-   💬 TRAINER FEEDBACK on each graded piece: a trainer writes it under the piece on the trainee's card (Save); it is kept
-      in scfb:<id> ({pieces: {"<day>|<piece>": {text, at}}}: a trainer writes it, the trainee only reads it: each course's
-      Worker lets a trainee read their own scfb:<id> and refuses their write) and the trainee reads it on 🏅 My Scorecard.
    📐 RUBRIC PROFILE on every card: each dimension's average over the graded pieces that feed it.
    📚 THE DAY'S PROGRESS on every card: the day's own progress line (a day's `progress`, e.g. "📚 Slides 12 / 30") and how
       many of its graded pieces are done.
@@ -97,9 +94,9 @@ async function loadAll(){
       let again = null; try{ again = await inTime(Promise.resolve(C.getMany(blk)), LOAD_MS); }catch(e){}
       if(Array.isArray(again) && again.length === blk.length && again.some(v => v != null)) again.forEach((v, j) => { got[i + j] = v; });
       else if(blk.length <= 5) blk.forEach((k, j) => { got[i + j] = got[i + j] === undefined ? null : got[i + j]; });
-      else throw new Error("the trainee records didn't come back");
+      else throw new Error("the staff records didn't come back");
     }
-    if(keys.length && !(Array.isArray(got) && got.length === keys.length)) throw new Error("the trainee records didn't come back");
+    if(keys.length && !(Array.isArray(got) && got.length === keys.length)) throw new Error("the staff records didn't come back");
     // merged into another account: not a second row (merged:<id> = {into})
     let merged = new Set();
     try{ const mk = ((await inTime(Promise.resolve(C.list("merged:")), LOAD_MS)) || []).map(k => typeof k === "string" ? k : k && (k.name || k.key)).filter(Boolean);
@@ -107,7 +104,7 @@ async function loadAll(){
     const people = (got || []).map(asObj).filter(r => r && r.id && r.approved === true && !r.rejected && !r.archived && !merged.has(r.id));
     // (trainee:<id> is read again with the grades: it always exists, so a 100-key read that comes back all empty is a failed
     // one, never a block of trainees who simply have no grades yet)
-    const want = []; people.forEach(r => ["trainee:" + r.id, "scfb:" + r.id].concat((C.keys ? C.keys(r.id) : []).filter(k => k !== "trainee:" + r.id && k !== "scfb:" + r.id)).forEach(k => want.push([r.id, k])));
+    const want = []; people.forEach(r => ["trainee:" + r.id].concat((C.keys ? C.keys(r.id) : []).filter(k => k !== "trainee:" + r.id)).forEach(k => want.push([r.id, k])));
     const vals = want.length ? await inTime(Promise.resolve(C.getMany(want.map(x => x[1]))), LOAD_MS * 2) : [];
     // a background read whose grades came back empty where the last read found some: failed, the rows shown stay
     if(bg && want.length && !answered(want, vals)) throw new Error("the grades didn't come back");
@@ -117,7 +114,7 @@ async function loadAll(){
   S.loading = false;
   if(!rows){ if(!had){ S.failed = true; redraw(); } return; }
   S.failed = false;
-  const sig = JSON.stringify(rows.map(r => [r.id, r.name, r.batch, r.c.overall, r.c.result, r.c.days.map(d => [d.score, d.result, d.progress, (d.pieces || []).map(p => p.score)]), r.fb]));
+  const sig = JSON.stringify(rows.map(r => [r.id, r.name, r.batch, r.c.overall, r.c.result, r.c.days.map(d => [d.score, d.result, d.progress, (d.pieces || []).map(p => p.score)])]));
   S.rows = rows;
   if(sig !== S.sig){ S.sig = sig; redraw(); }
 }
@@ -125,8 +122,7 @@ function rowOf(rec, extra){
   let c = null; try{ c = C.compute(rec, extra) || null; }catch(e){ console.warn("[scorecard]", rec.id, e); }
   c = c || {days: [], overall: null, result: "Not started"};
   c.days = Array.isArray(c.days) ? c.days : [];
-  const fb = asObj((extra || {})["scfb:" + rec.id]) || {}; fb.pieces = fb.pieces && typeof fb.pieces === "object" ? fb.pieces : {};
-  return {id: rec.id, name: rec.fullName || rec.name || rec.id, batch: batchShow(rec.batch), rec, extra, c, fb};
+  return {id: rec.id, name: rec.fullName || rec.name || rec.id, batch: batchShow(rec.batch), rec, extra, c};
 }
 const onPage = () => !!document.querySelector(".lsc-page");
 const typingFb = () => { const a = document.activeElement; return !!(a && a.closest && a.closest(".lsc-fb") && /^(TEXTAREA|INPUT)$/.test(a.tagName)); };
@@ -146,15 +142,15 @@ function scoresHtml(rows, mine){
   const D = days();
   const nCols = 1 + (mine ? 0 : 1) + D.length + 2, letter = i => (i >= 26 ? String.fromCharCode(64 + Math.floor(i / 26)) : "") + String.fromCharCode(65 + i % 26);
   const letters = `<tr class="lsc-letters">${Array.from({length: nCols}, (_, i) => `<th${i === 0 ? ` class="lsc-name"` : ""}>${letter(i)}</th>`).join("")}</tr>`;
-  const head = letters + `<tr class="lsc-head"><th class="lsc-name">Trainee</th>${mine ? "" : "<th>Batch</th>"}${D.map(d => `<th title="${E(d.title || "")}">Day ${E(d.n)} ${E(unit())}</th>`).join("")}<th>Overall ${E(unit())}</th><th>Result</th></tr>`;
+  const head = letters + `<tr class="lsc-head"><th class="lsc-name">Staff member</th>${mine ? "" : "<th>Group</th>"}${D.map(d => `<th title="${E(d.title || "")}">Day ${E(d.n)} ${E(unit())}</th>`).join("")}<th>Overall ${E(unit())}</th><th>Result</th></tr>`;
   const body = rows.map(r => `<tr${mine ? "" : ` tabindex="0" onclick="LSHScorecard.pick('${E(r.id)}')" onkeydown="if(event.key==='Enter')LSHScorecard.pick('${E(r.id)}')"`} class="${r.id === S.pick ? "on" : ""}">
     <td class="lsc-name">${E(r.name)}</td>${mine ? "" : `<td>${E(r.batch)}</td>`}
     ${D.map(d => { const x = dayOf(r, d.n); return `<td class="lsc-n lsc-c lsc-v-${tierOf(x.score)}" title="${E((x.result || "Not started") + (x.remark ? " · " + x.remark : ""))}">${pct(x.score)}</td>`; }).join("")}
     <td class="lsc-n lsc-c lsc-v-${tierOf(r.c.overall)}"><b>${pct(r.c.overall)}</b></td><td class="lsc-resc">${resPill(r.c.result)}</td></tr>`).join("");
-  return `<section class="lsc-sec" id="lsc-scores"><h3>🏅 Scores <span>${rows.length} trainee${rows.length === 1 ? "" : "s"}</span></h3>
-    ${mine ? "" : `<p class="lsc-note">Click a trainee for their card. Hover a day for its result and what's left. ${E(passTxt())} passes.</p>`}
-    <div class="lsc-wrap"><table class="lsc-t lsc-sheet"><thead>${head}</thead><tbody>${body || `<tr><td colspan="${nCols}" class="lsc-none">No approved trainee in this batch yet.</td></tr>`}</tbody></table></div>
-    <p class="lsc-key">What each column measures: ${D.length ? `Day 1–${E(D[D.length - 1].n)} = the day's score, ${E((C && C.dayKey) || "every activity of the day (one not done counts as 0)")}; its graded pieces are in the trainee's card, 📅 Day scores; ` : ""}Overall = the average of the days; Result = a pass at ${E(passTxt())}.</p></section>`;
+  return `<section class="lsc-sec" id="lsc-scores"><h3>🏅 Scores <span>${rows.length} staff</span></h3>
+    ${mine ? "" : `<p class="lsc-note">Click a staff member for their card. Hover a day for its result and what's left. ${E(passTxt())} passes.</p>`}
+    <div class="lsc-wrap"><table class="lsc-t lsc-sheet"><thead>${head}</thead><tbody>${body || `<tr><td colspan="${nCols}" class="lsc-none">Nobody in this group yet.</td></tr>`}</tbody></table></div>
+    <p class="lsc-key">What each column measures: ${D.length ? `Day 1–${E(D[D.length - 1].n)} = the day's score, ${E((C && C.dayKey) || "every activity of the day (one not done counts as 0)")}; its graded pieces are in their card, 📅 Day scores; ` : ""}Overall = the average of the days; Result = a pass at ${E(passTxt())}.</p></section>`;
 }
 /* 📐 the rubric: the Case Management rubric's four dimensions unless the course gives its own */
 const DIMS = () => (C && C.dims) || [
@@ -183,14 +179,6 @@ function rubricHtml(r){
       <td class="lsc-pt-f">${y.n ? `The average of ${y.n} graded piece${y.n === 1 ? "" : "s"} that feed${y.n === 1 ? "s" : ""} it.` : "No graded piece that feeds it has a score yet."}</td></tr>`).join("")}</tbody></table>`;
 }
 const fmtDay = at => { try{ return at ? new Date(at).toLocaleDateString(undefined, {month: "short", day: "numeric"}) : ""; }catch(e){ return ""; } };
-/* 💬 the trainer's feedback on one piece: a box for the trainer, the words for the trainee */
-function fbHtml(r, d, p, mine){
-  const k = `${d.n}|${p.name}`, f = r.fb.pieces[k];
-  if(mine) return f && f.text ? `<div class="lsc-fb lsc-fb-read"><b>💬 From your trainer</b><p>${E(f.text)}</p>${f.at ? `<small>${E(fmtDay(f.at))}</small>` : ""}</div>` : "";
-  return `<div class="lsc-fb" data-id="${E(r.id)}" data-k="${E(k)}"><b>💬 Your feedback to ${E(r.name.split(" ")[0])}</b>
-    <textarea rows="2" placeholder="What they did well and what to work on (the trainee sees this on their Scorecard)">${E((f && f.text) || "")}</textarea>
-    <span class="lsc-fb-row"><button type="button" onclick="LSHScorecard.saveFb(this)">💾 Save feedback</button><small class="lsc-fb-st">${f && f.at ? `Saved ${E(fmtDay(f.at))}` : ""}</small></span></div>`;
-}
 /* the trainee card, in the standard format of every LSH scorecard (Foundational's Batch Sheet card, as Case Management's
    Scorecard has it): the name and the pills in a navy band, then wide tables, each row a label on the side, its score and how */
 // a day's results table is open when the day has a scored piece (as Foundational's days in detail), unless the reader closed
@@ -199,7 +187,7 @@ const OPEN = new Map(), isOpen = (k, dflt) => OPEN.has(k) ? OPEN.get(k) : dflt;
 function whyTable(r, d, ps, mine){
   const cell = (ys, none) => (ys = (ys || []).filter(Boolean)).length ? `<ul>${ys.map(y => `<li>${E(y)}</li>`).join("")}</ul>` : `<i>${E(none)}</i>`;
   return `<div class="lsc-why-sw"><table class="lsc-parts lsc-why-t"><thead><tr><th>Activity</th><th>Score</th><th>🧾 Why this score</th><th>⭐ What you did great</th><th>❌ What was wrong</th><th>💡 What could have been done better</th></tr></thead>
-    <tbody>${ps.map(p => { const sc = fin(p.score), fb = fbHtml(r, d, p, mine);
+    <tbody>${ps.map(p => { const sc = fin(p.score), fb = "";
       return `<tr><th scope="row" class="lsc-parts-n"><b>${E(p.name)}</b>${p.sub ? `<small>${E(p.sub)}</small>` : ""}</th>
         <td class="lsc-parts-v"><b class="lsc-sbox lsc-v-${tierOf(p.score)}">${pct(p.score)}</b></td>
         <td class="lsc-w-why">${cell(p.why, "—")}</td><td class="lsc-w-great">${cell(p.great, sc ? "Nothing noted." : "—")}</td>
@@ -207,7 +195,7 @@ function whyTable(r, d, ps, mine){
       ${fb ? `<tr class="lsc-fb-row-t"><td colspan="6">${fb}</td></tr>` : ""}`; }).join("")}</tbody></table></div>`;
 }
 function cardHtml(r, mine){
-  const D = days(); r.fb = r.fb || {pieces: {}};
+  const D = days();
   const passed = r.c.days.filter(d => d.result === "Passed").length;
   const pill = (l, v, cls) => `<span class="lsc-pt-k${cls ? " " + cls : ""}">${E(l)} <b>${v}</b></span>`;
   const dayRow = d => { const x = dayOf(r, d.n), ps = x.pieces || [], done = ps.filter(p => fin(p.score)).length;
@@ -237,14 +225,14 @@ function adminHtml(){
   if(!C) return "";
   if(!S.rows && !S.loading) loadAll();
   else if(S.rows && !S.loading && Date.now() - S.at > FRESH_MS) loadAll();   // in the background: the rows shown stay
-  if(!S.rows) return `<div class="lsc-page lsc-admin">${hero("Scorecards", S.failed ? "The trainees couldn't be read just now (the connection didn't answer)." : "Collecting every trainee's grades…", S.failed ? `<button type="button" onclick="LSHScorecard.refresh()">↻ Try again</button>` : "", "")}</div>`;
+  if(!S.rows) return `<div class="lsc-page lsc-admin">${hero("Scorecards", S.failed ? "The staff couldn't be read just now (the connection didn't answer)." : "Collecting everyone's grades…", S.failed ? `<button type="button" onclick="LSHScorecard.refresh()">↻ Try again</button>` : "", "")}</div>`;
   const batches = [...new Set(S.rows.map(r => r.batch).filter(Boolean))].sort((a, b) => b.localeCompare(a));
   const rows = shown(), on = rows.find(r => r.id === S.pick) || rows[0] || null;
-  const tools = `<label class="lsc-pick">Batch <select onchange="LSHScorecard.batch(this.value)"><option value="">All batches</option>${batches.map(b => `<option value="${E(b)}"${b === S.batch ? " selected" : ""}>${E(b)}</option>`).join("")}</select></label>
-    ${rows.length ? `<label class="lsc-pick">Trainee <select onchange="LSHScorecard.pick(this.value)">${rows.map(r => `<option value="${E(r.id)}"${on && r.id === on.id ? " selected" : ""}>${E(r.name)}</option>`).join("")}</select></label>` : ""}
+  const tools = `<label class="lsc-pick">Group <select onchange="LSHScorecard.batch(this.value)"><option value="">All groups</option>${batches.map(b => `<option value="${E(b)}"${b === S.batch ? " selected" : ""}>${E(b)}</option>`).join("")}</select></label>
+    ${rows.length ? `<label class="lsc-pick">Staff member <select onchange="LSHScorecard.pick(this.value)">${rows.map(r => `<option value="${E(r.id)}"${on && r.id === on.id ? " selected" : ""}>${E(r.name)}</option>`).join("")}</select></label>` : ""}
     <button type="button" onclick="LSHScorecard.csv()">⬇ Download</button><button type="button" onclick="LSHScorecard.refresh()">↻ Refresh</button>`;
-  const chips = `<span>${rows.length} trainee${rows.length === 1 ? "" : "s"}</span><span>${rows.filter(r => /pass|ready|certif/i.test(r.c.result || "")).length} passing</span>`;
-  return `<div class="lsc-page lsc-admin">${hero("Scorecards", S.batch ? `Batch <b>${E(S.batch)}</b>` : "All batches", tools, chips)}
+  const chips = `<span>${rows.length} staff</span><span>${rows.filter(r => /pass|ready|certif/i.test(r.c.result || "")).length} passing</span>`;
+  return `<div class="lsc-page lsc-admin">${hero("Scorecards", S.batch ? `Group <b>${E(S.batch)}</b>` : "All groups", tools, chips)}
     ${scoresHtml(rows, false)}${on ? cardHtml(on, false) : ""}</div>`;
 }
 
@@ -255,8 +243,6 @@ async function loadMine(){
   M.loading = true; M.at = Date.now();
   try{ const x = await Promise.resolve(C.me());
     if(x && x.rec){ const id = x.rec.id || "me", extra = Object.assign({}, x.extra || {});
-      // 💬 their trainer's feedback (scfb:<id>, theirs to read)
-      if(!extra["scfb:" + id] && C.getMany){ try{ const v = await inTime(Promise.resolve(C.getMany(["scfb:" + id])), LOAD_MS); extra["scfb:" + id] = (v || [])[0] || null; }catch(e){} }
       M.row = rowOf(Object.assign({id}, x.rec), extra); } }catch(e){}
   M.loading = false; redraw();
 }
@@ -265,7 +251,7 @@ function mineHtml(){
   if(!M.loading && (!M.row || Date.now() - M.at > 20000)) loadMine();
   if(!M.row) return `<div class="lsc-page lsc-mine">${hero("My Scorecard", "Collecting your grades…", "", "")}</div>`;
   const r = M.row;
-  return `<div class="lsc-page lsc-mine">${hero("My Scorecard", `${E(r.name)}${r.batch ? ` · Batch <b>${E(r.batch)}</b>` : ""}`, `<button type="button" onclick="window.print()">🖨 Print</button>`,
+  return `<div class="lsc-page lsc-mine">${hero("My Scorecard", `${E(r.name)}`, `<button type="button" onclick="window.print()">🖨 Print</button>`,
     `<span>Overall ${pct(r.c.overall)}</span><span>${E(r.c.result || "Not started")}</span>`)}
     <p class="lsc-passline">✅ <b>${E(passTxt())}</b> passes, a day and the course. Your Overall: <b>${pct(r.c.overall)}</b>.</p>
     ${scoresHtml([r], true)}${cardHtml(r, true)}</div>`;
@@ -274,36 +260,18 @@ function mineHtml(){
 /* ---------- ⬇ Download: 🏅 Scores, then each graded piece ---------- */
 function csv(){
   const D = days(), rows = shown(), q = v => { const t = String(v == null ? "" : v); return `"${(/^[=+\-@\t\r]/.test(t) ? "'" + t : t).replace(/"/g, '""')}"`; };
-  const lines = [["Trainee", "Batch"].concat(D.map(d => `Day ${d.n} ${unit()}`), [`Overall ${unit()}`, "Result"]).map(q).join(",")];
+  const lines = [["Staff member", "Group"].concat(D.map(d => `Day ${d.n} ${unit()}`), [`Overall ${unit()}`, "Result"]).map(q).join(",")];
   rows.forEach(r => lines.push([r.name, r.batch].concat(D.map(d => { const x = dayOf(r, d.n); return fin(x.score) ? csvN(x.score) : ""; }), [fin(r.c.overall) ? csvN(r.c.overall) : "", r.c.result || ""]).map(q).join(",")));
-  lines.push("", ["Trainee", "Batch", "Day", "Graded piece", "Score", "Day result"].map(q).join(","));
+  lines.push("", ["Staff member", "Group", "Day", "Graded piece", "Score", "Day result"].map(q).join(","));
   rows.forEach(r => r.c.days.forEach(d => (d.pieces || []).forEach(p => lines.push([r.name, r.batch, d.n, p.name, fin(p.score) ? csvN(p.score) : "", d.result || ""].map(q).join(",")))));
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\r\n")], {type: "text/csv"}));
   a.download = `Scorecards${S.batch ? " - " + S.batch : ""}.csv`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
 }
 
-/* 💾 a trainer's feedback on one piece, into scfb:<id> */
-async function setRec(key, obj){
-  if(C && typeof C.set === "function") return C.set(key, obj);
-  if(typeof window.sharedSet === "function") return window.sharedSet(key, obj);
-  if(typeof window.api === "function") return window.api("/api/storage/set", {key, value: JSON.stringify(obj)});
-  throw new Error("nowhere to save");
-}
-async function saveFb(btn){
-  const box = btn && btn.closest(".lsc-fb"); if(!box) return;
-  const id = box.dataset.id, k = box.dataset.k, text = String((box.querySelector("textarea") || {}).value || "").trim().slice(0, 4000);
-  const r = (S.rows || []).find(x => x.id === id), st = box.querySelector(".lsc-fb-st"); if(!r) return;
-  const fb = JSON.parse(JSON.stringify(r.fb || {pieces: {}})); fb.pieces = fb.pieces || {};
-  if(text) fb.pieces[k] = {text, at: new Date().toISOString()}; else delete fb.pieces[k];
-  btn.disabled = true; if(st) st.textContent = "Saving…";
-  try{ await setRec("scfb:" + id, fb); r.fb = fb; r.extra = Object.assign({}, r.extra, {["scfb:" + id]: fb}); if(st) st.textContent = text ? "Saved ✓" : "Removed ✓"; }
-  catch(e){ if(st) st.textContent = "Not saved: " + (e && e.message ? e.message : "try again"); }
-  btn.disabled = false;
-}
 
 window.LSHScorecard = {
   setup(cfg){ C = cfg || null; S.rows = null; S.sig = ""; M.row = null; },
-  adminHtml, mineHtml, cardHtml, scoresHtml, saveFb, dimsOf, rubricHtml,
+  adminHtml, mineHtml, cardHtml, scoresHtml, dimsOf, rubricHtml,
   toggled(k, on){ OPEN.set(k, !!on); },
   batch(b){ S.batch = b || ""; S.pick = ""; redraw(); },
   pick(id){ S.pick = id || ""; redraw(); setTimeout(() => { const c = document.querySelector(".lsc-card"); if(c) c.scrollIntoView({behavior: "smooth", block: "start"}); }, 30); },

@@ -216,19 +216,12 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   assert.equal(await a.evaluate(() => state.view !== 'boot' && !/99/.test(location.hash)), true, 'an address for no page gives way to the page on screen');
   await a.click('.nav button:has-text("Dashboard")'); await a.waitForSelector('.day-card'); await a.click('#day-1 .module-start-btn'); await a.waitForSelector('.obj-list');
   await a.click('.stage-bar .btn-primary'); await a.waitForSelector('.stage-agenda');
-  // 🖥 Presenter view: the trainer's notes and the speaker's notes, in a second window that follows the lesson.
-  const [pv] = await Promise.all([a.context().waitForEvent('page'), a.click('.pb-pres')]);
-  await pv.waitForSelector('#pv-side .notes');
-  await a.click('.next-btn'); await a.click('.next-btn'); await pv.waitForTimeout(300);   // past 🧰 Know Your Tools to the first slide
-  assert.equal(await pv.locator('.slide img').count(), 1, 'Presenter view shows the slide that is up');
-  assert.ok((await pv.textContent('.notes')).length > 20, 'Presenter view shows the speaker\'s notes');
-  const before = await pv.textContent('#pv-count'); await pv.click('#pv-next'); await pv.waitForTimeout(300);
-  assert.notEqual(await pv.textContent('#pv-count'), before, 'Next in Presenter view moves the lesson');
+  assert.equal(await a.locator('.pb-pres').count(), 0, 'the staff edition has no Presenter view');
 
   // 🔓 A sign-in lasts until 8 hours with no activity: closing the tab doesn't sign the admin out (a new tab in the same browser
   // opens signed in), and a token that has run out (8 hours with no page open) brings back the sign-in screen.
   const actx = a.context();
-  await pv.close(); await a.close();
+  await a.close();
   const a2 = await actx.newPage();
   a2.on('pageerror', (e) => errors.push(e.message));
   await a2.goto(BASE);

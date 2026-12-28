@@ -1,6 +1,6 @@
 {
   "keep_vars": true,
-  "name": "businesslawtraining",
+  "name": "staffcle-business-law",
   "compatibility_date": "2024-09-23",
   "main": "worker.js",
   "assets": {

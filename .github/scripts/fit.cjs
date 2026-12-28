@@ -3,7 +3,7 @@
 // ends with its Previous / Next bar inside the window. Each day's Practice Lab page (its own page, off the deck) shows the
 // activity list, the Legal Desk's first task and the Live Shift's first event with no scrolling, on the page or in a pane.
 // The trainee's Scorecard fits the window too, one day at a time on its Day tabs. The deck and video frames are stubbed.
-// Usage: node .github/scripts/fit.cjs http://localhost:8787/   (server.mjs with PORTAL_SSO_SECRET=ci-portal)
+// Usage: node .github/scripts/fit.cjs http://localhost:8787/ [width] [day]   (one width and one day, to run parts side by side; server.mjs with PORTAL_SSO_SECRET=ci-portal)
 const { chromium } = require('playwright');
 const crypto = require('node:crypto');
 
@@ -15,7 +15,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
 (async () => {
   const browser = await chromium.launch();
   const fail = [];
-  for (const vp of [{ width: 1366, height: 768 }, { width: 1440, height: 900 }, { width: 1920, height: 1080 }, { width: 1280, height: 720 }]) {
+  for (const vp of [{ width: 1366, height: 768 }, { width: 1440, height: 900 }, { width: 1920, height: 1080 }, { width: 1280, height: 720 }].filter((v) => !process.argv[3] || +process.argv[3] === v.width)) {
     const p = await browser.newPage({ viewport: vp });
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Fit', last: 'Check' + vp.width, b: 'B100926', exp: Date.now() + 300000 })));
@@ -25,6 +25,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
     if (dash.doc > vp.height + 1) fail.push(`${vp.width}×${vp.height} Dashboard: the page scrolls (${dash.doc}px)`);
     if (dash.cut) fail.push(`${vp.width}×${vp.height} Dashboard: ${dash.cut} card(s) cut off`);
     for (const n of await p.$$eval('.day-card', (els) => els.map((e) => e.id.replace('day-', '')))) {
+      if (process.argv[4] && process.argv[4] !== n) continue;
       await p.click(`#day-${n} .module-start-btn`);
       await p.waitForSelector('.obj-list');
       if ((await bottom(p, '.stage-bar')) > vp.height) fail.push(`${vp.width}×${vp.height} Day ${n} Objectives: the Start bar is below the window`);
@@ -93,7 +94,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
       await p.waitForSelector('.day-card');
     }
     // the trainee's own Scorecard: Day tabs, and the whole page within the window (js/bl-onescreen.js)
-    await p.click('.ax-tile:has-text("Batch Sheet")');   // the dashboard's 📋 Batch Sheet tile
+    await p.click('.ax-tile:has-text("My Scorecard")');   // the dashboard's 🏅 My Scorecard tile
     await p.waitForSelector('.lsc-mine .bl-sc-tabs');
     await p.waitForTimeout(300);
     const sc = await p.evaluate(() => ({ doc: document.documentElement.scrollHeight, over: (() => { const g = document.querySelector('.lsc-mine'); return g.scrollHeight - g.clientHeight; })(), days: document.querySelectorAll('.lsc-mine tr.lsc-day:not(.bl-sc-hide)').length }));

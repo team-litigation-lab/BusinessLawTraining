@@ -8,7 +8,7 @@ const assert = require('node:assert/strict');
 
 const BASE = process.argv[2] || 'http://localhost:8787/';
 const b64u = (b) => Buffer.from(b).toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-const ticket = (t) => { const p = b64u(JSON.stringify(Object.assign({ p: 'BUSINESS LAW' }, t))); return `${p}.${b64u(crypto.createHmac('sha256', 'portal-sso:ci-portal').update(p).digest())}`; };
+const ticket = (t) => { const p = b64u(JSON.stringify(Object.assign({ p: 'STAFF BUSINESS LAW' }, t))); return `${p}.${b64u(crypto.createHmac('sha256', 'portal-sso:ci-portal').update(p).digest())}`; };
 
 (async () => {
   const browser = await chromium.launch();

@@ -21,11 +21,11 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 NO_IMAGES = "--no-images" in sys.argv
 
 COURSE = {
-    "title": "Business Law Training",
-    "track": "Business Law Track",
+    "title": "Business Law Training (Staff)",
+    "track": "Business Law (Staff)",
     "headline": "Business Law Professional Training Workshop",
     "role": "Business Law Legal Assistant",
-    "strapline": "Five days for business law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.",
+    "strapline": "Five days for business law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check. Every day is open: go at your own pace.",
 }
 # The Day card's short theme and icon, per day (filled from each day's deck).
 THEME = {

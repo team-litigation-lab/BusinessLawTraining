@@ -23,7 +23,7 @@ const Q = (s) => E(String(s == null ? "" : s).replace(/\\/g, "\\\\").replace(/'/
 const COURSE = () => window.LN_COURSE;
 const S = () => window.state.admin;
 const KICKER = () => "Legal Support Help · " + COURSE().title;
-const NB = "(no batch)";
+const NB = "(no group)";
 const fin = (v) => typeof v === "number" && isFinite(v);
 const avg = (xs) => { const v = xs.filter(fin); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null; };
 const pc = (v) => fin(v) ? v + "%" : "—";
@@ -72,7 +72,7 @@ const resPill = (r) => `<span class="eash-res eash-res-${r === "Ready for certif
 
 function peopleHtml(k){
   const list = members(k, S().showArch);
-  if(!list.length) return `<div class="empty-note">No trainee in this batch yet.</div>`;
+  if(!list.length) return `<div class="empty-note">Nobody in this group yet.</div>`;
   const days = COURSE().days, desk = (typeof HAS_DESK === "function" && HAS_DESK());
   const rows = list.map((r) => { const s = statsOf(r), id = Q(r.id);
     const dayCells = s.c.days.map((d) => `<span class="eash-dc eash-dc-${d.result === "Passed" ? "ok" : d.result === "Needs work" ? "bad" : d.result === "In progress" ? "mid" : "none"}" title="Day ${d.day}: ${E(d.result)}${fin(d.score) ? " · " + d.score : ""}">${d.day}</span>`).join("");
@@ -92,9 +92,9 @@ function peopleHtml(k){
           : `<button class="btn btn-sm btn-ghost eash-rv" onclick="if(confirm('Remove ${Q(nameOf(r))}\\'s access to this course?'))setTraineeFlag('${id}','archive')">Revoke</button>`}
       </div></td></tr>`; }).join("");
   const hasWork = COURSE().days.some((d) => d.modules.some((m) => m.kind === "lab" || m.kind === "questions"));
-  return `<div class="eash-tw"><table class="eash-t eash-people"><thead><tr><th>Trainee</th><th>Now</th><th>Lessons</th><th>Days</th><th>Knowledge Checks</th><th>Practice Labs</th>${hasWork ? "<th>Case Work</th>" : ""}<th>Review</th><th>Actions</th></tr></thead>
+  return `<div class="eash-tw"><table class="eash-t eash-people"><thead><tr><th>Staff member</th><th>Now</th><th>Lessons</th><th>Days</th><th>Knowledge Checks</th><th>Practice Labs</th>${hasWork ? "<th>Case Work</th>" : ""}<th>Review</th><th>Actions</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
-    <p class="eash-note">Lessons = steps done of every step in the course · Days = each day's result (green passed, amber in progress, red needs work) · Knowledge Checks and Practice Labs = each one's best score, in course order${hasWork ? " · Case Work = the Lien Desk grader and the process questions" : ""}. View Detail opens the trainee's 🏅 Scorecard, answers${(typeof HAS_DESK === "function" && HAS_DESK()) ? ", Lien Desk case" : ""} and access.</p>`;
+    <p class="eash-note">Lessons = steps done of every step in the course · Days = each day's result (green passed, amber in progress, red needs work) · Knowledge Checks and Practice Labs = each one's best score, in course order${hasWork ? " · Case Work = the Lien Desk grader and the process questions" : ""}. View Detail opens their 🏅 Scorecard, answers${(typeof HAS_DESK === "function" && HAS_DESK()) ? ", Lien Desk case" : ""} and access.</p>`;
 }
 
 // 🏆 the batch ranked on the overall score, with a general summary of each trainee's strengths and challenges
@@ -114,25 +114,25 @@ function summaryOf(s){
   if(s.c.daysDone >= D) st.push("Has completed every training day.");
   if(weak.length) ch.push(`Needs work on ${andList(weak.map((z) => z.label.toLowerCase()))}: ${andList(weak.map((z) => z.gap))}.`);
   else if(have.length) ch.push("No area below the standard so far.");
-  if(s.any && s.c.daysDone < D && s.stepsDone / s.steps < 0.5) ch.push("Is behind the batch's pace: keeping up with each day's work would help.");
+  if(s.any && s.c.daysDone < D && s.stepsDone / s.steps < 0.5) ch.push("Is under halfway through the course's steps.");
   const attrs = ATTRS.map(([l, ids]) => ({ l, v: avg(ids.map((id) => vals[id])) }));
   return { strength: st.length ? st.join(" ") : "No graded work yet to draw strengths from.", challenges: ch.length ? ch.join(" ") : (s.any ? "No significant challenges so far." : "No graded work yet: nothing handed in to assess."), attrs };
 }
 function ranked(k){
   return members(k, S().showArch).map((r) => ({ r, s: statsOf(r) }))
-    .sort((a, b) => (fin(b.s.c.average) ? b.s.c.average : -1) - (fin(a.s.c.average) ? a.s.c.average : -1) || nameOf(a.r).localeCompare(nameOf(b.r)))
-    .map((x, i) => Object.assign(x, { rank: i + 1, sm: summaryOf(x.s) }));
+    .sort((a, b) => nameOf(a.r).localeCompare(nameOf(b.r)))
+    .map((x) => Object.assign(x, { sm: summaryOf(x.s) }));
 }
 function ranksHtml(k){
-  const rows = ranked(k); if(!rows.length) return `<div class="empty-note">No trainee in this batch yet.</div>`;
-  const D = COURSE().days.length, medals = ["🥇", "🥈", "🥉"];
-  return `<div class="eash-tw"><table class="eash-t eash-rep"><thead><tr><th>Rank</th><th>Trainee's Name</th><th>Overall Score</th><th>Strength</th><th>Challenges</th><th>General Attribute Rating</th><th>Progress</th></tr></thead>
-    <tbody>${rows.map((x) => `<tr><td class="eash-n">${!x.s.any ? "—" : medals[x.rank - 1] || "#" + x.rank}</td><th scope="row">${E(nameOf(x.r))}</th>
+  const rows = ranked(k); if(!rows.length) return `<div class="empty-note">Nobody in this group yet.</div>`;
+  const D = COURSE().days.length;
+  return `<div class="eash-tw"><table class="eash-t eash-rep"><thead><tr><th>Name</th><th>Overall Score</th><th>Strength</th><th>Challenges</th><th>General Attribute Rating</th><th>Progress</th></tr></thead>
+    <tbody>${rows.map((x) => `<tr><th scope="row">${E(nameOf(x.r))}</th>
       <td class="eash-n ${tone(x.s.c.average)}"><b>${fin(x.s.c.average) ? x.s.c.average : "—"}</b></td>
       <td class="eash-txt">${E(x.sm.strength)}</td><td class="eash-txt">${E(x.sm.challenges)}</td>
       <td class="eash-attr">${x.sm.attrs.map((t) => `<span>${E(t.l)}</span><b${t.v == null ? ` class="eash-na"` : ""}>${E(stars(t.v))}</b>`).join("")}</td>
       <td class="eash-prog">Days passed ${x.s.passed}/${D}<br>Lessons ${x.s.stepsDone}/${x.s.steps}<br>${E(x.s.c.result)}</td></tr>`).join("")}</tbody></table></div>
-    <p class="eash-note">Overall Score = the average of the day scores on each trainee's own 🏅 Scorecard (pass mark ${window.CSScore.PASS}). Strength, Challenges and the ratings are a general summary of how each trainee works, not a detail of one piece of work.</p>`;
+    <p class="eash-note">Overall Score = the average of the day scores on each person's own 🏅 Scorecard (pass mark ${window.CSScore.PASS}). Strength, Challenges and the ratings are a general summary of how each staff member works, not a detail of one piece of work.</p>`;
 }
 
 // ⬇ downloads
@@ -145,7 +145,7 @@ const safe = (k) => String(k).replace(/[^A-Za-z0-9_-]/g, "_");
 function recordsCsv(k){
   const list = members(k, S().showArch); if(!list.length){ toast("Nothing to export yet."); return; }
   const D = COURSE().days;
-  const head = ["Trainee", "ID", "Batch", "Access", "Now", "Lessons"].concat(D.map((d) => `Day ${d.day}`), ["Knowledge Checks", "Practice Labs", "Case Work", "Overall", "Result", "Last active"]);
+  const head = ["Staff member", "ID", "Group", "Access", "Now", "Lessons"].concat(D.map((d) => `Day ${d.day}`), ["Knowledge Checks", "Practice Labs", "Case Work", "Overall", "Result", "Last active"]);
   const lines = [head.map(q).join(",")].concat(list.map((r) => { const s = statsOf(r);
     return [nameOf(r), r.id, batchOf(r), isArch(r) ? "removed" : "active", s.now, `${s.stepsDone}/${s.steps}`].concat(s.c.days.map((d) => fin(d.score) ? d.score : ""),
       [s.kc, s.pr, s.cw, s.c.average, s.c.result, r.lastActive ? new Date(r.lastActive).toISOString() : ""]).map(q).join(","); }));
@@ -158,23 +158,23 @@ function backupJson(k){
 }
 function progressCsv(k){
   const rows = ranked(k); if(!rows.length){ toast("Nothing to export yet."); return; }
-  const head = ["Rank", "Trainee's Name", "Overall Score", "Strength", "Challenges"].concat(ATTRS.map((a) => a[0]), ["Days passed", "Lessons", "Result"]);
-  const lines = [head.map(q).join(",")].concat(rows.map((x) => [x.rank, nameOf(x.r), x.s.c.average, x.sm.strength, x.sm.challenges].concat(x.sm.attrs.map((t) => stars(t.v)),
+  const head = ["Name", "Overall Score", "Strength", "Challenges"].concat(ATTRS.map((a) => a[0]), ["Days passed", "Lessons", "Result"]);
+  const lines = [head.map(q).join(",")].concat(rows.map((x) => [nameOf(x.r), x.s.c.average, x.sm.strength, x.sm.challenges].concat(x.sm.attrs.map((t) => stars(t.v)),
     [`${x.s.passed}/${COURSE().days.length}`, `${x.s.stepsDone}/${x.s.steps}`, x.s.c.result]).map(q).join(",")));
   save(`progress-report-${safe(k)}.csv`, "text/csv", "﻿" + lines.join("\r\n"));
 }
 async function archiveBatch(k, restore){
   const list = members(k, true).filter((r) => restore ? isArch(r) : !isArch(r)); if(!list.length) return;
-  if(!confirm(restore ? `Restore access for the ${list.length} trainee(s) in ${k}?` : `Remove access for every trainee in ${k} (${list.length})? You can restore it later.`)) return;
+  if(!confirm(restore ? `Restore access for the ${list.length} staff in ${k}?` : `Remove access for every staff member in ${k} (${list.length})? You can restore it later.`)) return;
   for(const r of list){
     if(restore){ delete r.archived; delete r.rejected; r.approved = true; } else r.archived = true;
     try{ await kvSet("trainee:" + r.id, r); }catch(e){ toast(e.message); break; }
   }
-  toast(restore ? "Batch restored." : "Batch archived."); render();
+  toast(restore ? "Group restored." : "Group archived."); render();
 }
 
-const SUBS = [["cards", "🏅 Scorecards"], ["ranks", "🏆 Rankings & Progress Report"], ["people", "👥 Trainees & Actions"]];
-const AMC = [["files", "🗂 Trainee Files"], ["videos", "🎬 Videos"], ["links", "⚙ Course Links"]];
+const SUBS = [["cards", "🏅 Scorecards"], ["ranks", "📊 Progress Report"], ["people", "👥 Staff & Actions"]];
+const AMC = [["files", "🗂 Staff Files"], ["links", "⚙ Course Links"]];
 function pills(sec){
   return `<div class="eash-pills" role="tablist">
     <button type="button" role="tab" class="eash-pill ${sec === "score" ? "on" : ""}" onclick="LSHAdmin.go('score')">🏅 Scorecard</button>
@@ -187,28 +187,27 @@ const part = (id, title, note, html) => `<section class="eash-part" id="eash-${i
 function scoreHtml(){
   const sub = SUBS.some((x) => x[0] === S().scSub) ? S().scSub : "cards";
   if(sub === "cards") return `<div class="eash-page">${strip(SUBS, sub, "sub")}<div class="adm-sc">${window.CSScore.adminView()}</div></div>`;
-  if(S().rows == null) return `<div class="eash-page">${strip(SUBS, sub, "sub")}<div class="eash-part" style="text-align:center">Loading the trainees…</div></div>`;
+  if(S().rows == null) return `<div class="eash-page">${strip(SUBS, sub, "sub")}<div class="eash-part" style="text-align:center">Loading the staff…</div></div>`;
   const k = pickBatch();
-  if(!k) return `<div class="eash-page">${banner("🏅 Scorecard", "", "")}${strip(SUBS, sub, "sub")}<div class="empty-note">No trainees yet: a batch appears here as trainees sign in from the Training Portal.</div></div>`;
+  if(!k) return `<div class="eash-page">${banner("🏅 Scorecard", "", "")}${strip(SUBS, sub, "sub")}<div class="empty-note">No staff yet: people appear here once they open the course from the Training Portal.</div></div>`;
   const live = members(k, false), all = members(k, true), kq = Q(k);
   const opts = batches().map((x) => `<option value="${E(x)}" ${x === k ? "selected" : ""}>${E(x)}${members(x, false).length ? "" : " (archived)"}</option>`).join("");
-  const acts = `<label class="eash-f">Batch <select onchange="LSHAdmin.batch(this.value)">${opts}</select></label>
+  const acts = `<label class="eash-f">Group <select onchange="LSHAdmin.batch(this.value)">${opts}</select></label>
     <label class="eash-chk"><input type="checkbox" ${S().showArch ? "checked" : ""} onchange="LSHAdmin.arch(this.checked)"> Include archived</label>
     <button class="btn btn-sm eash-b" onclick="loadAdmin()">🔄 Refresh</button>
-    <button class="btn btn-sm eash-b" onclick="LSHAdmin.recordsCsv('${kq}')" title="Spreadsheet of every trainee's progress and scores">⬇ Records (CSV)</button>
-    <button class="btn btn-sm eash-b" onclick="LSHAdmin.backupJson('${kq}')" title="Complete backup of this batch's records">⬇ Full backup (JSON)</button>
+    <button class="btn btn-sm eash-b" onclick="LSHAdmin.recordsCsv('${kq}')" title="Spreadsheet of everyone's progress and scores">⬇ Records (CSV)</button>
+    <button class="btn btn-sm eash-b" onclick="LSHAdmin.backupJson('${kq}')" title="Complete backup of this group's records">⬇ Full backup (JSON)</button>
     <button class="btn btn-sm eash-b" onclick="LSHAdmin.progressCsv('${kq}')">⬇ Progress Report (CSV)</button>
-    ${live.length ? `<button class="btn btn-sm eash-b eash-danger" onclick="LSHAdmin.archiveBatch('${kq}')">📦 Archive This Batch</button>`
-      : `<button class="btn btn-sm eash-o" onclick="LSHAdmin.archiveBatch('${kq}',true)">↩ Restore batch</button>`}`;
-  const head = banner(`🏅 Scorecard · ${E(k)}`, `${live.length} trainee${live.length === 1 ? "" : "s"}${all.length > live.length ? ` · ${all.length - live.length} archived${S().showArch ? "" : " hidden"}` : ""}${S().loading ? " · refreshing…" : ""}`, acts);
-  const body = sub === "ranks" ? part("progress", "📊 Progress Report", "Each trainee ranked in the batch, with a general summary of their strengths and challenges.", ranksHtml(k))
-    : part("people", "👥 Trainees & Actions", "Every trainee in the batch: where they are, their scores, and every action on their row: View Detail, ✍️ Answers, Revoke and ♻ Restore.", peopleHtml(k));
+    ${live.length ? `<button class="btn btn-sm eash-b eash-danger" onclick="LSHAdmin.archiveBatch('${kq}')">📦 Archive this group</button>`
+      : `<button class="btn btn-sm eash-o" onclick="LSHAdmin.archiveBatch('${kq}',true)">↩ Restore group</button>`}`;
+  const head = banner(`🏅 Scorecard · ${E(k)}`, `${live.length} staff${all.length > live.length ? ` · ${all.length - live.length} archived${S().showArch ? "" : " hidden"}` : ""}${S().loading ? " · refreshing…" : ""}`, acts);
+  const body = sub === "ranks" ? part("progress", "📊 Progress Report", "Each person's progress, by name, with a general summary of their strengths and challenges.", ranksHtml(k))
+    : part("people", "👥 Staff & Actions", "Every staff member in the group: where they are, their scores, and every action on their row: View Detail, ✍️ Answers, Revoke and ♻ Restore.", peopleHtml(k));
   return `<div class="eash-page">${head}${strip(SUBS, sub, "sub")}${body}</div>`;
 }
 function adminHtml(parts){
   const tab = AMC.some((x) => x[0] === S().amc) ? S().amc : "files";
-  const T = { files: ["🗂 Trainee Files", "One trainee's answers, case work and access, in one place."],
-    videos: ["🎬 Videos", "Unlock a recorded session for a trainee or a batch."],
+  const T = { files: ["🗂 Staff Files", "One staff member's answers, case work and access, in one place."],
     links: ["⚙ Course Links", "Replace a module's deck or video without a deploy."] }[tab];
   return `<div class="eash-page eash-amc">${banner(E(T[0]), E(T[1]), tab === "files" ? `<button class="btn btn-sm eash-b" onclick="loadAdmin()">🔄 Refresh</button>` : "", true)}
     ${strip(AMC, tab, "amc")}<section class="eash-part eash-amc-body">${parts[tab] || ""}</section></div>`;

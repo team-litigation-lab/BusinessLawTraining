@@ -187,12 +187,12 @@ window.portalGate = {
       +   '<div class="brand"><img src="'+((typeof LOGO_FULL_SRC !== "undefined") ? LOGO_FULL_SRC : "/favicon.png")+'" alt="" onerror="this.style.display=\'none\'"><div><h1>Legal Support Help</h1><span>Training Interface Access</span></div></div>'
       +   '<div class="pane on" data-p="admin">'
       +     (msg ? '<p class="err">'+esc(msg)+'</p>' : '')
-      +     '<p>Administrators sign in with the admin password. Trainees are signed in automatically when they open this training from the LSH Training Portal.</p>'
-      +     (secretMissing ? '<p class="err">This program isn\'t connected to the LSH Training Portal yet: set PORTAL_SSO_SECRET on its Worker, to the same value as the Portal\'s. Until then no trainee can be signed in.</p>' : '')
+      +     '<p>Administrators sign in with the admin password. Staff are signed in automatically when they open this training from the LSH Training Portal.</p>'
+      +     (secretMissing ? '<p class="err">This program isn\'t connected to the LSH Training Portal yet: set PORTAL_SSO_SECRET on its Worker, to the same value as the Portal\'s. Until then nobody can be signed in.</p>' : '')
       +     '<div id="gate-aerr" class="err" style="display:none;margin:0 0 10px;font-size:12px"></div>'
       +     '<label for="gate-apass">Admin password</label><input id="gate-apass" type="password" autocomplete="off" onkeydown="if(event.key===\'Enter\')portalGate.admin()">'
       +     '<button type="button" class="go" onclick="portalGate.admin()">Sign in</button>'
-      +     '<p style="margin:14px 0 0;font-size:12px;text-align:center"><a href="'+PORTAL_HOME+'" style="color:#94a3b8">Trainee? Open this from the LSH Training Portal</a></p>'
+      +     '<p style="margin:14px 0 0;font-size:12px;text-align:center"><a href="'+PORTAL_HOME+'" style="color:#94a3b8">Staff? Open this from the LSH Training Portal</a></p>'
       +   '</div>'
       + '</div></div>';
   }
