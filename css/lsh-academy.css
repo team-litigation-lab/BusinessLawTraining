@@ -270,3 +270,24 @@ html:root body:not(#ax-a):not(#ax-b) .topbar .brand{position:relative;z-index:3;
 @media (min-width:1001px) and (max-height:800px){
   html:root body:not(#ax-a):not(#ax-b) .stage-module .tools-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr)) !important;}
 }
+/* An admin's top bar has two more buttons: on a laptop their "Admin" label was drawn over the course's name. The 🛡 Admin and 👁 Switch View
+   buttons already say it, so the label goes, and on the narrowest laptops the name is a size down. */
+@media (min-width: 1181px) and (max-width: 1500px){ html:root body:not(#ax-a):not(#ax-b) .topbar:has(.nav-switch) .who{display:none !important;} }
+@media (min-width: 1181px) and (max-width: 1365px){ html:root body:not(#ax-a):not(#ax-b) .topbar:has(.nav-switch) .brand-text b{font-size:13.5px !important;letter-spacing:.03em !important;} }
+/* a narrow window (1001–1240 px): the Atlas card's topic tags are a size down so they stay between its title and Open, and the
+   top bar gives a long name's room to the course's name */
+@media (min-width: 761px) and (max-width: 1240px){
+  html:root body:not(#ax-a):not(#ax-b) .ax-atlas .ax-pills{gap:3px !important;overflow:hidden;}
+  html:root body:not(#ax-a):not(#ax-b) .ax-atlas .ax-pill{font-size:9.5px !important;padding:2px 6px !important;line-height:1.15 !important;min-height:0 !important;}
+}
+@media (min-width: 1181px) and (max-width: 1240px){
+  html:root body:not(#ax-a):not(#ax-b) .topbar .who{display:none !important;}
+  html:root body:not(#ax-a):not(#ax-b) .topbar:has(.nav-switch) .brand-text{display:none !important;}
+}
+/* …and the dashboard scrolls there: squeezed onto one screen, a card's icon and its Start bar covered its name */
+@media (min-width: 1001px) and (max-width: 1240px){
+  #app:has(.ax-dash){height:auto;min-height:100vh !important;}
+  html:root body:not(#ax-a):not(#ax-b) main.main-dash .ax-grid.module-grid{flex:0 0 auto;min-height:auto;grid-template-rows:none !important;grid-auto-rows:minmax(236px,auto) !important;}
+  html:root body:not(#ax-a):not(#ax-b) main.main-dash:has(> .ax-dash){flex:0 0 auto;min-height:auto;}
+  .ax-dash{flex:0 0 auto;min-height:auto;}
+}
